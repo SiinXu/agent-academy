@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-11-28
-updated_at: 2026-11-28T03:58:08Z
+updated_at: 2026-11-28T18:15:13Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,7 +94,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1742 items
+- minimal: 1743 items
 - 3d: 667 items
 - motion: 659 items
 - editorial: 597 items
@@ -344,17 +344,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.figma.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.TranHoaiHung/figma-ui-mcp. Bidirectional Figma MCP — AI draws UI on Figma canvas, reads designs back
-  source: https://github.com/TranHoaiHung/figma-ui-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tranhoaihung-figma-ui-mcp.md
-  license: MIT
-  install: npx -y figma-ui-mcp
-  needs_credentials: false, writes_external: false
 - [mcp] Keyline Icons. Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.
   source: https://github.com/keyline-icons/keyline-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-keylineicons-mcp.md
   license: MIT
   install: npx -y @keyline-icons/mcp
+  needs_credentials: false, writes_external: false
+- [mcp] io.github.TranHoaiHung/figma-ui-mcp. Bidirectional Figma MCP — AI draws UI on Figma canvas, reads designs back
+  source: https://github.com/TranHoaiHung/figma-ui-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tranhoaihung-figma-ui-mcp.md
+  license: MIT
+  install: npx -y figma-ui-mcp
   needs_credentials: false, writes_external: false
 - [mcp] com.webflow/mcp. AI-powered design and management for Webflow Sites
   source: https://github.com/webflow/mcp-server

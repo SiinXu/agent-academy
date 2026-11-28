@@ -66,7 +66,7 @@ A review:
   "type": "review", "company": "nubank.com.br", "companyName": "Nubank", "reviewId": "6b05ef26abcc49375c0772b0",
   "rating": 5, "title": "Os ícones do app são de fácil acesso", "text": "Os ícones do app são de fácil acesso...",
   "language": "pt", "publishedAt": "2026-11-24T22:10:14.000Z", "experiencedAt": "2026-11-24T00:00:00.000Z",
-  "verified": false, "verificationLevel": "not-verified", "reviewer": "Romulo Trotta", "reviewerCountry": "BR",
+  "verified": false, "verificationLevel": "not-verified", "reviewer": "Ana Exemplo", "reviewerCountry": "BR",
   "reviewerReviewCount": 2, "companyReply": null, "replyDelayDays": null, "riskLevel": "low",
   "suspicionScore": 10, "authenticitySignals": ["unverified_extreme_rating"],
   "url": "https://www.trustpilot.com/reviews/6b05ef26abcc49375c0772b0"

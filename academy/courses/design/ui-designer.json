@@ -2,7 +2,7 @@
  "id": "design/ui-designer",
  "industry": "design",
  "role": "ui-designer",
- "updated_at": "2026-11-28T03:58:08Z",
+ "updated_at": "2026-11-28T18:15:13Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -876,7 +876,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37197,
+      "repo_stars": 37249,
       "repo_pushed_at": "2026-11-26"
      },
      "course_step": "4-do-it",
@@ -1972,7 +1972,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 201573,
+      "repo_stars": 201852,
       "repo_pushed_at": "2026-11-16"
      },
      "course_step": "3-learn-rules",
@@ -2017,7 +2017,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 201573,
+      "repo_stars": 201852,
       "repo_pushed_at": "2026-11-16"
      },
      "course_step": "3-learn-rules",
@@ -2062,7 +2062,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 155211,
+      "repo_stars": 155489,
       "repo_pushed_at": "2026-11-27"
      },
      "course_step": "3-learn-rules",
@@ -2107,7 +2107,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 60626,
+      "repo_stars": 60815,
       "repo_pushed_at": "2026-11-15"
      },
      "course_step": "3-learn-rules",
@@ -2152,7 +2152,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -2197,7 +2197,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -2242,7 +2242,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -2827,8 +2827,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 145977,
-      "repo_pushed_at": "2026-11-18"
+      "repo_stars": 146017,
+      "repo_pushed_at": "2026-11-28"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -2900,7 +2900,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 16332,
+      "repo_stars": 16331,
       "repo_pushed_at": "2026-11-15",
       "registry_updated_at": "2026-06-18"
      },
@@ -2980,6 +2980,71 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-com-keylineicons-mcp",
+     "title": "Keyline Icons",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "ui-designer"
+     ],
+     "summary": "Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/keyline-icons/keyline-icons",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-keylineicons-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "keyline-icons/keyline-icons",
+     "author": "com.keylineicons",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/keyline-icons/keyline-icons/blob/HEAD/README.md",
+      "record": {
+       "description": "Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.",
+       "name": "com.keylineicons/mcp",
+       "packages": [
+        {
+         "env": [],
+         "id": "@keyline-icons/mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "3.2.0"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/keyline-icons/keyline-icons",
+       "title": "Keyline Icons",
+       "version": "3.2.0",
+       "website": "https://keylineicons.com"
+      }
+     },
+     "install": "npx -y @keyline-icons/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 275,
+      "repo_pushed_at": "2026-11-28",
+      "registry_updated_at": "2026-11-26"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-19T00:13:40Z",
+     "updated_at": "2026-11-26T19:37:37Z",
+     "checked_at": "2026-11-24T06:07:50Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-keylineicons-mcp/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-tranhoaihung-figma-ui-mcp",
      "title": "io.github.TranHoaiHung/figma-ui-mcp",
      "type": "mcp",
@@ -3042,71 +3107,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-tranhoaihung-figma-ui-mcp/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-keylineicons-mcp",
-     "title": "Keyline Icons",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "ui-designer"
-     ],
-     "summary": "Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/keyline-icons/keyline-icons",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-keylineicons-mcp.md",
-     "upstream_raw_url": null,
-     "repo": "keyline-icons/keyline-icons",
-     "author": "com.keylineicons",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/keyline-icons/keyline-icons/blob/HEAD/README.md",
-      "record": {
-       "description": "Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.",
-       "name": "com.keylineicons/mcp",
-       "packages": [
-        {
-         "env": [],
-         "id": "@keyline-icons/mcp",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "3.2.0"
-        }
-       ],
-       "remotes": [],
-       "repository": "https://github.com/keyline-icons/keyline-icons",
-       "title": "Keyline Icons",
-       "version": "3.2.0",
-       "website": "https://keylineicons.com"
-      }
-     },
-     "install": "npx -y @keyline-icons/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 272,
-      "repo_pushed_at": "2026-11-27",
-      "registry_updated_at": "2026-11-26"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-19T00:13:40Z",
-     "updated_at": "2026-11-26T19:37:37Z",
-     "checked_at": "2026-11-24T06:07:50Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-keylineicons-mcp/",
      "source": "mcp-registry"
     },
     {
@@ -4451,7 +4451,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 155211,
+      "repo_stars": 155489,
       "repo_pushed_at": "2026-11-27"
      },
      "course_step": "3-learn-rules",
@@ -4496,7 +4496,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 155211,
+      "repo_stars": 155489,
       "repo_pushed_at": "2026-11-27"
      },
      "course_step": "3-learn-rules",
@@ -4541,7 +4541,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 60626,
+      "repo_stars": 60815,
       "repo_pushed_at": "2026-11-15"
      },
      "course_step": "3-learn-rules",
@@ -4586,7 +4586,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -4631,7 +4631,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -4676,7 +4676,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -4721,7 +4721,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 42994,
+      "repo_stars": 43001,
       "repo_pushed_at": "2026-11-24"
      },
      "course_step": "3-learn-rules",
@@ -4766,7 +4766,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37197,
+      "repo_stars": 37249,
       "repo_pushed_at": "2026-11-26"
      },
      "course_step": "3-learn-rules",
@@ -4811,7 +4811,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37197,
+      "repo_stars": 37249,
       "repo_pushed_at": "2026-11-26"
      },
      "course_step": "3-learn-rules",
@@ -4856,7 +4856,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37197,
+      "repo_stars": 37249,
       "repo_pushed_at": "2026-11-26"
      },
      "course_step": "3-learn-rules",
@@ -4901,7 +4901,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26812,
+      "repo_stars": 26820,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

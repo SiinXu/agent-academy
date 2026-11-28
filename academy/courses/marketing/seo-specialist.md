@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-11-28
-updated_at: 2026-11-28T03:58:08Z
+updated_at: 2026-11-28T18:15:13Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 

@@ -6,6 +6,8 @@ Remote MCP servers for the insanedev Actors on Apify. Each one runs on Apify's h
 | Server | What it does | MCP URL |
 | --- | --- | --- |
 | [Shopify Store Leads](shopify-store-leads/) | Shopify stores by country, installed apps, theme or brand, with public e-mails, phones and social profiles | `https://mcp.apify.com/?tools=insanedev/shopify-store-list` |
+| [1688 Scraper](1688-scraper/) | 1688.com (Alibaba China wholesale) products and suppliers by keyword, offer link or photo | `https://mcp.apify.com/?tools=insanedev/1688-scraper` |
+| [Contact Details Scraper](contact-details-scraper/) | Emails by role, phones, socials, legal name, address and VAT from company websites | `https://mcp.apify.com/?tools=insanedev/contact-details-scraper` |
 
 Runs are billed to your own Apify account at the Actor's Store price. Apify gives every account $5 of free usage a month.
 

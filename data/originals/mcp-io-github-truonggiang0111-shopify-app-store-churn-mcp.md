@@ -2,14 +2,26 @@
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.truonggiang0111-10b981?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.truonggiang0111)
 [![B2B Market Intel Suite MCP connector](https://glama.ai/mcp/connectors/io.github.truonggiang0111/b2b-market-intel-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.truonggiang0111/b2b-market-intel-mcp)
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dtruonggiang0111%252Fb2b-market-intel-mcp%26metric%3Drelease)](https://hol.org/guard/plugins/truonggiang0111%2Fb2b-market-intel-mcp)
+[![HOL Plugin Scanner](https://github.com/truonggiang0111/b2b-market-intel-mcp/actions/workflows/hol-plugin-scanner.yml/badge.svg)](https://hol.org/guard/plugins/truonggiang0111%2Fb2b-market-intel-mcp)
 [![Apify Profile](https://img.shields.io/badge/Apify%20Store-ttyan0111-2563eb?style=flat-square)](https://apify.com/ttyan0111)
 [![Agensi.io Storefront](https://img.shields.io/badge/Agensi.io-16%20Live%20Skills%20%2B%203%20Bundles-0f172a?style=flat-square)](https://www.agensi.io/r/GIANGTRNGTRNG?to=/creators/giang-tr-ng-tr-ng&utm_source=github_readme)
 [![Agent Skills](https://img.shields.io/badge/skills.sh-15%20Skills-6366f1?style=flat-square)](#-2-install-portable-agent-skills-claude-code--cursor--codex)
 [![n8n Workflows](https://img.shields.io/badge/n8n-16%20Workflows%20%2B%20Node-ea4b71?style=flat-square)](#-3-16-ready-to-import-n8n-workflows--native-community-node)
 [![Make.com Blueprints](https://img.shields.io/badge/Make.com-8%20Blueprints-6d00cc?style=flat-square)](#-3a-8-ready-to-import-makecom-blueprints-workflowsmake)
+[![Python AI Agents](https://img.shields.io/badge/Python%20Agents-OpenAI%20%7C%20Claude%20%7C%20LangChain%20%7C%20CrewAI-3776ab?style=flat-square)](./examples/python-agents/README.md)
 [![llms.txt](https://img.shields.io/badge/AI%20Index-llms--full.txt-059669?style=flat-square)](./llms-full.txt)
 
-Production-tested **MCP endpoints**, **`15` portable `SKILL.md` playbooks**, **`16` `n8n` JSON templates**, **`8` Make.com `.make.json` blueprints** ([interactive gallery](https://truonggiang0111.github.io/mcp/make-com-apify-b2b-lead-blueprints/)), **[`n8n-nodes-b2b-market-intel`](https://github.com/truonggiang0111/n8n-nodes-b2b-market-intel)** (`usableAsTool: true`, `18` ops), **[`b2b-market-intel-python`](https://github.com/truonggiang0111/b2b-market-intel-python)** zero-dep Python SDK, **[`b2b-market-intel-mcp`](https://github.com/truonggiang0111/b2b-market-intel-mcp)** STDIO CLI, and **`100` AI `.md` use-case blueprints** for AI Agents, B2B growth teams, recruiters, and RAG developers. Powered by lightweight zero-proxy cloud endpoints on Apify (**new Apify accounts receive `$5/month` in free usage — try all tools at `$0` out-of-pocket**).
+Production-tested **MCP endpoints**, **`15` portable `SKILL.md` playbooks**, **`16` `n8n` JSON templates**, **`8` Make.com `.make.json` blueprints** ([interactive gallery](https://truonggiang0111.github.io/mcp/make-com-apify-b2b-lead-blueprints/)), **`4` runnable Python AI agent examples** ([`examples/python-agents/`](./examples/python-agents/README.md) · [Interactive Python Cookbook](https://truonggiang0111.github.io/mcp/python-crewai-langchain-b2b-leads/)), **[`n8n-nodes-b2b-market-intel`](https://github.com/truonggiang0111/n8n-nodes-b2b-market-intel)** (`usableAsTool: true`, `18` ops), **[`b2b-market-intel-python`](https://github.com/truonggiang0111/b2b-market-intel-python)** zero-dep Python SDK, **[`b2b-market-intel-mcp`](https://github.com/truonggiang0111/b2b-market-intel-mcp)** STDIO CLI, and **`100` AI `.md` use-case blueprints** for AI Agents, B2B growth teams, recruiters, and RAG developers. Powered by lightweight zero-proxy cloud endpoints on Apify (**new Apify accounts receive `$5/month` in free usage — try all tools at `$0` out-of-pocket**).
+
+---
+
+## Independent Registry & Security Verification
+
+- **Official MCP Registry ([`registry.modelcontextprotocol.io`](https://registry.modelcontextprotocol.io)):** **`16` published servers / `18` active entries** under the verified `io.github.truonggiang0111/*` namespace ([live v0.1 API index](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.truonggiang0111)).
+- **Hashgraph Online HOL Guard ([`truonggiang0111/b2b-market-intel-mcp`](https://hol.org/guard/plugins/truonggiang0111%2Fb2b-market-intel-mcp)):** **Owner Verified**, Security Score **`100/100 (A - Excellent)`** (`0` findings on `v1.1.0` across Security `16/16`, Operational Security `20/20`, Best Practices `6/6`, Code Quality `10/10`), live HOL Guard badge active.
+- **Glama.ai ([`glama.ai/mcp/servers?query=truonggiang0111`](https://glama.ai/mcp/servers?query=truonggiang0111)):** **`11` remote Streamable HTTP connectors** ([`b2b-market-intel-mcp` connector](https://glama.ai/mcp/connectors/io.github.truonggiang0111/b2b-market-intel-mcp)) + containerized **`Dockerfile` STDIO server** ([`truonggiang0111/b2b-market-intel-mcp`](https://glama.ai/mcp/servers/truonggiang0111/b2b-market-intel-mcp)).
+- **MCPTry:** **`11` live health-checked Official Registry listings**, including [`b2b-market-intel-mcp`](https://mcptry.com/servers/io.github.truonggiang0111/b2b-market-intel-mcp) and [`app-reviews-bug-spy-mcp`](https://mcptry.com/servers/io.github.truonggiang0111/app-reviews-bug-spy-mcp).
 
 ---
 
@@ -27,11 +39,11 @@ Production-tested **MCP endpoints**, **`15` portable `SKILL.md` playbooks**, **`
 | **Shopify App Store 1★ Churn & Dev Emails** (`io.github.truonggiang0111/shopify-app-store-churn-mcp`) | SSR `1★–2★` churn reviews, complaining merchant store names, pricing plans & developer support emails | Yes | `$0.006` + `$2.00/1k` apps + `$1.20/1k` reviews | [Apify Store](https://apify.com/ttyan0111/shopify-app-store-churn-spy) · [Skill Guide](./skills/shopify-app-store-churn-spy/SKILL.md) |
 | **Apple Podcasts Host Emails & Sponsors** (`io.github.truonggiang0111/podcast-host-email-mcp`) | Direct `<itunes:email>` from bounded 400 KB RSS XML streams, non-podfaded active filter & sponsor domains | Yes | `$0.006` + `$2.50/1k` leads + `$1.50/1k` RSS | [Apify Store](https://apify.com/ttyan0111/podcast-host-email-sponsor-spy) · [Skill Guide](./skills/podcast-host-email-sponsor-spy/SKILL.md) |
 | **VS Code & Open-VSX Extension Spy** (`io.github.truonggiang0111/vscode-cursor-extension-mcp`) | VS Code Marketplace + Open-VSX (Cursor/Windsurf) combined installs, verified domains, GitHub repos & 1–3★ bug reviews | Yes | `$0.006` + `$2.00/1k` ext + `$1.20/1k` reviews | [Apify Store](https://apify.com/ttyan0111/vscode-cursor-extension-spy) · [Skill Guide](./skills/vscode-cursor-extension-spy/SKILL.md) |
-| **Substack Viral Notes Outlier & Hook Spy** *(queued public)* | Weighted Viral Score (`Likes + 3×Replies + 5×Restacks`), `>= 2.0x` outlier detection, peak UTC hour & Ghostwriter Swipe prompts | Yes | `$0.005` + `$1.50/1k` notes + `$0.003/creator` | [Skill Guide](./skills/substack-viral-notes-outlier-spy/SKILL.md) |
-| **UK Gov Tenders & Direct Buyer Emails** *(queued public)* | UK Contracts Finder OCDS open tenders, contract awards, GBP values, CPV codes & direct `.gov.uk`/NHS/council buyer emails | Yes | `$0.008` + `$2.00/1k` tenders + `$2.50/1k` emails | [Skill Guide](./skills/uk-gov-tenders-buyer-leads/SKILL.md) |
-| **Atlassian Marketplace App & Churn Spy** *(queued public)* | Jira & Confluence app installs, active users, Cloud Fortified tiers, pricing, vendor emails & 1–2★ churn reviews | Yes | `$0.006` + `$2.00/1k` apps + `$1.20/1k` reviews | [Skill Guide](./skills/atlassian-marketplace-b2b-spy/SKILL.md) |
-| **ClinicalTrials.gov Biotech & PI Leads** *(queued public)* | Recruiting Industry Biotech/Pharma Phase 1–3 trials with corporate sponsor emails & deduplicated clinical site PIs | Yes | `$0.006` + `$2.50/1k` trials + `$1.50/1k` site contacts | [Skill Guide](./skills/clinical-trials-biotech-leads/SKILL.md) |
-| **WordPress & WooCommerce Plugin Churn Spy** *(queued public)* | WordPress.org & WooCommerce active installs, vendor emails, 1–2★ RSS churn reviews & live unresolved support tickets | Yes | `$0.006` + `$2.00/1k` plugins + `$1.20/1k` signals | [Skill Guide](./skills/wordpress-plugin-churn-spy/SKILL.md) |
+| **Substack Viral Notes Outlier & Hook Spy** (`io.github.truonggiang0111/substack-viral-notes-mcp`) | Weighted Viral Score (`Likes + 3×Replies + 5×Restacks`), `>= 2.0x` outlier detection, peak UTC hour & Ghostwriter Swipe prompts | Yes | `$0.005` + `$1.50/1k` notes + `$0.003/creator` | [Apify Store](https://apify.com/ttyan0111/substack-viral-notes-outlier-spy) · [Skill Guide](./skills/substack-viral-notes-outlier-spy/SKILL.md) |
+| **UK Gov Tenders & Direct Buyer Emails** (`io.github.truonggiang0111/uk-gov-tenders-buyer-leads-mcp`) | UK Contracts Finder OCDS open tenders, contract awards, GBP values, CPV codes & direct `.gov.uk`/NHS/council buyer emails | Yes | `$0.008` + `$2.00/1k` tenders + `$2.50/1k` emails | [Apify Store](https://apify.com/ttyan0111/uk-gov-tenders-buyer-leads) · [Skill Guide](./skills/uk-gov-tenders-buyer-leads/SKILL.md) |
+| **Atlassian Marketplace App & Churn Spy** (`io.github.truonggiang0111/atlassian-marketplace-b2b-spy-mcp`) | Jira & Confluence app installs, active users, Cloud Fortified tiers, pricing, vendor emails & 1–2★ churn reviews | Yes | `$0.006` + `$2.00/1k` apps + `$1.20/1k` reviews | [Apify Store](https://apify.com/ttyan0111/atlassian-marketplace-b2b-spy) · [Skill Guide](./skills/atlassian-marketplace-b2b-spy/SKILL.md) |
+| **ClinicalTrials.gov Biotech & PI Leads** (`io.github.truonggiang0111/clinical-trials-biotech-leads-mcp`) | Recruiting Industry Biotech/Pharma Phase 1–3 trials with corporate sponsor emails & deduplicated clinical site PIs | Yes | `$0.006` + `$2.50/1k` trials + `$1.50/1k` site contacts | [Apify Store](https://apify.com/ttyan0111/clinical-trials-biotech-leads) · [Skill Guide](./skills/clinical-trials-biotech-leads/SKILL.md) |
+| **WordPress & WooCommerce Plugin Churn Spy** (`io.github.truonggiang0111/wordpress-plugin-churn-spy-mcp`) | WordPress.org & WooCommerce active installs, vendor emails, 1–2★ RSS churn reviews & live unresolved support tickets | Yes | `$0.006` + `$2.00/1k` plugins + `$1.20/1k` signals | [Apify Store](https://apify.com/ttyan0111/wordpress-plugin-churn-spy) · [Skill Guide](./skills/wordpress-plugin-churn-spy/SKILL.md) |
 
 ---
 
@@ -41,9 +53,11 @@ Production-tested **MCP endpoints**, **`15` portable `SKILL.md` playbooks**, **`
 - **Native `n8n` Community Node & AI Agent Tool (`18` Ops, Zero Runtime Deps):** [`truonggiang0111/n8n-nodes-b2b-market-intel`](https://github.com/truonggiang0111/n8n-nodes-b2b-market-intel) — `npm install github:truonggiang0111/n8n-nodes-b2b-market-intel` (`usableAsTool: true`, `3` zero-key ops + `15` Apify batch ops).
 - **Zero-Dep Node.js STDIO MCP Server (`v1.0.0`):** [`truonggiang0111/b2b-market-intel-mcp`](https://github.com/truonggiang0111/b2b-market-intel-mcp) — `npx -y github:truonggiang0111/b2b-market-intel-mcp` (`3` zero-key instant tools + `5` Apify batch tools).
 - **Zero-Dep Python 3.10+ SDK, CLI & Tool Schemas (`v1.0.0`):** [`truonggiang0111/b2b-market-intel-python`](https://github.com/truonggiang0111/b2b-market-intel-python) — `pip install git+https://github.com/truonggiang0111/b2b-market-intel-python` / `uvx` (`b2b-intel --self-test`, OpenAI/Anthropic/LangChain schemas + `ApifyB2BClient`).
+- **Python AI Agents Cookbook (`examples/python-agents/`):** [`examples/python-agents/README.md`](./examples/python-agents/README.md) — `4` runnable Python 3.10+ integrations for **OpenAI Tool-Calling**, **Anthropic Claude MCP**, **LangChain Tool**, and **CrewAI Agent** ([Interactive Switcher Guide](https://truonggiang0111.github.io/mcp/python-crewai-langchain-b2b-leads/)).
 - **Standalone Zero-Dependency Node.js 18+ CLI & ESM Helper:** [`truonggiang0111/google-news-url-decoder` (`v1.0.0`)](https://github.com/truonggiang0111/google-news-url-decoder) — offline protobuf inspector + live `DotsSplashUi` `Fbv4je` single-URL decoder (`MIT`).
 - **Sanitised B2B Sample Datasets (`v1.0.0`, `6` CSV + `6` JSON):** [`truonggiang0111/b2b-sample-datasets-2026`](https://github.com/truonggiang0111/b2b-sample-datasets-2026) — `150` real zero-PII sample rows across 6 B2B verticals ([Direct Order Hub & Bundles](https://truonggiang0111.github.io/mcp/b2b-leads-datasets-and-custom-scrapers/)).
-- **Technical Guides & Gallery (`13` Web Pages + `2` Dev.to):**
+- **Technical Guides & Gallery (`14` Web Pages + `2` Dev.to):**
+  - [**Python, CrewAI, LangChain, OpenAI & Claude B2B Leads Cookbook (`4` Live Scripts)**](https://truonggiang0111.github.io/mcp/python-crewai-langchain-b2b-leads/) · [`examples/python-agents/`](./examples/python-agents/README.md)
   - [**Direct B2B Data Storefront (`$29` CSV Packs, `$199–$350` Custom Scrapers, Agensi Bundles)**](https://truonggiang0111.github.io/mcp/b2b-leads-datasets-and-custom-scrapers/)
   - [**Interactive Make.com B2B Lead & Zero-Key Blueprints (`8` `.make.json` Scenarios)**](https://truonggiang0111.github.io/mcp/make-com-apify-b2b-lead-blueprints/) · [`workflows/make/`](./workflows/make/README.md)
   - [**Interactive 1-Click `n8n` Workflow Gallery (`16` Workflows)**](https://truonggiang0111.github.io/mcp/n8n-b2b-lead-automation-workflows/) · [Dev.to Guide](https://dev.to/truonggiang0111/how-to-connect-n8n-ai-agents-to-b2b-lead-scrapers-via-mcp-zero-key-apis-16-free-workflows-145b)
@@ -63,13 +77,13 @@ Production-tested **MCP endpoints**, **`15` portable `SKILL.md` playbooks**, **`
 
 ## 1. Connect in 10 Seconds via Remote MCP (Claude Desktop, Cursor, VS Code, Codex)
 
-Expose the entire 10-tool B2B suite (`io.github.truonggiang0111/b2b-market-intel-mcp`) directly inside your AI client:
+Expose the entire 15-tool B2B suite (`io.github.truonggiang0111/b2b-market-intel-mcp`) directly inside your AI client:
 
 ```json
 {
   "mcpServers": {
     "b2b-market-intel": {
-      "url": "https://mcp.apify.com?actors=ttyan0111/reed-uk-jobs-hiring-signals,ttyan0111/seek-au-nz-jobs-hiring-signals,ttyan0111/app-store-play-reviews-spy,ttyan0111/google-ads-transparency-spy,ttyan0111/google-news-ai-article-extractor,ttyan0111/substack-newsletter-creator-leads,ttyan0111/chrome-web-store-extension-spy,ttyan0111/shopify-app-store-churn-spy,ttyan0111/podcast-host-email-sponsor-spy,ttyan0111/vscode-cursor-extension-spy",
+      "url": "https://mcp.apify.com?actors=ttyan0111/reed-uk-jobs-hiring-signals,ttyan0111/seek-au-nz-jobs-hiring-signals,ttyan0111/app-store-play-reviews-spy,ttyan0111/google-ads-transparency-spy,ttyan0111/google-news-ai-article-extractor,ttyan0111/substack-newsletter-creator-leads,ttyan0111/chrome-web-store-extension-spy,ttyan0111/shopify-app-store-churn-spy,ttyan0111/podcast-host-email-sponsor-spy,ttyan0111/vscode-cursor-extension-spy,ttyan0111/substack-viral-notes-outlier-spy,ttyan0111/uk-gov-tenders-buyer-leads,ttyan0111/atlassian-marketplace-b2b-spy,ttyan0111/clinical-trials-biotech-leads,ttyan0111/wordpress-plugin-churn-spy",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
       }
@@ -235,6 +249,14 @@ resp = requests.post(
 for job in resp.json():
     print(job["agentSummary"], "->", job["jobUrl"])
 ```
+
+### Python AI Agents Cookbook (`examples/python-agents/` — OpenAI, Claude MCP, LangChain, CrewAI)
+
+- [`examples/python-agents/google_news_rag_agent.py`](./examples/python-agents/google_news_rag_agent.py) — **OpenAI Tool-Calling** (`decode_google_news_url` zero-key `Fbv4je` + `CBMi` protobuf decoder + Apify batch RAG).
+- [`examples/python-agents/clinical_trials_biotech_agent.py`](./examples/python-agents/clinical_trials_biotech_agent.py) — **Anthropic Claude MCP** (`clinicaltrials.gov/api/v2/studies` zero-key + remote `mcp.apify.com` / local `npx` STDIO MCP).
+- [`examples/python-agents/uk_tenders_procurement_agent.py`](./examples/python-agents/uk_tenders_procurement_agent.py) — **LangChain Tool** (UK Contracts Finder REST v2 / OCDS zero-key `.gov.uk` buyer emails + `StructuredTool`).
+- [`examples/python-agents/shopify_competitor_churn_agent.py`](./examples/python-agents/shopify_competitor_churn_agent.py) — **CrewAI Agent** (Shopify `1★–2★` churn spy + WordPress.org Plugins 1.2 zero-key probe).
+- Interactive code switcher & quickstart: [Python AI Agents B2B Leads Guide](https://truonggiang0111.github.io/mcp/python-crewai-langchain-b2b-leads/) · [3 Free Agensi Skills (`agensi.io/r/GIANGTRNGTRNG`)](https://www.agensi.io/r/GIANGTRNGTRNG) · [`$29` Direct CSV Storefront](https://truonggiang0111.github.io/mcp/b2b-leads-datasets-and-custom-scrapers/)
 
 ---
 

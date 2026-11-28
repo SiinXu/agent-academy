@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-11-28
-updated_at: 2026-11-28T03:58:08Z
+updated_at: 2026-11-28T18:15:13Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1742 items
+- minimal: 1743 items
 - 3d: 667 items
 - motion: 659 items
 - editorial: 597 items
@@ -306,6 +306,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y @nodo-icons/mcp
   needs_credentials: false, writes_external: false
+- [mcp] Deframer. Convert a published Framer site to Next.js, Astro, TanStack Start, React Router, Nuxt or HTML code.
+  source: https://github.com/Designify101/deframer-claude-plugin
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-co-deframer-deframer.md
+  license: MIT
+  install: remote (streamable-http): https://deframer.co/mcp
+  needs_credentials: true, writes_external: true
 - [mcp] Draw40. Draw40 is an independent diagram workspace with an interactive MCP Apps canvas. OAuth sign-in.
   source: https://draw.404040.net/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
