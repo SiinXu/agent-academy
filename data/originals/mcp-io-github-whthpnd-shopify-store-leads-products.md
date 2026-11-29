@@ -25,6 +25,11 @@ Every server below speaks standard **MCP Streamable HTTP JSON-RPC 2.0** (`initia
 | **Telegram Public Channels, Posts & Search** | `https://whthpnd--telegram-public-channels-api.apify.actor/mcp` | `get_telegram_channel_info_and_posts`, `search_telegram_channel_posts`, `compare_telegram_channels` | [Live on Apify](https://apify.com/whthpnd/telegram-public-channels-api) |
 | **US Federal Contracts & Grants (`USASpending`)** | `https://whthpnd--us-federal-contracts-grants-api.apify.actor/mcp` | `search_us_federal_contracts`, `search_us_federal_grants`, `get_us_contractor_awards_summary` | [Live on Apify](https://apify.com/whthpnd/us-federal-contracts-grants-api) |
 | **CVE, CISA KEV & Package Security (`OSV` + `EPSS`)** | `https://whthpnd--cve-exploit-package-security-api.apify.actor/mcp` | `audit_package_vulnerabilities`, `lookup_cve_exploit_intel`, `list_actively_exploited_kevs` | [Live on Apify](https://apify.com/whthpnd/cve-exploit-package-security-api) |
+| **Linktree, Stan Store & Bio-Link Creator Leads** | `https://whthpnd--biolink-linktree-stan-leads-api.apify.actor/mcp` | `extract_biolink_profile`, `extract_biolink_batch`, `find_creator_offers_and_socials` | [Live on Apify](https://apify.com/whthpnd/biolink-linktree-stan-leads-api) |
+| **EU Company Registries, Directors & Impressum KYB** | `https://whthpnd--eu-company-registries-impressum-api.apify.actor/mcp` | `search_eu_company_registries`, `extract_eu_website_impressum`, `get_company_officers_by_id` | [Live on Apify](https://apify.com/whthpnd/eu-company-registries-impressum-api) |
+| **WordPress, VS Code, Atlassian & JetBrains Plugins** | `https://whthpnd--saas-plugin-marketplaces-leads-api.apify.actor/mcp` | `search_marketplace_plugins`, `get_plugin_vendor_dossier`, `find_low_rated_popular_plugins` | [Live on Apify](https://apify.com/whthpnd/saas-plugin-marketplaces-leads-api) |
+| **Skool Communities, Creator Leads, Affiliate & MRR** | `https://whthpnd--skool-communities-leads-mrr-api.apify.actor/mcp` | `search_skool_communities`, `get_skool_community_details`, `find_high_mrr_affiliate_skools` | [Live on Apify](https://apify.com/whthpnd/skool-communities-leads-mrr-api) |
+| **Wayback Machine, Domain History & Archived URLs** | `https://whthpnd--wayback-machine-domain-history-api.apify.actor/mcp` | `get_domain_archive_summary`, `list_archived_snapshots`, `fetch_archived_page_content` | [Live on Apify](https://apify.com/whthpnd/wayback-machine-domain-history-api) |
 <!-- AUTO-MCP-TABLE:END -->
 
 ### Glama Connector Badges
@@ -103,6 +108,36 @@ Copy [`mcp-configs/cursor-all.json`](./mcp-configs/cursor-all.json) (or pick the
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
+    },
+    "biolink-linktree-stan-leads": {
+      "url": "https://whthpnd--biolink-linktree-stan-leads-api.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    },
+    "eu-company-registries-impressum": {
+      "url": "https://whthpnd--eu-company-registries-impressum-api.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    },
+    "saas-plugin-marketplaces-leads": {
+      "url": "https://whthpnd--saas-plugin-marketplaces-leads-api.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    },
+    "skool-communities-leads-mrr": {
+      "url": "https://whthpnd--skool-communities-leads-mrr-api.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    },
+    "wayback-machine-domain-history": {
+      "url": "https://whthpnd--wayback-machine-domain-history-api.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
     }
   }
 }
@@ -167,6 +202,11 @@ curl -s -H "Authorization: Bearer $APIFY_TOKEN" \
 | **Telegram Intelligence** | `telegram-public-channels-api` | [whthpnd/telegram-public-channels-api](https://apify.com/whthpnd/telegram-public-channels-api) |
 | **US Gov Contracts & Grants** | `us-federal-contracts-grants-api` | [whthpnd/us-federal-contracts-grants-api](https://apify.com/whthpnd/us-federal-contracts-grants-api) |
 | **AppSec / CVE & EPSS** | `cve-exploit-package-security-api` | [whthpnd/cve-exploit-package-security-api](https://apify.com/whthpnd/cve-exploit-package-security-api) |
+| **Lead Generation** | `biolink-linktree-stan-leads-api` | [whthpnd/biolink-linktree-stan-leads-api](https://apify.com/whthpnd/biolink-linktree-stan-leads-api) |
+| **Lead Generation** | `eu-company-registries-impressum-api` | [whthpnd/eu-company-registries-impressum-api](https://apify.com/whthpnd/eu-company-registries-impressum-api) |
+| **Lead Generation** | `saas-plugin-marketplaces-leads-api` | [whthpnd/saas-plugin-marketplaces-leads-api](https://apify.com/whthpnd/saas-plugin-marketplaces-leads-api) |
+| **Lead Generation** | `skool-communities-leads-mrr-api` | [whthpnd/skool-communities-leads-mrr-api](https://apify.com/whthpnd/skool-communities-leads-mrr-api) |
+| **Developer Tools** | `wayback-machine-domain-history-api` | [whthpnd/wayback-machine-domain-history-api](https://apify.com/whthpnd/wayback-machine-domain-history-api) |
 | **Podcast Host Emails** | `apple-podcasts-leads-scraper` | [whthpnd/apple-podcasts-leads-scraper](https://apify.com/whthpnd/apple-podcasts-leads-scraper) |
 | **Tech Career Boards** | `ats-jobs-greenhouse-lever-ashby` | [whthpnd/ats-jobs-greenhouse-lever-ashby](https://apify.com/whthpnd/ats-jobs-greenhouse-lever-ashby) |
 | **Central EU Ads** | `bazos-classifieds-scraper` | [whthpnd/bazos-classifieds-scraper](https://apify.com/whthpnd/bazos-classifieds-scraper) |

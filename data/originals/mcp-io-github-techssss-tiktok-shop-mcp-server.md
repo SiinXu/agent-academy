@@ -133,6 +133,6 @@ See full working clients in [tiktok_shop_client.py](./tiktok_shop_client.py) and
 
 ## Custom Scrapers & High-Volume Licensing
 
-Need dedicated raw REST endpoints, custom anti-bot scrapers, or private commercial licensing?
+Need dedicated raw REST endpoints, custom data pipelines, or private commercial licensing?
 - **Telegram**: [@WinJ_sui](https://t.me/WinJ_sui)
 - **Apify Store Profile**: [https://apify.com/jistudio](https://apify.com/jistudio)

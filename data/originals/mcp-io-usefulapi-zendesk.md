@@ -161,7 +161,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Bookeo](servers/bookeo/) | calendar | 25 | API token | [servers/bookeo/](servers/bookeo/) |
 | [Bloomerang](servers/bloomerang/) | fundraising | 24 | API token | [servers/bloomerang/](servers/bloomerang/) |
 | [Together AI](servers/together-ai/) | ai-infra | 27 | API token | [servers/together-ai/](servers/together-ai/) |
-| [Eventbrite](servers/eventbrite/) | ecommerce | 30 | API token | [servers/eventbrite/](servers/eventbrite/) |
+| [Eventbrite](servers/eventbrite/) | ecommerce | 32 | API token | [servers/eventbrite/](servers/eventbrite/) |
 | [Less Annoying CRM](servers/less-annoying-crm/) | crm | 27 | API token | [servers/less-annoying-crm/](servers/less-annoying-crm/) |
 | [Workiz](servers/workiz/) | productivity | 23 | API token | [servers/workiz/](servers/workiz/) |
 | [Depot](servers/depot/) | devops | 28 | API token | [servers/depot/](servers/depot/) |
@@ -187,7 +187,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Hostfully](servers/hostfully/) | productivity | 24 | API token | [servers/hostfully/](servers/hostfully/) |
 | [Humanitix](servers/humanitix/) | ecommerce | 19 | API token | [servers/humanitix/](servers/humanitix/) |
 | [IntakeQ](servers/intakeq/) | healthcare | 23 | API token | [servers/intakeq/](servers/intakeq/) |
-| [JobNimbus](servers/jobnimbus/) | crm | 24 | API token | [servers/jobnimbus/](servers/jobnimbus/) |
+| [JobNimbus](servers/jobnimbus/) | crm | 27 | API token | [servers/jobnimbus/](servers/jobnimbus/) |
 | [Kayako](servers/kayako/) | support | 25 | API token | [servers/kayako/](servers/kayako/) |
 | [Kickserv](servers/kickserv/) | productivity | 24 | API token | [servers/kickserv/](servers/kickserv/) |
 | [LearnWorlds](servers/learnworlds/) | membership | 24 | API token | [servers/learnworlds/](servers/learnworlds/) |
@@ -201,7 +201,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Printful](servers/printful/) | ecommerce | 25 | API token | [servers/printful/](servers/printful/) |
 | [Recruitee](servers/recruitee/) | productivity | 26 | API token | [servers/recruitee/](servers/recruitee/) |
 | [Rewardful](servers/rewardful/) | marketing | 24 | API token | [servers/rewardful/](servers/rewardful/) |
-| [sevdesk](servers/sevdesk/) | billing | 28 | API token | [servers/sevdesk/](servers/sevdesk/) |
+| [sevdesk](servers/sevdesk/) | billing | 32 | API token | [servers/sevdesk/](servers/sevdesk/) |
 | [Shopmonkey](servers/shopmonkey/) | productivity | 50 | API token | [servers/shopmonkey/](servers/shopmonkey/) |
 | [Smile.io](servers/smile-io/) | ecommerce | 18 | API token | [servers/smile-io/](servers/smile-io/) |
 | [Smoobu](servers/smoobu/) | productivity | 25 | API token | [servers/smoobu/](servers/smoobu/) |
@@ -374,7 +374,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Loox](servers/loox/) | ecommerce | 11 | API token | [servers/loox/](servers/loox/) |
 | [Method CRM](servers/method-crm/) | crm | 20 | API token | [servers/method-crm/](servers/method-crm/) |
 | [noCRM.io](servers/nocrm-io/) | crm | 29 | API token | [servers/nocrm-io/](servers/nocrm-io/) |
-| [PHP Point of Sale](servers/php-point-of-sale/) | ecommerce | 30 | API token | [servers/php-point-of-sale/](servers/php-point-of-sale/) |
+| [PHP Point of Sale](servers/php-point-of-sale/) | ecommerce | 31 | API token | [servers/php-point-of-sale/](servers/php-point-of-sale/) |
 | [Tamigo](servers/tamigo/) | productivity | 12 | API token | [servers/tamigo/](servers/tamigo/) |
 | [Precoro](servers/precoro/) | productivity | 28 | API token | [servers/precoro/](servers/precoro/) |
 | [AgencyBloc](servers/agencybloc/) | crm | 26 | API token | [servers/agencybloc/](servers/agencybloc/) |

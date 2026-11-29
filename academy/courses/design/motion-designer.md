@@ -2,7 +2,7 @@
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
 version: 2026-11-29
-updated_at: 2026-11-29T03:05:07Z
+updated_at: 2026-11-29T18:41:59Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1743 items
+- minimal: 1744 items
 - 3d: 667 items
 - motion: 659 items
 - editorial: 597 items
