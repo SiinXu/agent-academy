@@ -1,6 +1,6 @@
 // Direction A · "Zinc + Indigo" · Hub vs: minimal · shadcn/ui + Magic UI
 export function page(X) {
-  const { COUNTS: C, esc, nf, ic, roles, csItems, mkItems, feed, STYLE_CARDS, TAX, SOON, IND_IC, owner, mono, stars, rUrl, safeTags, licTag, TYPE, wizard, copyBtn, radio, BASE, IMG, i, n, tx, updated } = X;
+  const { COUNTS: C, esc, nf, ic, roles, csItems, mkItems, feed, STYLE_CARDS, TAX, SOON, IND_IC, owner, mono, stars, rUrl, safeTags, licTag, TYPE, wizard, copyBtn, radio, BASE, IMG, i, n, fill, tx, updated } = X;
   const css = `
 :root{--f-body:"Geist",ui-sans-serif,system-ui,sans-serif;--f-mono:"Geist Mono",ui-monospace,monospace;
  --bg:#FFFFFF;--bg2:#FAFAFA;--card:#FFFFFF;--muted-bg:#F4F4F5;--line:#E4E4E7;--input:#E4E4E7;--ink:#09090B;--ink2:#3F3F46;--muted:#71717A;
@@ -272,7 +272,7 @@ h1{font-size:clamp(40px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em;font
 <section class="hero"><canvas data-flicker='{"squareSize":4,"gridGap":6,"flickerChance":0.3,"maxOpacity":0.22}' data-mod="hero-bg" aria-hidden="true"></canvas>
 <div class="wrap"><div data-mod="hero"><span class="eyebrow"><b>${i('h.daily')}</b>${i('stat.updated')} ${updated} · ${n('h.changes_n', C.changes)}</span>
 <h1>${i('h.title')}<span class="wr" data-word-rotate='${JSON.stringify(X.OPEN.map((k) => TAX.industries[k].en))}' data-rotate-tx="industries:${X.OPEN.join(',')}"><span>${esc(TAX.industries[X.OPEN[0]].en)}</span></span></h1>
-<p class="lede">${n('h.lede', C.total)}</p>
+<p class="lede">${fill('h.lede', { total: C.total, skills: C.skills, mcp: C.mcp, prompts: C.prompts, industries: C.industries, roles: C.roles })}</p>
 <div class="cta" data-mod="buttons"><a class="btn btn-p btn-lg" href="#start">${i('hero.cta')}${ic('right')}</a><a class="btn btn-o btn-lg" href="${BASE}library/">${i('hero.cta2')}</a></div>
 <div class="stats" data-mod="stats"><div class="stat"><b data-ticker="${C.total}">${nf(C.total)}</b>${i('stat.resources')}</div><div class="stat"><b data-ticker="${C.skills}">${nf(C.skills)}</b>${i('stat.skills')}</div><div class="stat"><b data-ticker="${C.mcp}">${nf(C.mcp)}</b>${i('stat.mcp')}</div><div class="stat"><b data-ticker="${C.prompts}">${nf(C.prompts)}</b>${i('h.prompts')}</div></div></div>
 <div class="diagram" data-beam-stage data-beams='${beamsHero}' data-mod="hero-visual" role="img" aria-label="${esc(X.t('orbit.label'))}" data-i-aria="orbit.label"><div class="dg-col">${sources.map(([nm, m, c], k) => `<div class="node" id="src-${k}"><i>${m}</i>${esc(nm)}<small>${nf(c)}</small></div>`).join('')}</div>
