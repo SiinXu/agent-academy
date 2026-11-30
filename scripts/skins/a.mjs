@@ -261,7 +261,7 @@ h1{font-size:clamp(40px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em;font
     chipTpl: `<button type="button" class="chip" data-chip-step="{step}">{label}</button>`,
     back: `<button type="button" class="btn btn-o" data-wz-back>${ic('left')}${i('wz.back')}</button>`,
     next: `<button type="button" class="btn btn-p" data-wz-next>${i('wz.next')}${ic('right')}</button>`,
-    gen: `<button type="button" class="shimmer-btn" data-wz-generate data-mod="generate"><span class="sh-spark-wrap"><span class="sh-spark"></span></span>${ic('sparkles')}${i('wz.gen')}<span class="sh-hl"></span><span class="sh-back"></span></button>`,
+    gen: `<button type="button" class="shimmer-btn" data-wz-generate data-mod="generate" data-evt="prompt_generate"><span class="sh-spark-wrap"><span class="sh-spark"></span></span>${ic('sparkles')}${i('wz.gen')}<span class="sh-hl"></span><span class="sh-back"></span></button>`,
     terminal: `<div class="term" data-mod="terminal"><div class="term-h"><span class="dots"><i></i><i></i><i></i></span><span data-term-title>prompt</span><small data-term-status></small></div><pre class="term-b" data-term-body aria-live="off"></pre></div>`,
     agent: `${ic('bot')}<b data-agent-name>Agent</b>`,
     fileTpl: `<a class="file" id="{id}" data-side="{side}" href="{href}" target="_blank" rel="noopener"><span class="f-ic">{ico}</span><span class="f-t"><b>{name}</b><small>{kind} · {note}</small></span></a>`,

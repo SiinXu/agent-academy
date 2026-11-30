@@ -277,7 +277,7 @@ body{letter-spacing:-.005em}
     chipTpl: `<button type="button" class="chip" data-chip-step="{step}">{label}</button>`,
     back: `<button type="button" class="btn btn-g" data-wz-back>${ic('left')}${i('wz.back')}</button>`,
     next: `<button type="button" class="btn btn-p" data-wz-next>${i('wz.next')}${ic('right')}</button>`,
-    gen: mbBtn(i('wz.gen'), 'data-wz-generate data-mod="generate"', ic('sparkles')),
+    gen: mbBtn(i('wz.gen'), 'data-wz-generate data-mod="generate" data-evt="prompt_generate"', ic('sparkles')),
     terminal: `<div class="tw-win" data-mod="terminal"><div class="tw-bar"><span class="dots"><i></i><i></i><i></i></span><span data-term-title>prompt</span><small data-term-status></small></div><div class="tw-body"><div class="tw-cmd"><b>~/agent-academy</b> $ academy prompt --print</div><pre data-term-body style="margin:0;font:inherit"></pre></div></div>`,
     filesLabel: `<span class="lbl">${i('wz.reads')}</span>`,
     agent: `${ic('bot')}<b data-agent-name>Agent</b>`,

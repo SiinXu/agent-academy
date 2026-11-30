@@ -14,6 +14,16 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const EASE_OUT_EXPO = 'cubic-bezier(0.16, 1, 0.3, 1)';
+  // perf (11-29): decorative loops (border beam, marquee, background beams, moving border, word rotate) only run while
+  // their element is on screen (200px margin). Same motion when visible; off-screen / hidden-skin copies stop costing main-thread time.
+  const onVis = (() => {
+    if (!('IntersectionObserver' in window)) return (el, cb) => cb(true);
+    const m = new WeakMap();
+    const io = new IntersectionObserver((es) => es.forEach((e) => { (m.get(e.target) || []).forEach((f) => f(e.isIntersecting)); }), { rootMargin: '200px 0px' });
+    return (el, cb) => { const a = m.get(el); if (a) a.push(cb); else { m.set(el, [cb]); io.observe(el); } };
+  })();
+  const pauseOff = (el) => { if (el.dataset.vis) return; el.dataset.vis = 1; el.classList.add('anim-off'); onVis(el, (v) => el.classList.toggle('anim-off', !v)); };
+  const bindPause = (scope = document) => $$('.border-beam,.marquee', scope).forEach(pauseOff);
 
   // ---------------------------------------------------------------- theme (shadcn next-themes behaviour: class="dark"); set before paint by the head script
   const store = (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} };
@@ -36,13 +46,13 @@
   const cssVar = (el, n) => getComputedStyle(el).getPropertyValue(n).trim();
 
   // ---------------------------------------------------------------- springs (motion's default spring integrator, simplified)
-  function spring({ from, to, stiffness = 100, damping = 10, mass = 1, onUpdate, onDone }) {
+  function spring({ from, to, stiffness = 100, damping = 10, mass = 1, restDelta = 0.01, onUpdate, onDone }) {
     let x = from, v = 0, last = performance.now(), raf;
     const step = (now) => {
       const dt = Math.min(0.064, (now - last) / 1000); last = now;
       const a = (-stiffness * (x - to) - damping * v) / mass; v += a * dt; x += v * dt;
       onUpdate(x);
-      if (Math.abs(v) < 0.01 && Math.abs(x - to) < 0.01) { onUpdate(to); onDone && onDone(); return; }
+      if (Math.abs(v) < restDelta && Math.abs(x - to) < restDelta) { onUpdate(to); onDone && onDone(); return; }
       raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
@@ -56,7 +66,8 @@
     const ctx = canvas.getContext('2d'); let cols, rows, squares, dpr, color, visible = true, last = performance.now();
     const toRGBA = () => { const c = cssVar(canvas, '--flicker-color') || '#6B7280'; const m = c.match(/^#?([\da-f]{2})([\da-f]{2})([\da-f]{2})$/i); color = m ? `rgba(${parseInt(m[1], 16)}, ${parseInt(m[2], 16)}, ${parseInt(m[3], 16)},` : 'rgba(107,114,128,'; };
     const setup = () => {
-      dpr = window.devicePixelRatio || 1; const w = canvas.clientWidth, h = canvas.clientHeight;
+      // perf 11-29: the grid is drawn at CSS-pixel resolution (was full device DPR, 2.9 Mpx re-uploaded 16x/s on phones); squares stay on the same CSS grid
+      dpr = 1; const w = canvas.clientWidth, h = canvas.clientHeight;
       canvas.width = w * dpr; canvas.height = h * dpr;
       cols = Math.ceil(w / (o.squareSize + o.gridGap)); rows = Math.ceil(h / (o.squareSize + o.gridGap));
       squares = new Float32Array(cols * rows); for (let i = 0; i < squares.length; i++) squares[i] = Math.random() * o.maxOpacity;
@@ -85,9 +96,11 @@
 
   // ---------------------------------------------------------------- Magic UI · Word Rotate (mu-word-rotate): 2500ms, y -50 -> 0 -> 50, 0.25s easeOut
   $$('[data-word-rotate]').forEach((el) => {
-    let i = 0; const span = el.firstElementChild;
+    let i = 0, vis = false; const span = el.firstElementChild;
     if (RM) return;
+    onVis(el, (v) => { vis = v; });
     setInterval(async () => {
+      if (!vis) return;
       await span.animate([{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(50px)' }], { duration: 250, easing: 'ease-out', fill: 'forwards' }).finished;
       const words = JSON.parse(el.dataset.wordRotate); i = (i + 1) % words.length; span.textContent = words[i];
       span.animate([{ opacity: 0, transform: 'translateY(-50px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 250, easing: 'ease-out', fill: 'forwards' });
@@ -105,10 +118,11 @@
 
   // ---------------------------------------------------------------- Magic UI · Number Ticker (mu-number-ticker): useSpring damping 60 stiffness 100
   $$('[data-ticker]').forEach((el) => {
-    const to = +el.dataset.ticker; const fmt = (n) => Intl.NumberFormat(LANG()).format(Math.round(n));
+    const to = +el.dataset.ticker; let nf, nfl; const fmt = (n) => { const l = LANG(); if (!nf || nfl !== l) { nf = Intl.NumberFormat(l); nfl = l; } return nf.format(Math.round(n)); };
     if (RM) { el.textContent = fmt(to); return; }
     el.textContent = '0';
-    inView(el, () => setTimeout(() => spring({ from: 0, to, stiffness: 100, damping: 60, onUpdate: (x) => { el.textContent = fmt(Math.max(0, x)); } }), (+el.dataset.delay || 0) * 1000), { threshold: 0 });
+    // perf 11-29: integers only, so stop once the shown value can no longer change (restDelta .5) and skip identical text writes
+    inView(el, () => setTimeout(() => spring({ from: 0, to, stiffness: 100, damping: 60, restDelta: 0.5, onUpdate: (x) => { const s = fmt(Math.max(0, x)); if (el.textContent !== s) el.textContent = s; } }), (+el.dataset.delay || 0) * 1000), { threshold: 0 });
   });
 
   // ---------------------------------------------------------------- Magic UI · Marquee (mu-marquee): repeat children `repeat` times (default 4)
@@ -116,6 +130,7 @@
     const n = +(el.dataset.repeat || 4); const first = el.firstElementChild;
     for (let i = 1; i < n; i++) { const c = first.cloneNode(true); c.setAttribute('aria-hidden', 'true'); $$('a,button', c).forEach((a) => a.tabIndex = -1); el.appendChild(c); }
   });
+  if (!RM) bindPause();
 
   // ---------------------------------------------------------------- pointer-tracked surfaces
   // Magic UI · Magic Card (gradient mode), Aceternity · Card Spotlight, Aceternity · Hero Highlight: all set --mx/--my
@@ -182,6 +197,7 @@
   // ---------------------------------------------------------------- Aceternity · Background Beams (ac-background-beams): per-path gradient x1/x2/y1/y2 0%->100%, duration 10-20s, easeInOut (delay 0-2.5s instead of 0-10s so beams show on short page visits)
   const initBeams = (svg) => {
     if (svg.dataset.bound) return; svg.dataset.bound = 1;
+    if (!RM && svg.pauseAnimations) { svg.pauseAnimations(); onVis(svg, (v) => (v ? svg.unpauseAnimations() : svg.pauseAnimations())); }
     $$('linearGradient', svg).forEach((g) => {
       if (RM) return;
       const dur = Math.random() * 10 + 10, delay = Math.random() * 2.5, y2 = 93 + Math.random() * 8;
@@ -282,8 +298,10 @@
   // ---------------------------------------------------------------- Aceternity · Moving Border (ac-moving-border): a radial dot follows <rect rx=30%> at length/duration px per ms (3000ms)
   $$('[data-moving-border]').forEach((btn) => {
     const rect = $('rect', btn), dot = $('.mb-dot', btn); const dur = +(btn.dataset.duration || 3000);
-    const tick = (t) => { const len = rect.getTotalLength(); if (len) { const p = rect.getPointAtLength((t * (len / dur)) % len); dot.style.transform = `translateX(${p.x}px) translateY(${p.y}px) translateX(-50%) translateY(-50%)`; } if (!RM) requestAnimationFrame(tick); };
-    requestAnimationFrame(tick);
+    let vis = false, raf = 0;
+    const tick = (t) => { raf = 0; const len = rect.getTotalLength(); if (len) { const p = rect.getPointAtLength((t * (len / dur)) % len); dot.style.transform = `translateX(${p.x}px) translateY(${p.y}px) translateX(-50%) translateY(-50%)`; } if (!RM && vis) raf = requestAnimationFrame(tick); };
+    raf = requestAnimationFrame(tick);
+    onVis(btn, (v) => { vis = v; if (v && !raf && !RM) raf = requestAnimationFrame(tick); });
   });
 
   // ---------------------------------------------------------------- Aceternity · Floating Dock (ac-floating-dock): size by pointer distance [-150,0,150] -> [40,80,40], icon [20,40,20], spring mass .1 stiffness 150 damping 12
@@ -462,6 +480,8 @@
     const p = progressValue(); progress.forEach((el) => { el.style.setProperty('--p', p); el.setAttribute('aria-valuenow', p); }); $$('[data-wz-progress-label]', W).forEach((l) => { l.textContent = p + '%'; });
     next.hidden = S.step === 3; gen.hidden = S.step !== 3; back.disabled = S.step === 1;
     next.disabled = !ok(S.step); gen.disabled = !(ok(1) && ok(2) && ok(3));
+    // conversion event (incidental-stats spec 11-29): the Generate button carries data-evt="prompt_generate"; events.js sends data-evt-* as props on click (no free-text goal)
+    $$('[data-wz-generate]', W).forEach((g) => { const ev = { tool: S.role || '', prof: S.prof || '', platform: S.plat || '', style: S.style || '', lang: S.lang || LANG() }; for (const k in ev) g.setAttribute('data-evt-' + k, ev[k]); });
     $$('[data-design-only]', W).forEach((e) => { e.hidden = S.prof !== 'design'; });
     renderSummary();
   }
@@ -511,7 +531,7 @@
   const copyBtn = $('[data-copy-prompt]', W), cursorA = $('[data-cursor-link]', W); let PROMPT = '', runTok = 0;
   bindCopy(copyBtn, () => PROMPT);
   async function reveal() {
-    const tok = ++runTok; const lines = buildPrompt(S); PROMPT = lines.join('\n'); try { window.ievt && window.ievt('prompt_generate', { prof: S.prof, goal: S.goal, role: S.role, style: S.style, platform: S.plat, lang: S.lang }); } catch (_) {}
+    const tok = ++runTok; const lines = buildPrompt(S); PROMPT = lines.join('\n'); /* prompt_generate is sent by events.js from the button's data-evt (never both) */
     // stage 0: swap the steps for the result
     if (!RM) await stepsBox.animate([{ opacity: 1, transform: 'translateY(0)', filter: 'blur(0)' }, { opacity: 0, transform: 'translateY(-8px)', filter: 'blur(4px)' }], { duration: 220, easing: 'cubic-bezier(.4,0,1,1)' }).finished;
     stepsBox.hidden = true; result.hidden = false; W.dataset.state = 'result';

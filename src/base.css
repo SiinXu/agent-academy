@@ -32,6 +32,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .marquee>*{display:flex;flex:none;justify-content:space-around;gap:var(--gap);animation:marquee var(--duration) linear infinite}
 .marquee.vertical{flex-direction:column}.marquee.vertical>*{flex-direction:column;animation-name:marquee-vertical}
 .marquee.reverse>*{animation-direction:reverse}.marquee.pause:hover>*{animation-play-state:paused}
+/* perf 11-29: engine.js adds .anim-off while the element is off screen */
+.marquee.anim-off>*,.border-beam.anim-off i{animation-play-state:paused}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(calc(-100% - var(--gap)))}}
 @keyframes marquee-vertical{from{transform:translateY(0)}to{transform:translateY(calc(-100% - var(--gap)))}}
 

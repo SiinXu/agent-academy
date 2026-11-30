@@ -291,7 +291,7 @@ h1{font:400 clamp(52px,7vw,92px)/.95 var(--f-disp);letter-spacing:-.02em;margin:
     chipTpl: `<button type="button" class="chip" data-chip-step="{step}">{label}</button>`,
     back: `<button type="button" class="btn btn-o btn-lg" data-wz-back>${ic('left')}${i('wz.back')}</button>`,
     next: `<button type="button" class="btn btn-p btn-lg" data-wz-next>${i('wz.next')}${ic('right')}</button>`,
-    gen: `<button type="button" class="pulse-btn" data-wz-generate data-mod="generate"><span>${ic('sparkles')}${i('wz.gen')}</span></button>`,
+    gen: `<button type="button" class="pulse-btn" data-wz-generate data-mod="generate" data-evt="prompt_generate"><span>${ic('sparkles')}${i('wz.gen')}</span></button>`,
     terminal: `<div class="cb" data-mod="terminal"><div class="cb-tabs" role="presentation"><span class="cb-tab" data-term-title>prompt.md</span><span class="cb-tab off">AGENTS.md</span><small data-term-status></small></div><pre data-term-body aria-live="off"></pre></div>`,
     agent: `${ic('bot')}<b data-agent-name>Agent</b>`,
     fileTpl: `<a class="file" id="{id}" data-side="{side}" href="{href}" target="_blank" rel="noopener"><span class="f-ic">{ico}</span><span class="f-t"><b>{name}</b><small>{kind} · {note}</small></span></a>`,
