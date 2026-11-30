@@ -532,4 +532,12 @@ const minCss = (x) => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').re
 fs.writeFileSync(path.join(A, 'site.css'), minCss(css.replaceAll('__BASE__', BASE)));
 fs.writeFileSync(path.join(A, 'app.js'), fs.readFileSync(path.join(ROOT, 'src/app.js'), 'utf8'));
 fs.writeFileSync(path.join(A, 'engine.js'), fs.readFileSync(path.join(ROOT, 'src/engine.js'), 'utf8').replace('"__BB_SVG__"', JSON.stringify(H.bgBeams('p'))));
+{
+  const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+  const tickers = [...home.matchAll(/data-ticker="(\d+)"/g)].map((m) => +m[1]);
+  const expect = [COUNT_VARS.total, COUNT_VARS.skills, COUNT_VARS.mcp, COUNT_VARS.prompts];
+  const tilesOk = expect.every((n) => tickers.filter((x) => x === n).length >= 3);
+  const ledeOk = home.includes(NF.format(COUNT_VARS.total)) && home.includes(String(COUNT_VARS.skills)) && home.includes(String(COUNT_VARS.mcp));
+  if (!tilesOk || !ledeOk) throw new Error('homepage tiles/lede do not match COUNT_VARS ' + JSON.stringify({ expect, tickers: tickers.slice(0, 12), ledeOk }));
+}
 console.log(JSON.stringify({ items: ALL.length, live: LIVE.length, courses: COURSE_LIST.length, css_kb: Math.round(css.length / 1024), stats }, null, 0));

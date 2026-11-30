@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { I, ic } from '../directions/src/icons.mjs';
 
-export async function buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATED, LOCALES, UI }) {
+export async function buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATED, LOCALES, UI, counts }) {
   const rj = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const nf = (n) => Intl.NumberFormat('en-US').format(n);
@@ -75,8 +75,12 @@ export async function buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATE
   const safety = (x) => [x.c ? ['key', 'tag.cred_yes'] : null, x.w ? ['send', 'tag.send_yes'] : null].filter(Boolean);
   const safeTags = (x, cls = 'tag') => safety(x).map(([ico, k]) => `<span class="${cls} warn">${ic(ico)}${i(k)}</span>`).join('') || `<span class="${cls}">${ic('shield')}${i('tag.read_only')}</span>`;
   const licTag = (x) => x.li && x.li !== 'see source' && x.li !== 'not stated' ? esc(x.li) : i('card.lic_src');
-  const CN = IDX.counts;
-  const COUNTS = { total: CN.total, skills: CN.skills, mcp: CN.mcp, prompts: CN.prompts, industries: Object.keys(TAX.industries).length, roles: Object.keys(TAX.roles).length, ind: CN.byIndustry, src: CN.bySource, types: CN.byType, changes: CHG.count, since: CHG.since };
+  // One computed source (build.mjs `stats` / COUNT_VARS), same object as llms.txt and api/index.json.
+  const CN = counts || IDX.counts;
+  if (counts && (counts.total !== IDX.counts.total || counts.skills !== IDX.counts.skills || counts.mcp !== IDX.counts.mcp || counts.prompts !== IDX.counts.prompts)) {
+    throw new Error('homepage counts do not match api/index.json (lede/tiles vs API)');
+  }
+  const COUNTS = { total: CN.total, skills: CN.skills, mcp: CN.mcp, prompts: CN.prompts, industries: CN.industries ?? Object.keys(TAX.industries).length, roles: CN.roles ?? Object.keys(TAX.roles).length, ind: CN.byIndustry, src: CN.bySource, types: CN.byType, changes: CHG.count, since: CHG.since };
   const IMG = `${BASE}assets/img/`;
 
   const DATA = {
