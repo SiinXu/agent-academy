@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-11-29
-updated_at: 2026-11-29T18:41:59Z
+version: 2026-11-30
+updated_at: 2026-11-30T03:29:33Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -27,16 +27,16 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://x.com/i/status/2087178102505926740
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] 10 UI Skills tested, plus a safety note (@Ryan95322865). Keep motion under 300ms; about a third of skills have security issues — read SKILL.md before installing
-  source: https://x.com/i/status/2077328569219604814
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 - [tutorial] 2026 product designer workflow (@dianne_alter). Product context → Mobbin + Paper/Claude Code prototypes → Figma components into Storybook → agent review
   source: https://x.com/i/status/2088261777758851497
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 - [tutorial] 6 tips from Claude Design designer Nate Parrott (@mylifcc). Chinese summary: most people use Claude Design wrong from the start
   source: https://x.com/i/status/2104441471948496967
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [tutorial] 7 UI Skills every design engineer should know (@neropursue). Adds fixing-accessibility, react-doctor and playwright-cli (screenshot QA)
+  source: https://x.com/i/status/2101613613949542838
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
@@ -46,13 +46,13 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1744 items
+- minimal: 1743 items
 - 3d: 667 items
-- motion: 659 items
-- editorial: 597 items
-- playful: 576 items
+- motion: 660 items
+- editorial: 598 items
+- playful: 575 items
 - gradient: 297 items
-- retro: 121 items
+- retro: 120 items
 - dark-tech: 111 items
 - glass: 57 items
 - enterprise: 45 items
@@ -296,6 +296,10 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @tmegit/figma-developer-mcp
   needs_credentials: true, writes_external: false
+- [mcp] FigmaMCP. Claude Code or Codex read and edit your open Figma file. Needs the free FigmaMCP Mac app.
+  source: https://github.com/MrCoder/figmamcp-releases
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  needs_credentials: false, writes_external: false
 - [mcp] io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint. 19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you
   source: https://github.com/jmshinhwa/readystack-themes
   license: proprietary
@@ -317,10 +321,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://draw.404040.net/mcp
   needs_credentials: true, writes_external: false
-- [mcp] FigmaMCP. Claude Code or Codex read and edit your open Figma file. Needs the free FigmaMCP Mac app.
-  source: https://github.com/MrCoder/figmamcp-releases
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  needs_credentials: false, writes_external: false
 - [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
   source: https://github.com/andaja/gentleface-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
