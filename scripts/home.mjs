@@ -5,13 +5,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { I, ic } from '../directions/src/icons.mjs';
 
-export async function buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATED, LOCALES, UI }) {
+export async function buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATED, LOCALES, UI, counts }) {
   const rj = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const nf = (n) => Intl.NumberFormat('en-US').format(n);
   const t = (k) => { if (UI.en[k] === undefined) throw new Error('missing i18n key ' + k); return UI.en[k]; };
   const i = (k) => `<span data-i="${k}">${esc(t(k))}</span>`; // translatable text node
   const n = (k, v) => `<span data-i-n="${k}" data-n="${v}">${esc(t(k).replace('{n}', nf(v)))}</span>`; // text with a number
+  const fill = (k, vars) => `<span data-i-fill="${k}"${Object.entries(vars).map(([a, b]) => ` data-${a}="${b}"`).join('')}>${esc(String(t(k)).replace(/\{(\w+)\}/g, (_, x) => vars[x] != null ? nf(vars[x]) : `{${x}}`))}</span>`;
   const tx = (g, k) => `<span data-tx="${g}.${k}">${esc(TAX[g][k].en)}</span>`;
 
   // ---------------------------------------------------------------- data
@@ -74,8 +75,12 @@ export async function buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATE
   const safety = (x) => [x.c ? ['key', 'tag.cred_yes'] : null, x.w ? ['send', 'tag.send_yes'] : null].filter(Boolean);
   const safeTags = (x, cls = 'tag') => safety(x).map(([ico, k]) => `<span class="${cls} warn">${ic(ico)}${i(k)}</span>`).join('') || `<span class="${cls}">${ic('shield')}${i('tag.read_only')}</span>`;
   const licTag = (x) => x.li && x.li !== 'see source' && x.li !== 'not stated' ? esc(x.li) : i('card.lic_src');
-  const CN = IDX.counts;
-  const COUNTS = { total: CN.total, skills: CN.skills, mcp: CN.mcp, prompts: CN.prompts, ind: CN.byIndustry, src: CN.bySource, types: CN.byType, changes: CHG.count, since: CHG.since };
+  // One computed source (build.mjs `stats` / COUNT_VARS), same object as llms.txt and api/index.json.
+  const CN = counts || IDX.counts;
+  if (counts && (counts.total !== IDX.counts.total || counts.skills !== IDX.counts.skills || counts.mcp !== IDX.counts.mcp || counts.prompts !== IDX.counts.prompts)) {
+    throw new Error('homepage counts do not match api/index.json (lede/tiles vs API)');
+  }
+  const COUNTS = { total: CN.total, skills: CN.skills, mcp: CN.mcp, prompts: CN.prompts, industries: CN.industries ?? Object.keys(TAX.industries).length, roles: CN.roles ?? Object.keys(TAX.roles).length, ind: CN.byIndustry, src: CN.bySource, types: CN.byType, changes: CHG.count, since: CHG.since };
   const IMG = `${BASE}assets/img/`;
 
   const DATA = {
@@ -142,7 +147,7 @@ ${k.head}
   const SAFARI = fs.readFileSync(path.join(ROOT, 'directions/orig/safari.svg'), 'utf8').replace('fontSize=', 'font-size=').replace('fontFamily=', 'font-family=').replace('{url}', 'siinxu.github.io/agent-academy/academy/courses/design/ui-designer.md').replace(/\s+\n/g, '\n');
   const updated = `<time class="ts" datetime="${UPDATED}">${UPDATED.slice(0, 10)}</time>`;
 
-  const X = { DATA, COUNTS, OPEN, SOON, TAX, roles, csItems, mkItems, mcpItems, feed, STYLE_CARDS, PLATS, IND_IC, LOCALES, UI, CHG, ic, I, esc, nf, host, owner, mono, stars, rUrl, safety, safeTags, licTag, TYPE, wizard, copyBtn, radio, SAFARI, BASE, SITE, RAW, ROOT, IMG, t, i, n, tx, bgBeams, updated };
+  const X = { DATA, COUNTS, OPEN, SOON, TAX, roles, csItems, mkItems, mcpItems, feed, STYLE_CARDS, PLATS, IND_IC, LOCALES, UI, CHG, ic, I, esc, nf, host, owner, mono, stars, rUrl, safety, safeTags, licTag, TYPE, wizard, copyBtn, radio, SAFARI, BASE, SITE, RAW, ROOT, IMG, t, i, n, fill, tx, bgBeams, updated };
   const out = { css: {}, main: {}, DATA, bgBeams };
   for (const s of ['a', 'b', 'c']) {
     const { page } = await import(`./skins/${s}.mjs`);

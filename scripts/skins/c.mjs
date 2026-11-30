@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 export function page(X) {
-  const { COUNTS: C, esc, nf, ic, roles, csItems, mkItems, mcpItems, feed, STYLE_CARDS, TAX, SOON, IND_IC, owner, mono, stars, rUrl, safeTags, licTag, TYPE, wizard, copyBtn, radio, BASE, IMG, SAFARI, i, n, tx, updated } = X;
+  const { COUNTS: C, esc, nf, ic, roles, csItems, mkItems, mcpItems, feed, STYLE_CARDS, TAX, SOON, IND_IC, owner, mono, stars, rUrl, safeTags, licTag, TYPE, wizard, copyBtn, radio, BASE, IMG, SAFARI, i, n, fill, tx, updated } = X;
   const course = JSON.parse(fs.readFileSync(path.join(X.ROOT, 'dist/api/courses/design/ui-designer.json'), 'utf8'));
   const latin = (s) => s && !/[\u3000-\u9fff\uac00-\ud7af]/.test(s);
   // Aceternity Hero Highlight dot patterns (original data-URIs), recoloured: stone dots, rose hover dots
@@ -301,7 +301,7 @@ h1{font:400 clamp(52px,7vw,92px)/.95 var(--f-disp);letter-spacing:-.02em;margin:
   const main = `<main id="main" data-sk-home="c">
 <section class="hero hero-hl" data-hero-highlight data-mod="hero-bg"><div class="wrap"><div data-mod="hero"><p class="kick"><b>Agent Academy</b> · ${i('h.daily_upd')} · ${n('h.changes_n', C.changes)}</p>
 <h1>${i('h.t_a')} <span class="hl" data-i="h.t_b">${esc(X.t('h.t_b'))}</span></h1>
-<p class="lede">${n('h.lede', C.total)}</p>
+<p class="lede">${fill('h.lede', { total: C.total, skills: C.skills, mcp: C.mcp, prompts: C.prompts, industries: C.industries, roles: C.roles })}</p>
 <div class="cta" data-mod="buttons"><a class="btn btn-p btn-lg" href="#start">${i('hero.cta')}${ic('right')}</a><a class="btn btn-o btn-lg" href="${BASE}library/">${i('hero.cta2')}</a></div>
 <div class="stats" data-mod="stats"><div class="stat"><b data-ticker="${C.total}">${nf(C.total)}</b>${i('stat.resources')}</div><div class="stat"><b data-ticker="${C.skills}">${nf(C.skills)}</b>${i('h.skills')}</div><div class="stat"><b data-ticker="${C.mcp}">${nf(C.mcp)}</b>${i('stat.mcp')}</div><div class="stat"><b data-ticker="${C.prompts}">${nf(C.prompts)}</b>${i('h.prompts')}</div></div></div>
 <div class="sf-wrap" data-mod="hero-visual"><div class="safari"><div class="sf-screen"><div class="doc"><span class="doc-k">academy/courses/design/ui-designer.md</span><p class="doc-h">${tx('roles', 'ui-designer')} · ${i('h.five_steps')}</p><p data-x="goal.design">${esc(course.goal)}</p>

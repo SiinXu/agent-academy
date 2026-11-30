@@ -1,6 +1,6 @@
 // Direction B · "Neutral black + Emerald" · Hub vs: dark-tech · Aceternity UI + Cult UI (+ Magic UI list/marquee/beam)
 export function page(X) {
-  const { COUNTS: C, esc, nf, ic, roles, csItems, mkItems, mcpItems, feed, STYLE_CARDS, TAX, SOON, IND_IC, owner, mono, stars, rUrl, safeTags, licTag, TYPE, wizard, copyBtn, radio, BASE, IMG, i, n, tx, updated } = X;
+  const { COUNTS: C, esc, nf, ic, roles, csItems, mkItems, mcpItems, feed, STYLE_CARDS, TAX, SOON, IND_IC, owner, mono, stars, rUrl, safeTags, licTag, TYPE, wizard, copyBtn, radio, BASE, IMG, i, n, fill, tx, updated } = X;
   const css = `
 :root{--f-body:"Geist",ui-sans-serif,system-ui,sans-serif;--f-mono:"Geist Mono",ui-monospace,monospace;
  --bg:#FAFAFA;--card:#FFFFFF;--muted-bg:#F5F5F5;--line:#E5E5E5;--ink:#0A0A0A;--ink2:#404040;--muted:#737373;
@@ -289,7 +289,7 @@ body{letter-spacing:-.005em}
 <section class="hero"><div class="beams-bg" data-mod="hero-bg">${X.bgBeams('h')}</div>
 <div class="wrap"><div data-mod="hero"><p class="lbl"><b>●</b> Agent Academy · ${i('h.daily_upd')} · ${n('h.changes_n', C.changes)}</p>
 <h1 data-text-generate data-i="h.title_dot">${esc(X.t('h.title_dot'))}</h1>
-<p class="lede">${n('h.lede', C.total)}</p>
+<p class="lede">${fill('h.lede', { total: C.total, skills: C.skills, mcp: C.mcp, prompts: C.prompts, industries: C.industries, roles: C.roles })}</p>
 <div class="cta" data-mod="buttons">${mbLink(i('hero.cta'), '#start')}<a class="link" href="${BASE}library/">${i('hero.cta2')}${ic('right')}</a></div>
 <div class="stats" data-mod="stats"><div class="stat"><b data-ticker="${C.total}">${nf(C.total)}</b><span class="lbl">${i('stat.resources')}</span></div><div class="stat"><b data-ticker="${C.skills}">${nf(C.skills)}</b><span class="lbl">${i('h.skills')}</span></div><div class="stat"><b data-ticker="${C.mcp}">${nf(C.mcp)}</b><span class="lbl">${i('stat.mcp')}</span></div><div class="stat"><b data-ticker="${C.prompts}">${nf(C.prompts)}</b><span class="lbl">${i('h.prompts')}</span></div></div></div>
 <div class="live" data-mod="hero-visual"><div class="live-h"><span class="lbl"><span class="dotlive"></span>${i('h.live')}</span><span class="lbl">${nf(C.changes)}</span></div>

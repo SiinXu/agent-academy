@@ -18,6 +18,23 @@
     const nf = new Intl.NumberFormat(l);
     $$('[data-i]').forEach((e) => { e.textContent = T(e.dataset.i); });
     $$('[data-i-n]').forEach((e) => { e.textContent = T(e.dataset.iN).replace('{n}', nf.format(+e.dataset.n)); });
+    $$('[data-i-fill]').forEach((e) => {
+      let s = T(e.dataset.iFill);
+      for (const [k, v] of Object.entries(e.dataset)) {
+        if (k === 'iFill') continue;
+        if (/^\d+$/.test(v)) s = s.replaceAll('{' + k + '}', nf.format(+v));
+      }
+      e.textContent = s;
+    });
+    const lede = $('[data-i-fill="h.lede"]');
+    if (lede && I.ui['hero.sub']) {
+      let sub = I.ui['hero.sub'];
+      for (const [k, v] of Object.entries(lede.dataset)) {
+        if (k === 'iFill') continue;
+        if (/^\d+$/.test(v)) sub = sub.replaceAll('{' + k + '}', nf.format(+v));
+      }
+      $$('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => { m.content = sub; });
+    }
     $$('[data-i-ph]').forEach((e) => { e.placeholder = T(e.dataset.iPh); });
     $$('[data-i-aria]').forEach((e) => { e.setAttribute('aria-label', T(e.dataset.iAria)); });
     $$('[data-i-title]').forEach((e) => { const s = e.dataset.skinSet ? e.dataset.skinSet.toUpperCase() + ' · ' : ''; e.title = s + T(e.dataset.iTitle); e.setAttribute('aria-label', e.title); });
