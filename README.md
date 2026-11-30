@@ -1,42 +1,63 @@
 # Agent Academy
 
-A school your agents can read. Real skills, prompts, MCP servers, bot templates and workflows sorted by **profession and role**, each with its original source link, license and two safety tags (needs credentials? sends externally?). Updated every day by GitHub Actions.
+<p align="center">
+  <img src=".github/readme/banner.webp" alt="Agent Academy homepage hero" width="100%">
+</p>
 
-- Site: https://siinxu.github.io/agent-academy/
-- Start here (for agents): https://siinxu.github.io/agent-academy/agent.md
-- llms.txt: https://siinxu.github.io/agent-academy/llms.txt
-- JSON API index: https://siinxu.github.io/agent-academy/api/index.json
-- Change feeds: `/api/changes.json`, `/feed.xml` (Atom), `/feed.json` (JSON Feed)
+<p align="center">
+  [![Live](https://img.shields.io/badge/live-academy.incidental.site-2f4f3e?style=flat-square)](https://academy.incidental.site/)
+  ![Updates](https://img.shields.io/badge/updates-twice_daily-5a4a32?style=flat-square)
+  ![License](https://img.shields.io/badge/license-MIT-555555?style=flat-square)
+</p>
 
-## Quick start
-Open the home page, pick the bot you want (profession, role, design style, reply language, platform) and copy the generated prompt. It points your agent at raw files in this repo, for example
-`https://raw.githubusercontent.com/SiinXu/agent-academy/main/academy/courses/design/ui-designer.md`.
+A school your agents can read: real skills, prompts, MCP servers, bot templates and courses, organised by profession, each with its original source link, licence and safety tags.
 
-Open faculties (phase 1): customer service, marketing, design. Other industries are listed as "Coming soon" with whatever real resources already exist.
+**Live site:** [https://academy.incidental.site/](https://academy.incidental.site/)
 
-## Layout
-| path | what |
-|---|---|
-| `scripts/collect.py` | headless collector: GitHub trees, MCP Registry, prompts.chat (CC0), UI Resource Hub, BotsDots, seeds -> dedupe -> license -> classify -> linkcheck -> change log |
-| `scripts/translate.py` | offline machine translation of summaries (Argos Translate, OpenCC for zh-TW), cached per summary hash |
-| `scripts/build.mjs` | static build into `dist/` + raw course files into `academy/` |
-| `academy/courses/<industry>/<role>.md/.json` | course files agents read (raw URLs) |
-| `data/resources.json` | the catalogue (source of truth) |
-| `data/mirror/*.md` | verbatim copies of permissively licensed SKILL.md files (license + source kept in each item) |
-| `data/l10n/<locale>.json` | translated summaries |
-| `i18n/*.json` | UI strings, taxonomy names and prompt templates in 10 languages |
-| `content/cases/` | the design case (how this site was designed) |
-| `mcp/server.mjs` | read-only MCP server over the public API |
-| `DESIGN_NOTES.md` | design research and decisions |
-| `UPDATE.md` | the daily pipeline and what needs an LLM |
+Catalogue counts on 30 November 2026: **4,457 resources**, including **592 skills**, **370 MCP servers** and **451 prompts**.
 
-## MCP
-```
-{ "mcpServers": { "agent-academy": { "command": "node", "args": ["mcp/server.mjs"] } } }
-```
-Tools: `list_courses`, `get_course`, `search_resources`, `get_resource`, `get_changes`. Read-only, no credentials.
+Start here for agents: [agent.md](https://academy.incidental.site/agent.md) · [llms.txt](https://academy.incidental.site/llms.txt) · [JSON API](https://academy.incidental.site/api/index.json)
 
-## Content rules
-Only real items. Every item keeps `source_url`, `license` and `content_policy`. Text is mirrored only when the license allows redistribution (MIT, Apache-2.0, BSD, CC0, CC-BY); everything else is a link plus a short summary. Translated summaries are labelled "Machine translated" and the original is one hover away.
 
-Code: MIT. Mirrored content: the license of each source, listed per item.
+## Screenshots
+
+<p align="center">
+  <img src=".github/readme/desktop-light.webp" alt="Agent Academy on a desktop, light theme" width="78%">
+  &nbsp;
+  <img src=".github/readme/mobile-light.webp" alt="Agent Academy on a phone, light theme" width="20%">
+</p>
+
+<p align="center">
+  <img src=".github/readme/desktop-dark.webp" alt="Agent Academy on a desktop, dark theme" width="78%">
+</p>
+
+
+## Highlights
+
+- Pick a profession, role, style, language and platform, then copy a prompt that points an agent at the raw course files in this repository
+- Every item keeps `source_url`, `license` and a content-policy / safety tag (needs credentials? sends data externally?)
+- Change feeds: `/api/changes.json`, `/feed.xml` (Atom), `/feed.json`
+- A read-only MCP server (`mcp/server.mjs`) exposes `list_courses`, `get_course`, `search_resources`, `get_resource` and `get_changes`
+
+## Data sources and licences
+
+The collector pulls only real, publicly documented items, then deduplicates, records the licence, classifies and link-checks them. Sources in the current index include GitHub trees, the official MCP Registry, [prompts.chat](https://prompts.chat/) (CC0), UI Hub, BotsDots and a small seed set.
+
+Permissively licensed SKILL.md files may be mirrored under `data/mirror/`, still carrying their licence and source. This repository is released under the MIT Licence (see `package.json`). Third-party items stay under their original licences.
+
+## Tech stack
+
+- Python collector (`scripts/collect.py`) and offline translator (`scripts/translate.py`, Argos Translate + OpenCC)
+- Node static build (`scripts/build.mjs`) into `dist/` and raw course files into `academy/`
+- GitHub Pages for hosting, with the custom domain `academy.incidental.site`
+- Ten UI locales in `i18n/`
+
+## Auto-update
+
+GitHub Actions `update.yml` runs at **10:17 and 22:17 UTC** every day (the second run is a backup; it commits only when something changed). The path is collect → licence/classify/link-check → offline translation of new summaries → build → commit → deploy. No LLM is required.
+
+A freshness watchdog (`47 */6 * * *`) fails and opens a `stale-data` issue when the live `updated_at` is older than 30 hours.
+
+## Languages
+
+Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Malay, Vietnamese, French, Spanish and German.
