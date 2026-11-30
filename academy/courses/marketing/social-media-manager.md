@@ -2,7 +2,7 @@
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-11-30
-updated_at: 2026-11-30T03:29:33Z
+updated_at: 2026-11-30T23:24:35Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -240,10 +240,10 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://campaignmagic.ai/api/mcp
   needs_credentials: true, writes_external: false
-- [mcp] Flow Marketing. Brand-true motion-design marketing videos from templates, with price preview and human approval.
-  source: https://flow-marketing.org/entwickler/mcp
+- [mcp] CampaTune — Multilingual Social Media Campaign Copy Optimizer. Optimize social media campaign copy with synthetic audience comparisons and constraint checks.
+  source: https://campatune-api-373804304721.asia-northeast1.run.app/agent/guide
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://flow-marketing.org/mcp
+  install: remote (streamable-http): https://campatune-api-373804304721.asia-northeast1.run.app/agent/mcp/
   needs_credentials: true, writes_external: false
 - [mcp] GroundedKit Marketing Stats Checker. Check marketing and influencer stats against primary sources: verdict, source, safe wording.
   source: https://groundedkit.com/agents/

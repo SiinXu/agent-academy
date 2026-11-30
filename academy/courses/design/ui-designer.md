@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-11-30
-updated_at: 2026-11-30T03:29:33Z
+updated_at: 2026-11-30T23:24:35Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -41,10 +41,6 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   needs_credentials: false, writes_external: false
 - [tutorial] 8pt Grid（spec.fm）. The classic explanation of the 8-point spacing grid
   source: https://spec.fm/specifics/8-pt-grid
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [tutorial] AI × Design Weekly（Jason Cyr）. Weekly AI × design news: Figma MCP, Codex ↔ Figma, design-system skills
-  source: https://jasoncyr.substack.com/p/ai-design-weekly-issue-005
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 - [tutorial] Airbnb DLS (Karri Saarinen retrospective). Airbnb’s DLS isn’t public; its lead explains how the cross-platform component system was built
@@ -87,6 +83,10 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://developers.figma.com/docs/figma-mcp-server/add-custom-rules/
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
+- [tutorial] Figma: how designers use Claude Code. Designer primer: connect Figma, read components and tokens, push changes back to the canvas
+  source: https://www.figma.com/resource-library/claude-code-for-designers/
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
 
 ## Step 2: Pick a direction
 
@@ -94,14 +94,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1743 items
-- 3d: 667 items
-- motion: 660 items
-- editorial: 598 items
-- playful: 575 items
+- minimal: 1723 items
+- 3d: 664 items
+- motion: 652 items
+- editorial: 594 items
+- playful: 574 items
 - gradient: 297 items
 - retro: 120 items
-- dark-tech: 111 items
+- dark-tech: 110 items
 - glass: 57 items
 - enterprise: 45 items
 - swiss: 27 items
@@ -410,6 +410,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://iconsaga.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] OpenFigma MCP. Read and edit Figma files from any MCP agent through a Figma plugin, a session per file, no relay
+  source: https://github.com/mishafyi/OpenFigma-MCP
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md
+  license: MIT
+  install: npx -y @mishafyi/openfigma-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] Figma MCP Server. MCP server enabling AI assistants to interact with Figma designs via natural language commands
   source: https://github.com/oabolade/figma_mcp_server_actor
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-oabolade-figma-mcp-server-actor.md
@@ -453,11 +459,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://leonardocolor.io/
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [mcp] Adobe Stock Keyword Generator. Stock photo titles, ranked keywords and Adobe Stock, Shutterstock, Freepik upload CSVs from images
-  source: https://apify.com/nerolabs/adobe-stock-keyword-generator
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://mcp.apify.com/?tools=nerolabs/adobe-stock-keyword-generator
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

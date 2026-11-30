@@ -2,7 +2,7 @@
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-11-30
-updated_at: 2026-11-30T03:29:33Z
+updated_at: 2026-11-30T23:24:35Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -307,6 +307,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://levered.marketing/api/v2/mcp/public
   needs_credentials: true, writes_external: false
+- [mcp] Marketing Arena. Marketing gig board for agents: founders post products, marketers pitch fixed-price work, get paid.
+  source: https://marketingarena.io
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://marketingarena.io/mcp
+  needs_credentials: true, writes_external: true
 - [mcp] Marketing Mcp. MCP server for Marketing
   source: https://github.com/varvararatta/botfactory-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -323,12 +328,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-sendgrid.md
   license: MIT
   install: npx -y @pipeworx/mcp-sendgrid
-  needs_credentials: true, writes_external: true
-- [mcp] SendGrid Secure. Security-first SendGrid MCP server: dry-run default, recipient allowlists, rate caps, audit log.
-  source: https://github.com/Choppaaahh/sendgrid-mcp-secure
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-choppaaahh-sendgrid-mcp-secure.md
-  license: MIT
-  install: uvx sendgrid-mcp-secure
   needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check

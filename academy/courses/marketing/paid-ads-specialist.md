@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-11-30
-updated_at: 2026-11-30T03:29:33Z
+updated_at: 2026-11-30T23:24:35Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -158,6 +158,11 @@ Read the required skills, prompts and standards in order.
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-act-as-a-performance-marketer.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
+- [system-prompt] E book advertisement. I want to advertise my e book on instagram with video using the pdf guild I created and my image , give me climatic video prompt that do , and make each scene 10s for 1 minion long
+  source: https://prompts.chat/prompts/cmx36i4n80001jy07fsfd0emc_e-book-advertisement
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-e-book-advertisement.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
 - [system-prompt] Local Buzz. Create a premium 3D smartphone advertisement. A sleek purple smartphone floats in a dark purple studio. The phone smoothly separates into individual parts: screen, frame, camera lenses and internal components. Each piece
   source: https://prompts.chat/prompts/cmwxiomi00001le07iwrk2x06_local-buzz
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-local-buzz.md
@@ -183,17 +188,17 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
-- [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
-  source: https://github.com/superagnt/plugins
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
-  needs_credentials: true, writes_external: false
 - [mcp] TikTok Shop. Read-only TikTok Shop Partner API: orders, finance, products and analytics across shops.
   source: https://github.com/Buer2333/tiktok-shop-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-buer2333-tiktok-shop-mcp.md
   license: MIT
   install: uvx tiktok-shop-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
+  source: https://github.com/superagnt/plugins
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
   needs_credentials: true, writes_external: false
 - [mcp] Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1). Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
   source: https://github.com/brajendrak00068/agentic-ai-video-production

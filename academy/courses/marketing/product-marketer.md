@@ -2,7 +2,7 @@
 name: marketing-product-marketer
 description: Agent Academy course for Product marketing (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-11-30
-updated_at: 2026-11-30T03:29:33Z
+updated_at: 2026-11-30T23:24:35Z
 source: https://academy.incidental.site/courses/marketing/product-marketer/
 ---
 
@@ -117,6 +117,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Landing Page Copy Architect – Conversion Framework Prompt. Design a high-converting landing page copy framework for a specific offer. This prompt guides you in creating a reusable blueprint that other AI tools can use to generate full landing page copy.
   source: https://prompts.chat/prompts/cmm7aph8m0001le04izoojs6t_landing-page-copy-architect-conversion-framework-prompt
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-landing-page-copy-architect-conversion-framework-prompt.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Marketing and Rental of Halls. Marketing for the rental of 9 classrooms at Apex Sports Academy for institutes and schools, where students can use them for exams, academic competitions, or studying. Any ideas are welcome from an online marketer.
+  source: https://prompts.chat/prompts/cmx3an91f0005gx081sda0i1f_marketing-and-rental-of-halls
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-marketing-and-rental-of-halls.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Marketing Mastermind for Product Promotion. Act as a marketing expert to help plan regular marketing activities and agent strategies after receiving product pricing and market value information.

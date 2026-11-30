@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-11-30
-updated_at: 2026-11-30T03:29:33Z
+updated_at: 2026-11-30T23:24:35Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -205,6 +205,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @neschadin/sendgrid-mcp
   needs_credentials: true, writes_external: true
+- [mcp] Brevo API Gateway. Brevo email API gateway: read plans, pricing and capabilities. Read-only, no sign-up.
+  source: https://brevo-api.eliteaiempire.com/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://brevo-api.eliteaiempire.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Campaign Monitor MCP Server and API by Cotlet. Campaign Monitor email marketing for brands MCP server: get campaign report, list who did not open.
   source: https://cotlet.dev/integrations/campaign-monitor-api-mcp-server
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -260,12 +265,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: uvx mailchimp-mcp-server
   needs_credentials: true, writes_external: false
-- [mcp] Mailchimp. Mailchimp MCP Pack — manage audiences, campaigns, and members via Mailchimp Marketing API.
-  source: https://github.com/pipeworx-io/mcp-mailchimp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-mailchimp.md
-  license: MIT
-  install: npx -y @pipeworx/mcp-mailchimp
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 
