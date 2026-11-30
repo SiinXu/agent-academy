@@ -503,7 +503,7 @@ if (fs.existsSync(path.join(ROOT, 'content/case-assets'))) fs.cpSync(path.join(R
 
 // ---------------------------------------------------------------- HOME (needs dist/api) + site.css (skins scoped) + scripts
 const { buildHome } = await import('./home.mjs');
-const H = await buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATED, LOCALES, UI });
+const H = await buildHome({ ROOT, DIST, BASE, SITE, RAW, UIHUB_API, UPDATED, LOCALES, UI, counts: { ...stats, ...COUNT_VARS } });
 {
   const swap = `<script>(function(){var s=document.documentElement.dataset.skin;if(s!=='a'){var t=document.querySelector('template[data-sk-tpl="'+s+'"]'),m=document.querySelector('main[data-sk-home="a"]');if(t&&m)m.replaceWith(t.content.cloneNode(true))}})()</script>`;
   const main = `${H.main.a}<template data-sk-tpl="b">${H.main.b}</template><template data-sk-tpl="c">${H.main.c}</template>${swap}`;
