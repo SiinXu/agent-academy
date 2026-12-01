@@ -1,8 +1,8 @@
 ---
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-11-30
-updated_at: 2026-11-30T23:24:35Z
+version: 2026-12-01
+updated_at: 2026-12-01T10:57:40Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -261,6 +261,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/agent-marketing-index/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Ahrefs DR Studio. No need for a hundreds-of-dollars monthly subscription, and no Ahrefs API key of your own.
+  source: https://ahrefsdr.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://ahrefsdr.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] AIsa Similarweb. Traffic and engagement for any domain: rank, channels, referrers, audience, rivals.
   source: https://aisa.one
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -323,12 +328,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @pipeworx/mcp-mixpanel
   needs_credentials: true, writes_external: false
-- [mcp] SendGrid (Unofficial). Unofficial SendGrid MCP — wraps SendGrid v3 API (api.sendgrid.com/v3)
-  source: https://github.com/pipeworx-io/mcp-sendgrid
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-sendgrid.md
-  license: MIT
-  install: npx -y @pipeworx/mcp-sendgrid
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

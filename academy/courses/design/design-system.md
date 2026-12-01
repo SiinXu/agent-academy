@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-11-30
-updated_at: 2026-11-30T23:24:35Z
+version: 2026-12-01
+updated_at: 2026-12-01T10:57:40Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -46,13 +46,13 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1723 items
-- 3d: 664 items
-- motion: 652 items
+- minimal: 1750 items
+- 3d: 668 items
+- motion: 655 items
 - editorial: 594 items
 - playful: 574 items
 - gradient: 297 items
-- retro: 120 items
+- retro: 121 items
 - dark-tech: 110 items
 - glass: 57 items
 - enterprise: 45 items
