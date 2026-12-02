@@ -1,8 +1,8 @@
 ---
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -215,6 +215,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://cotlet.dev/mcp/v1/campaign-monitor/connect
   needs_credentials: true, writes_external: false
+- [mcp] Chipp Newsletters. Chipp: newsletter topics, audiences, contacts, campaigns and sends
+  source: https://chipp.ai/docs/guides/mcp/sub-mcps
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.chipp.ai/mcp/newsletters
+  needs_credentials: true, writes_external: true
 - [mcp] com.mambabuilt/mcp-link-in-bio-newsletter-checker. Follow a creator bio link and report the newsletter, what they sell, and the contact emails.
   source: https://github.com/mambalabsdev/mcp-link-in-bio-newsletter-checker
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-link-in-bio-newsletter-checker.md
@@ -259,11 +264,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-insightfulpipe-klaviyo.md
   license: MIT
   install: remote (streamable-http): https://klaviyo.insightfulmcp.com/
-  needs_credentials: true, writes_external: false
-- [mcp] Mailchimp. MCP server for Mailchimp API integration
-  source: https://github.com/asklokesh/mailchimp-mcp-server
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: uvx mailchimp-mcp-server
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

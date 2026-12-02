@@ -2,7 +2,7 @@
  "id": "design/design-system",
  "industry": "design",
  "role": "design-system",
- "updated_at": "2026-12-01T10:57:40Z",
+ "updated_at": "2026-12-02T07:59:10Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -709,6 +709,74 @@
      "source": "botsdots"
     },
     {
+     "id": "botsdots-bau-design-bot",
+     "title": "Bau · Design bot",
+     "type": "template",
+     "industry": "design",
+     "roles": [
+      "design-system"
+     ],
+     "summary": "Design lead that keeps a design system consistent and builds native, editable Figma frames.",
+     "summary_lang": "en",
+     "source_url": "https://botsdots.site/templates/bau-design-bot",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "Sean Motanya",
+     "license": "template belongs to its creator (catalog CC0)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "CC-BY-4.0",
+      "url": "https://botsdots.site/templates/bau-design-bot",
+      "record": {
+       "access": [],
+       "add": "https://x.ai/bot/YVU7_ByZWYSYTTjdvusut",
+       "cadence": "on-demand",
+       "catalog_sources": [
+        "GrokBot HQ (CC BY 4.0)"
+       ],
+       "category": "content-publishing",
+       "creator": null,
+       "firstSeen": "2026-11-28",
+       "integrations": [
+        "figma"
+       ],
+       "name": "Bau · Design bot",
+       "official": false,
+       "page": "https://botsdots.site/templates/bau-design-bot",
+       "risk": "low",
+       "summary": "Design lead that keeps a design system consistent and builds native, editable Figma frames."
+      }
+     },
+     "install": "https://x.ai/bot/YVU7_ByZWYSYTTjdvusut",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "risk_label": "low",
+      "integrations": [
+       "figma"
+      ]
+     },
+     "metrics": {
+      "score": 4,
+      "first_seen_catalog": "2026-11-28"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T07:59:10Z",
+     "checked_at": "2026-12-02T07:59:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/botsdots-bau-design-bot/",
+     "source": "botsdots"
+    },
+    {
      "id": "uihub-ued-adobe-spectrum",
      "title": "Adobe Spectrum",
      "type": "design-system",
@@ -1305,52 +1373,6 @@
      },
      "page": "https://academy.incidental.site/r/uihub-ued-polaris-wc/",
      "source": "ui-hub"
-    },
-    {
-     "id": "uihub-ued-samsung-one-ui",
-     "title": "Samsung One UI",
-     "type": "design-system",
-     "industry": "design",
-     "roles": [
-      "design-system"
-     ],
-     "summary": "Samsung’s official layout, grid, large-screen and foldable guidelines",
-     "summary_lang": "en",
-     "source_url": "https://developer.samsung.com/one-ui",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "Samsung",
-     "license": "see source (listed via UI Hub)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "UI Hub entry",
-      "url": "https://siinxu.github.io/ui-resource-hub/",
-      "record": {}
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null
-     },
-     "course_step": "3-learn-rules",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-16T14:52:06Z",
-     "checked_at": "2026-11-30T23:24:35Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/uihub-ued-samsung-one-ui/",
-     "source": "ui-hub"
     }
    ]
   },
@@ -1434,8 +1456,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 203005,
-      "repo_pushed_at": "2026-11-16"
+      "repo_stars": 203390,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1479,8 +1501,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 203005,
-      "repo_pushed_at": "2026-11-16"
+      "repo_stars": 203390,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1524,7 +1546,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -1569,7 +1591,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -1614,7 +1636,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -1659,7 +1681,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1704,7 +1726,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1749,7 +1771,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1794,7 +1816,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1839,7 +1861,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1884,7 +1906,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1929,7 +1951,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1974,8 +1996,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2019,8 +2041,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2064,7 +2086,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26873,
+      "repo_stars": 26884,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -2841,8 +2863,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 146464,
-      "repo_pushed_at": "2026-11-29"
+      "repo_stars": 146545,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -2886,7 +2908,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "4-do-it",
@@ -3949,7 +3971,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -3994,7 +4016,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -4039,7 +4061,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -4084,7 +4106,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -4129,7 +4151,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -4174,7 +4196,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -4219,7 +4241,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -4264,8 +4286,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4309,8 +4331,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4354,8 +4376,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4399,7 +4421,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26873,
+      "repo_stars": 26884,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

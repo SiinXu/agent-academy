@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -236,12 +236,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y tiktok-organic-mcp
   needs_credentials: true, writes_external: false
-- [mcp] TikTok & TikTok Shop Data MCP Server. Public TikTok & TikTok Shop (OEC) data across 22+ countries: videos, VTT transcripts, SKUs & VQScore
-  source: https://github.com/Techssss/tiktok-scraper-api-tiktok-shop-no-watermark
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-techssss-tiktok-shop-mcp-server.md
-  license: MIT
-  install: remote (streamable-http): https://tiktok-scraper-api.minhnghiathcstp.workers.dev/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] TikTok Ads. TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.
   source: https://github.com/get-mcp-ads/tiktok-ads-mcp-server
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getmcpads-tiktok-ads.md
@@ -283,6 +277,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mambalabsdev/mcp-tiktok-video-stats
   needs_credentials: true, writes_external: true
+- [mcp] com.shortvidapi/tiktok-instagram-videos-mcp. Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.
+  source: https://shortvidapi.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.shortvidapi.com/mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

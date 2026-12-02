@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -251,12 +251,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y shopify-store-sync-mcp
   needs_credentials: true, writes_external: true
-- [mcp] HasData Shopify. The public product catalogue and collections of any Shopify storefront, as structured JSON.
-  source: https://github.com/HasData/shopify-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-hasdata-shopify.md
+- [mcp] Alter HubSpot CRM MCP Server. Multi-user HubSpot CRM MCP server with zero tokens on server, CRM write approvals, and audit.
+  source: https://github.com/AlterAIDev/multi-user-mcp-servers
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alteraidev-hubspot-mcp.md
   license: MIT
-  install: npx -y @hasdata/shopify-mcp
-  needs_credentials: true, writes_external: false
+  install: npx -y @alter-ai/hubspot-mcp
+  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

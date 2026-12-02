@@ -1,8 +1,8 @@
 ---
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,14 +94,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1750 items
+- minimal: 1751 items
 - 3d: 668 items
 - motion: 655 items
-- editorial: 594 items
+- editorial: 595 items
 - playful: 574 items
 - gradient: 297 items
 - retro: 121 items
-- dark-tech: 110 items
+- dark-tech: 111 items
 - glass: 57 items
 - enterprise: 45 items
 - swiss: 27 items

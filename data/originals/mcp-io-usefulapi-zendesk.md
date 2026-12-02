@@ -11,8 +11,8 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 |--------|----------|------:|------|------|
 | [Ably](servers/ably/) | realtime | 20 | API token | [servers/ably/](servers/ably/) |
 | [Accelo](servers/accelo/) | project-management | 27 | API token | [servers/accelo/](servers/accelo/) |
-| [Acuity Scheduling](servers/acuity-scheduling/) | calendar | 24 | API token | [servers/acuity-scheduling/](servers/acuity-scheduling/) |
-| [Aircall](servers/aircall/) | communications | 29 | API token | [servers/aircall/](servers/aircall/) |
+| [Acuity Scheduling](servers/acuity-scheduling/) | calendar | 25 | API token | [servers/acuity-scheduling/](servers/acuity-scheduling/) |
+| [Aircall](servers/aircall/) | communications | 31 | API token | [servers/aircall/](servers/aircall/) |
 | [All Quiet](servers/all-quiet/) | observability | 15 | API token | [servers/all-quiet/](servers/all-quiet/) |
 | [Amberflo](servers/amberflo/) | usage-metering | 18 | API token | [servers/amberflo/](servers/amberflo/) |
 | [Anvil](servers/anvil/) | documents | 14 | API token | [servers/anvil/](servers/anvil/) |
@@ -37,7 +37,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Codat](servers/codat/) | financial-data | 32 | API token | [servers/codat/](servers/codat/) |
 | [Codecov](servers/codecov/) | devops | 28 | API token | [servers/codecov/](servers/codecov/) |
 | [Codemagic](servers/codemagic/) | devops | 20 | API token | [servers/codemagic/](servers/codemagic/) |
-| [Copper](servers/copper/) | crm | 33 | API token | [servers/copper/](servers/copper/) |
+| [Copper](servers/copper/) | crm | 34 | API token | [servers/copper/](servers/copper/) |
 | [Cronitor](servers/cronitor/) | observability | 10 | API token | [servers/cronitor/](servers/cronitor/) |
 | [Cronofy](servers/cronofy/) | calendar | 12 | API token | [servers/cronofy/](servers/cronofy/) |
 | [Crowdin](servers/crowdin/) | localization | 16 | API token | [servers/crowdin/](servers/crowdin/) |
@@ -73,7 +73,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Healthchecks.io](servers/healthchecksio/) | observability | 16 | API token | [servers/healthchecksio/](servers/healthchecksio/) |
 | [Healthie](servers/healthie/) | healthcare | 20 | API token | [servers/healthie/](servers/healthie/) |
 | [HelpCrunch](servers/helpcrunch/) | support | 16 | API token | [servers/helpcrunch/](servers/helpcrunch/) |
-| [Hetzner Cloud](servers/hetzner-cloud/) | cloud | 40 | API token | [servers/hetzner-cloud/](servers/hetzner-cloud/) |
+| [Hetzner Cloud](servers/hetzner-cloud/) | cloud | 45 | API token | [servers/hetzner-cloud/](servers/hetzner-cloud/) |
 | [Hypertune](servers/hypertune/) | feature-flags | 9 | API token | [servers/hypertune/](servers/hypertune/) |
 | [Increase](servers/increase/) | fintech | 22 | API token | [servers/increase/](servers/increase/) |
 | [Infermedica](servers/infermedica/) | healthcare | 21 | API token | [servers/infermedica/](servers/infermedica/) |
@@ -167,7 +167,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Depot](servers/depot/) | devops | 28 | API token | [servers/depot/](servers/depot/) |
 | [Mindbody](servers/mindbody/) | calendar | 24 | API token | [servers/mindbody/](servers/mindbody/) |
 | [Buildium](servers/buildium/) | productivity | 27 | API token | [servers/buildium/](servers/buildium/) |
-| [Housecall Pro](servers/housecall-pro/) | productivity | 29 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
+| [Housecall Pro](servers/housecall-pro/) | productivity | 30 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
 | [Hostaway](servers/hostaway/) | calendar | 28 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 24 | API token | [servers/atera/](servers/atera/) |
@@ -199,10 +199,10 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [OptimoRoute](servers/optimoroute/) | shipping | 19 | API token | [servers/optimoroute/](servers/optimoroute/) |
 | [Paymo](servers/paymo/) | project-management | 25 | API token | [servers/paymo/](servers/paymo/) |
 | [Printful](servers/printful/) | ecommerce | 25 | API token | [servers/printful/](servers/printful/) |
-| [Recruitee](servers/recruitee/) | productivity | 26 | API token | [servers/recruitee/](servers/recruitee/) |
+| [Recruitee](servers/recruitee/) | productivity | 28 | API token | [servers/recruitee/](servers/recruitee/) |
 | [Rewardful](servers/rewardful/) | marketing | 24 | API token | [servers/rewardful/](servers/rewardful/) |
 | [sevdesk](servers/sevdesk/) | billing | 33 | API token | [servers/sevdesk/](servers/sevdesk/) |
-| [Shopmonkey](servers/shopmonkey/) | productivity | 50 | API token | [servers/shopmonkey/](servers/shopmonkey/) |
+| [Shopmonkey](servers/shopmonkey/) | productivity | 51 | API token | [servers/shopmonkey/](servers/shopmonkey/) |
 | [Smile.io](servers/smile-io/) | ecommerce | 18 | API token | [servers/smile-io/](servers/smile-io/) |
 | [Smoobu](servers/smoobu/) | productivity | 25 | API token | [servers/smoobu/](servers/smoobu/) |
 | [Sortly](servers/sortly/) | productivity | 24 | API token | [servers/sortly/](servers/sortly/) |
@@ -218,7 +218,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Wufoo](servers/wufoo/) | productivity | 22 | API token | [servers/wufoo/](servers/wufoo/) |
 | [Lightspeed Retail (R-Series)](servers/lightspeed-r-series/) | ecommerce | 25 | OAuth | [servers/lightspeed-r-series/](servers/lightspeed-r-series/) |
 | [Lightspeed Retail (X-Series)](servers/lightspeed-x-series/) | ecommerce | 34 | OAuth | [servers/lightspeed-x-series/](servers/lightspeed-x-series/) |
-| [FreeAgent](servers/freeagent/) | billing | 25 | OAuth | [servers/freeagent/](servers/freeagent/) |
+| [FreeAgent](servers/freeagent/) | billing | 29 | OAuth | [servers/freeagent/](servers/freeagent/) |
 | [Airbrake](servers/airbrake/) | observability | 17 | API token | [servers/airbrake/](servers/airbrake/) |
 | [ChurchSuite](servers/churchsuite/) | crm | 33 | API token | [servers/churchsuite/](servers/churchsuite/) |
 | [Cin7 Core](servers/cin7-core/) | ecommerce | 21 | API token | [servers/cin7-core/](servers/cin7-core/) |
@@ -229,7 +229,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Nookal](servers/nookal/) | healthcare | 15 | API token | [servers/nookal/](servers/nookal/) |
 | [Ordoro](servers/ordoro/) | shipping | 22 | API token | [servers/ordoro/](servers/ordoro/) |
 | [Photon Health](servers/photon-health/) | healthcare | 25 | API token | [servers/photon-health/](servers/photon-health/) |
-| [RotaCloud](servers/rotacloud/) | productivity | 35 | API token | [servers/rotacloud/](servers/rotacloud/) |
+| [RotaCloud](servers/rotacloud/) | productivity | 36 | API token | [servers/rotacloud/](servers/rotacloud/) |
 | [Shiftbase](servers/shiftbase/) | productivity | 26 | API token | [servers/shiftbase/](servers/shiftbase/) |
 | [Shipday](servers/shipday/) | shipping | 18 | API token | [servers/shipday/](servers/shipday/) |
 | [SlickText](servers/slicktext/) | communications | 28 | API token | [servers/slicktext/](servers/slicktext/) |
@@ -276,7 +276,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [REVIEWS.io](servers/reviews-io/) | ecommerce | 20 | API token | [servers/reviews-io/](servers/reviews-io/) |
 | [Voodoo SMS](servers/voodoo-sms/) | communications | 17 | API token | [servers/voodoo-sms/](servers/voodoo-sms/) |
 | [Eventzilla](servers/eventzilla/) | productivity | 15 | API token | [servers/eventzilla/](servers/eventzilla/) |
-| [Finale Inventory](servers/finale-inventory/) | ecommerce | 19 | API token | [servers/finale-inventory/](servers/finale-inventory/) |
+| [Finale Inventory](servers/finale-inventory/) | ecommerce | 20 | API token | [servers/finale-inventory/](servers/finale-inventory/) |
 | [ClassMarker](servers/classmarker/) | productivity | 19 | API token | [servers/classmarker/](servers/classmarker/) |
 | [SupportBee](servers/supportbee/) | support | 26 | API token | [servers/supportbee/](servers/supportbee/) |
 | [Tokeet](servers/tokeet/) | productivity | 28 | API token | [servers/tokeet/](servers/tokeet/) |
@@ -287,7 +287,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Synchroteam](servers/synchroteam/) | productivity | 37 | API token | [servers/synchroteam/](servers/synchroteam/) |
 | [Dead Man's Snitch](servers/dead-mans-snitch/) | observability | 12 | API token | [servers/dead-mans-snitch/](servers/dead-mans-snitch/) |
 | [WhatConverts](servers/whatconverts/) | marketing | 19 | API token | [servers/whatconverts/](servers/whatconverts/) |
-| [AddEvent](servers/addevent/) | calendar | 22 | API token | [servers/addevent/](servers/addevent/) |
+| [AddEvent](servers/addevent/) | calendar | 23 | API token | [servers/addevent/](servers/addevent/) |
 | [Helpwise](servers/helpwise/) | support | 25 | API token | [servers/helpwise/](servers/helpwise/) |
 | [Qgiv](servers/qgiv/) | fundraising | 25 | API token | [servers/qgiv/](servers/qgiv/) |
 | [Starshipit](servers/starshipit/) | shipping | 23 | API token | [servers/starshipit/](servers/starshipit/) |
@@ -357,8 +357,8 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [CharlieHR](servers/charliehr/) | productivity | 31 | API token | [servers/charliehr/](servers/charliehr/) |
 | [FieldPulse](servers/fieldpulse/) | productivity | 47 | API token | [servers/fieldpulse/](servers/fieldpulse/) |
 | [bexio](servers/bexio/) | billing | 32 | OAuth | [servers/bexio/](servers/bexio/) |
-| [Teamleader Focus](servers/teamleader-focus/) | crm | 44 | OAuth | [servers/teamleader-focus/](servers/teamleader-focus/) |
-| [Clio](servers/clio/) | productivity | 27 | OAuth | [servers/clio/](servers/clio/) |
+| [Teamleader Focus](servers/teamleader-focus/) | crm | 47 | OAuth | [servers/teamleader-focus/](servers/teamleader-focus/) |
+| [Clio](servers/clio/) | productivity | 29 | OAuth | [servers/clio/](servers/clio/) |
 | [Chatra](servers/chatra/) | chat | 14 | API token | [servers/chatra/](servers/chatra/) |
 | [Corsizio](servers/corsizio/) | calendar | 10 | API token | [servers/corsizio/](servers/corsizio/) |
 | [DialMyCalls](servers/dialmycalls/) | communications | 32 | API token | [servers/dialmycalls/](servers/dialmycalls/) |
@@ -435,7 +435,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Feefo](servers/feefo/) | marketing | 9 | API token | [servers/feefo/](servers/feefo/) |
 | [inv.bg](servers/inv-bg/) | billing | 31 | API token | [servers/inv-bg/](servers/inv-bg/) |
 | [KashFlow](servers/kashflow/) | billing | 42 | API token | [servers/kashflow/](servers/kashflow/) |
-| [Papierkram](servers/papierkram/) | billing | 44 | API token | [servers/papierkram/](servers/papierkram/) |
+| [Papierkram](servers/papierkram/) | billing | 48 | API token | [servers/papierkram/](servers/papierkram/) |
 | [PaySpace](servers/payspace/) | billing | 25 | API token | [servers/payspace/](servers/payspace/) |
 | [Sapo](servers/sapo/) | ecommerce | 24 | API token | [servers/sapo/](servers/sapo/) |
 | [Sarbacane](servers/sarbacane/) | email | 25 | API token | [servers/sarbacane/](servers/sarbacane/) |
@@ -455,8 +455,8 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Halaxy](servers/halaxy/) | healthcare | 39 | API token | [servers/halaxy/](servers/halaxy/) |
 | [Semble](servers/semble/) | healthcare | 23 | API token | [servers/semble/](servers/semble/) |
 | [Yuki](servers/yuki/) | billing | 20 | API token | [servers/yuki/](servers/yuki/) |
-| [KiotViet](servers/kiotviet/) | ecommerce | 33 | API token | [servers/kiotviet/](servers/kiotviet/) |
-| [Bukku](servers/bukku/) | billing | 27 | API token | [servers/bukku/](servers/bukku/) |
+| [KiotViet](servers/kiotviet/) | ecommerce | 34 | API token | [servers/kiotviet/](servers/kiotviet/) |
+| [Bukku](servers/bukku/) | billing | 30 | API token | [servers/bukku/](servers/bukku/) |
 | [Laudus](servers/laudus/) | billing | 42 | API token | [servers/laudus/](servers/laudus/) |
 | [NewsMAN](servers/newsman/) | email | 30 | API token | [servers/newsman/](servers/newsman/) |
 | [Sellasist](servers/sellasist/) | ecommerce | 31 | API token | [servers/sellasist/](servers/sellasist/) |

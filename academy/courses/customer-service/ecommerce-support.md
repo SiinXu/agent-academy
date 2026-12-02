@@ -1,8 +1,8 @@
 ---
 name: customer-service-ecommerce-support
 description: Agent Academy course for E-commerce support (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/customer-service/ecommerce-support/
 ---
 
@@ -93,6 +93,11 @@ Choose one style, platform or channel from the reference library. Only one.
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/XHt4xaX22jUw6aFrRu3JH
   needs_credentials: true, writes_external: true
+- [template] Ticket Desk. Sorts a small team's support queue and drafts replies for a human to review and send, and never sends, refunds or edits tickets on its own
+  source: https://botsdots.site/templates/ticket-desk-n9wm
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/N9wmmZ-EYncLJDllPUyZz
+  needs_credentials: false, writes_external: false
 
 ## Step 3: Learn the rules
 

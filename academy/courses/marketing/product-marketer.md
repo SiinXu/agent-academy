@@ -1,8 +1,8 @@
 ---
 name: marketing-product-marketer
 description: Agent Academy course for Product marketing (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/marketing/product-marketer/
 ---
 
@@ -38,16 +38,16 @@ Choose one style, platform or channel from the reference library. Only one.
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/se318a72a31fad75c277e
   needs_credentials: true, writes_external: false
+- [template] Sales & Marketing. Finds who to sell to, drafts the outreach, and writes the site copy and launch plan.
+  source: https://botsdots.site/templates/sales-marketing
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/5xxtaeqMgMR-RiTMDg4Z_
+  needs_credentials: false, writes_external: true
 - [plugin] Marketing plugin (Anthropic knowledge-work-plugins). A marketing plugin primarily designed for [Cowork](https://claude.com/product/cowork), Anthropic's agentic desktop application — though it also works in Claude Code. Content creation, campaign planning, brand voice manag
   source: https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/anthropics-knowledge-work-plugins-marketing.md
   license: Apache-2.0
   install: claude plugin marketplace add anthropics/knowledge-work-plugins
-  needs_credentials: false, writes_external: false
-- [template] SEO & AEO Desk. Turns your keywords into content ideas and writer-ready briefs for search and AI answers. Works from a pasted keyword list or your Search Console.
-  source: https://botsdots.site/templates/seo-aeo-desk
-  license: template belongs to its creator (catalog CC0)
-  install: https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL
   needs_credentials: false, writes_external: false
 
 ## Step 3: Learn the rules

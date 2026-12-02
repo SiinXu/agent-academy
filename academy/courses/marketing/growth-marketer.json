@@ -2,7 +2,7 @@
  "id": "marketing/growth-marketer",
  "industry": "marketing",
  "role": "growth-marketer",
- "updated_at": "2026-12-01T10:57:40Z",
+ "updated_at": "2026-12-02T07:59:10Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -365,6 +365,142 @@
      "source": "botsdots"
     },
     {
+     "id": "botsdots-reels-crossposter",
+     "title": "Reels Crossposter",
+     "type": "template",
+     "industry": "marketing",
+     "roles": [
+      "growth-marketer"
+     ],
+     "summary": "A social media assistant for creators.",
+     "summary_lang": "en",
+     "source_url": "https://botsdots.site/templates/reels-crossposter",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "cryptowithchinu",
+     "license": "template belongs to its creator (catalog CC0)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "CC-BY-4.0",
+      "url": "https://botsdots.site/templates/reels-crossposter",
+      "record": {
+       "access": [],
+       "add": "https://x.ai/bot/A7fFMGXMD1lqlCiNW8GRX",
+       "cadence": "on-demand",
+       "catalog_sources": [
+        "GrokBot HQ (CC BY 4.0)"
+       ],
+       "category": "content-publishing",
+       "creator": "cryptowithchinu",
+       "firstSeen": "2026-11-28",
+       "integrations": [],
+       "name": "Reels Crossposter",
+       "official": false,
+       "page": "https://botsdots.site/templates/reels-crossposter",
+       "risk": "low",
+       "summary": "A social media assistant for creators."
+      }
+     },
+     "install": "https://x.ai/bot/A7fFMGXMD1lqlCiNW8GRX",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false,
+      "risk_label": "low",
+      "integrations": []
+     },
+     "metrics": {
+      "score": 5,
+      "first_seen_catalog": "2026-11-28"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T07:59:10Z",
+     "checked_at": "2026-12-02T07:59:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/botsdots-reels-crossposter/",
+     "source": "botsdots"
+    },
+    {
+     "id": "botsdots-social-media-manager-jnuu",
+     "title": "Social Media Manager",
+     "type": "template",
+     "industry": "marketing",
+     "roles": [
+      "growth-marketer"
+     ],
+     "summary": "Plans a week across six platforms with native captions, hooks and posting times.",
+     "summary_lang": "en",
+     "source_url": "https://botsdots.site/templates/social-media-manager-jnuu",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "1776_13",
+     "license": "template belongs to its creator (catalog CC0)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "CC-BY-4.0",
+      "url": "https://botsdots.site/templates/social-media-manager-jnuu",
+      "record": {
+       "access": [
+        "calendar"
+       ],
+       "add": "https://x.ai/bot/JnUUEbresBQCAD8wXD9gM",
+       "cadence": "weekly",
+       "catalog_sources": [
+        "GrokBot HQ (CC BY 4.0)"
+       ],
+       "category": "content-publishing",
+       "creator": "1776_13",
+       "firstSeen": "2026-11-25",
+       "integrations": [
+        "linkedin",
+        "youtube"
+       ],
+       "name": "Social Media Manager",
+       "official": false,
+       "page": "https://botsdots.site/templates/social-media-manager-jnuu",
+       "risk": "medium",
+       "summary": "Plans a week across six platforms with native captions, hooks and posting times."
+      }
+     },
+     "install": "https://x.ai/bot/JnUUEbresBQCAD8wXD9gM",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "risk_label": "medium",
+      "integrations": [
+       "linkedin",
+       "youtube"
+      ]
+     },
+     "metrics": {
+      "score": 5,
+      "first_seen_catalog": "2026-11-25"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T07:59:10Z",
+     "checked_at": "2026-12-02T07:59:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/botsdots-social-media-manager-jnuu/",
+     "source": "botsdots"
+    },
+    {
      "id": "botsdots-nole-zeze",
      "title": "Nole",
      "type": "template",
@@ -576,8 +712,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -621,8 +757,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -666,8 +802,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -711,8 +847,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -756,8 +892,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -801,8 +937,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -846,8 +982,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -891,8 +1027,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -936,8 +1072,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -981,8 +1117,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1026,8 +1162,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1071,7 +1207,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1116,7 +1252,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26873,
+      "repo_stars": 26884,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1161,7 +1297,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26873,
+      "repo_stars": 26884,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1705,8 +1841,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1750,8 +1886,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1795,8 +1931,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1840,7 +1976,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1885,7 +2021,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1930,7 +2066,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",

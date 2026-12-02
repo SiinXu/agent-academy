@@ -2,7 +2,7 @@
  "id": "design/motion-designer",
  "industry": "design",
  "role": "motion-designer",
- "updated_at": "2026-12-01T10:57:40Z",
+ "updated_at": "2026-12-02T07:59:10Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -481,6 +481,70 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/botsdots-design-system-extractor/",
+     "source": "botsdots"
+    },
+    {
+     "id": "botsdots-web-design-director",
+     "title": "Web Design Director",
+     "type": "template",
+     "industry": "design",
+     "roles": [
+      "motion-designer"
+     ],
+     "summary": "Designs and codes a custom site with scroll motion and 3D, then hands you a preview link.",
+     "summary_lang": "en",
+     "source_url": "https://botsdots.site/templates/web-design-director",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "FTactiks",
+     "license": "template belongs to its creator (catalog CC0)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "CC-BY-4.0",
+      "url": "https://botsdots.site/templates/web-design-director",
+      "record": {
+       "access": [],
+       "add": "https://x.ai/bot/pYD3gY_VYV_RXjg5lyArR",
+       "cadence": "on-demand",
+       "catalog_sources": [
+        "GrokBot HQ (CC BY 4.0)"
+       ],
+       "category": "coding-shipping",
+       "creator": "FTactiks",
+       "firstSeen": "2026-11-24",
+       "integrations": [],
+       "name": "Web Design Director",
+       "official": false,
+       "page": "https://botsdots.site/templates/web-design-director",
+       "risk": "low",
+       "summary": "Designs and codes a custom site with scroll motion and 3D, then hands you a preview link."
+      }
+     },
+     "install": "https://x.ai/bot/pYD3gY_VYV_RXjg5lyArR",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false,
+      "risk_label": "low",
+      "integrations": []
+     },
+     "metrics": {
+      "score": 5,
+      "first_seen_catalog": "2026-11-24"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T07:59:10Z",
+     "checked_at": "2026-12-02T07:59:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/botsdots-web-design-director/",
      "source": "botsdots"
     },
     {
@@ -1282,52 +1346,6 @@
      },
      "page": "https://academy.incidental.site/r/uihub-rd-be5z5zp-3d-can/",
      "source": "ui-hub"
-    },
-    {
-     "id": "uihub-rd-yv76trf-3d-coin-motion-loop",
-     "title": "3D Coin Loop",
-     "type": "style-library",
-     "industry": "design",
-     "roles": [
-      "motion-designer"
-     ],
-     "summary": "Rendered 3D coins embossed with currency symbols tumble in a continuous diagonal loop against a cream background, cycling through coral and purple gradient colorways.",
-     "summary_lang": "en",
-     "source_url": "https://x.com/muradov_design/status/2122241152522830056",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "@muradov_design",
-     "license": "see source (listed via UI Hub)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "UI Hub entry",
-      "url": "https://siinxu.github.io/ui-resource-hub/",
-      "record": {}
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null
-     },
-     "course_step": "2-pick-direction",
-     "status": "active",
-     "first_seen": "2026-11-18T18:51:53Z",
-     "updated_at": "2026-11-18T18:51:53Z",
-     "checked_at": "2026-11-30T23:24:35Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/uihub-rd-yv76trf-3d-coin-motion-loop/",
-     "source": "ui-hub"
     }
    ]
   },
@@ -1411,8 +1429,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 203005,
-      "repo_pushed_at": "2026-11-16"
+      "repo_stars": 203390,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1456,7 +1474,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1501,7 +1519,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1546,7 +1564,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1591,7 +1609,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1636,7 +1654,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1681,7 +1699,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1726,7 +1744,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -1771,7 +1789,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1816,7 +1834,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1999,8 +2017,8 @@
       ]
      },
      "metrics": {
-      "repo_stars": 50,
-      "repo_pushed_at": "2026-11-19",
+      "repo_stars": 51,
+      "repo_pushed_at": "2026-12-02",
       "registry_updated_at": "2026-10-20"
      },
      "course_step": "4-do-it",
@@ -2136,8 +2154,8 @@
       ]
      },
      "metrics": {
-      "repo_stars": 10,
-      "repo_pushed_at": "2026-09-24",
+      "repo_stars": 11,
+      "repo_pushed_at": "2026-12-01",
       "registry_updated_at": "2026-07-15"
      },
      "course_step": "4-do-it",
@@ -2645,7 +2663,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -2690,7 +2708,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 156674,
+      "repo_stars": 157162,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -2735,7 +2753,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61698,
+      "repo_stars": 61983,
       "repo_pushed_at": "2026-11-29"
      },
      "course_step": "3-learn-rules",
@@ -2780,7 +2798,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -2825,7 +2843,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -2870,7 +2888,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -2915,7 +2933,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -2960,8 +2978,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3005,8 +3023,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3050,8 +3068,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37450,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 37509,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3095,7 +3113,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26873,
+      "repo_stars": 26884,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

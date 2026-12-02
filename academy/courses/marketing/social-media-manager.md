@@ -1,8 +1,8 @@
 ---
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -83,6 +83,11 @@ Choose one style, platform or channel from the reference library. Only one.
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/x0lQBpfikxNIYVDWzYCWt
   needs_credentials: true, writes_external: false
+- [template] Painter Bot. Paints original oil-painting timelapse videos and funny black-ink caricatures made to post on social media
+  source: https://botsdots.site/templates/painter-bot
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/8jYqvY2Nj3eDTMFxBXZjs
+  needs_credentials: false, writes_external: true
 - [template] Social Media Manager. Learns from your real post history, posts in your voice through Buffer and can auto-post a daily verse, quote or tip.
   source: https://botsdots.site/templates/social-media-manager-jh9r
   license: template belongs to its creator (catalog CC0)
@@ -93,11 +98,6 @@ Choose one style, platform or channel from the reference library. Only one.
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/JYf4g6Fp2mfxpEq4B-S2e
   needs_credentials: false, writes_external: false
-- [template] Social Media Manager Template. A sellable social media manager bot, part of the 'Founder's Back Office' package of public Grok Bot templates.
-  source: https://botsdots.site/templates/social-media-manager-template
-  license: template belongs to its creator (catalog CC0)
-  install: https://x.ai/bot/6RPEdCPUVQDVW1wJlkIPT
-  needs_credentials: true, writes_external: false
 
 ## Step 3: Learn the rules
 

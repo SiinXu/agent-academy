@@ -2,7 +2,7 @@
  "id": "marketing/product-marketer",
  "industry": "marketing",
  "role": "product-marketer",
- "updated_at": "2026-12-01T10:57:40Z",
+ "updated_at": "2026-12-02T07:59:10Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -171,6 +171,72 @@
      "source": "botsdots"
     },
     {
+     "id": "botsdots-sales-marketing",
+     "title": "Sales & Marketing",
+     "type": "template",
+     "industry": "marketing",
+     "roles": [
+      "product-marketer"
+     ],
+     "summary": "Finds who to sell to, drafts the outreach, and writes the site copy and launch plan.",
+     "summary_lang": "en",
+     "source_url": "https://botsdots.site/templates/sales-marketing",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "lawmbass",
+     "license": "template belongs to its creator (catalog CC0)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "CC-BY-4.0",
+      "url": "https://botsdots.site/templates/sales-marketing",
+      "record": {
+       "access": [
+        "money"
+       ],
+       "add": "https://x.ai/bot/5xxtaeqMgMR-RiTMDg4Z_",
+       "cadence": "on-demand",
+       "catalog_sources": [
+        "GrokBot HQ (CC BY 4.0)"
+       ],
+       "category": "customer-sales",
+       "creator": "lawmbass",
+       "firstSeen": "2026-11-25",
+       "integrations": [],
+       "name": "Sales & Marketing",
+       "official": false,
+       "page": "https://botsdots.site/templates/sales-marketing",
+       "risk": "high",
+       "summary": "Finds who to sell to, drafts the outreach, and writes the site copy and launch plan."
+      }
+     },
+     "install": "https://x.ai/bot/5xxtaeqMgMR-RiTMDg4Z_",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": true,
+      "risk_label": "high",
+      "integrations": []
+     },
+     "metrics": {
+      "score": 5,
+      "first_seen_catalog": "2026-11-25"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T07:59:10Z",
+     "checked_at": "2026-12-02T07:59:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/botsdots-sales-marketing/",
+     "source": "botsdots"
+    },
+    {
      "id": "anthropics-knowledge-work-plugins-marketing",
      "title": "Marketing plugin (Anthropic knowledge-work-plugins)",
      "type": "plugin",
@@ -215,73 +281,6 @@
      },
      "page": "https://academy.incidental.site/r/anthropics-knowledge-work-plugins-marketing/",
      "source": "seed"
-    },
-    {
-     "id": "botsdots-seo-aeo-desk",
-     "title": "SEO & AEO Desk",
-     "type": "template",
-     "industry": "marketing",
-     "roles": [
-      "seo-specialist"
-     ],
-     "summary": "Turns your keywords into content ideas and writer-ready briefs for search and AI answers. Works from a pasted keyword list or your Search Console.",
-     "summary_lang": "en",
-     "source_url": "https://botsdots.site/templates/seo-aeo-desk",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "adamta",
-     "license": "template belongs to its creator (catalog CC0)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "CC0-1.0",
-      "url": "https://botsdots.site/templates/seo-aeo-desk",
-      "record": {
-       "access": [],
-       "add": "https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL",
-       "cadence": "on-demand",
-       "catalog_sources": [
-        "kydlikebtc/awesome-grokbot",
-        "majiayu000/awesome-grok-bot",
-        "cs68614-hash/awesome-grokbot-templates",
-        "GrokBot HQ (CC BY 4.0)"
-       ],
-       "category": "research-briefings",
-       "creator": "adamta",
-       "firstSeen": "2026-09-21",
-       "integrations": [],
-       "name": "SEO & AEO Desk",
-       "official": true,
-       "page": "https://botsdots.site/templates/seo-aeo-desk",
-       "risk": "low",
-       "summary": "Turns your keywords into content ideas and writer-ready briefs for search and AI answers. Works from a pasted keyword list or your Search Console."
-      }
-     },
-     "install": "https://x.ai/bot/0IhyZWxwbf2cFmsmroZQL",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false,
-      "risk_label": "low",
-      "integrations": []
-     },
-     "metrics": {
-      "score": 18,
-      "first_seen_catalog": "2026-09-21"
-     },
-     "course_step": "2-pick-direction",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-11-30T23:24:35Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/botsdots-seo-aeo-desk/",
-     "source": "botsdots"
     }
    ]
   },
@@ -456,8 +455,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -501,8 +500,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -546,8 +545,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -591,8 +590,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -636,8 +635,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -681,8 +680,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -726,8 +725,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1217,8 +1216,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1262,8 +1261,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1307,8 +1306,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63692,
-      "repo_pushed_at": "2026-11-26"
+      "repo_stars": 63874,
+      "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1352,7 +1351,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1397,7 +1396,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",
@@ -1442,7 +1441,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43099,
+      "repo_stars": 43128,
       "repo_pushed_at": "2026-11-30"
      },
      "course_step": "3-learn-rules",

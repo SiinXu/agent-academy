@@ -2,7 +2,7 @@
  "id": "customer-service/ecommerce-support",
  "industry": "customer-service",
  "role": "ecommerce-support",
- "updated_at": "2026-12-01T10:57:40Z",
+ "updated_at": "2026-12-02T07:59:10Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -806,6 +806,71 @@
      },
      "page": "https://academy.incidental.site/r/botsdots-serial-return-watch-by-mark/",
      "source": "botsdots"
+    },
+    {
+     "id": "botsdots-ticket-desk-n9wm",
+     "title": "Ticket Desk",
+     "type": "template",
+     "industry": "customer-service",
+     "roles": [
+      "ecommerce-support"
+     ],
+     "summary": "Sorts a small team's support queue and drafts replies for a human to review and send, and never sends, refunds or edits tickets on its own",
+     "summary_lang": "en",
+     "source_url": "https://botsdots.site/templates/ticket-desk-n9wm",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "ALL_Jonah",
+     "license": "template belongs to its creator (catalog CC0)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "CC0-1.0",
+      "url": "https://botsdots.site/templates/ticket-desk-n9wm",
+      "record": {
+       "access": [],
+       "add": "https://x.ai/bot/N9wmmZ-EYncLJDllPUyZz",
+       "cadence": "on-demand",
+       "catalog_sources": [
+        "majiayu000/awesome-grok-bot",
+        "GrokBot HQ (CC BY 4.0)"
+       ],
+       "category": "customer-sales",
+       "creator": "ALL_Jonah",
+       "firstSeen": "2026-11-27",
+       "integrations": [],
+       "name": "Ticket Desk",
+       "official": false,
+       "page": "https://botsdots.site/templates/ticket-desk-n9wm",
+       "risk": "low",
+       "summary": "Sorts a small team's support queue and drafts replies for a human to review and send, and never sends, refunds or edits tickets on its own"
+      }
+     },
+     "install": "https://x.ai/bot/N9wmmZ-EYncLJDllPUyZz",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false,
+      "risk_label": "low",
+      "integrations": []
+     },
+     "metrics": {
+      "score": 6,
+      "first_seen_catalog": "2026-11-27"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-11-10T17:50:52Z",
+     "updated_at": "2026-12-02T07:59:10Z",
+     "checked_at": "2026-11-30T23:24:35Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/botsdots-ticket-desk-n9wm/",
+     "source": "botsdots"
     }
    ]
   },
@@ -933,8 +998,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 10720,
-      "repo_pushed_at": "2026-12-01"
+      "repo_stars": 10722,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -978,7 +1043,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 2551,
+      "repo_stars": 2556,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -1023,7 +1088,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 2551,
+      "repo_stars": 2556,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",

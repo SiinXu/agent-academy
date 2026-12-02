@@ -1,8 +1,8 @@
 ---
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -46,14 +46,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1750 items
+- minimal: 1751 items
 - 3d: 668 items
 - motion: 655 items
-- editorial: 594 items
+- editorial: 595 items
 - playful: 574 items
 - gradient: 297 items
 - retro: 121 items
-- dark-tech: 110 items
+- dark-tech: 111 items
 - glass: 57 items
 - enterprise: 45 items
 - swiss: 27 items
@@ -88,6 +88,11 @@ First case to read: how this site was designed by an agent: https://academy.inci
   source: https://botsdots.site/templates/design-system-extractor
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/KXS8-NWpwI0YgR3N__Q-u
+  needs_credentials: false, writes_external: false
+- [template] Web Design Director. Designs and codes a custom site with scroll motion and 3D, then hands you a preview link.
+  source: https://botsdots.site/templates/web-design-director
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/pYD3gY_VYV_RXjg5lyArR
   needs_credentials: false, writes_external: false
 - [template] Design. Background design specialist for UI, front-end look, CSS and animation, three.js scenes, charts, icons, mockups, and image generation.
   source: https://botsdots.site/templates/design-df3y
@@ -156,10 +161,6 @@ First case to read: how this site was designed by an agent: https://academy.inci
   needs_credentials: false, writes_external: false
 - [style-library] 3D Can. An interactive 3D beverage can built with three.js for Iskra Graphics, wrapped in vibrant sticker-style branding and rotating in a dark, bubble-filled environment.
   source: http://iskra.graphics/can
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [style-library] 3D Coin Loop. Rendered 3D coins embossed with currency symbols tumble in a continuous diagonal loop against a cream background, cycling through coral and purple gradient colorways.
-  source: https://x.com/muradov_design/status/2122241152522830056
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 

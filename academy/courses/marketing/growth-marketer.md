@@ -1,8 +1,8 @@
 ---
 name: marketing-growth-marketer
 description: Agent Academy course for Growth (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/marketing/growth-marketer/
 ---
 
@@ -53,6 +53,16 @@ Choose one style, platform or channel from the reference library. Only one.
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/mP9VpuCPU4iU9r5o0MiAM
   needs_credentials: false, writes_external: true
+- [template] Reels Crossposter. A social media assistant for creators.
+  source: https://botsdots.site/templates/reels-crossposter
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/A7fFMGXMD1lqlCiNW8GRX
+  needs_credentials: false, writes_external: false
+- [template] Social Media Manager. Plans a week across six platforms with native captions, hooks and posting times.
+  source: https://botsdots.site/templates/social-media-manager-jnuu
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/JnUUEbresBQCAD8wXD9gM
+  needs_credentials: true, writes_external: false
 - [template] Nole. An X growth helper grounded in X's open-source ranking code and classic copywriting.
   source: https://botsdots.site/templates/nole-zeze
   license: template belongs to its creator (catalog CC0)

@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-01
-updated_at: 2026-12-01T10:57:40Z
+version: 2026-12-02
+updated_at: 2026-12-02T07:59:10Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -46,14 +46,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1750 items
+- minimal: 1751 items
 - 3d: 668 items
 - motion: 655 items
-- editorial: 594 items
+- editorial: 595 items
 - playful: 574 items
 - gradient: 297 items
 - retro: 121 items
-- dark-tech: 110 items
+- dark-tech: 111 items
 - glass: 57 items
 - enterprise: 45 items
 - swiss: 27 items
@@ -107,6 +107,11 @@ First case to read: how this site was designed by an agent: https://academy.inci
   license: template belongs to its creator (catalog CC0)
   install: https://x.ai/bot/kUdKaZJJ2_WhEcssQABhA
   needs_credentials: false, writes_external: true
+- [template] Bau · Design bot. Design lead that keeps a design system consistent and builds native, editable Figma frames.
+  source: https://botsdots.site/templates/bau-design-bot
+  license: template belongs to its creator (catalog CC0)
+  install: https://x.ai/bot/YVU7_ByZWYSYTTjdvusut
+  needs_credentials: true, writes_external: false
 - [design-system] Adobe Spectrum. The design language across Adobe’s product suite
   source: https://spectrum.adobe.com/
   license: see source (listed via UI Hub)
@@ -157,10 +162,6 @@ First case to read: how this site was designed by an agent: https://academy.inci
   needs_credentials: false, writes_external: false
 - [design-system] Polaris Web Components docs. API docs for the new Polaris components
   source: https://shopify.dev/docs/api/app-home/polaris-web-components
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [design-system] Samsung One UI. Samsung’s official layout, grid, large-screen and foldable guidelines
-  source: https://developer.samsung.com/one-ui
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
