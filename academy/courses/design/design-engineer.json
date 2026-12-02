@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-02T07:59:10Z",
+ "updated_at": "2026-12-02T17:31:38Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 203390,
+      "repo_stars": 203570,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 124320,
+      "repo_stars": 124580,
       "repo_pushed_at": "2026-11-26"
      },
      "course_step": "3-learn-rules",
@@ -605,8 +605,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61983,
-      "repo_pushed_at": "2026-11-29"
+      "repo_stars": 62112,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -650,8 +650,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61983,
-      "repo_pushed_at": "2026-11-29"
+      "repo_stars": 62112,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -695,8 +695,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -740,8 +740,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -785,8 +785,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -830,8 +830,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37509,
+      "repo_stars": 37525,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26884,
+      "repo_stars": 26888,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1928,8 +1928,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -1991,8 +1991,8 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2253,
-      "repo_pushed_at": "2026-11-30",
+      "repo_stars": 2254,
+      "repo_pushed_at": "2026-12-02",
       "registry_updated_at": "2025-10-16"
      },
      "course_step": "4-do-it",
@@ -2375,16 +2375,16 @@
        "packages": [
         {
          "env": [],
-         "id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.31/figmamcp-0.1.31-darwin.mcpb",
+         "id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.32/figmamcp-0.1.32-darwin.mcpb",
          "transport": "stdio",
          "type": "mcpb",
-         "version": "0.1.31"
+         "version": "0.1.32"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/MrCoder/figmamcp-releases",
        "title": "FigmaMCP",
-       "version": "0.1.31",
+       "version": "0.1.32",
        "website": "https://figmamcp.dev"
       }
      },
@@ -2404,7 +2404,7 @@
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-11-13T17:45:53Z",
-     "updated_at": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T17:31:38Z",
      "checked_at": "2026-12-01T10:57:40Z",
      "http_status": {
       "source": 200
@@ -2828,13 +2828,13 @@
          "id": "@hanoilab/figma-bridge-mcp",
          "transport": "stdio",
          "type": "npm",
-         "version": "2.8.0"
+         "version": "2.10.0"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/nguyendinhphongdx/figma-bridge-mcp",
        "title": null,
-       "version": "2.8.0",
+       "version": "2.10.0",
        "website": null
       }
      },
@@ -2854,7 +2854,7 @@
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-11-10T17:50:52Z",
-     "updated_at": "2026-12-02T07:59:10Z",
+     "updated_at": "2026-12-02T17:31:38Z",
      "checked_at": "2026-12-01T10:57:40Z",
      "http_status": {
       "source": 200
@@ -3152,8 +3152,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 157162,
-      "repo_pushed_at": "2026-12-01"
+      "repo_stars": 157467,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3197,8 +3197,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 157162,
-      "repo_pushed_at": "2026-12-01"
+      "repo_stars": 157467,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3242,8 +3242,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 61983,
-      "repo_pushed_at": "2026-11-29"
+      "repo_stars": 62112,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3287,8 +3287,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3332,8 +3332,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3377,8 +3377,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3422,8 +3422,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43128,
-      "repo_pushed_at": "2026-11-30"
+      "repo_stars": 43149,
+      "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3467,7 +3467,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37509,
+      "repo_stars": 37525,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3512,7 +3512,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37509,
+      "repo_stars": 37525,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3557,7 +3557,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37509,
+      "repo_stars": 37525,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3602,7 +3602,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26884,
+      "repo_stars": 26888,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

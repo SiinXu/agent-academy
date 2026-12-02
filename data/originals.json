@@ -7635,34 +7635,27 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Extract live Shopify product prices, SKUs, discounts & stock status. Free 25/call.",
+"description": "Extract live Shopify product prices, SKUs, discounts & stock status. Free 50/call.",
 "name": "app.datatoll/shopify-storefront",
 "packages": [
 {
-"env": [
-{
-"description": "Optional Base Mainnet wallet key (0x...) for 100-item x402 paid batches ($0.005-$0.008 USDC). Leave unset for free zero-key mode (100 calls/day).",
-"name": "DATATOLL_EVM_PRIVATE_KEY",
-"required": null,
-"secret": true
-}
-],
+"env": [],
 "id": "shopify-storefront-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.1.0"
+"version": "0.2.0"
 }
 ],
 "remotes": [
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://datatoll.app/mcp/free"
+"url": "https://datatoll.app/mcp"
 }
 ],
 "repository": "https://github.com/ByKite/datatoll-mcp",
 "title": "Shopify Storefront MCP · Live Prices, Variants & Stock",
-"version": "0.1.0",
+"version": "0.2.0",
 "website": "https://datatoll.app/"
 },
 "truncated": false,
@@ -12302,6 +12295,32 @@
 "truncated": false,
 "url": "https://github.com/caliberfoundry/shopify-woocommerce-store-intel-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-caliberfoundry-substack-newsletter-posts-intel-mcp": {
+"file": "data/originals/mcp-io-github-caliberfoundry-substack-newsletter-posts-intel-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Extract Substack newsletter posts, paywall ratios & engagement across any publication.",
+"name": "io.github.caliberfoundry/substack-newsletter-posts-intel-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://caliberfoundry--substack-newsletter-posts-intel-mcp.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/caliberfoundry/substack-newsletter-posts-intel-mcp",
+"title": "Substack Newsletter, Posts & Engagement Intel",
+"version": "1.0.0",
+"website": "https://apify.com/caliberfoundry/substack-newsletter-posts-intel-mcp"
+},
+"truncated": false,
+"url": "https://github.com/caliberfoundry/substack-newsletter-posts-intel-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-callobuzz-cob-shopify-mcp": {
 "file": "data/originals/mcp-io-github-callobuzz-cob-shopify-mcp.md",
 "kind": "full",
@@ -14698,16 +14717,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.31/figmamcp-0.1.31-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.32/figmamcp-0.1.32-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.31"
+"version": "0.1.32"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.31",
+"version": "0.1.32",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -15109,13 +15128,13 @@
 "id": "@hanoilab/figma-bridge-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "2.8.0"
+"version": "2.10.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/nguyendinhphongdx/figma-bridge-mcp",
 "title": null,
-"version": "2.8.0",
+"version": "2.10.0",
 "website": null
 },
 "truncated": false,
@@ -26460,6 +26479,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-16tat7x-open-mono-typeface": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-1dgudko-paper-app-shaders": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -26916,6 +26942,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-38q29tn-lovable-artifacts": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-38tk78g-knobs-render-series": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -28371,6 +28404,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-8voknvu-x-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-8xteq7j-credit-card-concept": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -28581,6 +28621,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-9o8elw9-pond-website-redesign": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-9p9q4by-grok-bot-agent-icons": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -28638,6 +28685,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-9vh1nss-blissful-studio-brand-posters": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-9ytatmc-aave-website-navigation": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -29274,6 +29328,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-c6ko2nv-mood-reactive-border-beam": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-c6vkvqy-woven-generative-typeface": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -29729,6 +29790,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-e4yk23h-morphing-tooltip-components": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-e58rcty-linear-ui-components": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -30073,6 +30141,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-feoejhl-blendmodemultiply-poster-series": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-few8uk7-fabric-map-component": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -32824,6 +32899,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-q44dx3t-remote-rebrand": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-q4bjxh6-composio-electric-brand-system": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33524,6 +33606,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-skj9xg2-astronaut-portal-animation": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-sknzklq-dessn-logo-explorations": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33580,6 +33669,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-sto9sq7-route-map-card": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-sxy775a-ownit-symbol-motion-study": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33630,6 +33726,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-t36wysw-3-in-1-icon-morph": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-t3fj03r-ai-face-cursor-interaction": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -33986,6 +34089,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-urfkjxt-breach-system-disk": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-urgr6kv-crumpled-paper-unfold": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -34288,6 +34398,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-vzr4zlr-lucky-air-balloon-brand-identity": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-vzs43d0-interactive-3d-cd-collection": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
