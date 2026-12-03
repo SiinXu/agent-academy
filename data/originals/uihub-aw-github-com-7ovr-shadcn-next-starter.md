@@ -82,7 +82,7 @@ Open http://localhost:3000. Installing also sets up the Git hooks that format an
 | Command                 | What it does                                                   |
 | ----------------------- | -------------------------------------------------------------- |
 | `pnpm dev`              | Start the dev server                                           |
-| `pnpm build`            | Typecheck, then build the site                                 |
+| `pnpm build`            | Build and typecheck the site                                   |
 | `pnpm start`            | Serve the production build locally                             |
 | `pnpm test`             | Run the unit tests once                                        |
 | `pnpm test:watch`       | Run the unit tests and rerun them on every change              |

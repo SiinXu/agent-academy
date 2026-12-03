@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-03
-updated_at: 2026-12-03T12:37:43Z
+updated_at: 2026-12-03T21:35:26Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -230,6 +230,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/youtube-tiktok-comments-api,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis
   needs_credentials: true, writes_external: false
+- [mcp] io.github.deapi-ai/tiktok-transcript-scraper. AI speech-to-text for public TikTok videos: SRT, VTT, word timings, speaker labels, 90+ languages.
+  source: https://github.com/deapi-ai/tiktok-transcript-mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.apify.com?tools=deapi/tiktok-transcript-scraper
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.lanternrow/tiktok-organic-mcp. TikTok organic analytics — video performance, engagement metrics, and profile insights.
   source: https://github.com/lanternrow/tiktok-organic-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lanternrow-tiktok-organic-mcp.md
@@ -277,11 +282,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mambalabsdev/mcp-tiktok-video-stats
   needs_credentials: true, writes_external: true
-- [mcp] com.shortvidapi/tiktok-instagram-videos-mcp. Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.
-  source: https://shortvidapi.com
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.shortvidapi.com/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

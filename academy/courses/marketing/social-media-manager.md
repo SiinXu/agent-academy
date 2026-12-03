@@ -2,7 +2,7 @@
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-03
-updated_at: 2026-12-03T12:37:43Z
+updated_at: 2026-12-03T21:35:26Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -215,14 +215,14 @@ Read the required skills, prompts and standards in order.
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-vechicle-spareparts-in-sri-lanka.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
+- [system-prompt] video generation. I would like you to create a flawless, highly effective prompt for Gemini—one designed to generate clear, comprehensive, video-supported content regarding my company’s services for individuals looking to buy, sell, or re
+  source: https://prompts.chat/prompts/cmx7x8j6f0001jl08b1q75tyu_video-generation
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-generation.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
 - [system-prompt] Video scenario. TASK: Creative Concept & Full Script for a Corporate Christmas Gift Campaign
   source: https://prompts.chat/prompts/cmwkw1lv20001jw08dyl9es80_video-scenario
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-scenario.md
-  license: CC0-1.0
-  needs_credentials: false, writes_external: false
-- [system-prompt] YouTube Video Analyst. I want you to act as an expert YouTube video analyst. After I share a video link or transcript, provide a comprehensive explanation of approximately {100 words} in a clear, engaging paragraph. Include a concise chronolog
-  source: https://prompts.chat/prompts/cmj1zb25f00lovl0rkedtorh7_youtube-video-analyst
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-youtube-video-analyst.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 

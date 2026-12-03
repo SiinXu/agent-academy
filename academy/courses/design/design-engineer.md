@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-03
-updated_at: 2026-12-03T12:37:43Z
+updated_at: 2026-12-03T21:35:26Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -47,14 +47,14 @@ Choose one style, platform or channel from the reference library. Only one.
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
 - minimal: 1760 items
-- 3d: 673 items
+- 3d: 675 items
 - motion: 656 items
 - editorial: 595 items
 - playful: 576 items
-- gradient: 299 items
+- gradient: 300 items
 - retro: 122 items
 - dark-tech: 111 items
-- glass: 57 items
+- glass: 58 items
 - enterprise: 45 items
 - swiss: 27 items
 - soft: 16 items
@@ -300,6 +300,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/MrCoder/figmamcp-releases
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   needs_credentials: false, writes_external: false
+- [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
+  source: https://github.com/andaja/gentleface-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
+  license: MIT
+  install: remote (streamable-http): https://gentleface.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint. 19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you
   source: https://github.com/jmshinhwa/readystack-themes
   license: proprietary
@@ -320,12 +326,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://draw.404040.net/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://draw.404040.net/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
-  source: https://github.com/andaja/gentleface-icons
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
-  license: MIT
-  install: remote (streamable-http): https://gentleface.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
   source: https://github.com/mrfentmen/awesome-servers

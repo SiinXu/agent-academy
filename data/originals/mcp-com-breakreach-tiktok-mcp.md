@@ -11,7 +11,7 @@ The post goes out through TikTok's Content Posting API on a connected account, a
 
 ## Install
 
-The server runs over stdio and needs one environment variable: a Breakreach API key, which is what holds your connected TikTok account. Create one free at [breakreach.com](https://www.breakreach.com), connect TikTok, then take the key from **Settings → API & MCP**.
+The server runs over stdio and needs one environment variable: a Breakreach API key, which is what holds your connected TikTok account. Sign up at [breakreach.com](https://www.breakreach.com), start the trial, connect TikTok, then take the key from **Settings → API & MCP**. Breakreach is a paid service: without an active trial or plan the API answers 402.
 
 **Claude Code**
 
@@ -35,7 +35,7 @@ claude mcp add tiktok --env BREAKREACH_API_KEY=br_your_key -- npx -y @breakreach
 
 **Cursor** — `~/.cursor/mcp.json`, same block as above.
 
-**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers TikTok and 19 other networks behind OAuth. Setup per client: [breakreach.com/agents](https://www.breakreach.com/agents).
+**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers TikTok and 20 other networks behind OAuth. Setup per client: [breakreach.com/agents](https://www.breakreach.com/agents).
 
 ## Tools
 
@@ -65,13 +65,13 @@ These are the platform's rules, not ours, and they are the part that usually bre
 
 ## Why a single-network server
 
-An assistant handed two dozen tools spread over twenty networks spends its first turn working out which one it wants. Handed `post_to_tiktok`, it posts. If you do want every network in one place (TikTok, Instagram, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky, Reddit, Telegram, Discord, Slack, Mastodon, WordPress, Ghost, Dev.to, Hashnode, Tumblr, Google Business Profile), that is the hosted server at `https://api.breakreach.com/mcp`.
+An assistant handed two dozen tools spread over twenty-one networks spends its first turn working out which one it wants. Handed `post_to_tiktok`, it posts. If you do want every network in one place (TikTok, Instagram, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky, Reddit, Telegram, Discord, Slack, Mastodon, Pixelfed, WordPress, Ghost, Dev.to, Hashnode, Tumblr, Google Business Profile), that is the hosted server at `https://api.breakreach.com/mcp`.
 
 Sister servers, same shape: [instagram-mcp](https://github.com/Breakreach/instagram-mcp), [linkedin-mcp](https://github.com/Breakreach/linkedin-mcp).
 
 ## Questions people actually ask
 
-**Is it free?** This server is MIT licensed and free. It talks to Breakreach, where reading is free and publishing needs a plan, from $29 a month.
+**Is it free?** This server is MIT licensed, and free to use and change. It talks to Breakreach, which is paid: plans start at $29 a month and there is a 7-day trial. The key needs one of the two, for reading as well as publishing.
 
 **Why did my post come out private?** TikTok's default here is `SELF_ONLY`. Pass `privacyLevel: "PUBLIC_TO_EVERYONE"`.
 

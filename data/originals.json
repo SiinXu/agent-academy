@@ -7709,6 +7709,28 @@
 "truncated": false,
 "url": "https://github.com/aalhadc/seo-aeo-geo-mcp/blob/HEAD/README.md"
 },
+"mcp-app-seocontrol-seo-control": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Free SEO check of a site's home page, SEO rule explanations and Google ranking update dates.",
+"name": "app.seocontrol/seo-control",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://seocontrol.app/mcp/v1"
+}
+],
+"repository": null,
+"title": "SEO Control",
+"version": "1.0.0",
+"website": "https://seocontrol.app/mcp/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.seocontrol/seo-control&version=latest"
+},
 "mcp-app-seodraft-seodraft": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -8390,13 +8412,13 @@
 "id": "@breakreach/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.1.0"
+"version": "0.1.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/Breakreach/tiktok-mcp",
 "title": "TikTok MCP Server",
-"version": "0.1.0",
+"version": "0.1.1",
 "website": "https://github.com/Breakreach/tiktok-mcp"
 },
 "truncated": false,
@@ -11730,6 +11752,30 @@
 "truncated": false,
 "url": "https://github.com/anderseen-digital/easymcp-chagpt-shopify-connector/blob/HEAD/README.md"
 },
+"mcp-io-github-apifymcpfactory-droid-tiktok-comment-question-review": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Rank questions found in permitted saved TikTok comments for content planning.",
+"name": "io.github.apifymcpfactory-droid/tiktok-comment-question-review",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review"
+}
+],
+"repository": null,
+"title": "TikTok Comment Question Review | HTF Agentic",
+"version": "1.0.0",
+"website": "https://apify.com/apifmcpfactory/tiktok-comment-question-review"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.apifymcpfactory-droid/tiktok-comment-question-review&version=latest"
+},
 "mcp-io-github-apifymcpfactory-droid-tiktok-discovery-review": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -12458,7 +12504,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.1.0"
+"version": "4.0.0"
 }
 ],
 "remotes": [
@@ -12470,7 +12516,7 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "3.1.0",
+"version": "4.0.0",
 "website": null
 },
 "truncated": false,
@@ -14220,13 +14266,13 @@
 "id": "@lineandstone/icons-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.2.1"
+"version": "0.3.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/lineandstone/icons-mcp",
 "title": "LINE & STONE Icons",
-"version": "0.2.1",
+"version": "0.3.0",
 "website": null
 },
 "truncated": false,
@@ -15214,6 +15260,30 @@
 },
 "truncated": false,
 "url": "https://github.com/Neschadin/sendgrid-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-nexuscortex-dev-tiktok-creative-center-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok Creative Center Top Ads by market: CTR rank, likes, budget, video, retention curves (Apify)",
+"name": "io.github.nexuscortex-dev/tiktok-creative-center-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com?tools=nexuscortex/tiktok-creative-center-scraper"
+}
+],
+"repository": null,
+"title": "TikTok Creative Center Scraper",
+"version": "0.6.2",
+"website": "https://apify.com/nexuscortex/tiktok-creative-center-scraper?utm_source=mcp-registry&utm_medium=listing"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.nexuscortex-dev/tiktok-creative-center-scraper&version=latest"
 },
 "mcp-io-github-nguyendinhphongdx-figma-bridge-mcp": {
 "file": "data/originals/mcp-io-github-nguyendinhphongdx-figma-bridge-mcp.md",
@@ -26702,6 +26772,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-1o07lcg-immersive-seat-view": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-1of4fz4-dirt": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -32688,6 +32765,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-or3qdo5-wafer-ai-motion-studies": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-osvqaev-google-gemini": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33144,6 +33228,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-qfy3385-ajedrez-film-poem": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-qif4jsh-speculative-branding-logos": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

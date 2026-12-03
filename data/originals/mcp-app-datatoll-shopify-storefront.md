@@ -18,7 +18,7 @@ For a local stdio client, use Node.js 20 or later and run `npx -y datatoll-mcp`.
 }
 ```
 
-Call `tools/list` to read the input schemas. For example, call `extract_ats_jobs_radar` with `{"provider":"ashby","company":"linear"}`. Each tool is free ($0.00). SchemaGuard validates up to 50 records per call, or 5 full video transcripts with available chapters for YouTube. MCP and REST share 100 calls per IP per rolling 24 hours.
+Call `tools/list` to read the input schemas. For example, call `extract_ats_jobs_radar` with `{"provider":"ashby","company":"linear"}`. Each tool is free ($0.00). SchemaGuard validates up to 20 records per call, or 2 full video transcripts with available chapters for YouTube. MCP and REST share 20 calls per IP per rolling 24 hours and 8 per minute, with a global limit of 500 calls per rolling 24 hours.
 
 ## Tools and bulk exports
 
