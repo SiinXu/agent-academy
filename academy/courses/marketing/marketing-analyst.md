@@ -1,8 +1,8 @@
 ---
 name: marketing-marketing-analyst
 description: Agent Academy course for Marketing analytics (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-02
-updated_at: 2026-12-02T17:31:38Z
+version: 2026-12-03
+updated_at: 2026-12-03T12:37:43Z
 source: https://academy.incidental.site/courses/marketing/marketing-analyst/
 ---
 
@@ -176,6 +176,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://grader.recmoment.net/mcp-info
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://grader.recmoment.net/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Onlure. Find creators, draft performance-based campaigns and see the walk-ins and online sales they drive.
+  source: https://onlure.ca
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.onlure.ca/mcp/any
   needs_credentials: true, writes_external: false
 - [mcp] PostHog (Unofficial). Unofficial PostHog MCP — wraps PostHog Analytics API (app.posthog.com/api)
   source: https://github.com/pipeworx-io/mcp-posthog

@@ -1,8 +1,8 @@
 ---
 name: customer-service-ecommerce-support
 description: Agent Academy course for E-commerce support (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-02
-updated_at: 2026-12-02T17:31:38Z
+version: 2026-12-03
+updated_at: 2026-12-03T12:37:43Z
 source: https://academy.incidental.site/courses/customer-service/ecommerce-support/
 ---
 
@@ -137,6 +137,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Home Internet Outage and Slow Speed Credit Claim (JSON). Deal with broadband outages and slow speeds, as strict JSON: an incident evidence log, a fair speed test plan on cable and Wi-Fi, a troubleshooting order from your own devices to the provider's line, a fault report check
   source: https://prompts.chat/prompts/cmw1s7r9q0004jk08cqt6z8dp_home-internet-outage-and-slow-speed-credit-claim-json
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-home-internet-outage-and-slow-speed-credit-claim-json.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Payments Integration taste. Opinionated payments integration preferences: hosted checkout first, idempotency keys, webhooks as the source of truth, integer money, test clocks, reconciliation and careful refund handling.
+  source: https://prompts.chat/prompts/cmx79cfws0001if08cscw2ltu_payments-integration-taste
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-payments-integration-taste.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Shared Expense Bill Splitter and Settle-Up Planner. Splits a CSV ledger of shared costs for a trip, flat or event - equal, shares, exact, percent and itemized bills with tax/tip pro rata, 'all except' exclusions, several payers, refunds, repayments and multiple currencies

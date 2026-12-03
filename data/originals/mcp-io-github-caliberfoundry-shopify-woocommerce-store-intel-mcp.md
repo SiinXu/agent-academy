@@ -1,6 +1,7 @@
 # Shopify & WooCommerce Store Product Scraper & App Finder (MCP)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-shopify-woocommerce-store-intel-mcp-s6mm7t?v=95f502891b9b1988357904d4b091db35)](https://m8ven.ai/mcp/caliberfoundry/shopify-woocommerce-store-intel-mcp?s=readme)
+[![caliberfoundry/shopify-woocommerce-store-intel-mcp MCP server](https://glama.ai/mcp/servers/caliberfoundry/shopify-woocommerce-store-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/caliberfoundry/shopify-woocommerce-store-intel-mcp)
 
 Shopify & WooCommerce Product Catalog Scraper, Discount & App-Stack Finder. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and RFC 6890 SSRF protection.
 
@@ -85,3 +86,25 @@ Point Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client at:
 - **Can I profile stores without pulling SKUs?** Set `maxProductsPerStore: 0` or call `inspect_ecommerce_store` in MCP mode.
 - **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/shopify-woocommerce-store-intel](https://www.agensi.io/skills/shopify-woocommerce-store-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
+
+## Self-Hosted & Local stdio Mode (Glama / Claude Desktop / Cursor)
+
+Running without Apify runtime environment variables automatically starts standard MCP `stdio` transport:
+
+```json
+{
+  "mcpServers": {
+    "shopify-woocommerce-store-intel-mcp": {
+      "command": "node",
+      "args": ["dist/src/main.js", "--stdio"]
+    }
+  }
+}
+```
+
+Or run via Docker directly over `stdio` or standalone HTTP (`--http`, `PORT=8080`):
+
+```bash
+docker build -t caliberfoundry/shopify-woocommerce-store-intel-mcp .
+docker run -i --rm caliberfoundry/shopify-woocommerce-store-intel-mcp
+```

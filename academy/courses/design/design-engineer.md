@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-02
-updated_at: 2026-12-02T17:31:38Z
+version: 2026-12-03
+updated_at: 2026-12-03T12:37:43Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1759 items
+- minimal: 1760 items
 - 3d: 673 items
-- motion: 655 items
+- motion: 656 items
 - editorial: 595 items
-- playful: 575 items
+- playful: 576 items
 - gradient: 299 items
 - retro: 122 items
 - dark-tech: 111 items
@@ -338,6 +338,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @hanoilab/figma-bridge-mcp
   needs_credentials: false, writes_external: false
+- [mcp] LINE & STONE Icons. Search LINE & STONE line icons by meaning and insert real SVG or React/Vue code.
+  source: https://github.com/lineandstone/icons-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lineandstone-icons-mcp.md
+  license: MIT
+  install: npx -y @lineandstone/icons-mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Omakase Icons. Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.
   source: https://github.com/neueworld/omakase-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md

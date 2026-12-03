@@ -7909,6 +7909,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=blog.draftly/seo&version=latest"
 },
+"mcp-ca-onlure-influencer-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Find creators, draft performance-based campaigns and see the walk-ins and online sales they drive.",
+"name": "ca.onlure/influencer-marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.onlure.ca/mcp/any"
+}
+],
+"repository": null,
+"title": "Onlure",
+"version": "1.0.0",
+"website": "https://onlure.ca"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ca.onlure/influencer-marketing&version=latest"
+},
 "mcp-cc-ssave-tiktok-instagram-downloader": {
 "file": "data/originals/mcp-cc-ssave-tiktok-instagram-downloader.md",
 "kind": "full",
@@ -10158,7 +10180,7 @@
 ],
 "repository": null,
 "title": "The notacompany newsletter",
-"version": "15.3.0",
+"version": "16.1.0",
 "website": "https://www.notacompany.com/newsletter"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -10267,13 +10289,13 @@
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://postlaunchseo.com/platform/api/mcp"
+"url": "https://autoseooptimizer.com/platform/api/mcp"
 }
 ],
 "repository": null,
 "title": "Post Launch SEO",
-"version": "1.0.0",
-"website": "https://postlaunchseo.com"
+"version": "1.0.1",
+"website": "https://autoseooptimizer.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.postlaunchseo/mcp&version=latest"
 },
@@ -10825,6 +10847,28 @@
 },
 "truncated": false,
 "url": "https://github.com/buildmodus/open-service-profile/blob/HEAD/README.md"
+},
+"mcp-com-tidybutton-campaign-calendar": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Retail and cultural dates for nine countries, with per-channel prep dates and email reminders.",
+"name": "com.tidybutton/campaign-calendar",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://calendar.tidybutton.com/mcp"
+}
+],
+"repository": null,
+"title": "Campaign Calendar",
+"version": "1.0.0",
+"website": "https://calendar.tidybutton.com/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tidybutton/campaign-calendar&version=latest"
 },
 "mcp-com-tolinku-tolinku-campaigns": {
 "kind": "excerpt",
@@ -12414,7 +12458,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.0.0"
+"version": "3.1.0"
 }
 ],
 "remotes": [
@@ -12426,11 +12470,35 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "3.0.0",
+"version": "3.1.0",
 "website": null
 },
 "truncated": false,
 "url": "https://github.com/cesteral/mcp-open-advertising/blob/HEAD/README.md"
+},
+"mcp-io-github-cetus-lab-shopify-store-leads-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Find & audit Shopify stores by keyword or URL: emails, Klaviyo/Meta pixels, gaps & product prices.",
+"name": "io.github.Cetus-Lab/shopify-store-leads-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://cetus--shopify-store-leads-scraper.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/Cetus-Lab/mcp-servers",
+"title": "Shopify Store Leads, Apps, Ad Pixels & Products MCP",
+"version": "1.0.0",
+"website": "https://apify.com/cetus/shopify-store-leads-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Cetus-Lab/shopify-store-leads-mcp&version=latest"
 },
 "mcp-io-github-choppaaahh-sendgrid-mcp-secure": {
 "file": "data/originals/mcp-io-github-choppaaahh-sendgrid-mcp-secure.md",
@@ -14131,6 +14199,39 @@
 "truncated": false,
 "url": "https://github.com/lergassy/apify-agent-skills/blob/HEAD/README.md"
 },
+"mcp-io-github-lineandstone-icons-mcp": {
+"file": "data/originals/mcp-io-github-lineandstone-icons-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search LINE & STONE line icons by meaning and insert real SVG or React/Vue code.",
+"name": "io.github.lineandstone/icons-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "Optional. Your LINE & STONE download (folder or .zip) if it is not in Downloads; found automatically otherwise.",
+"name": "LS_ICONS_DIR",
+"required": null,
+"secret": null
+}
+],
+"id": "@lineandstone/icons-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.2.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/lineandstone/icons-mcp",
+"title": "LINE & STONE Icons",
+"version": "0.2.1",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/lineandstone/icons-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-lmslay-tubetext-tiktok-transcripts": {
 "file": "data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md",
 "kind": "full",
@@ -14717,16 +14818,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.32/figmamcp-0.1.32-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.34/figmamcp-0.1.34-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.32"
+"version": "0.1.34"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.32",
+"version": "0.1.34",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -15128,13 +15229,13 @@
 "id": "@hanoilab/figma-bridge-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "2.10.0"
+"version": "2.10.6"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/nguyendinhphongdx/figma-bridge-mcp",
 "title": null,
-"version": "2.10.0",
+"version": "2.10.6",
 "website": null
 },
 "truncated": false,
@@ -16780,6 +16881,30 @@
 },
 "truncated": false,
 "url": "https://github.com/willowswt/tiktok-intelligence-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-wjkba-figma-lupa": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Read-only Figma for coding agents: exact layout, tokens mapped to your CSS, assets and a pixel diff.",
+"name": "io.github.wjkba/figma-lupa",
+"packages": [
+{
+"env": [],
+"id": "figma-lupa",
+"transport": "stdio",
+"type": "npm",
+"version": "0.3.4"
+}
+],
+"remotes": [],
+"repository": "https://github.com/wjkba/figma-lupa",
+"title": "Lupa",
+"version": "0.3.4",
+"website": null
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wjkba/figma-lupa&version=latest"
 },
 "mcp-io-github-workingmodel-figma-vector-mcp": {
 "file": "data/originals/mcp-io-github-workingmodel-figma-vector-mcp.md",
@@ -24578,6 +24703,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-yulia": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-yza-voku": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -24925,6 +25057,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-gh-mocasus-unprompted": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-gh-moumen-soliman-lab": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -24970,6 +25109,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-opencoredev-islandcn": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-gh-orderg-x-dsh-design-studio": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -29322,13 +29468,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-c6edu1l-liquid-clock-animation": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-rd-c6ko2nv-mood-reactive-border-beam": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

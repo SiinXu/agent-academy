@@ -122,7 +122,7 @@ reference is **[docs/usage.md](docs/usage.md)**.
 Extract a preview deployment, compare against a committed baseline, fail the job when tokens moved:
 
 ```yaml
-- uses: dembrandt/dembrandt@v0.43.0
+- uses: dembrandt/dembrandt@v0.44.0
   with:
     url: https://preview.example.com
     baseline: .dembrandt/baseline.json
@@ -212,8 +212,6 @@ Dembrandt does not host, redistribute, or claim rights to any third-party brand 
 
 ## Sponsors
 
-Dembrandt is MIT-licensed and free. Sponsors keep it moving: [sponsor on GitHub](https://github.com/sponsors/dembrandt).
-
 <!-- sponsors -->
 <!-- Backer ($25+) names, Partner ($150+) and Lead sponsor ($500+) logos appear here. -->
 
@@ -227,7 +225,7 @@ Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus 
 Use code `DEMBRANDT10` for 10% off residential proxies.
 <!-- sponsors -->
 
-<sub>Your logo here: see the [Lead sponsor tier](https://github.com/sponsors/dembrandt/sponsorships?tier_id=625365).</sub>
+<sub>Your logo here: [Lead sponsor](https://github.com/sponsors/dembrandt/sponsorships?tier_id=625365) puts your logo and one line first in this section, and your logo on dembrandt.com.</sub>
 
 ## Documentation
 
@@ -245,4 +243,4 @@ Open an [Issue](https://github.com/dembrandt/dembrandt/issues) or PR.
 
 @thevangelist
 
-MIT. Do whatever you want with it.
+MIT. Do whatever you want with it. Have fun. Be respectful.

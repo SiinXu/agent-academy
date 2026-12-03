@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-02
-updated_at: 2026-12-02T17:31:38Z
+version: 2026-12-03
+updated_at: 2026-12-03T12:37:43Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1759 items
+- minimal: 1760 items
 - 3d: 673 items
-- motion: 655 items
+- motion: 656 items
 - editorial: 595 items
-- playful: 575 items
+- playful: 576 items
 - gradient: 299 items
 - retro: 122 items
 - dark-tech: 111 items
@@ -374,6 +374,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-codekit-mcp
   needs_credentials: true, writes_external: false
+- [mcp] Lupa. Read-only Figma for coding agents: exact layout, tokens mapped to your CSS, assets and a pixel diff.
+  source: https://github.com/wjkba/figma-lupa
+  license: GPL-3.0
+  install: npx -y figma-lupa
+  needs_credentials: false, writes_external: false
 - [mcp] Sinqlo. Design systems for the AI era: live logos, color tokens, fonts, brand rules, and Brand Links.
   source: https://github.com/iframefonts/sinqlo-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-iframefonts-sinqlo-mcp.md

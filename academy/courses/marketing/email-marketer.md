@@ -1,8 +1,8 @@
 ---
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-02
-updated_at: 2026-12-02T17:31:38Z
+version: 2026-12-03
+updated_at: 2026-12-03T12:37:43Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -210,6 +210,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://brevo-api.eliteaiempire.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Campaign Calendar. Retail and cultural dates for nine countries, with per-channel prep dates and email reminders.
+  source: https://calendar.tidybutton.com/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://calendar.tidybutton.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Campaign Monitor MCP Server and API by Cotlet. Campaign Monitor email marketing for brands MCP server: get campaign report, list who did not open.
   source: https://cotlet.dev/integrations/campaign-monitor-api-mcp-server
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -258,12 +263,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-scalably-klaviyo-mcp.md
   license: MIT
   install: npx -y @scalably-io/klaviyo-mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Klaviyo MCP by InsightfulPipe. Hosted Klaviyo MCP server for Claude, ChatGPT and Cursor, with each action switched per account.
-  source: https://github.com/Insightful-Pipe/klaviyo-mcp-server
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-insightfulpipe-klaviyo.md
-  license: MIT
-  install: remote (streamable-http): https://klaviyo.insightfulmcp.com/
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
