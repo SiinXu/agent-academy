@@ -6865,6 +6865,30 @@
 "truncated": false,
 "url": "https://github.com/campaignpack/campaignpack-mcp/blob/HEAD/README.md"
 },
+"mcp-ai-chadix-local-seo": {
+"file": "data/originals/mcp-ai-chadix-local-seo.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Google Maps 61-pin grid benchmarks, 4-engine AI visibility playbooks, and local SEO audits.",
+"name": "ai.chadix/local-seo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.chadix.ai/mcp"
+}
+],
+"repository": "https://github.com/iamdannyveiga/chadix-local-seo-mcp",
+"title": "Chadix Local SEO",
+"version": "1.0.0",
+"website": "https://mcp.chadix.ai"
+},
+"truncated": false,
+"url": "https://github.com/iamdannyveiga/chadix-local-seo-mcp/blob/HEAD/README.md"
+},
 "mcp-ai-chinamarketing-intelligence": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -7430,10 +7454,9 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendhaus/tiktok&version=latest"
 },
 "mcp-ai-trendsapi-seo": {
-"file": "data/originals/mcp-ai-trendsapi-seo.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Spot keyword demand rising or fading across search and social. Free key at trendsapi.ai",
 "name": "ai.trendsapi/seo",
@@ -7452,14 +7475,12 @@
 "version": "1.0.2",
 "website": "https://trendsapi.ai/trends/google-trends"
 },
-"truncated": false,
-"url": "https://github.com/trendsapi-ai/trends-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsapi/seo&version=latest"
 },
 "mcp-ai-trendsapi-tiktok": {
-"file": "data/originals/mcp-ai-trendsapi-tiktok.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsapi.ai",
 "name": "ai.trendsapi/tiktok",
@@ -7478,14 +7499,12 @@
 "version": "1.0.2",
 "website": "https://trendsapi.ai/trends/tiktok-trends"
 },
-"truncated": false,
-"url": "https://github.com/trendsapi-ai/tiktok-trends-api/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsapi/tiktok&version=latest"
 },
 "mcp-ai-trendsmcp-seo": {
-"file": "data/originals/mcp-ai-trendsmcp-seo.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Spot keyword demand rising or fading. Trend volume and growth signals. Free key at trendsmcp.ai",
 "name": "ai.trendsmcp/seo",
@@ -7504,14 +7523,12 @@
 "version": "1.0.3",
 "website": "https://trendsmcp.ai"
 },
-"truncated": false,
-"url": "https://github.com/trendsmcp-ai/Trends-MCP/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsmcp/seo&version=latest"
 },
 "mcp-ai-trendsmcp-tiktok": {
-"file": "data/originals/mcp-ai-trendsmcp-tiktok.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsmcp.ai",
 "name": "ai.trendsmcp/tiktok",
@@ -7530,8 +7547,7 @@
 "version": "1.0.7",
 "website": "https://trendsmcp.ai"
 },
-"truncated": false,
-"url": "https://github.com/trendsmcp-ai/tiktok-trends-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsmcp/tiktok&version=latest"
 },
 "mcp-ai-tsoden-serp-tsoden-seo": {
 "file": "data/originals/mcp-ai-tsoden-serp-tsoden-seo.md",
@@ -11317,13 +11333,13 @@
 "id": "@wirecat/hubspot-cli",
 "transport": "stdio",
 "type": "npm",
-"version": "0.12.1"
+"version": "0.12.2"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/WireCatLabs/hubspot-cli",
 "title": "WireCat hubspot",
-"version": "0.12.1",
+"version": "0.12.2",
 "website": "https://wirecat.dev/en/docs/hubspot"
 },
 "truncated": false,
@@ -11352,6 +11368,32 @@
 "website": "https://cybermaxtools.com/store/cartlark-shopify-scraper/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.cybermax-tools.cybermax/shopify-scraper&version=latest"
+},
+"mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper": {
+"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Ad Library: ads by keyword, advertiser or ID, with media, payer, targeting and viewers",
+"name": "dev.workers.pomlabs.pom-data-api/tiktok-ad-library-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/tiktok-ads"
+}
+],
+"repository": "https://github.com/pomexplica/tiktok-ad-library-scraper",
+"title": "TikTok Ad Library Scraper: Ads & Targeting · $0.30/1K",
+"version": "1.0.2",
+"website": "https://apify.com/pomlabs/tiktok-ad-library-scraper"
+},
+"truncated": false,
+"url": "https://github.com/pomexplica/tiktok-ad-library-scraper/blob/HEAD/README.md"
 },
 "mcp-dev-workers-pomlabs-pom-data-api-trustpilot-reviews-scraper": {
 "file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-trustpilot-reviews-scraper.md",
@@ -11706,6 +11748,32 @@
 "website": "https://glyfiq.link"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.alexblogoodf/glyfiq-medical-icons&version=latest"
+},
+"mcp-io-github-alexzai007-figma-unlimited-mcp": {
+"file": "data/originals/mcp-io-github-alexzai007-figma-unlimited-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.",
+"name": "io.github.AlexZai007/figma-unlimited-mcp",
+"packages": [
+{
+"env": [],
+"id": "figma-unlimited-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.2.0"
+}
+],
+"remotes": [],
+"repository": "https://github.com/AlexZai007/figma-unlimited-mcp",
+"title": "Figma Unlimited (FigJam)",
+"version": "0.2.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/AlexZai007/figma-unlimited-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-alpha-park-genpark-jitter-buffer": {
 "file": "data/originals/mcp-io-github-alpha-park-genpark-jitter-buffer.md",
@@ -12896,6 +12964,37 @@
 "website": "https://rapidapi.com/coregentdevspace/api/tiktok-shop-api8"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.coregentdevspace/tiktok-shop&version=latest"
+},
+"mcp-io-github-craftcamp1-shopify-store-intel": {
+"file": "data/originals/mcp-io-github-craftcamp1-shopify-store-intel.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Verify Shopify stores, detect 120+ apps & pixels, analyze catalog pricing, and export products.",
+"name": "io.github.CraftCamp1/shopify-store-intel",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"
+},
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+"title": "Shopify Store Catalog & App Intel",
+"version": "1.0.1",
+"website": "https://apify.com/salmon_chaparral/shopify-store-intel"
+},
+"truncated": false,
+"url": "https://github.com/CraftCamp1/apify-mcp-servers/blob/HEAD/README.md"
 },
 "mcp-io-github-csoai-org-marketing-analytics-ai-mcp": {
 "file": "data/originals/mcp-io-github-csoai-org-marketing-analytics-ai-mcp.md",
@@ -17503,7 +17602,7 @@
 ],
 "repository": "https://github.com/m190/usefulapi-mcp",
 "title": "Zendesk MCP by usefulapi",
-"version": "1.41.0",
+"version": "1.41.1",
 "website": "https://usefulapi.io/zendesk/"
 },
 "truncated": true,
@@ -34565,6 +34664,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-vcivv1x-realistic-page-turn": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-vd48aqq-ballogy-achievement-badges": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

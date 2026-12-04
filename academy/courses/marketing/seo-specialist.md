@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-04
-updated_at: 2026-12-04T11:05:11Z
+updated_at: 2026-12-04T19:03:55Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -254,12 +254,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-email-gtm-reachout-a.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
-- [mcp] SEO Trends MCP. Spot keyword demand rising or fading. Trend volume and growth signals. Free key at trendsmcp.ai
-  source: https://github.com/trendsmcp-ai/Trends-MCP
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-trendsmcp-seo.md
-  license: MIT
-  install: remote (streamable-http): https://seo.api.trendsmcp.ai/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] HasData TikTok. Public TikTok profiles, videos, comments and keyword search as JSON. No developer account.
   source: https://github.com/HasData/tiktok-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-hasdata-tiktok.md
@@ -330,6 +324,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://adslibraryapi.com
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://api.adslibraryapi.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Ahrefs. Official Ahrefs MCP server. Access SEO data, including backlinks, keywords, and competitor research.
+  source: https://ahrefs.com/mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.ahrefs.com/mcp/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

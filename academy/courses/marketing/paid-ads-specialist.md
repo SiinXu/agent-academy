@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-04
-updated_at: 2026-12-04T11:05:11Z
+updated_at: 2026-12-04T19:03:55Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -218,12 +218,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y tiktok-agent-publisher
   needs_credentials: true, writes_external: true
-- [mcp] TikTok Trends API. TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsapi.ai
-  source: https://github.com/trendsapi-ai/tiktok-trends-api
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-trendsapi-tiktok.md
-  license: MIT
-  install: remote (streamable-http): https://tiktok.api.trendsapi.ai/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] TikTok Transcripts, Comments, Video Breakdown & Shot Analysis. TikTok transcripts, comment sentiment by moment, AI breakdowns and director-level shot analysis.
   source: https://github.com/LMSlay/tubetext-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md
@@ -258,12 +252,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://mcp.1social.dev/mcp/tiktok
   needs_credentials: true, writes_external: true
-- [mcp] TikTok Trends MCP. TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsmcp.ai
-  source: https://github.com/trendsmcp-ai/tiktok-trends-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-trendsmcp-tiktok.md
-  license: MIT
-  install: remote (streamable-http): https://tiktok.api.trendsmcp.ai/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] Campaign Pack. Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.
   source: https://github.com/campaignpack/campaignpack-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md
@@ -280,6 +268,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-brand-presence-mapper.md
   license: MIT
   install: npx -y @mambalabsdev/mcp-tiktok-brand-presence-mapper
+  needs_credentials: true, writes_external: false
+- [mcp] com.mambabuilt/mcp-tiktok-video-stats. TikTok video stats by post URL: plays, likes, comments, shares, saves
+  source: https://github.com/mambalabsdev/mcp-tiktok-video-stats
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-video-stats.md
+  license: MIT
+  install: npx -y @mambalabsdev/mcp-tiktok-video-stats
+  needs_credentials: true, writes_external: true
+- [mcp] com.shortvidapi/tiktok-instagram-videos-mcp. Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.
+  source: https://shortvidapi.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.shortvidapi.com/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

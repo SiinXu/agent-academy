@@ -218,7 +218,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Wufoo](servers/wufoo/) | productivity | 22 | API token | [servers/wufoo/](servers/wufoo/) |
 | [Lightspeed Retail (R-Series)](servers/lightspeed-r-series/) | ecommerce | 25 | OAuth | [servers/lightspeed-r-series/](servers/lightspeed-r-series/) |
 | [Lightspeed Retail (X-Series)](servers/lightspeed-x-series/) | ecommerce | 34 | OAuth | [servers/lightspeed-x-series/](servers/lightspeed-x-series/) |
-| [FreeAgent](servers/freeagent/) | billing | 29 | OAuth | [servers/freeagent/](servers/freeagent/) |
+| [FreeAgent](servers/freeagent/) | billing | 31 | OAuth | [servers/freeagent/](servers/freeagent/) |
 | [Airbrake](servers/airbrake/) | observability | 17 | API token | [servers/airbrake/](servers/airbrake/) |
 | [ChurchSuite](servers/churchsuite/) | crm | 33 | API token | [servers/churchsuite/](servers/churchsuite/) |
 | [Cin7 Core](servers/cin7-core/) | ecommerce | 21 | API token | [servers/cin7-core/](servers/cin7-core/) |
@@ -358,7 +358,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [FieldPulse](servers/fieldpulse/) | productivity | 47 | API token | [servers/fieldpulse/](servers/fieldpulse/) |
 | [bexio](servers/bexio/) | billing | 32 | OAuth | [servers/bexio/](servers/bexio/) |
 | [Teamleader Focus](servers/teamleader-focus/) | crm | 47 | OAuth | [servers/teamleader-focus/](servers/teamleader-focus/) |
-| [Clio](servers/clio/) | productivity | 29 | OAuth | [servers/clio/](servers/clio/) |
+| [Clio](servers/clio/) | productivity | 27 | OAuth | [servers/clio/](servers/clio/) |
 | [Chatra](servers/chatra/) | chat | 14 | API token | [servers/chatra/](servers/chatra/) |
 | [Corsizio](servers/corsizio/) | calendar | 10 | API token | [servers/corsizio/](servers/corsizio/) |
 | [DialMyCalls](servers/dialmycalls/) | communications | 32 | API token | [servers/dialmycalls/](servers/dialmycalls/) |
@@ -442,7 +442,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Sellsy](servers/sellsy/) | crm | 57 | API token | [servers/sellsy/](servers/sellsy/) |
 | [smallinvoice](servers/smallinvoice/) | billing | 31 | API token | [servers/smallinvoice/](servers/smallinvoice/) |
 | [Smaregi](servers/smaregi/) | ecommerce | 24 | API token | [servers/smaregi/](servers/smaregi/) |
-| [Street.co.uk](servers/street-co-uk/) | real-estate | 58 | API token | [servers/street-co-uk/](servers/street-co-uk/) |
+| [Street.co.uk](servers/street-co-uk/) | real-estate | 59 | API token | [servers/street-co-uk/](servers/street-co-uk/) |
 | [TicketSpice](servers/ticketspice/) | ecommerce | 19 | API token | [servers/ticketspice/](servers/ticketspice/) |
 | [Upper Route Planner](servers/upper-route-planner/) | shipping | 16 | API token | [servers/upper-route-planner/](servers/upper-route-planner/) |
 | [Spoke Phone](servers/spoke-phone/) | communications | 31 | API token | [servers/spoke-phone/](servers/spoke-phone/) |

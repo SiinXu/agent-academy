@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-04
-updated_at: 2026-12-04T11:05:11Z
+updated_at: 2026-12-04T19:03:55Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -98,7 +98,7 @@ Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/
 - 3d: 675 items
 - motion: 657 items
 - editorial: 596 items
-- playful: 576 items
+- playful: 577 items
 - gradient: 300 items
 - retro: 122 items
 - dark-tech: 111 items
@@ -386,6 +386,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figmanage
   needs_credentials: false, writes_external: true
+- [mcp] Figma Unlimited (FigJam). Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.
+  source: https://github.com/AlexZai007/figma-unlimited-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alexzai007-figma-unlimited-mcp.md
+  license: MIT
+  install: npx -y figma-unlimited-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] io.github.felixAnhalt/Figma-Context-MCP. LLM-optimized Figma MCP server.
   source: https://github.com/felixAnhalt/figma-to-code-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-felixanhalt-figma-context-mcp.md
@@ -454,10 +460,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-commentemeapp-adobe-commerce-mcp.md
   license: MIT
   install: npx -y @commenteme/adobe-commerce-mcp
-  needs_credentials: false, writes_external: false
-- [tool] Adobe Leonardo. Generates accessible color scales by target contrast; open source from Adobe
-  source: https://leonardocolor.io/
-  license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
 ## Step 5: Self-check

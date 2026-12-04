@@ -2,7 +2,7 @@
  "id": "design/ui-designer",
  "industry": "design",
  "role": "ui-designer",
- "updated_at": "2026-12-04T11:05:11Z",
+ "updated_at": "2026-12-04T19:03:55Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -876,7 +876,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37602,
+      "repo_stars": 37605,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "4-do-it",
@@ -1972,8 +1972,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 204220,
-      "repo_pushed_at": "2026-12-03"
+      "repo_stars": 204342,
+      "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2017,8 +2017,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 204220,
-      "repo_pushed_at": "2026-12-03"
+      "repo_stars": 204342,
+      "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2062,7 +2062,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 158516,
+      "repo_stars": 158697,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -2107,7 +2107,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62619,
+      "repo_stars": 62713,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -2152,7 +2152,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -2197,7 +2197,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -2242,7 +2242,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -2827,7 +2827,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 146835,
+      "repo_stars": 146876,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "4-do-it",
@@ -2900,7 +2900,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 16382,
+      "repo_stars": 16385,
       "repo_pushed_at": "2026-11-15",
       "registry_updated_at": "2026-06-18"
      },
@@ -2964,7 +2964,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2268,
+      "repo_stars": 2271,
       "repo_pushed_at": "2026-12-03",
       "registry_updated_at": "2025-10-16"
      },
@@ -3463,6 +3463,71 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-dannykeane-figmanage/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-alexzai007-figma-unlimited-mcp",
+     "title": "Figma Unlimited (FigJam)",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "ui-designer"
+     ],
+     "summary": "Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/AlexZai007/figma-unlimited-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alexzai007-figma-unlimited-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "AlexZai007/figma-unlimited-mcp",
+     "author": "io.github.AlexZai007",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/AlexZai007/figma-unlimited-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.",
+       "name": "io.github.AlexZai007/figma-unlimited-mcp",
+       "packages": [
+        {
+         "env": [],
+         "id": "figma-unlimited-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "0.2.0"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/AlexZai007/figma-unlimited-mcp",
+       "title": "Figma Unlimited (FigJam)",
+       "version": "0.2.0",
+       "website": null
+      }
+     },
+     "install": "npx -y figma-unlimited-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 7,
+      "repo_pushed_at": "2026-12-04",
+      "registry_updated_at": "2026-12-04"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-04T19:03:55Z",
+     "updated_at": "2026-12-04T19:03:55Z",
+     "checked_at": "2026-12-04T19:03:55Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-alexzai007-figma-unlimited-mcp/",
      "source": "mcp-registry"
     },
     {
@@ -4238,52 +4303,6 @@
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-commentemeapp-adobe-commerce-mcp/",
      "source": "mcp-registry"
-    },
-    {
-     "id": "uihub-ued-adobe-leonardo",
-     "title": "Adobe Leonardo",
-     "type": "tool",
-     "industry": "design",
-     "roles": [
-      "ui-designer"
-     ],
-     "summary": "Generates accessible color scales by target contrast; open source from Adobe",
-     "summary_lang": "en",
-     "source_url": "https://leonardocolor.io/",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "Adobe",
-     "license": "see source (listed via UI Hub)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "UI Hub entry",
-      "url": "https://siinxu.github.io/ui-resource-hub/",
-      "record": {}
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-16T14:52:06Z",
-     "checked_at": "2026-11-30T23:24:35Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/uihub-ued-adobe-leonardo/",
-     "source": "ui-hub"
     }
    ]
   },
@@ -4449,7 +4468,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 158516,
+      "repo_stars": 158697,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -4489,12 +4508,12 @@
      "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
      "security": {
       "audited": false,
-      "executes_code": true,
+      "executes_code": false,
       "needs_credentials": false,
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 158516,
+      "repo_stars": 158697,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -4539,7 +4558,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62619,
+      "repo_stars": 62713,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -4584,7 +4603,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -4629,7 +4648,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -4674,7 +4693,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -4719,7 +4738,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43210,
+      "repo_stars": 43219,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -4764,7 +4783,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37602,
+      "repo_stars": 37605,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -4809,7 +4828,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37602,
+      "repo_stars": 37605,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -4854,7 +4873,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37602,
+      "repo_stars": 37605,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -4899,7 +4918,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26917,
+      "repo_stars": 26925,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

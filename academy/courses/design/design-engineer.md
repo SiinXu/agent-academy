@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-04
-updated_at: 2026-12-04T11:05:11Z
+updated_at: 2026-12-04T19:03:55Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -50,7 +50,7 @@ Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/
 - 3d: 675 items
 - motion: 657 items
 - editorial: 596 items
-- playful: 576 items
+- playful: 577 items
 - gradient: 300 items
 - retro: 122 items
 - dark-tech: 111 items
