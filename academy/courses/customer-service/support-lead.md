@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-lead
 description: Agent Academy course for Escalations and lead (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-03
-updated_at: 2026-12-03T21:35:26Z
+version: 2026-12-04
+updated_at: 2026-12-04T11:05:11Z
 source: https://academy.incidental.site/courses/customer-service/support-lead/
 ---
 
@@ -85,17 +85,16 @@ Read the required skills, prompts and standards in order.
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-faulty-purchase-refund-and-dispute-escalation-plan-json.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
+- [system-prompt] Support Ticket SLA Breach Analyzer. Measures support SLAs from a helpdesk ticket export in business hours: first response and resolution times, attainment by priority, agent, channel and week, open tickets breached or about to breach, reopen rate and data 
+  source: https://prompts.chat/prompts/cmx8nmrsh0009l507o5plrz80_support-ticket-sla-breach-analyzer
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-support-ticket-sla-breach-analyzer.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
 - [skill] churn-prevention. When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when the user mentions 'churn,' 'cancel flow,' 'offboarding,' 'save 
   source: https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/coreyhaines31-marketingskills-skills-churn-prevention-skill-md.md
   license: MIT
   install: npx skills add coreyhaines31/marketingskills --skill churn-prevention
-  needs_credentials: false, writes_external: false
-- [skill] customer-research. Multi-source research on a customer question or topic with source attribution. Use when a customer asks something you need to look up, investigating whether a bug has been reported before, checking what was previously to
-  source: https://github.com/anthropics/knowledge-work-plugins/blob/main/customer-support/skills/customer-research/SKILL.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/anthropics-knowledge-work-plugins-customer-support-skills-customer-research-skill-md.md
-  license: Apache-2.0
-  install: npx skills add anthropics/knowledge-work-plugins --skill customer-research
   needs_credentials: false, writes_external: false
 
 ## Step 4: Do it
@@ -143,6 +142,11 @@ Go through the checklist and report the result to your owner.
 - [system-prompt] Faulty Purchase Refund and Dispute Escalation Plan (JSON). Describe a faulty product or an undelivered service and get a strict JSON plan: a case summary with the remedy to ask for, a timeline, an evidence checklist, deadlines to confirm officially, an escalation ladder from sel
   source: https://prompts.chat/prompts/cmvrrz2qk0005jt07g328hl54_faulty-purchase-refund-and-dispute-escalation-plan-json
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-faulty-purchase-refund-and-dispute-escalation-plan-json.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Support Ticket SLA Breach Analyzer. Measures support SLAs from a helpdesk ticket export in business hours: first response and resolution times, attainment by priority, agent, channel and week, open tickets breached or about to breach, reopen rate and data 
+  source: https://prompts.chat/prompts/cmx8nmrsh0009l507o5plrz80_support-ticket-sla-breach-analyzer
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-support-ticket-sla-breach-analyzer.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 

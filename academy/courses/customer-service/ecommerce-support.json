@@ -2,7 +2,7 @@
  "id": "customer-service/ecommerce-support",
  "industry": "customer-service",
  "role": "ecommerce-support",
- "updated_at": "2026-12-03T21:35:26Z",
+ "updated_at": "2026-12-04T11:05:11Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -998,7 +998,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 10740,
+      "repo_stars": 10746,
       "repo_pushed_at": "2026-12-03"
      },
      "course_step": "3-learn-rules",
@@ -1043,7 +1043,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 2570,
+      "repo_stars": 2572,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -1088,7 +1088,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 2570,
+      "repo_stars": 2572,
       "repo_pushed_at": "2026-12-01"
      },
      "course_step": "3-learn-rules",
@@ -1605,6 +1605,51 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/prompts-chat-faulty-purchase-refund-and-dispute-escalation-plan-json/",
+     "source": "prompts.chat"
+    },
+    {
+     "id": "prompts-chat-support-ticket-sla-breach-analyzer",
+     "title": "Support Ticket SLA Breach Analyzer",
+     "type": "system-prompt",
+     "industry": "customer-service",
+     "roles": [
+      "support-lead"
+     ],
+     "summary": "Measures support SLAs from a helpdesk ticket export in business hours: first response and resolution times, attainment by priority, agent, channel and week, open tickets breached or about to breach, reopen rate and data gaps, plus a weekly review for support leads and founders. Stdlib Python.",
+     "summary_lang": "en",
+     "source_url": "https://prompts.chat/prompts/cmx8nmrsh0009l507o5plrz80_support-ticket-sla-breach-analyzer",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-support-ticket-sla-breach-analyzer.md",
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "f",
+     "license": "CC0-1.0",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "CC0-1.0",
+      "url": "https://prompts.chat/prompts/cmx8nmrsh0009l507o5plrz80_support-ticket-sla-breach-analyzer"
+     },
+     "install": null,
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "votes": 0,
+      "created_at": "2026-12-04"
+     },
+     "course_step": "3-learn-rules",
+     "status": "active",
+     "first_seen": "2026-12-04T11:05:11Z",
+     "updated_at": "2026-12-04T11:05:11Z",
+     "checked_at": "2026-12-04T11:05:11Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/prompts-chat-support-ticket-sla-breach-analyzer/",
      "source": "prompts.chat"
     }
    ]

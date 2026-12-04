@@ -7819,6 +7819,50 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toptik/tiktok&version=latest"
 },
+"mcp-app-universalmcp-brevo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Connect Brevo to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.",
+"name": "app.universalmcp/brevo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.universalmcp.app/mcp/brevo"
+}
+],
+"repository": null,
+"title": "Brevo (Universal MCP)",
+"version": "1.0.0",
+"website": "https://universalmcp.app/mcp/brevo"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.universalmcp/brevo&version=latest"
+},
+"mcp-app-universalmcp-sendgrid": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Connect SendGrid to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.",
+"name": "app.universalmcp/sendgrid",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.universalmcp.app/mcp/sendgrid"
+}
+],
+"repository": null,
+"title": "SendGrid (Universal MCP)",
+"version": "1.0.0",
+"website": "https://universalmcp.app/mcp/sendgrid"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.universalmcp/sendgrid&version=latest"
+},
 "mcp-at-honeyfield-marketing-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10367,6 +10411,32 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.pronovahq/pronova-sales-hubspot&version=latest"
 },
+"mcp-com-publicrows-seo-data": {
+"file": "data/originals/mcp-com-publicrows-seo-data.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Google keyword volume, keyword ideas, SERP ranks, backlinks, traffic and AI Overviews, pay per row.",
+"name": "com.publicrows/seo-data",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=publicrows/keyword-search-volume,publicrows/keyword-expansion,publicrows/serp-rank-checker,publicrows/ai-overview-checker,publicrows/backlinks-summary,publicrows/domain-ranked-keywords,publicrows/website-traffic-estimates,publicrows/amazon-keyword-research"
+}
+],
+"repository": "https://github.com/publicrows/mcp",
+"title": "PublicRows SEO Data",
+"version": "1.0.0",
+"website": "https://publicrows.com"
+},
+"truncated": false,
+"url": "https://github.com/publicrows/mcp/blob/HEAD/README.md"
+},
 "mcp-com-quiroads-clinic-marketing": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -11247,13 +11317,13 @@
 "id": "@wirecat/hubspot-cli",
 "transport": "stdio",
 "type": "npm",
-"version": "0.11.2"
+"version": "0.12.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/WireCatLabs/hubspot-cli",
 "title": "WireCat hubspot",
-"version": "0.11.2",
+"version": "0.12.1",
 "website": "https://wirecat.dev/en/docs/hubspot"
 },
 "truncated": false,
@@ -14864,16 +14934,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.34/figmamcp-0.1.34-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.37/figmamcp-0.1.37-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.34"
+"version": "0.1.37"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.34",
+"version": "0.1.37",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -17433,7 +17503,7 @@
 ],
 "repository": "https://github.com/m190/usefulapi-mcp",
 "title": "Zendesk MCP by usefulapi",
-"version": "1.40.5",
+"version": "1.41.0",
 "website": "https://usefulapi.io/zendesk/"
 },
 "truncated": true,
@@ -21546,6 +21616,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-iceberg": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-icg-galleries": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -25322,6 +25399,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-wiziscool-oh-my-cpa": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-gh-xintu1314-screenbench": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

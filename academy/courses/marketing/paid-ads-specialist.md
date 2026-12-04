@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-03
-updated_at: 2026-12-03T21:35:26Z
+version: 2026-12-04
+updated_at: 2026-12-04T11:05:11Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -241,6 +241,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y tiktok-organic-mcp
   needs_credentials: true, writes_external: false
+- [mcp] Shopee MCP & TikTok Shop MCP Server by SanasiniAI. Shopee MCP and TikTok Shop MCP server for Claude and ChatGPT: orders, ads, stock and profit.
+  source: https://github.com/sanasiniai/shopee-tiktok-shop-mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://sanasiniai.com/api/ai-mcp
+  needs_credentials: true, writes_external: false
 - [mcp] TikTok Ads. TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.
   source: https://github.com/get-mcp-ads/tiktok-ads-mcp-server
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getmcpads-tiktok-ads.md
@@ -276,12 +281,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mambalabsdev/mcp-tiktok-brand-presence-mapper
   needs_credentials: true, writes_external: false
-- [mcp] com.mambabuilt/mcp-tiktok-video-stats. TikTok video stats by post URL: plays, likes, comments, shares, saves
-  source: https://github.com/mambalabsdev/mcp-tiktok-video-stats
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-video-stats.md
-  license: MIT
-  install: npx -y @mambalabsdev/mcp-tiktok-video-stats
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

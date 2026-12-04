@@ -1,8 +1,8 @@
 ---
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-03
-updated_at: 2026-12-03T21:35:26Z
+version: 2026-12-04
+updated_at: 2026-12-04T11:05:11Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -277,6 +277,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://therapists.ariadnemarketing.com/mcp
   needs_credentials: true, writes_external: true
+- [mcp] Brevo (Universal MCP). Connect Brevo to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.
+  source: https://universalmcp.app/mcp/brevo
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.universalmcp.app/mcp/brevo
+  needs_credentials: true, writes_external: false
 - [mcp] Brevo by Nova (CIVAI). Campaigns, contacts, and CRM via Brevo’s official MCP.
   source: https://nova.civai.co/agent/mcp-brevo
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -321,12 +326,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/varvararatta/botfactory-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://marketing-mcp.mcpize.run/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Mixpanel (Unofficial). Unofficial Mixpanel MCP — wraps Mixpanel Data Export API (mixpanel.com/api)
-  source: https://github.com/pipeworx-io/mcp-mixpanel
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-mixpanel.md
-  license: MIT
-  install: npx -y @pipeworx/mcp-mixpanel
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

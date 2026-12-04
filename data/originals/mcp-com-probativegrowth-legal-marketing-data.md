@@ -6,8 +6,8 @@ Open, citable datasets on US law-firm marketing, maintained by [Probative Growth
 
 Each dataset names its sources, and each public-source record carries its source and the date checked. Each dataset has a DOI on Zenodo. Not legal advice: check the source and your own counsel before you rely on a rule.
 
-- **How much.** 97 datasets as plain CSV and JSON. The main CSV files hold 153,524 rows in all.
-- **How fresh.** Every row has a `lastChecked` date: the day its source was last read. The newest `lastChecked` date in each of the 97 main files falls between 2026-10-25 and 2026-11-27. The newest dataset version here was released on 2026-11-27.
+- **How much.** 103 datasets as plain CSV and JSON. The main CSV files hold 153,524 rows in all.
+- **How fresh.** Every row has a `lastChecked` date: the day its source was last read. The newest `lastChecked` date in each of the 97 main files falls between 2026-10-25 and 2026-11-27. The newest dataset version here was released on 2026-12-03.
 - **How to use it.** Free under CC BY 4.0. Credit "Probative Growth" and link the dataset page.
 
 ## Start here
@@ -36,12 +36,18 @@ def rows(name):
 
 Each folder also has a `starter.ipynb` notebook that loads the data and works through example questions (on Kaggle, import it from its GitHub link), and a `README.txt` that explains every column.
 
-## All 97 datasets
+## All 103 datasets
 
 "Refresh" is how often the source is re-read. "Last checked at source" is the newest `lastChecked` date in the file.
 
 | Dataset (page) | Folder | Rows | Refresh | Last checked at source | Version | DOI |
 |---|---|---|---|---|---|---|
+| [Legal marketing agency & PI lead broker pricing transparency (60 vendors, 2026)](https://probativegrowth.com/vendors/) | [`data/vendor-pricing-2026/`](data/vendor-pricing-2026/) | 60 | quarterly / on source change | 2026-12-03 | 1.0.0 | [10.5281/zenodo.24809900](https://doi.org/10.5281/zenodo.24809900) |
+| [Legal marketing agency & PI lead broker AEO/MCP readiness telemetry (60 domains, 2026)](https://probativegrowth.com/research/legal-marketing-agency-ai-visibility-2026/) | [`data/agency-aeo-telemetry-2026/`](data/agency-aeo-telemetry-2026/) | 60 | quarterly / on source change | 2026-12-03 | 1.0.0 | [10.5281/zenodo.24809900](https://doi.org/10.5281/zenodo.24809900) |
+| [51-jurisdiction pay-per-signed-case bar-rule legality & PI pricing matrix (2026)](https://probativegrowth.com/research/cost-per-signed-case-by-state/) | [`data/pay-per-signed-case-51-states/`](data/pay-per-signed-case-51-states/) | 51 | quarterly / on source change | 2026-12-03 | 1.0.0 | [10.5281/zenodo.24809900](https://doi.org/10.5281/zenodo.24809900) |
+| [Owned law-firm acquisition vs. purchased PI retainer lead brokers benchmark model (2026)](https://probativegrowth.com/research/owned-acquisition-vs-lead-brokers/) | [`data/owned-vs-broker-economics-2026/`](data/owned-vs-broker-economics-2026/) | 11 | quarterly / on source change | 2026-12-03 | 1.0.0 | [10.5281/zenodo.24809900](https://doi.org/10.5281/zenodo.24809900) |
+| [Spanish (es-US) vs. English personal injury 42,840-site market gap telemetry (2026)](https://probativegrowth.com/research/spanish-vs-english-pi-acquisition/) | [`data/spanish-vs-english-pi-2026/`](data/spanish-vs-english-pi-2026/) | 6 | quarterly / on source change | 2026-12-03 | 1.0.0 | [10.5281/zenodo.24809900](https://doi.org/10.5281/zenodo.24809900) |
+| [Legal intake speed-to-lead & Cost-Per-Accepted-Case benchmarks (2026)](https://probativegrowth.com/research/legal-intake-conversion-benchmarks/) | [`data/legal-intake-benchmarks-2026/`](data/legal-intake-benchmarks-2026/) | 19 | quarterly / on source change | 2026-12-03 | 1.0.0 | [10.5281/zenodo.24809900](https://doi.org/10.5281/zenodo.24809900) |
 | [Lawyer advertising rules by state (50 states and DC)](https://probativegrowth.com/resources/lawyer-advertising-rules-by-state/) | [`data/rules/`](data/rules/) | 434 | when the source publishes | 2026-11-19 | 1.6.0 | [10.5281/zenodo.24114743](https://doi.org/10.5281/zenodo.24114743) |
 | [Google search-ad costs for lawyer searches by practice area and state: top-of-page bid bands and competition (Google Ads Keyword Planner)](https://probativegrowth.com/data/ad-costs/) | [`data/ad-costs/`](data/ad-costs/) | 2,725 | yearly | 2026-10-30 | 1.0.0 | [10.5281/zenodo.23851278](https://doi.org/10.5281/zenodo.23851278) |
 | [Attorneys by county in Ohio, California, Michigan, Idaho, Arizona, Washington and Pennsylvania, from each bar's public counts](https://probativegrowth.com/data/attorneys/) | [`data/attorneys/`](data/attorneys/) | 312 | quarterly | 2026-10-29 | 2.0.0 | [10.5281/zenodo.23962861](https://doi.org/10.5281/zenodo.23962861) |

@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-03
-updated_at: 2026-12-03T21:35:26Z
+version: 2026-12-04
+updated_at: 2026-12-04T11:05:11Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -276,6 +276,11 @@ Go through the checklist and report the result to your owner.
 - [system-prompt] Faulty Purchase Refund and Dispute Escalation Plan (JSON). Describe a faulty product or an undelivered service and get a strict JSON plan: a case summary with the remedy to ask for, a timeline, an evidence checklist, deadlines to confirm officially, an escalation ladder from sel
   source: https://prompts.chat/prompts/cmvrrz2qk0005jt07g328hl54_faulty-purchase-refund-and-dispute-escalation-plan-json
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-faulty-purchase-refund-and-dispute-escalation-plan-json.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Support Ticket SLA Breach Analyzer. Measures support SLAs from a helpdesk ticket export in business hours: first response and resolution times, attainment by priority, agent, channel and week, open tickets breached or about to breach, reopen rate and data 
+  source: https://prompts.chat/prompts/cmx8nmrsh0009l507o5plrz80_support-ticket-sla-breach-analyzer
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-support-ticket-sla-breach-analyzer.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 

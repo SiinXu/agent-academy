@@ -545,7 +545,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [DecoNetwork](servers/deconetwork/) | ecommerce | 9 | OAuth | [servers/deconetwork/](servers/deconetwork/) |
 | [e-Courier](servers/e-courier/) | logistics | 21 | OAuth | [servers/e-courier/](servers/e-courier/) |
 | [TalentHR](servers/talenthr/) | hr | 33 | OAuth | [servers/talenthr/](servers/talenthr/) |
-| [Rex Software](servers/rex-software/) | crm | 37 | OAuth | [servers/rex-software/](servers/rex-software/) |
+| [Rex Software](servers/rex-software/) | crm | 42 | OAuth | [servers/rex-software/](servers/rex-software/) |
 | [Shipcloud](servers/shipcloud/) | shipping | 26 | OAuth | [servers/shipcloud/](servers/shipcloud/) |
 | [A-Cube](servers/acube/) | accounting | 28 | OAuth | [servers/acube/](servers/acube/) |
 | [Recurpay](servers/recurpay/) | ecommerce | 22 | OAuth | [servers/recurpay/](servers/recurpay/) |
