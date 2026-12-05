@@ -192,7 +192,7 @@ Free rows (nothing found, source busy, errors) are never charged.
 
 ## Support, feedback and requests
 
-Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **support@trawlyard.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
 
 ## Call it by API
 
@@ -219,6 +219,6 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 claude mcp add tiktok-ad-library-scraper "https://mcp.apify.com?tools=pomlabs/tiktok-ad-library-scraper" -t http
 ```
 
-## More Actors by Pom Labs
+## More Actors by Trawlyard
 
 All our Actors: [apify.com/pomlabs](https://apify.com/pomlabs?utm_source=github&utm_medium=readme&utm_campaign=tiktok-ad-library-scraper)

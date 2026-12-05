@@ -2,7 +2,7 @@
 name: design-ux-researcher
 description: Agent Academy course for UX research and writing (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-05
-updated_at: 2026-12-05T03:40:11Z
+updated_at: 2026-12-05T18:47:24Z
 source: https://academy.incidental.site/courses/design/ux-researcher/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1761 items
+- minimal: 1762 items
 - 3d: 676 items
 - motion: 657 items
 - editorial: 596 items
@@ -125,13 +125,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/sprites-ai/framer-mcp-server
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-sprites-framer.md
   license: MIT
-  install: remote (streamable-http): https://mcp.sprites.ai/mcp
   needs_credentials: true, writes_external: true
 - [mcp] Webflow by Sprites. Webflow for AI agents: researched CMS posts, page metadata and copy edits, each approved.
   source: https://github.com/sprites-ai/webflow-mcp-server
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-sprites-webflow.md
   license: MIT
-  install: remote (streamable-http): https://mcp.sprites.ai/mcp
   needs_credentials: true, writes_external: true
 - [workflow] UI Hub skills.json (recommended design workflow). Workflow: pick ONE direction skill (frontend-design or taste-skill) → search resources by style/kind → build with emil-design-eng → audit with impeccable + web-design-guidelines + accessibility → verify in browser light+
   source: https://siinxu.github.io/ui-resource-hub/api/skills.json

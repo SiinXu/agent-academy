@@ -1,19 +1,22 @@
 # Webflow MCP Server
 
+[![sprites-ai/webflow-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/webflow-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/webflow-mcp-server)
+
 The Sprites MCP server connects your Webflow site to any MCP client. Ask for a post and Sprites researches the keyword, writes it, and creates it as a draft CMS item; ask for better metadata and the new title and description arrive as a before-and-after you approve. Nothing changes on the site until you say yes.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
 
 **Server URL:** `https://mcp.sprites.ai/mcp` · streamable HTTP · OAuth sign-in · 6 read tools · 14 write tools · every write approved by you
 
-> This repository holds the documentation, client configs and MCP Registry metadata for the hosted
-> Webflow MCP server run by [Sprites](https://www.sprites.ai). The server itself is hosted by Sprites and its source is not
-> in this repository. There is nothing to install or run.
+> The server is hosted by [Sprites](https://www.sprites.ai) at `https://mcp.sprites.ai/mcp`. This repository holds
+> its documentation, client configs, MCP Registry metadata and a small local launcher (`bin/server.js`) for
+> clients that only run local stdio servers.
 
 ## What's new
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Local stdio launcher (`npx -y github:sprites-ai/webflow-mcp-server`) and a Claude Desktop bundle (`.mcpb`) in Releases |
 | 2026-11-23 | Initial public release of connector docs and configs |
 
 ## Works with
@@ -42,7 +45,46 @@ Any other client that speaks remote MCP over streamable HTTP with OAuth should w
 3. **Sign in.** Your client opens the Sprites consent screen. Sign in with the account your channels are connected to and approve.
 4. **Ask.** Try: "With Sprites, write a post on "webflow vs framer for seo" and add it to our Webflow blog collection as a draft."
 
+## Run it as a local server (stdio)
+
+Most clients take the server URL directly (see Setup by client below). For a client that only launches
+local servers, run the launcher in this repository. It needs Node.js 18 or newer, bridges stdio to
+`https://mcp.sprites.ai/mcp`, and opens the Sprites sign-in in your browser the first time.
+
+```bash
+npx -y github:sprites-ai/webflow-mcp-server
+```
+
+As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.json`, Windsurf and others):
+
+```json
+{
+  "mcpServers": {
+    "sprites": {
+      "command": "npx",
+      "args": ["-y", "github:sprites-ai/webflow-mcp-server"]
+    }
+  }
+}
+```
+
+**Claude Desktop bundle.** Download `webflow-mcp-server-1.1.0.mcpb` from the
+[latest release](https://github.com/sprites-ai/webflow-mcp-server/releases/latest) and double-click it to install.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/webflow-mcp-server) shows every tool the server exposes and its quality score.
+
 ## Setup by client
+
+### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/sprites-ai/webflow-mcp-server
+```
+
+Installs the hosted server from this repository's `gemini-extension.json`. Run `/mcp auth sprites` inside Gemini CLI to sign in.
+
 
 ### Claude (claude.ai and Claude Desktop)
 

@@ -2,7 +2,7 @@
 name: marketing-marketing-analyst
 description: Agent Academy course for Marketing analytics (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-05
-updated_at: 2026-12-05T03:40:11Z
+updated_at: 2026-12-05T18:47:24Z
 source: https://academy.incidental.site/courses/marketing/marketing-analyst/
 ---
 

@@ -7042,7 +7042,7 @@
 ],
 "repository": null,
 "title": "RankCycle",
-"version": "2.1.0",
+"version": "2.2.0",
 "website": "https://rankcycle.ai"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.rankcycle/seo&version=latest"
@@ -7163,7 +7163,7 @@
 ],
 "repository": "https://github.com/Minh42/seomatic-mcp",
 "title": "SEOmatic",
-"version": "1.35.0",
+"version": "1.36.0",
 "website": "https://seomatic.ai/developers/mcp"
 },
 "truncated": false,
@@ -7225,7 +7225,15 @@
 "record": {
 "description": "Framer for AI agents: researched posts and SEO fields written into your Framer CMS.",
 "name": "ai.sprites/framer",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/framer-mcp-server/releases/download/v1.1.0/framer-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7235,7 +7243,7 @@
 ],
 "repository": "https://github.com/sprites-ai/framer-mcp-server",
 "title": "Framer by Sprites",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/framer"
 },
 "truncated": false,
@@ -7249,7 +7257,15 @@
 "record": {
 "description": "HubSpot for marketing agents: pipeline and lead sources beside ad spend. Read-only.",
 "name": "ai.sprites/hubspot",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/hubspot-mcp-server/releases/download/v1.1.0/hubspot-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7259,7 +7275,7 @@
 ],
 "repository": "https://github.com/sprites-ai/hubspot-mcp-server",
 "title": "HubSpot by Sprites",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/hubspot"
 },
 "truncated": false,
@@ -7273,7 +7289,15 @@
 "record": {
 "description": "One hosted MCP for paid ads, SEO, AEO, competitor research, Shopify and your CMS, with approvals.",
 "name": "ai.sprites/marketing",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/ads-mcp-servers/releases/download/v1.1.0/ads-mcp-servers-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7283,7 +7307,7 @@
 ],
 "repository": "https://github.com/sprites-ai/ads-mcp-servers",
 "title": "Sprites Marketing",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp"
 },
 "truncated": false,
@@ -7297,7 +7321,15 @@
 "record": {
 "description": "PostHog for marketing agents: funnels and retention by campaign, beside the ad spend.",
 "name": "ai.sprites/posthog",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/posthog-mcp-server/releases/download/v1.1.0/posthog-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7307,7 +7339,7 @@
 ],
 "repository": "https://github.com/sprites-ai/posthog-mcp-server",
 "title": "PostHog by Sprites",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/posthog"
 },
 "truncated": false,
@@ -7321,7 +7353,15 @@
 "record": {
 "description": "SEO for AI agents: keyword research, posts written into your CMS, page edits with approval.",
 "name": "ai.sprites/seo",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/seo-mcp-server/releases/download/v1.1.0/seo-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7331,7 +7371,7 @@
 ],
 "repository": "https://github.com/sprites-ai/seo-mcp-server",
 "title": "SEO by Sprites",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/seo"
 },
 "truncated": false,
@@ -7345,7 +7385,15 @@
 "record": {
 "description": "Read Shopify orders by channel and manage products, pages and blog posts, with approvals.",
 "name": "ai.sprites/shopify",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/shopify-mcp-server/releases/download/v1.1.0/shopify-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7355,7 +7403,7 @@
 ],
 "repository": "https://github.com/sprites-ai/shopify-mcp-server",
 "title": "Shopify (Sprites)",
-"version": "1.0.3",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/shopify"
 },
 "truncated": false,
@@ -7369,7 +7417,15 @@
 "record": {
 "description": "Read and manage TikTok Ads campaigns and reports from your AI client, with approvals.",
 "name": "ai.sprites/tiktok-ads",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/tiktok-ads-mcp-server/releases/download/v1.1.0/tiktok-ads-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7379,7 +7435,7 @@
 ],
 "repository": "https://github.com/sprites-ai/tiktok-ads-mcp-server",
 "title": "TikTok Ads (Sprites)",
-"version": "1.0.3",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/tiktok-ads"
 },
 "truncated": false,
@@ -7393,7 +7449,15 @@
 "record": {
 "description": "Webflow for AI agents: researched CMS posts, page metadata and copy edits, each approved.",
 "name": "ai.sprites/webflow",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/sprites-ai/webflow-mcp-server/releases/download/v1.1.0/webflow-mcp-server-1.1.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.1.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -7403,7 +7467,7 @@
 ],
 "repository": "https://github.com/sprites-ai/webflow-mcp-server",
 "title": "Webflow by Sprites",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://www.sprites.ai/mcp/webflow"
 },
 "truncated": false,
@@ -7812,6 +7876,35 @@
 "website": "https://seoscore.app/ai-assistants"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.seoscore/seoscore&version=latest"
+},
+"mcp-app-tiktoksongfinder-song-finder": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Let Claude, ChatGPT or Cursor find the song in a TikTok or Reels video.",
+"name": "app.tiktoksongfinder/song-finder",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://api.tiktoksongfinder.app/mcp"
+},
+{
+"headers": [],
+"type": "sse",
+"url": "https://api.tiktoksongfinder.app/sse"
+}
+],
+"repository": null,
+"title": "TikTok Song Finder MCP",
+"version": "1.0.0",
+"website": "https://tiktoksongfinder.app/mcp-server"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.tiktoksongfinder/song-finder&version=latest"
 },
 "mcp-app-toptik-tiktok": {
 "kind": "excerpt",
@@ -8655,7 +8748,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Remote MCP server for Google SERP, SEO research and web scraping. Free plan, no card.",
+"description": "Remote MCP server for SEO, web scraping, Etsy research and web data tools. Free plan, no card.",
 "name": "com.datafluxor/seo",
 "packages": [],
 "remotes": [
@@ -8669,7 +8762,7 @@
 ],
 "repository": null,
 "title": "DataFluxor",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://datafluxor.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafluxor/seo&version=latest"
@@ -8861,6 +8954,28 @@
 "website": "https://everythingfonts.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.everythingfonts/everythingfonts&version=latest"
+},
+"mcp-com-exploreworldai-legal-novacopilot-advertising-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Deterministic advertising compliance: obligations, risks, sanctions and actions.",
+"name": "com.exploreworldai.legal/novacopilot-advertising-marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://legal.exploreworldai.com/api/public/mcp/advertising-marketing"
+}
+],
+"repository": null,
+"title": "NovaCopilot Advertising, AdTech & marketing",
+"version": "2.0.2",
+"website": "https://legal.exploreworldai.com/en/developers/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.exploreworldai.legal/novacopilot-advertising-marketing&version=latest"
 },
 "mcp-com-figma-mcp-mcp": {
 "kind": "excerpt",
@@ -11297,6 +11412,74 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.cotlet/zendesk&version=latest"
 },
+"mcp-dev-octri-intercom": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Unofficial. All 258 Intercom API operations as tools, with approval prompts. By Octri.",
+"name": "dev.octri/intercom",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.octri.dev/api/v1/public/mcp/6ad274c365b8be2f383b5b0f/mcp"
+}
+],
+"repository": null,
+"title": "Intercom API (unofficial)",
+"version": "1.0.0",
+"website": "https://octri.dev/mcp-servers/intercom"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.octri/intercom&version=latest"
+},
+"mcp-dev-octri-twilio": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Unofficial. All 197 Twilio API operations as tools, with approval prompts. By Octri.",
+"name": "dev.octri/twilio",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.octri.dev/api/v1/public/mcp/6ad23c4665b8be2f3839ad6b/mcp"
+}
+],
+"repository": null,
+"title": "Twilio API (unofficial)",
+"version": "1.0.0",
+"website": "https://octri.dev/mcp-servers/twilio"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.octri/twilio&version=latest"
+},
+"mcp-dev-octri-zendesk": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Unofficial. All 693 Zendesk API operations as tools, with approval prompts. By Octri.",
+"name": "dev.octri/zendesk",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"x-octri-server-subdomain"
+],
+"type": "streamable-http",
+"url": "https://api.octri.dev/api/v1/public/mcp/6b1341f0f46df82da963978e/mcp"
+}
+],
+"repository": null,
+"title": "Zendesk API (unofficial)",
+"version": "1.0.0",
+"website": "https://octri.dev/mcp-servers/zendesk"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.octri/zendesk&version=latest"
+},
 "mcp-dev-pages-wagner-data-services-shopify-catalog-import": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -11369,6 +11552,58 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.cybermax-tools.cybermax/shopify-scraper&version=latest"
 },
+"mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper": {
+"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain",
+"name": "dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/semrush"
+}
+],
+"repository": "https://github.com/pomexplica/semrush-domain-overview-scraper",
+"title": "Semrush Scraper - Website Traffic, Authority & Competitors",
+"version": "1.0.1",
+"website": "https://apify.com/pomlabs/semrush-domain-overview-scraper"
+},
+"truncated": false,
+"url": "https://github.com/pomexplica/semrush-domain-overview-scraper/blob/HEAD/README.md"
+},
+"mcp-dev-workers-pomlabs-pom-data-api-similarweb-website-traffic-scraper": {
+"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-similarweb-website-traffic-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Website traffic, global and country ranks, top countries, traffic sources and similar sites",
+"name": "dev.workers.pomlabs.pom-data-api/similarweb-website-traffic-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/similarweb"
+}
+],
+"repository": "https://github.com/pomexplica/similarweb-website-traffic-scraper",
+"title": "Similarweb Scraper - Website Traffic, Ranks & Similar Sites",
+"version": "1.0.2",
+"website": "https://apify.com/pomlabs/similarweb-website-traffic-scraper"
+},
+"truncated": false,
+"url": "https://github.com/pomexplica/similarweb-website-traffic-scraper/blob/HEAD/README.md"
+},
 "mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper": {
 "file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper.md",
 "kind": "full",
@@ -11389,7 +11624,7 @@
 ],
 "repository": "https://github.com/pomexplica/tiktok-ad-library-scraper",
 "title": "TikTok Ad Library Scraper: Ads & Targeting · $0.30/1K",
-"version": "1.0.2",
+"version": "1.0.4",
 "website": "https://apify.com/pomlabs/tiktok-ad-library-scraper"
 },
 "truncated": false,
@@ -11415,7 +11650,7 @@
 ],
 "repository": "https://github.com/pomexplica/trustpilot-reviews-scraper",
 "title": "Trustpilot Reviews Scraper - Reviews, Replies & AI Summary",
-"version": "1.0.2",
+"version": "1.0.4",
 "website": "https://apify.com/pomlabs/trustpilot-reviews-scraper"
 },
 "truncated": false,
@@ -12971,7 +13206,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Verify Shopify stores, detect 120+ apps & pixels, analyze catalog pricing, and export products.",
+"description": "Scrape Shopify stores: B2B leads, emails, product catalogs, prices & 130+ apps. $0 start, $0.50/1K.",
 "name": "io.github.CraftCamp1/shopify-store-intel",
 "packages": [],
 "remotes": [
@@ -12989,8 +13224,8 @@
 }
 ],
 "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
-"title": "Shopify Store Catalog & App Intel",
-"version": "1.0.1",
+"title": "Shopify Store Scraper: Leads, Apps, Products & Emails (MCP)",
+"version": "1.0.3",
 "website": "https://apify.com/salmon_chaparral/shopify-store-intel"
 },
 "truncated": false,
@@ -15033,16 +15268,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.38/figmamcp-0.1.38-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.40/figmamcp-0.1.40-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.38"
+"version": "0.1.40"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.38",
+"version": "0.1.40",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -17121,6 +17356,28 @@
 "truncated": false,
 "url": "https://github.com/willowswt/tiktok-intelligence-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-wisekit001-shopify-store-research": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Find Shopify stores by niche and country; track any store's products, prices and stock.",
+"name": "io.github.wisekit001/shopify-store-research",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com?tools=wisekit/store-qualifier,wisekit/product-price-monitor"
+}
+],
+"repository": null,
+"title": "Shopify Store Finder & Price Monitor (via Apify)",
+"version": "1.0.0",
+"website": "https://apify.com/wisekit"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wisekit001/shopify-store-research&version=latest"
+},
 "mcp-io-github-wjkba-figma-lupa": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18052,6 +18309,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-anon-li": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-approvals-ui-vercel-app": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

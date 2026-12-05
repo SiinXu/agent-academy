@@ -162,13 +162,13 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Bloomerang](servers/bloomerang/) | fundraising | 24 | API token | [servers/bloomerang/](servers/bloomerang/) |
 | [Together AI](servers/together-ai/) | ai-infra | 27 | API token | [servers/together-ai/](servers/together-ai/) |
 | [Eventbrite](servers/eventbrite/) | ecommerce | 32 | API token | [servers/eventbrite/](servers/eventbrite/) |
-| [Less Annoying CRM](servers/less-annoying-crm/) | crm | 27 | API token | [servers/less-annoying-crm/](servers/less-annoying-crm/) |
+| [Less Annoying CRM](servers/less-annoying-crm/) | crm | 28 | API token | [servers/less-annoying-crm/](servers/less-annoying-crm/) |
 | [Workiz](servers/workiz/) | productivity | 23 | API token | [servers/workiz/](servers/workiz/) |
 | [Depot](servers/depot/) | devops | 28 | API token | [servers/depot/](servers/depot/) |
 | [Mindbody](servers/mindbody/) | calendar | 24 | API token | [servers/mindbody/](servers/mindbody/) |
-| [Buildium](servers/buildium/) | productivity | 27 | API token | [servers/buildium/](servers/buildium/) |
+| [Buildium](servers/buildium/) | productivity | 34 | API token | [servers/buildium/](servers/buildium/) |
 | [Housecall Pro](servers/housecall-pro/) | productivity | 30 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
-| [Hostaway](servers/hostaway/) | calendar | 29 | API token | [servers/hostaway/](servers/hostaway/) |
+| [Hostaway](servers/hostaway/) | calendar | 30 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 24 | API token | [servers/atera/](servers/atera/) |
 | [Beds24](servers/beds24/) | productivity | 23 | API token | [servers/beds24/](servers/beds24/) |
@@ -254,7 +254,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Teamgate](servers/teamgate/) | crm | 38 | API token | [servers/teamgate/](servers/teamgate/) |
 | [Homebase](servers/homebase/) | productivity | 20 | API token | [servers/homebase/](servers/homebase/) |
 | [Benchmark Email](servers/benchmark-email/) | email | 29 | API token | [servers/benchmark-email/](servers/benchmark-email/) |
-| [eDesk](servers/edesk/) | support | 23 | API token | [servers/edesk/](servers/edesk/) |
+| [eDesk](servers/edesk/) | support | 24 | API token | [servers/edesk/](servers/edesk/) |
 | [Encharge](servers/encharge/) | email | 14 | API token | [servers/encharge/](servers/encharge/) |
 | [Sendlane](servers/sendlane/) | email | 35 | API token | [servers/sendlane/](servers/sendlane/) |
 | [Simple Analytics](servers/simple-analytics/) | analytics | 10 | API token | [servers/simple-analytics/](servers/simple-analytics/) |

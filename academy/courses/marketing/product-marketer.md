@@ -2,7 +2,7 @@
 name: marketing-product-marketer
 description: Agent Academy course for Product marketing (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-05
-updated_at: 2026-12-05T03:40:11Z
+updated_at: 2026-12-05T18:47:24Z
 source: https://academy.incidental.site/courses/marketing/product-marketer/
 ---
 
@@ -144,14 +144,15 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-axelvernebooks-marketing-scope-mcp.md
   license: MIT
   needs_credentials: false, writes_external: false
+- [mcp] Semrush Scraper - Website Traffic, Authority & Competitors. Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain
+  source: https://github.com/pomexplica/semrush-domain-overview-scraper
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper.md
+  license: MIT
+  install: remote (streamable-http): https://pom-data-api.pomlabs.workers.dev/mcp/semrush
+  needs_credentials: true, writes_external: false
 - [case] ai_email_gtm_outreach_agent. An end-to-end, multi-agent Streamlit app that automates B2B outreach using GPT-5 and Exa. It discovers relevant companies, finds the right contacts (Founder's Office, GTM/Sales leadership, Partnerships/BD, Product Market
   source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-ai-email-gtm-outreach-ag.md
-  license: Apache-2.0
-  needs_credentials: false, writes_external: false
-- [case] ai_seo_audit_team. The **AI SEO Audit Team** is an autonomous, multi-agent workflow built with Google ADK. It takes a webpage URL, crawls the live page, researches real-time SERP competition, and produces a polished, prioritized SEO optimi
-  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_seo_audit_team
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-teams-ai-seo-audit.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
 

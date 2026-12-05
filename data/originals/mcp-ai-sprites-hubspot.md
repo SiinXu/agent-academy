@@ -1,5 +1,7 @@
 # HubSpot MCP Server
 
+[![sprites-ai/hubspot-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/hubspot-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/hubspot-mcp-server)
+
 The Sprites MCP server connects HubSpot to Claude, ChatGPT and any MCP client, beside your ad accounts. Ask which Google, Meta or LinkedIn campaigns produced qualified leads and deals, or build an audience from a CRM segment. Sprites only reads HubSpot: it never creates, changes or deletes a record.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
@@ -69,7 +71,20 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 **Claude Desktop bundle.** Download `hubspot-mcp-server-1.1.0.mcpb` from the
 [latest release](https://github.com/sprites-ai/hubspot-mcp-server/releases/latest) and double-click it to install.
 
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/hubspot-mcp-server) shows every tool the server exposes and its quality score.
+
 ## Setup by client
+
+### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/sprites-ai/hubspot-mcp-server
+```
+
+Installs the hosted server from this repository's `gemini-extension.json`. Run `/mcp auth sprites` inside Gemini CLI to sign in.
+
 
 ### Claude (claude.ai and Claude Desktop)
 

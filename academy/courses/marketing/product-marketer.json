@@ -2,7 +2,7 @@
  "id": "marketing/product-marketer",
  "industry": "marketing",
  "role": "product-marketer",
- "updated_at": "2026-12-05T03:40:11Z",
+ "updated_at": "2026-12-05T18:47:24Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -455,7 +455,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -500,7 +500,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -545,7 +545,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -590,7 +590,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -635,7 +635,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -680,7 +680,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -725,7 +725,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -1000,6 +1000,73 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper",
+     "title": "Semrush Scraper - Website Traffic, Authority & Competitors",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "product-marketer"
+     ],
+     "summary": "Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain",
+     "summary_lang": "en",
+     "source_url": "https://github.com/pomexplica/semrush-domain-overview-scraper",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper.md",
+     "upstream_raw_url": null,
+     "repo": "pomexplica/semrush-domain-overview-scraper",
+     "author": "dev.workers.pomlabs.pom-data-api",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/pomexplica/semrush-domain-overview-scraper/blob/HEAD/README.md",
+      "record": {
+       "description": "Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain",
+       "name": "dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [
+          "Authorization"
+         ],
+         "type": "streamable-http",
+         "url": "https://pom-data-api.pomlabs.workers.dev/mcp/semrush"
+        }
+       ],
+       "repository": "https://github.com/pomexplica/semrush-domain-overview-scraper",
+       "title": "Semrush Scraper - Website Traffic, Authority & Competitors",
+       "version": "1.0.1",
+       "website": "https://apify.com/pomlabs/semrush-domain-overview-scraper"
+      }
+     },
+     "install": "remote (streamable-http): https://pom-data-api.pomlabs.workers.dev/mcp/semrush",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "Authorization"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 0,
+      "repo_pushed_at": "2026-12-05",
+      "registry_updated_at": "2026-12-05"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-05T18:47:24Z",
+     "updated_at": "2026-12-05T18:47:24Z",
+     "checked_at": "2026-12-05T18:47:24Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-ai-email-gtm-outreach-ag",
      "title": "ai_email_gtm_outreach_agent",
      "type": "case",
@@ -1043,51 +1110,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-ai-email-gtm-outreach-ag/",
-     "source": "seed"
-    },
-    {
-     "id": "shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-teams-ai-seo-audit",
-     "title": "ai_seo_audit_team",
-     "type": "case",
-     "industry": "marketing",
-     "roles": [
-      "seo-specialist"
-     ],
-     "summary": "The **AI SEO Audit Team** is an autonomous, multi-agent workflow built with Google ADK. It takes a webpage URL, crawls the live page, researches real-time SERP competition, and produces a polished, prioritized SEO optimization report. The app uses **Firecrawl via MCP (Model Context Protocol)** for a",
-     "summary_lang": "en",
-     "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_seo_audit_team",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-teams-ai-seo-audit.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_seo_audit_team/README.md",
-     "repo": "Shubhamsaboo/awesome-llm-apps",
-     "author": "Shubhamsaboo",
-     "license": "Apache-2.0",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "Apache-2.0",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_seo_audit_team"
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 141810,
-      "repo_pushed_at": "2026-10-13"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-11-30T23:24:35Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-teams-ai-seo-audit/",
      "source": "seed"
     }
    ]
@@ -1216,7 +1238,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -1261,7 +1283,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -1306,7 +1328,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64391,
+      "repo_stars": 64538,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -1351,7 +1373,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43226,
+      "repo_stars": 43235,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -1396,7 +1418,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43226,
+      "repo_stars": 43235,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -1441,7 +1463,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43226,
+      "repo_stars": 43235,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
