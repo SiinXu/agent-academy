@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-04T19:03:55Z",
+ "updated_at": "2026-12-05T03:40:11Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 204342,
+      "repo_stars": 204439,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 125555,
+      "repo_stars": 125651,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -605,7 +605,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62713,
+      "repo_stars": 62794,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62713,
+      "repo_stars": 62794,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -875,8 +875,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37605,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 37612,
+      "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26925,
+      "repo_stars": 26937,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1928,7 +1928,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "4-do-it",
@@ -1991,7 +1991,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2271,
+      "repo_stars": 2275,
       "repo_pushed_at": "2026-12-03",
       "registry_updated_at": "2025-10-16"
      },
@@ -2375,16 +2375,16 @@
        "packages": [
         {
          "env": [],
-         "id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.37/figmamcp-0.1.37-darwin.mcpb",
+         "id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.38/figmamcp-0.1.38-darwin.mcpb",
          "transport": "stdio",
          "type": "mcpb",
-         "version": "0.1.37"
+         "version": "0.1.38"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/MrCoder/figmamcp-releases",
        "title": "FigmaMCP",
-       "version": "0.1.37",
+       "version": "0.1.38",
        "website": "https://figmamcp.dev"
       }
      },
@@ -2404,12 +2404,77 @@
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-11-13T17:45:53Z",
-     "updated_at": "2026-12-04T11:05:11Z",
+     "updated_at": "2026-12-05T03:40:11Z",
      "checked_at": "2026-12-01T10:57:40Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-mrcoder-figmamcp/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-jmshinhwa-tailwind-v4-upgrade-blocker-lint",
+     "title": "io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you",
+     "summary_lang": "en",
+     "source_url": "https://github.com/jmshinhwa/readystack-themes",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": "jmshinhwa/readystack-themes",
+     "author": "io.github.jmshinhwa",
+     "license": "proprietary",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint&version=latest",
+      "record": {
+       "description": "19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you",
+       "name": "io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint",
+       "packages": [
+        {
+         "env": [],
+         "id": "@readystack/tailwind-v4-upgrade-blocker-lint",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "1.0.1"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/jmshinhwa/readystack-themes",
+       "title": null,
+       "version": "1.0.1",
+       "website": null
+      }
+     },
+     "install": "npx -y @readystack/tailwind-v4-upgrade-blocker-lint",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 2,
+      "repo_pushed_at": "2026-11-25",
+      "registry_updated_at": "2026-09-19"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-11-17T04:33:55Z",
+     "checked_at": "2026-12-01T10:57:40Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-jmshinhwa-tailwind-v4-upgrade-blocker-lint/",
      "source": "mcp-registry"
     },
     {
@@ -2473,71 +2538,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-com-gentleface-icons/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-jmshinhwa-tailwind-v4-upgrade-blocker-lint",
-     "title": "io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you",
-     "summary_lang": "en",
-     "source_url": "https://github.com/jmshinhwa/readystack-themes",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": "jmshinhwa/readystack-themes",
-     "author": "io.github.jmshinhwa",
-     "license": "proprietary",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint&version=latest",
-      "record": {
-       "description": "19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you",
-       "name": "io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint",
-       "packages": [
-        {
-         "env": [],
-         "id": "@readystack/tailwind-v4-upgrade-blocker-lint",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "1.0.1"
-        }
-       ],
-       "remotes": [],
-       "repository": "https://github.com/jmshinhwa/readystack-themes",
-       "title": null,
-       "version": "1.0.1",
-       "website": null
-      }
-     },
-     "install": "npx -y @readystack/tailwind-v4-upgrade-blocker-lint",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 1,
-      "repo_pushed_at": "2026-11-25",
-      "registry_updated_at": "2026-09-19"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-11-17T04:33:55Z",
-     "checked_at": "2026-12-01T10:57:40Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-jmshinhwa-tailwind-v4-upgrade-blocker-lint/",
      "source": "mcp-registry"
     },
     {
@@ -3226,8 +3226,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 158697,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 158824,
+      "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3271,8 +3271,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 158697,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 158824,
+      "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3316,7 +3316,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62713,
+      "repo_stars": 62794,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3361,7 +3361,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3406,7 +3406,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3451,7 +3451,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3496,7 +3496,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43219,
+      "repo_stars": 43226,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3541,8 +3541,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37605,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 37612,
+      "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3586,8 +3586,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37605,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 37612,
+      "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3631,8 +3631,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37605,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 37612,
+      "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3676,7 +3676,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26925,
+      "repo_stars": 26937,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-04
-updated_at: 2026-12-04T19:03:55Z
+version: 2026-12-05
+updated_at: 2026-12-05T03:40:11Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -47,7 +47,7 @@ Choose one style, platform or channel from the reference library. Only one.
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
 - minimal: 1761 items
-- 3d: 675 items
+- 3d: 676 items
 - motion: 657 items
 - editorial: 596 items
 - playful: 577 items
@@ -300,17 +300,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/MrCoder/figmamcp-releases
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   needs_credentials: false, writes_external: false
+- [mcp] io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint. 19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you
+  source: https://github.com/jmshinhwa/readystack-themes
+  license: proprietary
+  install: npx -y @readystack/tailwind-v4-upgrade-blocker-lint
+  needs_credentials: false, writes_external: false
 - [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
   source: https://github.com/andaja/gentleface-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
   license: MIT
   install: remote (streamable-http): https://gentleface.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint. 19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you
-  source: https://github.com/jmshinhwa/readystack-themes
-  license: proprietary
-  install: npx -y @readystack/tailwind-v4-upgrade-blocker-lint
-  needs_credentials: false, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.
   source: https://nodoicons.com/docs/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)

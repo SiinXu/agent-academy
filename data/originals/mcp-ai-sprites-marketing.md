@@ -10,13 +10,15 @@ client, with every change approved by you first.
 
 **Server URL:** `https://mcp.sprites.ai/mcp` · streamable HTTP · OAuth sign-in · 6 read tools · 14 write tools
 
-> This repository compares the per-platform MCP servers run by [Sprites](https://www.sprites.ai) and documents the one
-> connector behind them. The server is hosted by Sprites; its source is not in this repository.
+> The server is hosted by [Sprites](https://www.sprites.ai) at `https://mcp.sprites.ai/mcp`. This repository holds
+> its documentation, client configs, MCP Registry metadata and a small local launcher (`bin/server.js`) for
+> clients that only run local stdio servers.
 
 ## What's new
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Local stdio launcher (`npx -y github:sprites-ai/ads-mcp-servers`) and a Claude Desktop bundle (`.mcpb`) in Releases |
 | 2026-11-25 | Added SEO, AI visibility, competitor research, WordPress, Webflow, Framer, Google Business Profile and PostHog servers |
 | 2026-11-23 | Initial public release of connector docs and configs |
 
@@ -81,6 +83,32 @@ what it can change and what it needs.
 1. Sign up at [sprites.ai](https://www.sprites.ai) and connect the channels you use. Start a trial from the Sprites site.
 2. Add `https://mcp.sprites.ai/mcp` to your client (below) and sign in.
 3. Ask: "With Sprites, how did my ads do last 30 days across every channel?"
+
+## Run it as a local server (stdio)
+
+Most clients take the server URL directly (see Setup by client below). For a client that only launches
+local servers, run the launcher in this repository. It needs Node.js 18 or newer, bridges stdio to
+`https://mcp.sprites.ai/mcp`, and opens the Sprites sign-in in your browser the first time.
+
+```bash
+npx -y github:sprites-ai/ads-mcp-servers
+```
+
+As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.json`, Windsurf and others):
+
+```json
+{
+  "mcpServers": {
+    "sprites": {
+      "command": "npx",
+      "args": ["-y", "github:sprites-ai/ads-mcp-servers"]
+    }
+  }
+}
+```
+
+**Claude Desktop bundle.** Download `ads-mcp-servers-1.1.0.mcpb` from the
+[latest release](https://github.com/sprites-ai/ads-mcp-servers/releases/latest) and double-click it to install.
 
 ## Setup by client
 
