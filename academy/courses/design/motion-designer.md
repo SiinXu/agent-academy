@@ -2,7 +2,7 @@
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-06
-updated_at: 2026-12-06T03:18:21Z
+updated_at: 2026-12-06T18:43:45Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 

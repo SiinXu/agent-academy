@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-06T03:18:21Z",
+ "updated_at": "2026-12-06T18:43:45Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 204810,
+      "repo_stars": 205070,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 126023,
+      "repo_stars": 126339,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -605,7 +605,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63041,
+      "repo_stars": 63214,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63041,
+      "repo_stars": 63214,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37643,
+      "repo_stars": 37676,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26960,
+      "repo_stars": 26977,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1928,7 +1928,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "4-do-it",
@@ -1991,7 +1991,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2418,
+      "repo_stars": 2479,
       "repo_pushed_at": "2026-12-03",
       "registry_updated_at": "2025-10-16"
      },
@@ -2604,6 +2604,72 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-mrfentmen-adobe-font-metrics-mcp",
+     "title": "io.github.mrfentmen/adobe-font-metrics-mcp",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer",
+      "ui-designer"
+     ],
+     "summary": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/mrfentmen/awesome-servers",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": "mrfentmen/awesome-servers",
+     "author": "io.github.mrfentmen",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.mrfentmen/adobe-font-metrics-mcp&version=latest",
+      "record": {
+       "description": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
+       "name": "io.github.mrfentmen/adobe-font-metrics-mcp",
+       "packages": [
+        {
+         "env": [],
+         "id": "@mrfentmen/adobe-font-metrics-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "1.0.0"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/mrfentmen/awesome-servers",
+       "title": null,
+       "version": "1.0.0",
+       "website": null
+      }
+     },
+     "install": "npx -y @mrfentmen/adobe-font-metrics-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-12-05",
+      "registry_updated_at": "2026-11-10"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-11-10T17:50:52Z",
+     "updated_at": "2026-11-10T17:50:52Z",
+     "checked_at": "2026-12-01T10:57:40Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-mrfentmen-adobe-font-metrics-mcp/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-com-nodoicons-nodo-icons",
      "title": "com.nodoicons/nodo-icons",
      "type": "mcp",
@@ -2792,72 +2858,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-si40code-super-excalidraw/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-mrfentmen-adobe-font-metrics-mcp",
-     "title": "io.github.mrfentmen/adobe-font-metrics-mcp",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer",
-      "ui-designer"
-     ],
-     "summary": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/mrfentmen/awesome-servers",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": "mrfentmen/awesome-servers",
-     "author": "io.github.mrfentmen",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.mrfentmen/adobe-font-metrics-mcp&version=latest",
-      "record": {
-       "description": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
-       "name": "io.github.mrfentmen/adobe-font-metrics-mcp",
-       "packages": [
-        {
-         "env": [],
-         "id": "@mrfentmen/adobe-font-metrics-mcp",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "1.0.0"
-        }
-       ],
-       "remotes": [],
-       "repository": "https://github.com/mrfentmen/awesome-servers",
-       "title": null,
-       "version": "1.0.0",
-       "website": null
-      }
-     },
-     "install": "npx -y @mrfentmen/adobe-font-metrics-mcp",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-05",
-      "registry_updated_at": "2026-11-10"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-10T17:50:52Z",
-     "updated_at": "2026-11-10T17:50:52Z",
-     "checked_at": "2026-12-01T10:57:40Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-mrfentmen-adobe-font-metrics-mcp/",
      "source": "mcp-registry"
     },
     {
@@ -3289,8 +3289,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 159477,
-      "repo_pushed_at": "2026-12-05"
+      "repo_stars": 159837,
+      "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3334,8 +3334,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 159477,
-      "repo_pushed_at": "2026-12-05"
+      "repo_stars": 159837,
+      "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3379,7 +3379,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63041,
+      "repo_stars": 63214,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3424,7 +3424,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3469,7 +3469,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3514,7 +3514,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3559,7 +3559,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43249,
+      "repo_stars": 43279,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3604,7 +3604,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37643,
+      "repo_stars": 37676,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3649,7 +3649,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37643,
+      "repo_stars": 37676,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3694,7 +3694,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37643,
+      "repo_stars": 37676,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3739,7 +3739,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26960,
+      "repo_stars": 26977,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

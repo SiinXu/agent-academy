@@ -59,25 +59,33 @@ The two partial states are worth seeing, because each one shows why the other ha
 
 With /antislop-copywriting. One prompt, run twice.
 
-<a href="assets/compare/copywriting/before-after.png"><img src="assets/compare/copywriting/before-after.png" alt="Side by side: before, an AI written Discord launch post with NEW DROP in capitals, emoji bullets, and hype in every line; after, the same post in plain sentences, with a note to cut any line that has nothing real to say" width="100%"></a>
+| **Before** | **After** |
+|:--|:--|
+| <a href="assets/compare/copywriting/before.png"><img src="assets/compare/copywriting/before.png" alt="The before: an AI written Discord launch post with NEW DROP in capitals, emoji bullets, and hype in every line" width="100%"></a> | <a href="assets/compare/copywriting/after.png"><img src="assets/compare/copywriting/after.png" alt="The after: the same post in plain sentences, with a note to cut any line that has nothing real to say" width="100%"></a> |
 
 ### Accessibility
 
 With /antislop-human. One sign-in form, run twice.
 
-<a href="assets/compare/human/before-after.png"><img src="assets/compare/human/before-after.png" alt="Side by side: before, a sign-in form with pale grey labels, a radio button, and blue body links; after, the same form with darker labels, a checkbox, underlined links, and a solid black button" width="100%"></a>
+| **Before** | **After** |
+|:--|:--|
+| <a href="assets/compare/human/before.png"><img src="assets/compare/human/before.png" alt="The before: a sign-in form with pale grey labels, a radio button, and blue body links" width="100%"></a> | <a href="assets/compare/human/after.png"><img src="assets/compare/human/after.png" alt="The after: the same form with darker labels, a checkbox, underlined links, and a solid black button" width="100%"></a> |
 
 ### Mobile layout
 
 With /antislop-layoutmobile. One dashboard on a phone, run twice.
 
-<a href="assets/compare/layoutmobile/before-after.png"><img src="assets/compare/layoutmobile/before-after.png" alt="Side by side: before, a desktop finance dashboard squeezed onto a phone with a clipped headline and a wide table; after, the same screen with a donut chart, stacked allocation bars, and one readable column" width="100%"></a>
+| **Before** | **After** |
+|:--|:--|
+| <a href="assets/compare/layoutmobile/before.png"><img src="assets/compare/layoutmobile/before.png" alt="The before: a desktop finance dashboard squeezed onto a phone with a clipped headline and a wide table" width="100%"></a> | <a href="assets/compare/layoutmobile/after.png"><img src="assets/compare/layoutmobile/after.png" alt="The after: the same screen with a donut chart, stacked allocation bars, and one readable column" width="100%"></a> |
 
 ### Code
 
 With /antislop-code. One file, run twice.
 
-<a href="assets/compare/code/before-after.png"><img src="assets/compare/code/before-after.png" alt="Side by side: before, Python with box-drawing section banners, emoji, and a comment restating every constant; after, the same code with the banners and emoji gone and one comment left where it says something" width="100%"></a>
+| **Before** | **After** |
+|:--|:--|
+| <a href="assets/compare/code/before.png"><img src="assets/compare/code/before.png" alt="The before: Python with box-drawing section banners, emoji, and a comment restating every constant" width="100%"></a> | <a href="assets/compare/code/after.png"><img src="assets/compare/code/after.png" alt="The after: the same code with the banners and emoji gone and one comment left where it says something" width="100%"></a> |
 
 </details>
 
@@ -262,11 +270,10 @@ A folder that goes deeper into one concern, holding a `SKILL.md` with its rules.
 
 ## Roadmap
 
-**v4.0.2** keeps antislop on UI work and joins it with `antislop-pixel`:
+**v4.1.0** upgrades the Delivery Gate and the `antislop-pixel` to `antislop-ui` handoff:
 
-- **Scoped core.** The rules load for UI, web pages, and user-facing copy only. Backend, data, infrastructure, and test-only tasks stay untouched, and the mode question appears on the first UI task of a session instead of every session.
-- **Direction first.** `antislop-ui` asks once for a `DESIGN.md` or a reference. If the user provides one and agrees, `antislop-pixel` builds a new page or section, or extracts a `design.md` for a redesign. If the user declines, the result stays a draft without direction under R-37.
-- **URL renders.** `render.py` now accepts `http(s)` and `file://` URLs as given, while local paths and query strings still resolve on disk.
+- **Scoped Delivery Gate.** Full new pages, screens, redesigns, and full `after` audits still emit the complete four-block report. Bounded edits (a single component, section tweak, copy pass, or comment cleanup) can now use a compact scoped report covering every rule the edit touches, with concrete evidence, while still forbidding skips on anything the edit could break.
+- **Token-ready `design.md`.** `antislop-pixel`'s `spec.py` now generates a ready-to-use `:root` CSS custom properties block derived strictly from measured evidence (colors, typography, radii, gaps, shadows, omitting unmeasured categories), and `antislop-ui` consumes those custom properties directly during redesigns.
 
 Every earlier release, and what comes next, is in [ROADMAP.md](ROADMAP.md).
 

@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-06
-updated_at: 2026-12-06T03:18:21Z
+updated_at: 2026-12-06T18:43:45Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -252,6 +252,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://mcp.1social.dev/mcp/tiktok
   needs_credentials: true, writes_external: true
+- [mcp] AdsMCP TikTok Ads. TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.
+  source: https://adsmcp.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://adsmcp.com/mcp
+  needs_credentials: true, writes_external: true
 - [mcp] Campaign Pack. Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.
   source: https://github.com/campaignpack/campaignpack-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md
@@ -275,11 +280,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mambalabsdev/mcp-tiktok-video-stats
   needs_credentials: true, writes_external: true
-- [mcp] com.shortvidapi/tiktok-instagram-videos-mcp. Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.
-  source: https://shortvidapi.com
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.shortvidapi.com/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

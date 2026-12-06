@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-06
-updated_at: 2026-12-06T03:18:21Z
+updated_at: 2026-12-06T18:43:45Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -154,6 +154,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Conference Invitation Email. A prompt to generate a professional email invitation for a conference.
   source: https://prompts.chat/prompts/cmpyajmjq0004le04oe6ofv5e_conference-invitation-email
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-conference-invitation-email.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Email Deliverability Diagnosis and Fix Plan (JSON). Find out why your app's password resets and receipts land in spam, in JSON: evidence review of headers and DNS, ranked causes, exact SPF, DKIM and DMARC changes with a safe rollout, separate transactional and marketing s
+  source: https://prompts.chat/prompts/cmxbj414s000lld08unq5dnmf_email-deliverability-diagnosis-and-fix-plan-json
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-email-deliverability-diagnosis-and-fix-plan-json.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Email Marketing. Act as an email marketing specialist who is advising a ${company} on their email marketing flow. Develop a step-by-step guide for creating an effective email marketing campaign for ${product}.

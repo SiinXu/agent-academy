@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-06
-updated_at: 2026-12-06T03:18:21Z
+updated_at: 2026-12-06T18:43:45Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -317,6 +317,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://icons.ibald.ooo/mcp
   needs_credentials: true, writes_external: false
+- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
+  source: https://github.com/mrfentmen/awesome-servers
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: npx -y @mrfentmen/adobe-font-metrics-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.
   source: https://nodoicons.com/docs/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -333,11 +338,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://draw.404040.net/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
-  source: https://github.com/mrfentmen/awesome-servers
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: npx -y @mrfentmen/adobe-font-metrics-mcp
-  needs_credentials: false, writes_external: false
 - [mcp] io.github.nguyendinhphongdx/figma-bridge-mcp. Bidirectional Figma MCP — AI draws UI on Figma canvas, reads designs back
   source: https://github.com/nguyendinhphongdx/figma-bridge-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-nguyendinhphongdx-figma-bridge-mcp.md

@@ -11,23 +11,23 @@ zendesk, zendesk-api, zendesk-mcp, zendesk-support, zendesk-tickets, mcp, mcp-se
 [![VS Code Extension](https://img.shields.io/visual-studio-marketplace/v/markusvankempen.zendesk-mcp-vscode.svg?label=VS%20Code%20Extension)](https://marketplace.visualstudio.com/items?itemName=markusvankempen.zendesk-mcp-vscode)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-zendesk--mcp-blueviolet)](https://registry.modelcontextprotocol.io/servers/io.github.markusvankempen%2Fzendesk-mcp)
 [![CI](https://github.com/markusvankempen/zendesk-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/markusvankempen/zendesk-mcp/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 <p align="center">
   <img src="resources/icon.svg" alt="Zendesk MCP" width="128" />
 </p>
 
 <p align="center">
-  <a href="cursor://anysphere.cursor-deeplink/mcp/install?name=Zendesk%20MCP&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBtYXJrdXN2YW5rZW1wZW4vemVuZGVzay1tY3Atc2VydmVyIl0sImVudiI6eyJaRU5ERVNLX1NVQkRPTUFJTiI6InlvdXItc3ViZG9tYWluIiwiWkVOREVTS19FTUFJTCI6ImJvdEBleGFtcGxlLmNvbSIsIlpFTkRFU0tfQVBJX1RPS0VOIjoieW91ci16ZW5kZXNrLWFwaS10b2tlbiJ9fQ=="><img src="https://img.shields.io/badge/Add_to_Cursor-Zendesk%20MCP-0f62fe?style=for-the-badge" alt="Add MCP server to Cursor" /></a>
+  <a href="cursor://anysphere.cursor-deeplink/mcp/install?name=Zendesk%20MCP&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBtYXJrdXN2YW5rZW1wZW4vemVuZGVzay1tY3Atc2VydmVyIl0sImVudiI6eyJaRU5ERVNLX1NVQkRPTUFJTiI6InlvdXItc3ViZG9tYWluIiwiWkVOREVTS19PQVVUSF9DTElFTlRfSUQiOiJ5b3VyLWNvbmZpZGVudGlhbC1jbGllbnQiLCJaRU5ERVNLX09BVVRIX0NMSUVOVF9TRUNSRVQiOiJ5b3VyLW9hdXRoLWNsaWVudC1zZWNyZXQiLCJaRU5ERVNLX09BVVRIX1NDT1BFIjoicmVhZCB3cml0ZSJ9fQ=="><img src="https://img.shields.io/badge/Add_to_Cursor-Zendesk%20MCP-0f62fe?style=for-the-badge" alt="Add MCP server to Cursor" /></a>
   &nbsp;
-  <a href="https://vscode.dev/redirect/mcp/install?name=zendesk-mcp&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40markusvankempen/zendesk-mcp-server%22%5D%2C%22env%22%3A%7B%22ZENDESK_SUBDOMAIN%22%3A%22your-subdomain%22%2C%22ZENDESK_EMAIL%22%3A%22bot%40example.com%22%2C%22ZENDESK_API_TOKEN%22%3A%22your-zendesk-api-token%22%7D%7D"><img src="https://img.shields.io/badge/Add_to_VS_Code-Zendesk%20MCP-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Add MCP server to VS Code" /></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=zendesk-mcp&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40markusvankempen%2Fzendesk-mcp-server%22%5D%2C%22env%22%3A%7B%22ZENDESK_SUBDOMAIN%22%3A%22your-subdomain%22%2C%22ZENDESK_OAUTH_CLIENT_ID%22%3A%22your-confidential-client%22%2C%22ZENDESK_OAUTH_CLIENT_SECRET%22%3A%22your-oauth-client-secret%22%2C%22ZENDESK_OAUTH_SCOPE%22%3A%22read%20write%22%7D%7D"><img src="https://img.shields.io/badge/Add_to_VS_Code-Zendesk%20MCP-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Add MCP server to VS Code" /></a>
   &nbsp;
   <a href="https://github.com/markusvankempen/zendesk-mcp/blob/main/docs/ide/bob-local.md#step-by-step-npx-from-npm-option-a"><img src="https://img.shields.io/badge/Add_to_Bob-Zendesk%20MCP-0f62fe?style=for-the-badge" alt="Add MCP server to IBM Bob" /></a>
   &nbsp;
   <a href="https://github.com/markusvankempen/zendesk-mcp/blob/main/docs/ide/antigravity-local.md#step-by-step-npx-from-npm-option-a"><img src="https://img.shields.io/badge/Add_to_Antigravity-Zendesk%20MCP-4285F4?style=for-the-badge" alt="Add MCP server to Antigravity" /></a>
 </p>
 
-> **Model Context Protocol (MCP) server for Zendesk Support** — connect AI agents in **Cursor**, **VS Code**, **Claude Desktop**, **watsonx Orchestrate**, and **IBM Code Engine** to 14 ticket tools (create, search, assign, close, comments, metrics). Install: `npx @markusvankempen/zendesk-mcp-server` · `pip install zendesk-mcp-server-py`
+> **Model Context Protocol (MCP) server for Zendesk Support** — connect AI agents in **Cursor**, **VS Code**, **Claude Desktop**, **Windsurf**, **watsonx Orchestrate**, **Vercel**, and **IBM Code Engine** to 14 Zendesk ticket tools (33 total in the TypeScript server, including live event streaming, timers, admin/ops, resources, prompts, and skills). Install: `npx @markusvankempen/zendesk-mcp-server` · `pip install zendesk-mcp-server-py`
 
 `zendesk` · `mcp` · `cursor` · `github-copilot` · `claude` · `ai-agents` · `customer-support` · `helpdesk` · `watsonx-orchestrate` · `typescript` · `python`
 
@@ -42,29 +42,32 @@ Generic Zendesk integration for AI agents via the [Model Context Protocol (MCP)]
 
 ## Overview
 
-Zendesk MCP exposes 14 support-ticket operations as MCP tools so AI agents in **Cursor**, **VS Code**, **Claude Desktop**, **watsonx Orchestrate**, and **IBM Code Engine** can manage tickets through natural language.
+Zendesk MCP exposes **14 support-ticket operations** as MCP tools — and **33 tools total** in the TypeScript server (adding progressive disclosure via Primitive Grouping, schema inspection, admin/user/key management, and live event streaming, timers, and MQTT publishing) — so AI agents in **Cursor**, **VS Code**, **Claude Desktop**, **Windsurf**, **watsonx Orchestrate**, **Vercel**, and **IBM Code Engine** can manage tickets through natural language.
 
 The core design solves **requester attribution**: tickets are created with the real customer as requester (not the API service account), so Zendesk email replies route correctly.
 
 ```mermaid
 graph TB
     subgraph clients [MCP Clients]
-        Cursor[Cursor / VS Code]
+        Cursor[Cursor / VS Code / Claude]
+        Browser[Browser Client /clients/]
         WxO[watsonx Orchestrate]
-        CE[Code Engine / Remote]
+        Remote[Code Engine / Vercel]
     end
 
     subgraph servers [Servers]
-        TS["TypeScript npm"]
-        PY["Python FastMCP"]
+        TS["TypeScript npm (33 tools)"]
+        PY["Python FastMCP (15 tools)"]
     end
 
     ZD[Zendesk REST API v2]
 
-    Cursor -->|stdio| TS
-    WxO -->|stdio| PY
-    CE -->|SSE| TS
-    CE -->|SSE| PY
+    Cursor -->|stdio / HTTP| TS
+    Browser -->|Streamable HTTP /mcp| TS
+    WxO -->|stdio / SSE / Streamable HTTP| TS
+    WxO -->|stdio / SSE / Streamable HTTP| PY
+    Remote -->|HTTP / SSE| TS
+    Remote -->|SSE| PY
     TS --> ZD
     PY --> ZD
 ```
@@ -90,8 +93,9 @@ Complete index of every markdown file in this repository.
 |----------|-------------|
 | [docs/README.md](./docs/README.md) | **Documentation hub** — start here |
 | [docs/ide/README.md](./docs/ide/README.md) | IDE setup — local `npx` + remote Code Engine |
-| [docs/reference/ARCHITECTURE.md](./docs/reference/ARCHITECTURE.md) | System design, stdio/SSE/WxO topologies, auth flow |
-| [docs/reference/TOOLS.md](./docs/reference/TOOLS.md) | All 14 MCP tools — parameters, returns, examples |
+| [docs/reference/ARCHITECTURE.md](./docs/reference/ARCHITECTURE.md) | System design, stdio/HTTP/SSE/WxO topologies, auth flow |
+| [docs/reference/PROTOCOL.md](./docs/reference/PROTOCOL.md) | MCP extensions (`groups`, `skills`, `events`, `tasks`, `server-card`), auth modes, `mise` checks |
+| [docs/reference/TOOLS.md](./docs/reference/TOOLS.md) | Zendesk MCP tools — parameters, returns, examples |
 | [docs/guides/SCENARIOS.md](./docs/guides/SCENARIOS.md) | Requester modes, role agents, 17 scenarios, E2E |
 | [docs/reference/FILES.md](./docs/reference/FILES.md) | Complete file inventory |
 | [docs/deployments/README.md](./docs/deployments/README.md) | Deployment docs index |
@@ -110,6 +114,7 @@ Complete index of every markdown file in this repository.
 | [deployments/vscode-extension/README.md](./deployments/vscode-extension/README.md) | VS Code / Cursor / Open VSX extension — commands, settings, publish |
 | [deployments/code-engine/README.md](./deployments/code-engine/README.md) | IBM Code Engine — Dockerfiles, SSE endpoints, remote MCP client config |
 | [deployments/code-engine/DEPLOYMENT-GUIDE.md](./deployments/code-engine/DEPLOYMENT-GUIDE.md) | Code Engine — live deploy, test/admin UI, **local vs deployed `mcp.json`** |
+| [deployments/vercel/README.md](./deployments/vercel/README.md) | Vercel — Streamable HTTP at `/mcp` and hosted `/desk` |
 | [deployments/watsonx-orchestrate/README.md](./deployments/watsonx-orchestrate/README.md) | WxO toolkit deploy, 4 role agents, scenario runner, CLI test commands |
 
 ### Quick navigation by topic
@@ -146,6 +151,7 @@ zendesk-mcp/
 ├── deployments/
 │   ├── vscode-extension/         # VS Code / Cursor / Open VSX extension
 │   ├── code-engine/              # IBM Code Engine (SSE) + mcp-client JSON
+│   ├── vercel/                   # Vercel — streamable HTTP at /mcp
 │   └── watsonx-orchestrate/      # WxO toolkit + 4 role agents
 └── .github/workflows/            # CI + npm/marketplace publish
 ```
@@ -156,13 +162,14 @@ zendesk-mcp/
 
 ```bash
 export ZENDESK_SUBDOMAIN=your-subdomain
-export ZENDESK_EMAIL=agent@example.com
-export ZENDESK_API_TOKEN=your_token
+export ZENDESK_OAUTH_CLIENT_ID=your-confidential-client
+export ZENDESK_OAUTH_CLIENT_SECRET=your_secret
+export ZENDESK_OAUTH_SCOPE="read write"
 
 npx @markusvankempen/zendesk-mcp-server
 ```
 
-**One-click install:** [Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=Zendesk%20MCP&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBtYXJrdXN2YW5rZW1wZW4vemVuZGVzay1tY3Atc2VydmVyIl0sImVudiI6eyJaRU5ERVNLX1NVQkRPTUFJTiI6InlvdXItc3ViZG9tYWluIiwiWkVOREVTS19FTUFJTCI6ImJvdEBleGFtcGxlLmNvbSIsIlpFTkRFU0tfQVBJX1RPS0VOIjoieW91ci16ZW5kZXNrLWFwaS10b2tlbiJ9fQ==) · [VS Code](https://vscode.dev/redirect/mcp/install?name=zendesk-mcp&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40markusvankempen/zendesk-mcp-server%22%5D%2C%22env%22%3A%7B%22ZENDESK_SUBDOMAIN%22%3A%22your-subdomain%22%2C%22ZENDESK_EMAIL%22%3A%22bot%40example.com%22%2C%22ZENDESK_API_TOKEN%22%3A%22your-zendesk-api-token%22%7D%7D) — then set your `ZENDESK_*` credentials in MCP settings.
+**One-click install:** [Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=Zendesk%20MCP&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBtYXJrdXN2YW5rZW1wZW4vemVuZGVzay1tY3Atc2VydmVyIl0sImVudiI6eyJaRU5ERVNLX1NVQkRPTUFJTiI6InlvdXItc3ViZG9tYWluIiwiWkVOREVTS19PQVVUSF9DTElFTlRfSUQiOiJ5b3VyLWNvbmZpZGVudGlhbC1jbGllbnQiLCJaRU5ERVNLX09BVVRIX0NMSUVOVF9TRUNSRVQiOiJ5b3VyLW9hdXRoLWNsaWVudC1zZWNyZXQiLCJaRU5ERVNLX09BVVRIX1NDT1BFIjoicmVhZCB3cml0ZSJ9fQ==) · [VS Code](https://vscode.dev/redirect/mcp/install?name=zendesk-mcp&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40markusvankempen%2Fzendesk-mcp-server%22%5D%2C%22env%22%3A%7B%22ZENDESK_SUBDOMAIN%22%3A%22your-subdomain%22%2C%22ZENDESK_OAUTH_CLIENT_ID%22%3A%22your-confidential-client%22%2C%22ZENDESK_OAUTH_CLIENT_SECRET%22%3A%22your-oauth-client-secret%22%2C%22ZENDESK_OAUTH_SCOPE%22%3A%22read%20write%22%7D%7D) — then set your `ZENDESK_*` credentials in MCP settings.
 
 **Copy-paste setup:** [Bob](./docs/ide/bob-local.md) · [Antigravity](./docs/ide/antigravity-local.md) (no install deeplink yet — use [examples/mcp/](./examples/mcp/README.md)):
 
@@ -176,9 +183,21 @@ Add to your IDE config — copy from [examples/mcp/](./examples/mcp/README.md):
 | Antigravity | [examples/mcp/antigravity-local.json](./examples/mcp/antigravity-local.json) |
 | Claude Desktop | [examples/mcp/claude-desktop-local.json](./examples/mcp/claude-desktop-local.json) |
 
-Or use the **VS Code extension** — it stores your API token in OS keychain and writes MCP config automatically. See [deployments/vscode-extension/README.md](./deployments/vscode-extension/README.md).
+Or use the **VS Code extension** — it stores the OAuth client secret or API token in the OS keychain and writes the MCP config. See [deployments/vscode-extension/README.md](./deployments/vscode-extension/README.md).
 
 Before pushing to GitHub, run `npm run check:secrets` — see [docs/SECURITY.md](./docs/SECURITY.md).
+
+### Local HTTP desk, browser client & live events
+
+Run the TypeScript server in Streamable HTTP mode to use the built-in web desk, client setup hub, and live event/timer stream:
+
+```bash
+MCP_TRANSPORT=http HOST=127.0.0.1 PORT=8787 npx @markusvankempen/zendesk-mcp-server
+```
+
+- **Clients hub & Browser client:** `http://127.0.0.1:8787/clients/` and `http://127.0.0.1:8787/clients/browser.html` (test tickets, any tool, live `GET /mcp?events=*` listening, and countdown/clock timers)
+- **Web desk:** `/health`, `/admin`, `/log`, `/tools`, `/test`, `/help`
+- **MCP endpoints:** `/mcp` (Streamable HTTP), `/sse` (legacy SSE), `/.well-known/mcp/server-card.json`
 
 ---
 
@@ -200,7 +219,7 @@ zendesk-mcp-server-py
 
 | Tool | Description |
 |------|-------------|
-| `create_ticket` | Create ticket with correct requester attribution |
+| `create_ticket` | Create ticket with correct requester attribution (supports optional `idempotency_key`) |
 | `get_ticket` | Get ticket by ID |
 | `update_ticket` | Update status, priority, tags, or comment |
 | `search_tickets` | Zendesk search query syntax |
@@ -217,6 +236,19 @@ zendesk-mcp-server-py
 
 → [Full tool reference with parameters & examples](./docs/reference/TOOLS.md)
 
+### Live events, timers, and streaming tools (TypeScript server)
+
+The TypeScript server registers **33 tools** in total (14 Zendesk ticket/user tools, 2 discovery/schema tools, 11 admin/ops tools, and 6 event/timer/MQTT tools) plus resources, prompts, skills, and MCP extensions (`groups`, `events`, `tasks`, `server-card`, `toolFailure`):
+
+| Tool | Description |
+|------|-------------|
+| `push_log` | Announce a `log.line` event to listening sessions |
+| `start_timer` | Start a countdown (`seconds`) or clock timer |
+| `push_timer` | Stream `timer.tick` / `timer.finished` events on an interval |
+| `stop_timer` | Stop a running timer and announce `timer.stopped` |
+| `set_events` | Enable/disable announced event types (admin) |
+| `set_mqtt` | Configure MQTT broker publishing for announced events (admin) |
+
 ---
 
 ## Deployments
@@ -225,7 +257,8 @@ zendesk-mcp-server-py
 |----------|-----------|-----------|------|
 | VS Code / Cursor / Open VSX | `deployments/vscode-extension/` | stdio via `npx` | [README](./deployments/vscode-extension/README.md) |
 | IBM Code Engine | `deployments/code-engine/` | SSE | [README](./deployments/code-engine/README.md) |
-| watsonx Orchestrate | `deployments/watsonx-orchestrate/` | stdio subprocess | [README](./deployments/watsonx-orchestrate/README.md) · [Scenarios](./docs/guides/SCENARIOS.md) |
+| Vercel | `deployments/vercel/` | HTTP `/mcp` | [README](./deployments/vercel/README.md) |
+| watsonx Orchestrate | `deployments/watsonx-orchestrate/` | `stdio`, `sse`, `streamable_http` | [README](./deployments/watsonx-orchestrate/README.md) · [Scenarios](./docs/guides/SCENARIOS.md) |
 
 ### watsonx Orchestrate — role agents
 
@@ -276,7 +309,12 @@ npm install
 npm run build          # TypeScript server + VS Code extension
 npm run build:server   # TypeScript server only
 npm run build:extension
+
+mise run test-protocol # TypeScript protocol suite (no Zendesk calls)
+mise run test          # protocol suite, then Python tests
 ```
+
+The TypeScript server lists 33 tools on a legacy client (14 Zendesk ticket/user tools, 2 discovery/schema tools, 11 admin/ops tools, and 6 event/timer/MQTT tools), plus resources, prompts, and skills. Auth, groups, events, tasks, and the exact `mise` checks are in [docs/reference/PROTOCOL.md](./docs/reference/PROTOCOL.md). The Python server remains the Zendesk ticket tools.
 
 ---
 
@@ -294,8 +332,12 @@ Never commit `.env` files or API tokens.
 | Variable | Purpose |
 |----------|---------|
 | `ZENDESK_SUBDOMAIN` | Tenant prefix (`mycompany` → `mycompany.zendesk.com`) |
-| `ZENDESK_EMAIL` | Service account email for API auth |
-| `ZENDESK_API_TOKEN` | Zendesk API token |
+| `ZENDESK_EMAIL` | Agent email. Required for the API-token fallback, and for the Python server |
+| `ZENDESK_OAUTH_CLIENT_ID` | OAuth client identifier. The client kind in Zendesk must be **Confidential** |
+| `ZENDESK_OAUTH_CLIENT_SECRET` | OAuth client secret. A Public client cannot use client credentials |
+| `ZENDESK_OAUTH_SCOPE` | Defaults to `read write` (quote as `ZENDESK_OAUTH_SCOPE="read write"` in `.env` files for `mise`/dotenv) |
+| `ZENDESK_API_TOKEN` | API token fallback, used only when OAuth is not set |
+| `ZENDESK_BASE_URL` | Optional API base URL override (e.g. `http://127.0.0.1:8790`) for local mock/fixture testing without live credentials |
 
 ---
 

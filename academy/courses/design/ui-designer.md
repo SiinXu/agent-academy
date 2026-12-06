@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-06
-updated_at: 2026-12-06T03:18:21Z
+updated_at: 2026-12-06T18:43:45Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -440,6 +440,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-context-mcp-air
   needs_credentials: true, writes_external: false
+- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
+  source: https://github.com/mrfentmen/awesome-servers
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: npx -y @mrfentmen/adobe-font-metrics-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] Svg/icons MCP. 320K+ open-source SVG icons: 12 tools, anonymous metadata search; SVG, exports, collections via Pro.
   source: https://github.com/svgicons-com/mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-svgicons-mcp.md
@@ -454,12 +459,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
 - [tool] 3Dicons. Free 3D icons
   source: https://3dicons.co
   license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [mcp] Adobe Commerce MCP. Offline Adobe Commerce PHP docs, config files, bin/magento CLI, Web API and module scaffolding
-  source: https://github.com/commentemeapp/adobe-commerce-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-commentemeapp-adobe-commerce-mcp.md
-  license: MIT
-  install: npx -y @commenteme/adobe-commerce-mcp
   needs_credentials: false, writes_external: false
 
 ## Step 5: Self-check

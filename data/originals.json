@@ -7663,6 +7663,28 @@
 "truncated": false,
 "url": "https://github.com/WorkPodsAgents/local-seo/blob/HEAD/README.md"
 },
+"mcp-app-auditmatic-seo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Hosted SEO MCP server: audits, keywords, backlinks, rank tracking, AI visibility, Search Console.",
+"name": "app.auditmatic/seo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://auditmatic.app/mcp"
+}
+],
+"repository": null,
+"title": "Auditmatic",
+"version": "1.0.0",
+"website": "https://auditmatic.app/features/agent-mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.auditmatic/seo&version=latest"
+},
 "mcp-app-bestappify-shopify-app-store": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -7740,6 +7762,30 @@
 },
 "truncated": false,
 "url": "https://github.com/ByKite/datatoll-mcp/blob/HEAD/README.md"
+},
+"mcp-app-elsinore-tiktok-shop-alerts": {
+"file": "data/originals/mcp-app-elsinore-tiktok-shop-alerts.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Live US TikTok Shop competitor price drops, promo swaps, and new SKU alerts with TikTok links.",
+"name": "app.elsinore/tiktok-shop-alerts",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.elsinore.app/mcp"
+}
+],
+"repository": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts",
+"title": "Elsinore: US TikTok Shop Competitor Price & New-Product Alerts",
+"version": "1.0.0",
+"website": "https://elsinore.app"
+},
+"truncated": false,
+"url": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts/blob/HEAD/README.md"
 },
 "mcp-app-openkrill-seo-audit": {
 "file": "data/originals/mcp-app-openkrill-seo-audit.md",
@@ -8305,6 +8351,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.adslibraryapi/meta-google-tiktok-ads-library-mcp&version=latest"
 },
+"mcp-com-adsmcp-tiktok-ads": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.",
+"name": "com.adsmcp/tiktok-ads",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://adsmcp.com/mcp"
+}
+],
+"repository": null,
+"title": "AdsMCP TikTok Ads",
+"version": "1.0.1",
+"website": "https://adsmcp.com"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.adsmcp/tiktok-ads&version=latest"
+},
 "mcp-com-ahrefs-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -8462,6 +8530,28 @@
 },
 "truncated": false,
 "url": "https://github.com/bgrieco22/ariadne-mcp/blob/HEAD/README.md"
+},
+"mcp-com-autoseooptimizer-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Check a site after launch, read its results and fixes, and run checks from your AI agent.",
+"name": "com.autoseooptimizer/mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://autoseooptimizer.com/platform/api/mcp"
+}
+],
+"repository": null,
+"title": "Auto SEO Optimizer",
+"version": "1.1.0",
+"website": "https://autoseooptimizer.com"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.autoseooptimizer/mcp&version=latest"
 },
 "mcp-com-b2bprofileapi-b2b-shopify-merchant-company-profile-mcp": {
 "kind": "excerpt",
@@ -10312,6 +10402,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mr-bridge/seo-geo-mcp&version=latest"
 },
+"mcp-com-narraseo-narraseo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "See how your site does on Google and in AI answers, fix SEO issues, and plan and write articles.",
+"name": "com.narraseo/narraseo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://app.narraseo.com/api/mcp"
+}
+],
+"repository": null,
+"title": "NarraSEO",
+"version": "1.0.0",
+"website": "https://docs.narraseo.com/hc/en/articles/9898126-ai-assistants-mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.narraseo/narraseo&version=latest"
+},
 "mcp-com-neaticons-icons": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10473,28 +10585,6 @@
 },
 "truncated": false,
 "url": "https://github.com/PostHog/posthog/blob/HEAD/README.md"
-},
-"mcp-com-postlaunchseo-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Check a site after launch, read its results and fixes, and run checks from your AI agent.",
-"name": "com.postlaunchseo/mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://autoseooptimizer.com/platform/api/mcp"
-}
-],
-"repository": null,
-"title": "Post Launch SEO",
-"version": "1.0.1",
-"website": "https://autoseooptimizer.com"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.postlaunchseo/mcp&version=latest"
 },
 "mcp-com-probativegrowth-legal-marketing-data": {
 "file": "data/originals/mcp-com-probativegrowth-legal-marketing-data.md",
@@ -13206,7 +13296,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Scrape Shopify stores: B2B leads, emails, product catalogs, prices & 130+ apps. $0 start, $0.50/1K.",
+"description": "Verify Shopify stores, detect 130+ apps & pixels, extract emails & product catalogs. $0 start.",
 "name": "io.github.CraftCamp1/shopify-store-intel",
 "packages": [],
 "remotes": [
@@ -13214,18 +13304,11 @@
 "headers": [],
 "type": "streamable-http",
 "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"
-},
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://salmon-chaparral--shopify-store-intel.apify.actor/mcp"
 }
 ],
 "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
-"title": "Shopify Store Scraper: Leads, Apps, Products & Emails (MCP)",
-"version": "1.0.3",
+"title": "Shopify Store Scraper: App Detector, Products & Emails (MCP)",
+"version": "1.0.4",
 "website": "https://apify.com/salmon_chaparral/shopify-store-intel"
 },
 "truncated": false,
@@ -14767,7 +14850,7 @@
 "label": "readme",
 "license": "Apache-2.0",
 "record": {
-"description": "Zendesk MCP: 14 tools for AI agents — create, search, assign, comment, and close support tickets.",
+"description": "Zendesk MCP: OAuth/API token, 33 tools, groups, events, and idempotent ticket management.",
 "name": "io.github.markusvankempen/zendesk-mcp",
 "packages": [
 {
@@ -14779,28 +14862,46 @@
 "secret": null
 },
 {
-"description": "Zendesk service account email address used for API authentication",
-"name": "ZENDESK_EMAIL",
-"required": true,
+"description": "Confidential OAuth client identifier. Preferred. Required together with ZENDESK_OAUTH_CLIENT_SECRET unless the API token fallback is set.",
+"name": "ZENDESK_OAUTH_CLIENT_ID",
+"required": null,
 "secret": null
 },
 {
-"description": "Zendesk API token (Admin → Apps and integrations → APIs → Token access)",
+"description": "OAuth client secret. The Zendesk client kind must be Confidential.",
+"name": "ZENDESK_OAUTH_CLIENT_SECRET",
+"required": null,
+"secret": true
+},
+{
+"description": "OAuth scope. Default is read write, with a space between the words.",
+"name": "ZENDESK_OAUTH_SCOPE",
+"required": null,
+"secret": null
+},
+{
+"description": "Agent email. Required only for the API-token fallback.",
+"name": "ZENDESK_EMAIL",
+"required": null,
+"secret": null
+},
+{
+"description": "API token fallback (Admin Center → Apps and integrations → APIs → Token access). Used when OAuth is not set.",
 "name": "ZENDESK_API_TOKEN",
-"required": true,
+"required": null,
 "secret": true
 }
 ],
 "id": "@markusvankempen/zendesk-mcp-server",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.2"
+"version": "1.2.2"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/markusvankempen/zendesk-mcp",
 "title": "Zendesk MCP",
-"version": "1.0.2",
+"version": "1.2.2",
 "website": "https://github.com/markusvankempen/zendesk-mcp#readme"
 },
 "truncated": false,
@@ -17189,6 +17290,30 @@
 "website": "https://techssss.github.io/tiktok-scraper-api-tiktok-shop-no-watermark/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Techssss/tiktok-shop-mcp-server&version=latest"
+},
+"mcp-io-github-toffu-ai-tiktok-ads": {
+"file": "data/originals/mcp-io-github-toffu-ai-tiktok-ads.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Ads MCP: campaign, ad group and ad performance, plus staged edits.",
+"name": "io.github.toffu-ai/tiktok-ads",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.toffu.ai/mcp/tiktok-ads"
+}
+],
+"repository": "https://github.com/toffu-ai/toffu-mcp",
+"title": "TikTok Ads MCP by Toffu",
+"version": "1.0.0",
+"website": "https://toffu.ai/agents"
+},
+"truncated": false,
+"url": "https://github.com/toffu-ai/toffu-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-tomphere-shopify-app-intel-mcp": {
 "kind": "excerpt",
