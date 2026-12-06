@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-05
-updated_at: 2026-12-05T18:47:24Z
+version: 2026-12-06
+updated_at: 2026-12-06T03:18:21Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1762 items
+- minimal: 1763 items
 - 3d: 676 items
 - motion: 657 items
 - editorial: 596 items
@@ -310,6 +310,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
   license: MIT
   install: remote (streamable-http): https://gentleface.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Ibaldo Icons. Your AI has no taste in icons. Lend it yours. 6,325 hand-drawn icons, SVG and code. Free, no key.
+  source: https://github.com/h-ibaldo/ibaldo-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-h-ibaldo-ibaldo-icons.md
+  license: MIT
+  install: remote (streamable-http): https://icons.ibald.ooo/mcp
   needs_credentials: true, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.
   source: https://nodoicons.com/docs/

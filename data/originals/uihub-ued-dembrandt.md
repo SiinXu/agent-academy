@@ -63,6 +63,7 @@ reference is **[docs/usage.md](docs/usage.md)**.
 |---|---|
 | `--dtcg` | W3C design tokens (DTCG) |
 | `--design-md` | DESIGN.md for AI agents |
+| `--dom` | Page structure as YAML for agents to rebuild from |
 | `--tailwind [path]` | Tailwind v4 `@theme` CSS |
 | `--shadcn [path]` | shadcn/ui theme, observed slots only |
 | `--html [path]` | Self-contained HTML report |
@@ -122,7 +123,7 @@ reference is **[docs/usage.md](docs/usage.md)**.
 Extract a preview deployment, compare against a committed baseline, fail the job when tokens moved:
 
 ```yaml
-- uses: dembrandt/dembrandt@v0.44.0
+- uses: dembrandt/dembrandt@v0.45.0
   with:
     url: https://preview.example.com
     baseline: .dembrandt/baseline.json

@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-lead
 description: Agent Academy course for Escalations and lead (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-05
-updated_at: 2026-12-05T18:47:24Z
+version: 2026-12-06
+updated_at: 2026-12-06T03:18:21Z
 source: https://academy.incidental.site/courses/customer-service/support-lead/
 ---
 

@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-05
-updated_at: 2026-12-05T18:47:24Z
+version: 2026-12-06
+updated_at: 2026-12-06T03:18:21Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 

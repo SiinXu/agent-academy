@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-05T18:47:24Z",
+ "updated_at": "2026-12-06T03:18:21Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 204696,
+      "repo_stars": 204810,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 125893,
+      "repo_stars": 126023,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -605,7 +605,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62955,
+      "repo_stars": 63041,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62955,
+      "repo_stars": 63041,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37628,
+      "repo_stars": 37643,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26955,
+      "repo_stars": 26960,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1928,7 +1928,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "4-do-it",
@@ -1991,7 +1991,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2345,
+      "repo_stars": 2418,
       "repo_pushed_at": "2026-12-03",
       "registry_updated_at": "2025-10-16"
      },
@@ -2193,7 +2193,7 @@
      },
      "metrics": {
       "repo_stars": 79,
-      "repo_pushed_at": "2026-11-17",
+      "repo_pushed_at": "2026-12-05",
       "registry_updated_at": "2026-10-13"
      },
      "course_step": "4-do-it",
@@ -2538,6 +2538,69 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-com-gentleface-icons/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-h-ibaldo-ibaldo-icons",
+     "title": "Ibaldo Icons",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Your AI has no taste in icons. Lend it yours. 6,325 hand-drawn icons, SVG and code. Free, no key.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/h-ibaldo/ibaldo-icons",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-h-ibaldo-ibaldo-icons.md",
+     "upstream_raw_url": null,
+     "repo": "h-ibaldo/ibaldo-icons",
+     "author": "io.github.h-ibaldo",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/h-ibaldo/ibaldo-icons/blob/HEAD/README.md",
+      "record": {
+       "description": "Your AI has no taste in icons. Lend it yours. 6,325 hand-drawn icons, SVG and code. Free, no key.",
+       "name": "io.github.h-ibaldo/ibaldo-icons",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://icons.ibald.ooo/mcp"
+        }
+       ],
+       "repository": "https://github.com/h-ibaldo/ibaldo-icons",
+       "title": "Ibaldo Icons",
+       "version": "1.0.1",
+       "website": "https://icons.ibald.ooo"
+      }
+     },
+     "install": "remote (streamable-http): https://icons.ibald.ooo/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-12-06",
+      "registry_updated_at": "2026-12-06"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-06T03:18:21Z",
+     "updated_at": "2026-12-06T03:18:21Z",
+     "checked_at": "2026-12-06T03:18:21Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-h-ibaldo-ibaldo-icons/",
      "source": "mcp-registry"
     },
     {
@@ -3226,7 +3289,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 159290,
+      "repo_stars": 159477,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3271,7 +3334,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 159290,
+      "repo_stars": 159477,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3316,7 +3379,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 62955,
+      "repo_stars": 63041,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3361,7 +3424,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3406,7 +3469,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3451,7 +3514,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3496,7 +3559,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43235,
+      "repo_stars": 43249,
       "repo_pushed_at": "2026-12-02"
      },
      "course_step": "3-learn-rules",
@@ -3541,7 +3604,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37628,
+      "repo_stars": 37643,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3586,7 +3649,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37628,
+      "repo_stars": 37643,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3631,7 +3694,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37628,
+      "repo_stars": 37643,
       "repo_pushed_at": "2026-12-05"
      },
      "course_step": "3-learn-rules",
@@ -3676,7 +3739,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 26955,
+      "repo_stars": 26960,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
