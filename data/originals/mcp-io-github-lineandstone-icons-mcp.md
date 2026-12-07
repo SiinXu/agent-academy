@@ -1,72 +1,65 @@
-# LINE & STONE Icon Picker — MCP server
+# Picker by LINE & STONE
 
-Let your AI coding assistant find the right icon by meaning and insert a real one — no hand-drawn SVG, no guessing names.
+Built for AI workflows. When an AI assistant writes your UI, it often mixes icons from several libraries. Picker finds the mix and makes every icon come from one library: Lucide, Heroicons, Tabler, Phosphor, Feather, Material or LINE & STONE.
 
-Ask *"add a pause button to each agent card"* and your assistant searches LINE & STONE, picks `agent-pause`, and pastes the SVG (or `<LsAgentPause />` if you use our React / Vue package).
+> 1.0 beta. Install with `npx -y @lineandstone/icons-mcp@next`. The current stable release is Icon Picker 0.3.x.
 
-- **Line icons on one 24 px grid**, round caps and joins, in **1, 1.25 and 1.5 px** strokes.
-- **Search by meaning**: names, natural English titles and keywords for every icon.
-- **100 free icons** work right away, no account, no API key (50 of them open source under CC BY 4.0).
-- **The full set** (1,877 icons in 17 categories, including AI & Agents and Oriental Living) unlocks automatically from the download you already bought — locally, offline.
-- Works with Cursor, Claude Code, Claude Desktop, VS Code (Copilot agent mode), Windsurf and any MCP client.
+**Claude Code plugin:** `/plugin install picker --marketplace lineandstone/picker`
 
-## Install (one click)
+## How it works
 
-| App | How |
-|---|---|
-| **Claude Desktop** | Download [lineandstone-icons.mcpb](https://github.com/lineandstone/icons-mcp/releases/latest/download/lineandstone-icons.mcpb) and double-click it. Nothing else to install. |
-| **Cursor** | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=lineandstone-icons&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBsaW5lYW5kc3RvbmUvaWNvbnMtbWNwIl19) |
-| **VS Code** (Copilot agent mode) | [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522lineandstone-icons%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522-y%2522%252C%2522%2540lineandstone%252Ficons-mcp%2522%255D%257D) |
-| **Claude Code** | `claude mcp add lineandstone-icons -- npx -y @lineandstone/icons-mcp` |
-| **Every app at once** | In a terminal: `npx -y @lineandstone/icons-mcp setup` — adds the tool to Cursor, Claude Code, Claude Desktop, Windsurf and VS Code, whichever you have. |
+1. Say **"unify the icons"** to your assistant.
+2. It answers in one line, for example: *Will unify 23 icon uses in 9 files to Lucide; 3 without a sure match stay as they are. Continue?*
+3. Say yes. It edits the files and tells you how to undo.
 
-Cursor, VS Code, Claude Code and `setup` need [Node.js](https://nodejs.org) 18 or later. Claude Desktop does not.
+After that, Picker remembers the project's icon style (library, size, stroke width). Whenever your assistant writes new UI, it checks the icons against that style and tells you in one line only if something is off.
 
-Or just tell your assistant: *"Install the LINE & STONE icons MCP server: run `npx -y @lineandstone/icons-mcp setup`."*
+After every unify or fix, your assistant answers in one line with a **before/after link**. It opens a page on your computer (`.picker/report.html`) with three columns: what Picker unified, what it left on purpose (status colours, demo areas, places you chose to leave), and what is worth a look. Each run is also added to `.picker/CHANGES.md`, so your team sees what changed. Open the latest page any time with `npx -y @lineandstone/icons-mcp report`. If your app runs on a local dev server, the page shows your own screens before and after, with each changed place marked (taken with the Chrome or Edge already on your computer; the images stay in `.picker/screens/`).
 
-<details><summary>Manual config</summary>
+Every piece of work is also added to `.picker/timeline.jsonl` (when the style was set, what was unified or fixed, what each check found, what was undone), so a project keeps the whole story of what Picker did for it.
 
-```json
-{
-  "mcpServers": {
-    "lineandstone-icons": { "command": "npx", "args": ["-y", "@lineandstone/icons-mcp"] }
-  }
-}
-```
-Cursor: `~/.cursor/mcp.json` · Claude Desktop: `claude_desktop_config.json` · Windsurf: `~/.codeium/windsurf/mcp_config.json`. VS Code uses `"servers"` instead of `"mcpServers"` and adds `"type": "stdio"`.
-</details>
+The buttons on the before/after page work right away: **Leave** leaves that one place as it is and Picker stops reporting it (it is noted in `.picker/STYLE.md` as an allowed exception), **Fix** puts in the value from your style (Pro), and **Undo** takes either back. There is no "submit" step. The page talks only to Picker on your own computer (`127.0.0.1`, with a one-time key that other web pages cannot read); nothing goes online. The buttons work while your AI tool is open; to open the page with working buttons at any other time, run `npx -y @lineandstone/icons-mcp report` in the project folder.
 
-## Unlock the full set (buyers): nothing to set up
+Changed your mind? Say **"undo"**: Picker puts back its latest change (a fix, a unify, or a change to the project style), one change per call, newest first. It keeps the files as they were in `.picker/undo/` on your computer (the last 20 changes) and never overwrites a file you edited again since, unless you say so.
 
-Keep your LINE & STONE download in **Downloads** (or on the Desktop) — the `.zip` as it arrived, or the unzipped folder, any tier. The tool finds it the first time your assistant asks for an icon. When you download a newer version, it switches to the newest one.
+Picker never edits your code by itself. If the project has no Git history or uncommitted changes, your assistant will suggest a backup first.
 
-Keep it somewhere else? Run `npx -y @lineandstone/icons-mcp setup /path/to/download`, choose the folder in Claude Desktop's extension settings, or set `LS_ICONS_DIR` yourself.
+## Privacy
 
-Not unlocking? Ask your assistant *"why are LINE & STONE icons locked?"* — the tool tells it where it looked and what to do. Or run `npx -y @lineandstone/icons-mcp --check`.
+Full policy: https://lineandstoneco.com/legal/privacy/#picker
 
-Icons are read from your own disk. Nothing is uploaded, and the tool never contacts our servers. On macOS your app may ask once for access to Downloads; allow it so the tool can see your download.
+- The project scan runs **on your computer**. Your code, file names and paths never leave it.
+- To unify, Picker sends the Picker server only: icon names, which library they come from, the target library, your licence code (stored only as a salted hash), a random install id and the Picker version.
+- The project style is kept on your computer. With Pro or Team it is also saved with your licence (only the library, size and stroke width), so your other computers and your team use the same style. Checking icons against it runs on your computer.
+- Searching and inserting LINE & STONE icons, and unlocking a purchased LINE & STONE download, work offline.
+- Checking colours, spacing and the project style uses rules from Picker's server (picker-api.lineandstoneco.com); colour values are not sent. The last rules are kept on your computer, encrypted, so checking goes on when the server cannot be reached (only updates pause). Pro and Team keep fixing offline for 7 days after the licence was last confirmed.
+- With Pro or Team, the shared project style is stored under a one-way hash of the project (of its Git remote, or its folder), never its name or path. In a cloud coding session with limited internet, add that address to the session's allowed hosts. Behind a proxy (HTTPS_PROXY set), Picker restarts itself with Node's proxy support turned on (NODE_USE_ENV_PROXY=1, Node 22.21+ or 24.5+).
+- To keep demo screens or examples out of the project style, list them in a `.pickerignore` file (one path or glob per line), or wrap them in `picker-ignore-start` / `picker-ignore-end` comments, or add `data-picker-ignore` to the element.
 
-**Team / Dev:** if `@lineandstone/icons-react` or `@lineandstone/icons-vue` is in your project's `package.json`, the tool returns component code (`<LsAgentPause size={20} strokeWidth={1} />`) instead of inline SVG.
+## Plans
 
-## What your assistant can do
+- **Free**: search and insert icons, scan and check icons, colours and spacing without limits. Picker shows where something is out of style and, if you ask, a preview of the fix (the before/after page, nothing changed); applying it is Pro. The style file and the rules Picker writes for your AI hold the icon library and main colours.
+- **Pro**: remembers your full project style, writes every value into the rules your AI reads (CLAUDE.md, AGENTS.md), and checks and fixes every change against it: icons, colours, spacing, corners and font sizes. A new value can be made part of the style in one step ("make it a rule"). Any library, up to 3 computers. A computer unused for 30 days frees its place by itself; to free one now, ask your assistant to list your Picker computers and remove one.
+- **Team**: from 1 seat, 2 computers per seat, one shared project style. You get one licence code per seat; the whole team can use any of them, they all count together. To bring in a teammate, ask your assistant for a **Picker team invite link** and send it to them: they open it, then click Confirm when their AI app asks (the licence code itself never needs to be shared). Ask it to list the team's computers to see who uses it, or remove one. Computers unused for 30 days free their place automatically.
 
-| Tool | What it does |
-|---|---|
-| `search_icons` | Find icons by meaning ("checkout basket", "low battery", "stop the agent"); shows whether each is free, licensed or locked |
-| `get_icon` | Return one icon as SVG (1 / 1.25 / 1.5 px, any size) or React / Vue usage |
-| `map_icons` | Map icon names from Lucide, Heroicons, Tabler, Phosphor, Feather or Material (also react-icons names like `HiOutlineXMark`) to LINE & STONE in one call: exact, close or none |
-| `list_categories` | List categories and how many icons you can use |
+Activating: tell your assistant "activate Picker". It opens a page in your browser; click Confirm. Or paste the licence code from the purchase email ("activate Picker with …"), or enter it in the Claude Desktop extension settings.
 
-Locked icons return a preview and a link instead of artwork, so your assistant won't fake one.
+If you stop paying, nothing is taken away: your project style (`.picker/STYLE.md`) and the rules Picker wrote for your AI stay in your project and keep working, and checking stays free.
 
-### Switching from another icon library
+## Tools
 
-Ask your assistant: *"Replace all the icons in this project with LINE & STONE."* It calls `map_icons` with every imported name, swaps each import for the LINE & STONE component, and leaves any icon without a match (for example brand logos) in place and tells you which ones. The name table (`data/aliases.json`) covers the everyday interface icons of Lucide, Heroicons, Tabler, Phosphor, Feather and Material Symbols; "close" means the nearest LINE & STONE symbol, which looks a little different.
+`search_icons`, `get_icon`, `map_icons`, `list_categories` (unchanged from Icon Picker 0.3.x), `audit_icons`, `unify_icons`, `propose_style` / `confirm_style` (remember the project style), `audit_tokens`, `unify_tokens`, `fix_style`, `add_rule`, `preview_kit`, `undo` (puts back Picker's latest change), `check_ui` (once per finished task, checks what changed since the last commit against the project style: icons, colours, spacing, corners, font sizes; answers "OK" when all is fine and never repeats itself), `set_style`, `picker_status`, `picker_activate`, `picker_team`.
+
+`setup` also adds an end-of-task hook (`npx -y @lineandstone/icons-mcp check`) in the apps that have one: Claude Code, Codex, Cursor, Gemini CLI, Windsurf / Devin and VS Code (Copilot). The check then runs on your computer when the assistant finishes a task, without the assistant calling a tool. It stays silent when nothing is wrong, so a clean change costs no AI tokens. Codex asks you once to approve it (`/hooks`). In apps without hooks (Cline, Claude Desktop) the assistant calls the check itself. To turn it off, remove the line from the app's hook file (`~/.claude/settings.json`, `~/.codex/hooks.json`, `~/.cursor/hooks.json`, `~/.gemini/settings.json`, `~/.config/devin/config.json`, `~/.copilot/hooks/picker.json`).
+
+## Uninstall
+
+`npx -y @lineandstone/icons-mcp uninstall [project folder]` takes Picker off this computer: its server entry and end-of-task check in every AI app (files Picker created are deleted; in shared files only Picker's lines go), and its settings folder. Given a project folder (or run inside one), it also removes `.picker/` and the "Project style (kept by Picker)" section from CLAUDE.md, AGENTS.md and GEMINI.md. Nothing else is touched; a test checks that home and project end up byte-for-byte as they were before setup.
+
+## Feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/lineandstone/picker/issues/new). Please don't paste licence keys or private code.
 
 ## Licences
 
-- **Code**: MIT (see `LICENSE`).
-- **Free icons**: credit `Icons by LINE & STONE - lineandstoneco.com` in your README or credits. The 50 Essentials are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (use anywhere, including open source); the other 50 use the LINE & STONE Free License 1.0 (no redistribution as icons, no logos, no AI training). Details: `LICENSE-ICONS-FREE.txt`.
-- **Paid icons**: never shipped in this package; they stay under the licence you bought. Get the full set at [lineandstoneco.com](https://lineandstoneco.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=icons-mcp).
-
-LINE & STONE — From stone to work. · lineandstoneco@gmail.com
+Code: MIT (see LICENSE). LINE & STONE free icons: see LICENSE-ICONS-FREE.txt. When you unify to an open-source library, that library's own licence applies (Lucide ISC; Heroicons, Tabler, Phosphor, Feather MIT; Material Icons Apache 2.0) and Picker reports it with the result. The names "Picker" and "LINE & STONE" and the logo are trademarks and are not covered by the MIT licence (see TRADEMARKS.md).

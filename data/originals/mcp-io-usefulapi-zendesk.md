@@ -218,7 +218,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Wufoo](servers/wufoo/) | forms-surveys | 22 | API token | [servers/wufoo/](servers/wufoo/) |
 | [Lightspeed Retail (R-Series)](servers/lightspeed-r-series/) | ecommerce | 25 | OAuth | [servers/lightspeed-r-series/](servers/lightspeed-r-series/) |
 | [Lightspeed Retail (X-Series)](servers/lightspeed-x-series/) | ecommerce | 34 | OAuth | [servers/lightspeed-x-series/](servers/lightspeed-x-series/) |
-| [FreeAgent](servers/freeagent/) | billing | 31 | OAuth | [servers/freeagent/](servers/freeagent/) |
+| [FreeAgent](servers/freeagent/) | billing | 32 | OAuth | [servers/freeagent/](servers/freeagent/) |
 | [Airbrake](servers/airbrake/) | observability | 17 | API token | [servers/airbrake/](servers/airbrake/) |
 | [ChurchSuite](servers/churchsuite/) | crm | 33 | API token | [servers/churchsuite/](servers/churchsuite/) |
 | [Cin7 Core](servers/cin7-core/) | ecommerce | 21 | API token | [servers/cin7-core/](servers/cin7-core/) |

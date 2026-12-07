@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-07
-updated_at: 2026-12-07T03:34:09Z
+updated_at: 2026-12-07T23:50:13Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -194,17 +194,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: uvx tiktok-shop-mcp
   needs_credentials: true, writes_external: false
-- [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
-  source: https://github.com/superagnt/plugins
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
-  needs_credentials: true, writes_external: false
 - [mcp] Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1). Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
   source: https://github.com/brajendrak00068/agentic-ai-video-production
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-livecore-ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast.md
   license: MIT
   install: remote (streamable-http): https://api.livecore.ai/api/v1/misc/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
+  source: https://github.com/superagnt/plugins
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
   needs_credentials: true, writes_external: false
 - [mcp] TikTok Ads MCP Server. TikTok Ads management — CRUD, async reports, targeting, and media uploads
   source: https://github.com/cesteral/mcp-open-advertising

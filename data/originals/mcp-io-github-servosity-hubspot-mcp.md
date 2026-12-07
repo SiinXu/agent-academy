@@ -13,6 +13,7 @@ Free, open source, runs on your laptop. A local SQLite mirror lets your agent an
 [![MCP](https://img.shields.io/badge/MCP-compatible-1f6feb.svg)](https://modelcontextprotocol.io)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-spec-2E7D32.svg)](https://agentskills.io)
 ![Status](https://img.shields.io/badge/status-beta-yellow.svg)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Servosity/msp-skills/badge)](https://scorecard.dev/viewer/?uri=github.com/Servosity/msp-skills)
 
 [![Run your MSP tools by asking - 14-second demo](./docs/assets/video/hero-14s.gif)](https://msp-skills.compoundingteams.com/)
 
@@ -182,27 +183,27 @@ Prefer a guided version? The [concierge](./skills/_meta) does the same from insi
 
 **Or install a specific connector.** The **Servosity** prompt:
 
-> Install the Servosity Skill and MCP server from Servosity/msp-skills in this agent workspace. If this workspace uses a POSIX shell (macOS, Linux, WSL, or Bash), run `bash <(curl -fsSL https://raw.githubusercontent.com/Servosity/msp-skills/main/skills/servosity/install.sh)`. If it uses Windows PowerShell, run `iwr -useb https://raw.githubusercontent.com/Servosity/msp-skills/main/skills/servosity/install.ps1 | iex`. Then authenticate with `SERVOSITY_MSP_TOKEN=<your-partner-token> servosity-cli doctor` and run `servosity-cli --help` to explore.
+> Install the Servosity Skill and MCP server from Servosity/msp-skills in this agent workspace. If this workspace uses a POSIX shell (macOS, Linux, WSL, or Bash), run `bash <(curl -fsSL https://raw.githubusercontent.com/Servosity/msp-skills/servosity-v0.6.18/skills/servosity/install.sh)`. If it uses Windows PowerShell, run `iwr -useb https://raw.githubusercontent.com/Servosity/msp-skills/servosity-v0.6.18/skills/servosity/install.ps1 | iex`. Then authenticate with `SERVOSITY_MSP_TOKEN=<your-partner-token> servosity-cli doctor` and run `servosity-cli --help` to explore.
 
 And the **ConnectWise PSA (Manage)** prompt:
 
-> Install the ConnectWise PSA (Manage) Skill and MCP server from Servosity/msp-skills in this agent workspace. If this workspace uses a POSIX shell (macOS, Linux, WSL, or Bash), run `bash <(curl -fsSL https://raw.githubusercontent.com/Servosity/msp-skills/main/skills/connectwise-manage/install.sh)`. If it uses Windows PowerShell, run `iwr -useb https://raw.githubusercontent.com/Servosity/msp-skills/main/skills/connectwise-manage/install.ps1 | iex`. Then authenticate per the README and run `connectwise-manage-cli --help` to explore.
+> Install the ConnectWise PSA (Manage) Skill and MCP server from Servosity/msp-skills in this agent workspace. If this workspace uses a POSIX shell (macOS, Linux, WSL, or Bash), run `bash <(curl -fsSL https://raw.githubusercontent.com/Servosity/msp-skills/connectwise-manage-v0.2.8/skills/connectwise-manage/install.sh)`. If it uses Windows PowerShell, run `iwr -useb https://raw.githubusercontent.com/Servosity/msp-skills/connectwise-manage-v0.2.8/skills/connectwise-manage/install.ps1 | iex`. Then authenticate per the README and run `connectwise-manage-cli --help` to explore.
 
-The same prompt works for **every connector in the table above** - swap the skill name and slug. If your agent can't run shell, use Path B below.
+The same prompt works for **every connector in the table above** - use the install line on that connector's page, which points at its current release (swapping only the name breaks the link). If your agent can't run shell, use Path B below.
 <!-- install-featured:end -->
 
 ### Path B - run the installer yourself
 
-**On macOS / Linux** (swap the slug for any connector in the table above):
+**On macOS / Linux** (for any other connector, copy the line from its page in the table above; each points at that connector's current release):
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/servosity/msp-skills/main/skills/servosity/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/servosity/msp-skills/servosity-v0.6.18/skills/servosity/install.sh)
 ```
 
 **On Windows (PowerShell):**
 
 ```powershell
-iwr -useb https://raw.githubusercontent.com/servosity/msp-skills/main/skills/servosity/install.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/servosity/msp-skills/servosity-v0.6.18/skills/servosity/install.ps1 | iex
 ```
 
 Each installer drops both the CLI and the MCP server, so you can use the Skill (Claude Code / Codex) and the MCP server (Claude Desktop / ChatGPT / Cursor / etc.) from one install. For Claude Desktop, ChatGPT, Cursor, Windsurf, Cline, Continue, Gemini, or Copilot wire-up, see [docs/which-agent.md](./docs/which-agent.md) and each skill's `mcp-install.md`.
@@ -394,8 +395,4 @@ Yes - all of them. Each speaks MCP (some natively, some via an extension or mark
 
 No. The recommended install path is to paste one sentence into Claude Code or Codex - your agent reads `SKILL.md` and does the install. The fallback is a one-line installer per OS (bash or PowerShell). Neither path requires writing code, editing JSON in a text editor, or installing Node, Python, Docker, or a database. You will need to enter API credentials your PSA or backup tool gives you.
 
-### Will this hit my vendor's API rate limits?
-
-Almost never. Each connector syncs your data into a local SQLite mirror once, then incrementally; subsequent questions (triage, SLA breaches, client cards, cross-client analytics) run against the local mirror, not the live API. The big-batch QBR queries that get you 429'd with API-passthrough tools become a single SQL join here.
-
-### How is this different from my vendor's b
+#

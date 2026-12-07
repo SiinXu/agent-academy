@@ -2,7 +2,7 @@
 
 <!-- mcp-name: com.hasdata/tiktok -->
 
-A hosted [TikTok MCP server](https://hasdata.com/mcp/tiktok?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp&utm_content=readme-intro) that gives Claude, Cursor, Windsurf and any other MCP client four read-only TikTok tools. Look up a public profile, walk an account's videos, read the comments on a video, and search TikTok for videos or creators, all as structured JSON, with no TikTok developer account and no OAuth.
+A hosted [TikTok MCP server](https://hasdata.com/mcp/tiktok?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp&utm_content=readme-intro) that gives Claude, Cursor, Windsurf and any other MCP client six read-only TikTok tools. Look up a public profile, walk an account's videos, read the comments on a video, pull a video's timed transcript, search TikTok for videos or creators, and list the videos on a keyword's discover page, all as structured JSON, with no TikTok developer account and no OAuth.
 
 It reads public data that a signed-out visitor can see. It does not sign in, post, or act as an account.
 
@@ -15,8 +15,7 @@ https://mcp.hasdata.com/mcp?apis=tiktok
 [![Glama score](https://glama.ai/mcp/servers/HasData/tiktok-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/tiktok-mcp)
 [![tool contract](https://github.com/HasData/tiktok-mcp/actions/workflows/contract.yml/badge.svg)](https://github.com/HasData/tiktok-mcp/actions/workflows/contract.yml)
 [![MCP](https://img.shields.io/badge/MCP-remote%20%7C%20streamable%20HTTP-6366f1?style=flat-square)](https://modelcontextprotocol.io)
-[![Tools](https://img.shields.io/badge/tools-4-10b981?style=flat-square)](#tools)
-- [Prompts and resources](#prompts-and-resources)
+[![Tools](https://img.shields.io/badge/tools-6-10b981?style=flat-square)](#tools)
 [![npm](https://img.shields.io/npm/v/@hasdata/tiktok-mcp?style=flat-square&logo=npm&label=npm&color=cb3837)](https://www.npmjs.com/package/@hasdata/tiktok-mcp)
 [![PyPI](https://img.shields.io/pypi/v/hasdata-tiktok-mcp?style=flat-square&logo=pypi&logoColor=white&label=PyPI&color=3775a9)](https://pypi.org/project/hasdata-tiktok-mcp/)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
@@ -27,6 +26,7 @@ https://mcp.hasdata.com/mcp?apis=tiktok
 - [Quick start](#quick-start)
 - [Example prompts](#example-prompts)
 - [Tools](#tools)
+- [Prompts and resources](#prompts-and-resources)
 - [Errors and failure paths](#errors-and-failure-paths)
 - [Pricing, free tier and limits](#pricing-free-tier-and-limits)
 - [Tool selection](#tool-selection)
@@ -82,7 +82,7 @@ For the config-file route, Claude Desktop loads only local (stdio) servers, so i
 }
 ```
 
-Python instead of Node? Swap the launcher for the PyPI package, which `uvx` runs without a manual install:
+For Python instead of Node, swap the launcher for the PyPI package, which `uvx` runs without a manual install:
 
 ```json
 {
@@ -228,6 +228,18 @@ Prompts, not code. Paste one in and the agent picks the tool itself. Each is ann
 
 *Four calls, 40 credits. One search, then one profile each. Every author in a search result carries a link straight to its profile endpoint, so the agent never has to guess a handle.*
 
+> Here is a video URL. Pull its transcript and give me the three main points, each with the second it starts at.
+
+*One call, 10 credits. The transcript tool takes the URL as it is and returns timed segments plus the full text.*
+
+> Show me what TikTok puts on its discover page for "cold brew coffee" in the US and rank the creators behind those videos by followers.
+
+*One call, 10 credits. A discover page comes back as 30 videos, and every author on it already carries follower and like totals.*
+
+> Take the three most-played videos on that discover page that have captions and tell me what each one actually says.
+
+*Three more calls, 30 credits. A video with a caption track carries a `subtitles` array, so the agent picks videos that have a transcript before it spends a call on one.*
+
 Paging costs a call each time. A creator audit that reads a profile then walks five pages of videos is six calls and 60 credits. The free tier goes further on narrow questions than on open-ended crawls.
 
 ## Tools
@@ -235,15 +247,17 @@ Paging costs a call each time. A creator audit that reads a profile then walks f
 | Tool | What it returns |
 | --- | --- |
 | `hasdata_tiktok_comments_getTikTokComments` | Fetches the comments on a public TikTok video by its numeric video id, or the replies to a specific comment when commentId is given. 10 credits a call |
-| `hasdata_tiktok_posts_getTikTokPosts` | A page of ~35 videos plus a `nextPageToken`; pass that token back to walk the account history one page at a time. 10 credits a call |
+| `hasdata_tiktok_discover_getTikTokDiscover` | The 30 videos TikTok shows on its discover page for a keyword, each with its author's follower and like totals, plus a `nextPageToken`. 10 credits a call |
+| `hasdata_tiktok_posts_getTikTokPosts` | A page of ~30 videos plus a `nextPageToken`. Pass that token back to walk the account history one page at a time. 10 credits a call |
 | `hasdata_tiktok_profile_getTikTokProfile` | Fetches a public TikTok profile by username (handle) and returns nickname, biography, bio link, avatar URLs, verified/private flags, account creation time, and…. 10 credits a call |
 | `hasdata_tiktok_search_getTikTokSearch` | Searches TikTok by keyword and returns either videos (with description, hashtags, mentions, like/comment/share/play counts, cover and playable video URLs, music, and…. 10 credits a call |
+| `hasdata_tiktok_transcript_getTikTokTranscript` | The timed transcript of a public video by video id or URL, in the caption track's original language or translated by TikTok into another. 10 credits a call |
 
-Four tools, all read-only. Samples below are trimmed from real calls, and the numbers in them move as TikTok updates. Read them as shapes. Each tool name links to its endpoint reference, which carries the full field list.
+Six tools, all read-only. Samples below are trimmed from real calls, and the numbers in them move as TikTok updates. Read them as shapes. Each tool name links to its endpoint reference, which carries the full field list.
 
 The samples are the payload, not the whole response. A `tools/call` result carries one text block, and that text is itself JSON holding `url`, `status`, `text` and `json`, with the scraped data under `json`. From a raw JSON-RPC response the path is `result.content[0].text`, parsed, then `.json`. A chat client unwraps that for you and code talking to the endpoint directly does not.
 
-Handles, video ids and comment ids chain together. A profile links to its posts, every post carries its own video id for the comments tool, and every author in comments and search results carries a `hasdataLink` to its profile and a `hasdataPostsLink` to its videos. An agent walks from a keyword to a creator to a video to its comments without ever constructing a URL.
+Handles, video ids and comment ids chain together. A profile links to its posts, every post carries its own video id for the comments and transcript tools, and every author in comments, search and discover results carries a `hasdataLink` to its profile and a `hasdataPostsLink` to its videos. An agent walks from a keyword to a creator to a video to its comments or its transcript without ever constructing a URL.
 
 ### Get TikTok profile
 
@@ -361,6 +375,88 @@ With `type: video` the response holds videos in the same shape the posts tool re
 }
 ```
 
+### Get TikTok discover videos
+
+[`hasdata_tiktok_discover_getTikTokDiscover`](https://docs.hasdata.com/apis/tiktok/discover?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp)
+
+The videos TikTok lists on its discover page for a keyword.
+
+| Parameter | Type | Required | Notes |
+| :--- | :--- | :--- | :--- |
+| `keyword` | string | yes | The discover page keyword, as words or as the page slug. `cold brew coffee` resolves to `tiktok.com/discover/cold-brew-coffee` |
+| `country` | string | | Country whose TikTok users see the videos, one of 26 two-letter codes such as `US`, `GB`, `DE`, `BR` or `JP`. Without it any country is used |
+| `nextPageToken` | string | | The `pagination.nextPageToken` from the previous response, sent together with the same `keyword`. Omit it for the first page |
+
+One call returns 30 videos plus `pagination.nextPageToken` for the next page. A video has the shape the posts tool returns, with `id`, `description`, `url`, `createTime`, `duration`, the media URLs, `music`, and the `likes`, `comments`, `shares`, `plays` and `collects` counts as integers. Most videos also carry `categories`, the topic labels TikTok files the video under. The `author` block holds `followers`, `follows`, `likes` and `videos` next to the `hasdataLink` and `hasdataPostsLink`, so ranking the creators on a page takes no profile calls. Pages can repeat a video, so key on `id` when you walk more than one.
+
+> Only keywords that have a discover page work. A phrase TikTok has no page for still comes back with `requestMetadata.status` set to `ok`, with an `error` string naming the slug it tried and no `videos` key. Test for `videos`, and fall back to the search tool for free text.
+
+```json
+{
+  "id": "7655077406566255902",
+  "description": "How to make Cold Brew AT HOME! Let us know if you plan to try this. #coffee #coldbrew #homebrew #baltimore #morningmugscoffee",
+  "createTime": "2026-06-24T21:30:20.000Z",
+  "url": "https://www.tiktok.com/@morningmugscoffee/video/7655077406566255902",
+  "duration": 79,
+  "likes": 6237,
+  "comments": 106,
+  "shares": 554,
+  "plays": 121500,
+  "collects": 2781,
+  "categories": ["Drinks", "Food & Drink", "Lifestyle"],
+  "author": {
+    "username": "morningmugscoffee",
+    "nickname": "Morning Mugs Coffee",
+    "followers": 18900,
+    "likes": 570000,
+    "videos": 490,
+    "hasdataLink": "https://api.hasdata.com/scrape/tiktok/profile?handle=morningmugscoffee",
+    "hasdataPostsLink": "https://api.hasdata.com/scrape/tiktok/posts?handle=morningmugscoffee"
+  }
+}
+```
+
+### Get TikTok transcript
+
+[`hasdata_tiktok_transcript_getTikTokTranscript`](https://docs.hasdata.com/apis/tiktok/transcript?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp)
+
+The timed transcript of a public video, in its original language or translated.
+
+| Parameter | Type | Required | Notes |
+| :--- | :--- | :--- | :--- |
+| `videoId` | string | yes, or `url` | The numeric id of the video. Keep it a string, for the 64-bit reason given under the comments tool |
+| `url` | string | yes, or `videoId` | The TikTok video URL, in place of `videoId` |
+| `language` | string | | Transcript language, such as `en`, `eng-US` or `es`. Without it the track in the video's original language comes back. A language the video has no track for is translated by TikTok |
+
+`transcript` is the list of timed segments, each with `startMs`, `endMs` and `text`. `transcriptInfo` names the `language` of the track and joins the segments into one `text`, and on a translated transcript it adds `translatedFrom` with the original language. `availableTranscripts` lists the video's own caption tracks, each with a `language`, a `source` such as `ASR` for TikTok's speech recognition, a `selected` flag and a `hasdataLink` that requests that track. The response also carries `post`, the video itself with its description, author, music and counts, so one call answers what was said and how the video performed.
+
+A video in a posts or discover response carries a `subtitles` array when TikTok has a caption track for it, and each entry there links to this tool. Read that array before spending a call.
+
+> Not every video has a caption track. A video without one still comes back with `requestMetadata.status` set to `ok`, with an `error` string saying it has no transcript and no `transcript` key. Sending neither `videoId` nor `url` is rejected with a 422 that names both fields.
+
+```json
+{
+  "transcriptInfo": {
+    "language": "eng-US",
+    "text": "Give you this 30,000 dollar car for the burger. This car is worth 30 grand? What am I gonna do with this car? …"
+  },
+  "transcript": [
+    { "startMs": 60, "endMs": 2880, "text": "Give you this 30,000 dollar car for the burger." },
+    { "startMs": 3460, "endMs": 4860, "text": "This car is worth 30 grand?" },
+    { "startMs": 4861, "endMs": 6141, "text": "What am I gonna do with this car?" }
+  ],
+  "availableTranscripts": [
+    {
+      "language": "eng-US",
+      "languageCode": "en",
+      "source": "ASR",
+      "selected": true,
+      "hasdataLink": "https://api.hasdata.com/scrape/tiktok/transcript?videoId=7677375185028271391&language=eng-US"
+    }
+  ]
+}
+```
+
 ## Prompts and resources
 
 The server ships 2 prompts, ready-made workflows a client can offer instead of making the user compose a tool call.
@@ -370,13 +466,12 @@ The server ships 2 prompts, ready-made workflows a client can offer instead of m
 | `tiktok_trend` | See what is being posted on TikTok about a topic. |
 | `tiktok_profile` | Look up a public TikTok profile. |
 
-Alongside them the server exposes one resource, the accepted values of the single parameter that takes a fixed list. Reading it is cheaper than learning the vocabulary from a rejected call, and it costs no credits.
+Alongside them the server exposes 2 resources, one per parameter whose accepted values are a fixed list. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://tiktok/<parameter>`.
 
 | Parameter | Values | What it selects |
 | --- | ---: | --- |
-| `type` | 2 | What to search for — videos or users. Defaults to video. |
-
-Its URI is `hasdata://tiktok/type`.
+| `country` | 26 | Country whose TikTok users see the videos. |
+| `type` | 2 | What to search for, videos or users. Defaults to video. |
 
 Both lists are served without an API key, so a client can read them before a user has signed up.
 
@@ -384,13 +479,13 @@ Both lists are served without an API key, so a client can read them before a use
 
 Your client almost never sees an HTTP error code from a tool call. The MCP layer answers 200 and puts the failure inside the result, with `isError` set to `true` and the reason as text. The agent reads a message where you might expect a status line.
 
-**A wrong key surfaces as tool output, not as a failed connection.** `tools/list` accepts any non-empty key and returns all four tools, so the client completes its handshake and shows green. The first tool call then comes back with `isError: true` and the text `HasData API error: 401 Unauthorized`. Watch for that string, because nothing earlier in the flow reports the problem.
+**A wrong key surfaces as tool output, not as a failed connection.** `tools/list` accepts any non-empty key and returns all six tools, so the client completes its handshake and shows green. The first tool call then comes back with `isError: true` and the text `HasData API error: 401 Unauthorized`. Watch for that string, because nothing earlier in the flow reports the problem.
 
 **A missing key is the one real HTTP error.** Authorization runs before any tool, and the connection itself fails with 401. CORS headers are present, and a browser client reads the status and not an opaque network failure.
 
 **An argument that breaks a tool's schema is rejected before it becomes a scrape.** The server answers with `isError: true` and the text `MCP error -32602: Input validation error`, naming the offending field. Nothing is fetched and nothing is charged.
 
-**A call that succeeds and finds nothing is the case that trips people up.** A handle that does not exist comes back as an ordinary result with `requestMetadata.status` set to `ok` and the data key simply missing. Nothing in the body says the result was empty. Test for the field you need, not for an error.
+**A call that succeeds and finds nothing is the case that trips people up.** A handle that does not exist comes back as an ordinary result with `requestMetadata.status` set to `ok`, the data key missing and an `error` string in its place. A keyword with no discover page and a video with no caption track answer the same way. Test for the field you need, not for an error status.
 
 **An identifier the platform rejects returns 400** with `requestMetadata.status` set to `error`.
 
@@ -413,12 +508,13 @@ A request that comes back non-200 is not billed. A successful call that finds no
 The `apis` query parameter decides which tools your agent sees. Fewer tools means less context spent on tool definitions, and fewer chances for the model to reach for the wrong one.
 
 ```
-?apis=tiktok                     the four tools in this repo
+?apis=tiktok                     the six tools in this repo
+?apis=tiktok,tiktok_shop         add the TikTok Shop tools
 ?apis=tiktok,instagram           a social bundle
 ?apis=tiktok,google_serp         add Google search
 ```
 
-The parameter takes provider names like `tiktok` and individual API names like `tiktok_search`. Misspelled names are ignored. If every name is wrong the request fails with 400, and the body lists both what it did not recognise and every valid value. Drop the parameter and the same endpoint exposes all 57 HasData tools.
+The parameter takes provider names like `tiktok` and individual API names like `tiktok_search`. Misspelled names are ignored. If every name is wrong the request fails with 400, and the body lists both what it did not recognise and every valid value. Drop the parameter and the same endpoint exposes every HasData tool.
 
 ## How it compares
 
@@ -433,7 +529,7 @@ TikTok's own developer program does not cover general reading of public content.
 | Setup | Developer account and approval | None |
 | Writes and private data | Posting and your own account data over OAuth | Read-only, public data only |
 
-Most other TikTok MCP servers wrap a single unofficial endpoint. This one covers the four reads an agent actually chains, profile to posts to comments, plus search, so a whole research pass runs against one server.
+Most other TikTok MCP servers wrap a single unofficial endpoint. This one covers the six reads an agent actually chains, profile to posts to comments and transcript, plus search and discover pages, so a whole research pass runs against one server.
 
 **What this server does not do.** No posting, no direct messages, no follower-only or private content, no analytics for accounts you do not own. It reads what a signed-out visitor can see.
 
@@ -445,7 +541,7 @@ TikTok does not publish one. Every option is built by somebody else. This one is
 
 ### What is a TikTok MCP server?
 
-A server that exposes TikTok data as tools an AI client can call. The client sends a tool call over the Model Context Protocol, the server fetches the data and returns structured JSON, and the model works with the result and never sees a page of HTML. This one exposes four tools and runs remotely. The client connects to a URL and starts no local process.
+A server that exposes TikTok data as tools an AI client can call. The client sends a tool call over the Model Context Protocol, the server fetches the data and returns structured JSON, and the model works with the result and never sees a page of HTML. This one exposes six tools and runs remotely. The client connects to a URL and starts no local process.
 
 ### Do I need a TikTok API key or a developer account?
 
@@ -467,9 +563,13 @@ No. The tools return what a signed-out visitor sees. A private account's videos 
 
 Yes. Call the comments tool with a comment's `id` as `commentId` and it returns that comment's replies. A comment's `replyCount` tells you whether there are any.
 
+### Can I get the transcript of a TikTok video?
+
+Yes. The transcript tool takes a video id or URL and returns timed segments plus the full text, in the video's original caption language or translated by TikTok into the `language` you pass. A video without a caption track returns an `error` string in place of the transcript.
+
 ### Can I use this together with other HasData APIs?
 
-Yes. The `apis` parameter takes a list, and `?apis=tiktok,instagram` gives your agent the four TikTok tools plus Instagram. [Drop the parameter](#tool-selection) and you get everything.
+Yes. The `apis` parameter takes a list, and `?apis=tiktok,instagram` gives your agent the six TikTok tools plus Instagram. [Drop the parameter](#tool-selection) and you get everything.
 
 ### Compliance and personal data
 
@@ -483,7 +583,7 @@ HasData accesses publicly available data only. A platform's terms may restrict a
 | Server documentation | [MCP server docs](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp) |
 | Every HasData tool in one server | [HasData/hasdata-mcp](https://github.com/HasData/hasdata-mcp) |
 | Client walkthroughs | [MCP clients and integrations](https://hasdata.com/integrations/mcp?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp) |
-| Everything else we scrape | [TikTok Scraper API and 54 more](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp) |
+| Everything else we scrape | [All HasData scraping APIs](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp) |
 | Plans and credit costs | [Plans and credit costs](https://hasdata.com/prices?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp) |
 | Keys and usage | [HasData dashboard](https://app.hasdata.com?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-mcp) |
 | Node launcher on npm | [@hasdata/tiktok-mcp](https://www.npmjs.com/package/@hasdata/tiktok-mcp) |
@@ -493,7 +593,7 @@ HasData accesses publicly available data only. A platform's terms may restrict a
 
 This repository is configuration and documentation for a remote server. There is no build step and nothing to containerize.
 
-The tests in `test/` assert the tool contract, the part that can break without a commit here. They check that `?apis=tiktok` returns exactly four tools, that every tool still declares its required parameter, that no name changed, and that the key in use is actually accepted. That last check calls a tool for real and costs 10 credits, which is the price of a canary that can fail for the right reason.
+The tests in `test/` assert the tool contract, the part that can break without a commit here. They check that `?apis=tiktok` returns exactly six tools, that every tool still declares its required parameter, that no name changed, and that the key in use is actually accepted. That last check calls a tool for real and costs 10 credits, which is the price of a canary that can fail for the right reason.
 
 ```bash
 # macOS and Linux

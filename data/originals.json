@@ -7517,102 +7517,6 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendhaus/tiktok&version=latest"
 },
-"mcp-ai-trendsapi-seo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Spot keyword demand rising or fading across search and social. Free key at trendsapi.ai",
-"name": "ai.trendsapi/seo",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://seo.api.trendsapi.ai/mcp"
-}
-],
-"repository": "https://github.com/trendsapi-ai/trends-mcp",
-"title": "SEO Trends API",
-"version": "1.0.2",
-"website": "https://trendsapi.ai/trends/google-trends"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsapi/seo&version=latest"
-},
-"mcp-ai-trendsapi-tiktok": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsapi.ai",
-"name": "ai.trendsapi/tiktok",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://tiktok.api.trendsapi.ai/mcp"
-}
-],
-"repository": "https://github.com/trendsapi-ai/tiktok-trends-api",
-"title": "TikTok Trends API",
-"version": "1.0.2",
-"website": "https://trendsapi.ai/trends/tiktok-trends"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsapi/tiktok&version=latest"
-},
-"mcp-ai-trendsmcp-seo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Spot keyword demand rising or fading. Trend volume and growth signals. Free key at trendsmcp.ai",
-"name": "ai.trendsmcp/seo",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://seo.api.trendsmcp.ai/mcp"
-}
-],
-"repository": "https://github.com/trendsmcp-ai/Trends-MCP",
-"title": "SEO Trends MCP",
-"version": "1.0.3",
-"website": "https://trendsmcp.ai"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsmcp/seo&version=latest"
-},
-"mcp-ai-trendsmcp-tiktok": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsmcp.ai",
-"name": "ai.trendsmcp/tiktok",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://tiktok.api.trendsmcp.ai/mcp"
-}
-],
-"repository": "https://github.com/trendsmcp-ai/tiktok-trends-mcp",
-"title": "TikTok Trends MCP",
-"version": "1.0.7",
-"website": "https://trendsmcp.ai"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsmcp/tiktok&version=latest"
-},
 "mcp-ai-tsoden-serp-tsoden-seo": {
 "file": "data/originals/mcp-ai-tsoden-serp-tsoden-seo.md",
 "kind": "full",
@@ -7781,7 +7685,7 @@
 ],
 "repository": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts",
 "title": "Elsinore: US TikTok Shop Competitor Price & New-Product Alerts",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://elsinore.app"
 },
 "truncated": false,
@@ -7810,28 +7714,6 @@
 },
 "truncated": false,
 "url": "https://github.com/openkrill-labs/agent-tools-plugins/blob/HEAD/README.md"
-},
-"mcp-app-seoaeogeo-seo-aeo-geo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Audit a page for Google and AI search (ChatGPT, Claude, Perplexity); get a fix pack to apply.",
-"name": "app.seoaeogeo/seo-aeo-geo",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://seoaeogeo.app/mcp"
-}
-],
-"repository": "https://github.com/aispiringcoder4302/seo-aeo-geo-mcp",
-"title": "SEO·AEO·GEO",
-"version": "1.0.0",
-"website": "https://seoaeogeo.app/agents"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.seoaeogeo/seo-aeo-geo&version=latest"
 },
 "mcp-app-seocontrol-seo-control": {
 "kind": "excerpt",
@@ -8299,6 +8181,30 @@
 "website": "https://mcp.24haowan.com/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.24haowan/marketing&version=latest"
+},
+"mcp-com-a11ypatch-scan-shopify-store-intel": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Analyze public Shopify stores: detect OS 2.0 themes, 78+ apps & ad pixels, pricing, and alt-text.",
+"name": "com.a11ypatch.scan/shopify-store-intel",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://oceanic-sky--shopify-store-intel.apify.actor/mcp"
+}
+],
+"repository": null,
+"title": "Shopify Store Deep Intel, App Stack & Catalog Analyzer",
+"version": "1.0.2",
+"website": "https://apify.com/oceanic_sky/shopify-store-intel"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.a11ypatch.scan/shopify-store-intel&version=latest"
 },
 "mcp-com-abbyseo-mcp-server": {
 "kind": "excerpt",
@@ -9461,7 +9367,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Public TikTok profiles, videos, comments and keyword search as JSON. No developer account.",
+"description": "Public TikTok profiles, videos, comments, transcripts and search as JSON. No developer account.",
 "name": "com.hasdata/tiktok",
 "packages": [
 {
@@ -9476,7 +9382,7 @@
 "id": "@hasdata/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.7"
+"version": "1.0.9"
 },
 {
 "env": [
@@ -9490,7 +9396,7 @@
 "id": "hasdata-tiktok-mcp",
 "transport": "stdio",
 "type": "pypi",
-"version": "1.0.7"
+"version": "1.0.9"
 }
 ],
 "remotes": [
@@ -9504,7 +9410,7 @@
 ],
 "repository": "https://github.com/HasData/tiktok-mcp",
 "title": "HasData TikTok",
-"version": "1.0.7",
+"version": "1.0.9",
 "website": "https://hasdata.com/apis/tiktok-scraper-api"
 },
 "truncated": false,
@@ -10334,7 +10240,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Check a product CSV, handles, variant matrices and metafield keys. 4 of 6 free.",
+"description": "Check a product CSV, handles, variant matrices and metafield keys. All 6 free.",
 "name": "com.moltlinestudio/shopify",
 "packages": [],
 "remotes": [
@@ -10346,7 +10252,7 @@
 ],
 "repository": "https://github.com/GarphenGate/moltline-mcp",
 "title": "Moltline Shopify Prep",
-"version": "1.2.0",
+"version": "1.3.0",
 "website": "https://moltlinestudio.com/servers.html#shopify"
 },
 "truncated": false,
@@ -10375,30 +10281,6 @@
 },
 "truncated": false,
 "url": "https://github.com/monetizemarketing/mcp/blob/HEAD/README.md"
-},
-"mcp-com-mr-bridge-seo-geo-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "SERP, keyword, backlink, site audit and AI-answer visibility data via MCP. No SEO data account.",
-"name": "com.mr-bridge/seo-geo-mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mrbridge--seo-geo-mcp.apify.actor/mcp"
-}
-],
-"repository": null,
-"title": "AI SEO & GEO MCP Server",
-"version": "1.0.0",
-"website": "https://mr-bridge.com/solutions/seo-geo-mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mr-bridge/seo-geo-mcp&version=latest"
 },
 "mcp-com-narraseo-narraseo": {
 "kind": "excerpt",
@@ -11589,6 +11471,28 @@
 "website": "https://wagner-data-services.pages.dev/agents"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.wagner-data-services/shopify-catalog-import&version=latest"
+},
+"mcp-dev-technic-newsletter": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Daily AI newsletter for agents: read issues, search stories and cited sources, subscribe.",
+"name": "dev.technic/newsletter",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://technic.dev/mcp"
+}
+],
+"repository": null,
+"title": "technic.dev AI briefings",
+"version": "1.0.1",
+"website": "https://technic.dev/agents/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.technic/newsletter&version=latest"
 },
 "mcp-dev-wirecat-hubspot-cli": {
 "file": "data/originals/mcp-dev-wirecat-hubspot-cli.md",
@@ -12965,7 +12869,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.0.0"
+"version": "4.1.0"
 }
 ],
 "remotes": [
@@ -12977,7 +12881,7 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "4.0.0",
+"version": "4.1.0",
 "website": null
 },
 "truncated": false,
@@ -13002,7 +12906,7 @@
 ],
 "repository": "https://github.com/Cetus-Lab/mcp-servers",
 "title": "Shopify Store Leads, Apps, Ad Pixels & Products MCP",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://apify.com/cetus/shopify-store-leads-scraper"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Cetus-Lab/shopify-store-leads-mcp&version=latest"
@@ -14295,49 +14199,6 @@
 "truncated": false,
 "url": "https://github.com/jeremdecustovox/custovox-ai/blob/HEAD/README.md"
 },
-"mcp-io-github-jigarkkarangiya-adobe-commerce-docs-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "MCP server for Adobe Commerce / Magento 2 documentation — search, browse, and read official docs.",
-"name": "io.github.jigarkkarangiya/adobe-commerce-docs-mcp",
-"packages": [
-{
-"env": [
-{
-"description": "Directory for the on-disk sitemap and page cache. Defaults to ~/.cache/adobe-commerce-docs-mcp.",
-"name": "CACHE_DIR",
-"required": null,
-"secret": null
-},
-{
-"description": "Override the Adobe Experience League sitemap URL to index. Defaults to https://experienceleague.adobe.com/en/sitemap.xml.",
-"name": "SITEMAP_URL",
-"required": null,
-"secret": null
-},
-{
-"description": "Comma-separated list of extra Experience League product slugs to index beyond the auto-detected commerce/commerce-* sections.",
-"name": "EXTRA_COMMERCE_SLUGS",
-"required": null,
-"secret": null
-}
-],
-"id": "adobe-commerce-docs-mcp",
-"transport": "stdio",
-"type": "npm",
-"version": "2.0.3"
-}
-],
-"remotes": [],
-"repository": "https://github.com/jigarkkarangiya/adobe-commerce-docs-mcp",
-"title": null,
-"version": "2.0.3",
-"website": null
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jigarkkarangiya/adobe-commerce-docs-mcp&version=latest"
-},
 "mcp-io-github-jirayusueb-figma-mcp-rs": {
 "file": "data/originals/mcp-io-github-jirayusueb-figma-mcp-rs.md",
 "kind": "full",
@@ -14535,6 +14396,84 @@
 },
 "truncated": false,
 "url": "https://github.com/jpka/shopify-operations-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-jvondev-shopify-reviews-mcp": {
+"file": "data/originals/mcp-io-github-jvondev-shopify-reviews-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "MCP server for Shopify reviews across Judge.me, Loox, Yotpo, Okendo, and Stamped.io via Apify.",
+"name": "io.github.jvondev/shopify-reviews-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "Apify API token from Console -> Settings -> Integrations",
+"name": "APIFY_TOKEN",
+"required": true,
+"secret": true
+}
+],
+"id": "shopify-reviews-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.0"
+}
+],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://jvon--shopify-reviews-scraper.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/jvondev/shopify-reviews-mcp",
+"title": "Shopify Reviews: Judge.me, Loox, Yotpo, Okendo & Stamped.io",
+"version": "1.0.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/jvondev/shopify-reviews-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-jvondev-shopify-scraper-mcp": {
+"file": "data/originals/mcp-io-github-jvondev-shopify-scraper-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "MCP server for Shopify product catalogs, variants, pricing, and storefront tech stacks via Apify.",
+"name": "io.github.jvondev/shopify-scraper-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "Apify API token from Console -> Settings -> Integrations",
+"name": "APIFY_TOKEN",
+"required": true,
+"secret": true
+}
+],
+"id": "shopify-scraper-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.0"
+}
+],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://jvon--shopify-scraper.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/jvondev/shopify-scraper-mcp",
+"title": "Shopify Scraper & Store Intelligence: Products, Variants, Inventory & Apps",
+"version": "1.0.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/jvondev/shopify-scraper-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-kisasa-shopify-mcp": {
 "file": "data/originals/mcp-io-github-kisasa-shopify-mcp.md",
@@ -14760,11 +14699,17 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Search LINE & STONE line icons by meaning and insert real SVG or React/Vue code.",
+"description": "Keeps the icons in AI-built UIs in one style: scans locally, unifies 6 icon libraries to one.",
 "name": "io.github.lineandstone/icons-mcp",
 "packages": [
 {
 "env": [
+{
+"description": "Optional. Your Picker or LINE & STONE licence code; you can also give it to your assistant later.",
+"name": "PICKER_LICENSE",
+"required": null,
+"secret": true
+},
 {
 "description": "Optional. Your LINE & STONE download (folder or .zip) if it is not in Downloads; found automatically otherwise.",
 "name": "LS_ICONS_DIR",
@@ -14775,17 +14720,17 @@
 "id": "@lineandstone/icons-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.3.0"
+"version": "1.0.0"
 }
 ],
 "remotes": [],
-"repository": "https://github.com/lineandstone/icons-mcp",
-"title": "LINE & STONE Icons",
-"version": "0.3.0",
+"repository": "https://github.com/lineandstone/picker",
+"title": "Picker by LINE & STONE",
+"version": "1.0.0",
 "website": null
 },
 "truncated": false,
-"url": "https://github.com/lineandstone/icons-mcp/blob/HEAD/README.md"
+"url": "https://github.com/lineandstone/picker/blob/HEAD/README.md"
 },
 "mcp-io-github-lmslay-tubetext-tiktok-transcripts": {
 "file": "data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md",
@@ -16958,7 +16903,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Done-for-you digital marketing for small businesses: plan, launch and manage ads across 22 channels.",
+"description": "AI-driven ads management for small businesses: plan, launch and manage ads across 22 channels.",
 "name": "io.github.shajan-Factor42/deep-thought-marketing",
 "packages": [],
 "remotes": [
@@ -16970,7 +16915,7 @@
 ],
 "repository": null,
 "title": "Deep Thought Marketing",
-"version": "1.0.1",
+"version": "1.0.2",
 "website": "https://deepthought.marketing/claude-connector.html"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shajan-Factor42/deep-thought-marketing&version=latest"
@@ -17264,30 +17209,6 @@
 "website": null
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.teamsincetoday/newsletter-commerce-mcp&version=latest"
-},
-"mcp-io-github-techssss-tiktok-shop-mcp-server": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Public TikTok & TikTok Shop (OEC) data across 22+ countries: videos, VTT transcripts, SKUs & VQScore",
-"name": "io.github.Techssss/tiktok-shop-mcp-server",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"X-RapidAPI-Key"
-],
-"type": "streamable-http",
-"url": "https://tiktok-scraper-api.minhnghiathcstp.workers.dev/mcp"
-}
-],
-"repository": "https://github.com/Techssss/tiktok-scraper-api-tiktok-shop-no-watermark",
-"title": "TikTok & TikTok Shop Data MCP Server",
-"version": "2.0.0",
-"website": "https://techssss.github.io/tiktok-scraper-api-tiktok-shop-no-watermark/"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Techssss/tiktok-shop-mcp-server&version=latest"
 },
 "mcp-io-github-toffu-ai-tiktok-ads": {
 "file": "data/originals/mcp-io-github-toffu-ai-tiktok-ads.md",
@@ -20360,6 +20281,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-amrit-palace": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-anai": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -21991,6 +21919,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-happybase": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-hartmann-capital": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22251,13 +22186,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-awd-inside-kristallnacht": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-awd-integrated-reasoning": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -22706,13 +22634,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-awd-lumadream-machine": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-awd-luminaire-authentik": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -23462,13 +23383,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-awd-otherlife": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-awd-otsea": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -25275,13 +25189,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-awd-where-giants-roam": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-awd-who-is-guilty": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -27455,6 +27362,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-1rze06l-cloudflare-stamp-icon-set": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-1s5fpnx-tessel-brand-poster-series": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -28674,6 +28588,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-6ilq27l-daniel-triendl": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-6j9d3hy-webgl-holiday-loader": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -29906,6 +29827,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-b6hr2e5-sidebar-sub-menu-interaction": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-b8knxhv-golden-ratio-clock": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -32957,13 +32885,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-rd-n490tf7-basic-geometry": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
 "uihub-rd-n6na4it-docker-rebrand": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33000,6 +32921,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-nae7x4m-alto-s-adventure": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-nas0lcp-december-habits-illustrations": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -34793,6 +34721,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-tw004ln-scale-finder": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-tw6hko3-websites-as-ds-game-cards": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -37568,13 +37503,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-ued-x-claude-design-tips": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
 "uihub-ued-x-claude-design-vs-figma": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -39095,13 +39023,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-w16-snohetta-com": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-w16-sondaven-com-en": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

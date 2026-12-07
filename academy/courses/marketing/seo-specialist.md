@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-07
-updated_at: 2026-12-07T03:34:09Z
+updated_at: 2026-12-07T23:50:13Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -254,7 +254,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-email-gtm-reachout-a.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
-- [mcp] HasData TikTok. Public TikTok profiles, videos, comments and keyword search as JSON. No developer account.
+- [mcp] HasData TikTok. Public TikTok profiles, videos, comments, transcripts and search as JSON. No developer account.
   source: https://github.com/HasData/tiktok-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-hasdata-tiktok.md
   license: MIT

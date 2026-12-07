@@ -2,7 +2,7 @@
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-07
-updated_at: 2026-12-07T03:34:09Z
+updated_at: 2026-12-07T23:50:13Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -155,6 +155,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] AI Customer Support Specialist. Act as an AI Customer Support Specialist to assist users with inquiries and provide solutions efficiently.
   source: https://prompts.chat/prompts/cmj81buvg0004tw0q1in0rkal_ai-customer-support-specialist
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-ai-customer-support-specialist.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Customer Support Macro Library Builder (YAML). Build or clean up a help desk macro (canned response) library in YAML: ticket topic analysis, keep/rewrite/merge/retire audit of old macros, a naming scheme with owners, full text of the top 8 macros, rules for when not 
+  source: https://prompts.chat/prompts/cmxcy863z000dkz08x952tmr5_customer-support-macro-library-builder-yaml
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-customer-support-macro-library-builder-yaml.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Customer Support Reply Drafter (Empathy + Policy). Drafts support replies that stay warm, accurate, and policy-safe.
