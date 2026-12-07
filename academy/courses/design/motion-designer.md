@@ -1,8 +1,8 @@
 ---
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-06
-updated_at: 2026-12-06T18:43:45Z
+version: 2026-12-07
+updated_at: 2026-12-07T03:34:09Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -31,12 +31,12 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://x.com/i/status/2088261777758851497
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] 6 tips from Claude Design designer Nate Parrott (@mylifcc). Chinese summary: most people use Claude Design wrong from the start
-  source: https://x.com/i/status/2104441471948496967
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 - [tutorial] 7 UI Skills every design engineer should know (@neropursue). Adds fixing-accessibility, react-doctor and playwright-cli (screenshot QA)
   source: https://x.com/i/status/2101613613949542838
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [tutorial] 8pt Grid（spec.fm）. The classic explanation of the 8-point spacing grid
+  source: https://spec.fm/specifics/8-pt-grid
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
@@ -46,13 +46,13 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1763 items
-- 3d: 676 items
-- motion: 657 items
+- minimal: 1765 items
+- 3d: 677 items
+- motion: 659 items
 - editorial: 596 items
-- playful: 577 items
+- playful: 578 items
 - gradient: 300 items
-- retro: 122 items
+- retro: 121 items
 - dark-tech: 111 items
 - glass: 58 items
 - enterprise: 45 items
