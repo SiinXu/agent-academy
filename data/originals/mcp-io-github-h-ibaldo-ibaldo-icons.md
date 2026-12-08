@@ -1,10 +1,12 @@
 # Ibaldo Icons
 
-[![Your AI has no taste in icons. Lend it yours.](static/og.png)](https://icons.ibald.ooo)
+[![Icons are opinions. Pick yours.](static/og.png)](https://icons.ibald.ooo)
 
-**Your AI has no taste in icons. Lend it yours.**
+**Icons are opinions. Pick yours.**
 
-Left alone, AI picks the most average icon it has seen, or invents a name that doesn't exist. Ibaldo Icons gives it something better: 6,325 hand-drawn line icons by one designer, each one named, described and tagged so an agent can find the right one by meaning. Many ideas come in several designs, so you get options, not defaults.
+Most icon sets decide what a bell looks like. Ibaldo Icons draws it seven ways, by hand. Over 6,000 line icons by one designer, and growing, with several drawings for many ideas and 36 faces instead of one default person. Options, not defaults.
+
+Every icon is named, described and tagged, so your AI agent can search by meaning and show you the options too.
 
 [Browse the icons](https://icons.ibald.ooo) · [Connect the MCP](https://icons.ibald.ooo/mcp) · [Packages](https://icons.ibald.ooo/packages)
 

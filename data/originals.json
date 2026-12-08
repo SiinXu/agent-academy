@@ -9416,6 +9416,116 @@
 "truncated": false,
 "url": "https://github.com/HasData/tiktok-mcp/blob/HEAD/README.md"
 },
+"mcp-com-hasdata-tiktok-shop": {
+"file": "data/originals/mcp-com-hasdata-tiktok-shop.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Shop US product search, product details, category listings and seller stores, as JSON.",
+"name": "com.hasdata/tiktok-shop",
+"packages": [
+{
+"env": [
+{
+"description": "HasData API key, created at app.hasdata.com. 1,000 free credits every month, no card.",
+"name": "HASDATA_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "@hasdata/tiktok-shop-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.0"
+},
+{
+"env": [
+{
+"description": "HasData API key, created at app.hasdata.com. 1,000 free credits every month, no card.",
+"name": "HASDATA_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "hasdata-tiktok-shop-mcp",
+"transport": "stdio",
+"type": "pypi",
+"version": "1.0.0"
+}
+],
+"remotes": [
+{
+"headers": [
+"x-api-key"
+],
+"type": "streamable-http",
+"url": "https://mcp.hasdata.com/mcp?apis=tiktok_shop"
+}
+],
+"repository": "https://github.com/HasData/tiktok-shop-mcp",
+"title": "HasData TikTok Shop",
+"version": "1.0.0",
+"website": "https://hasdata.com/apis/tiktok-shop-api"
+},
+"truncated": false,
+"url": "https://github.com/HasData/tiktok-shop-mcp/blob/HEAD/README.md"
+},
+"mcp-com-hasdata-trustpilot": {
+"file": "data/originals/mcp-com-hasdata-trustpilot.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Trustpilot company search, company profiles and filtered reviews, as structured JSON.",
+"name": "com.hasdata/trustpilot",
+"packages": [
+{
+"env": [
+{
+"description": "HasData API key, created at app.hasdata.com. 1,000 free credits every month, no card.",
+"name": "HASDATA_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "@hasdata/trustpilot-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.0"
+},
+{
+"env": [
+{
+"description": "HasData API key, created at app.hasdata.com. 1,000 free credits every month, no card.",
+"name": "HASDATA_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "hasdata-trustpilot-mcp",
+"transport": "stdio",
+"type": "pypi",
+"version": "1.0.0"
+}
+],
+"remotes": [
+{
+"headers": [
+"x-api-key"
+],
+"type": "streamable-http",
+"url": "https://mcp.hasdata.com/mcp?apis=trustpilot"
+}
+],
+"repository": "https://github.com/HasData/trustpilot-mcp",
+"title": "HasData Trustpilot",
+"version": "1.0.0",
+"website": "https://hasdata.com/apis/trustpilot-api"
+},
+"truncated": false,
+"url": "https://github.com/HasData/trustpilot-mcp/blob/HEAD/README.md"
+},
 "mcp-com-icons8-icons8": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -17635,7 +17745,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Enrich Shopify & DTC domains with business emails, socials & 30+ SaaS/pixel tools.",
+"description": "Live Shopify B2B leads, verified merchant emails, AOV & 46+ SaaS/pixel signatures.",
 "name": "io.github.zk16k123-svg/shopify-leads-tech-stack",
 "packages": [],
 "remotes": [
@@ -17649,8 +17759,8 @@
 ],
 "repository": "https://github.com/zk16k123-svg/quant-b2b-intel-hub",
 "title": "Shopify Store Leads, Emails & Tech Stack Enricher MCP",
-"version": "1.0.0",
-"website": "https://apify.com/conscious_chuckwalla/shopify-leads-tech-stack-intel"
+"version": "1.2.0",
+"website": "https://zk16k123-svg.github.io/quant-b2b-intel-hub/shopify-leads-tech-stack-api.html"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zk16k123-svg/shopify-leads-tech-stack&version=latest"
 },
@@ -22192,6 +22302,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-integrated-reasoning": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-integratedbio": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22634,6 +22751,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-awd-lumadream-machine": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-awd-luminaire-authentik": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -27530,6 +27654,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-2hd43zq-folder-open-interaction": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-2ks4rqn-cosmos": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -31058,6 +31189,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-fxz9l2l-ai-for-ui-404-page": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-fy330ie-claude": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33460,6 +33598,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-p15z7b5-fashion-illustration-series": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-p19o2pw-knicks-championship-posters": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33650,6 +33795,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-prkf39n-photo-library-into-mosaic-art": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-prks09l-contributions-graph-color-theme": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -39764,13 +39916,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-www-ui-skills-com-skills-leonxlnx-redesign-skill": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
 "uihub-www-ui-skills-com-skills-leonxlnx-soft-skill": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -39870,27 +40015,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-www-ui-skills-com-skills-pbakaus-shape": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-www-ui-skills-com-skills-raphaelsalaja-12-principles-of-anim": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-www-ui-skills-com-skills-raphaelsalaja-morphing-icons": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-www-ui-skills-com-skills-raphaelsalaja-to-spring-or-not-to-s": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

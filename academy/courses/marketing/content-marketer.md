@@ -1,8 +1,8 @@
 ---
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-07
-updated_at: 2026-12-07T23:50:13Z
+version: 2026-12-08
+updated_at: 2026-12-08T07:45:01Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
