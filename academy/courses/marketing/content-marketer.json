@@ -2,7 +2,7 @@
  "id": "marketing/content-marketer",
  "industry": "marketing",
  "role": "content-marketer",
- "updated_at": "2026-12-08T07:45:01Z",
+ "updated_at": "2026-12-08T21:56:45Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -1176,7 +1176,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 205652,
+      "repo_stars": 205884,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -1221,7 +1221,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1266,7 +1266,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1311,7 +1311,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1356,7 +1356,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1401,7 +1401,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1446,7 +1446,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1491,7 +1491,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1536,7 +1536,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -1581,7 +1581,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37721,
+      "repo_stars": 37747,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -1626,7 +1626,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37721,
+      "repo_stars": 37747,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -1671,7 +1671,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37721,
+      "repo_stars": 37747,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -2769,6 +2769,69 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-aihlp-allahub-agent-marketing",
+     "title": "io.github.aihlp/allahub-agent-marketing",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "content-marketer"
+     ],
+     "summary": "agent-marketing on allahub.com: Code & Co, Digital Gravity, Digital Qube Marketing, Donut Media…",
+     "summary_lang": "en",
+     "source_url": "https://allahub.com/agent-marketing",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "io.github.aihlp",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.aihlp/allahub-agent-marketing&version=latest",
+      "record": {
+       "description": "agent-marketing on allahub.com: Code & Co, Digital Gravity, Digital Qube Marketing, Donut Media…",
+       "name": "io.github.aihlp/allahub-agent-marketing",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://api.allahub.com/agent-marketing/mcp"
+        }
+       ],
+       "repository": null,
+       "title": null,
+       "version": "1.0.0",
+       "website": "https://allahub.com/agent-marketing"
+      }
+     },
+     "install": "remote (streamable-http): https://api.allahub.com/agent-marketing/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": null,
+      "repo_pushed_at": null,
+      "registry_updated_at": "2026-12-08"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-08T21:56:45Z",
+     "updated_at": "2026-12-08T21:56:45Z",
+     "checked_at": "2026-12-08T21:56:45Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-aihlp-allahub-agent-marketing/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-autostackup-marketing",
      "title": "io.github.Autostackup/marketing",
      "type": "mcp",
@@ -3039,69 +3102,6 @@
      },
      "page": "https://academy.incidental.site/r/mcp-io-marketingarena-marketingarena/",
      "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-varvararatta-marketing-mcp",
-     "title": "Marketing Mcp",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "content-marketer"
-     ],
-     "summary": "MCP server for Marketing",
-     "summary_lang": "en",
-     "source_url": "https://github.com/varvararatta/botfactory-mcp",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": "varvararatta/botfactory-mcp",
-     "author": "io.github.varvararatta",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.varvararatta/marketing_mcp&version=latest",
-      "record": {
-       "description": "MCP server for Marketing",
-       "name": "io.github.varvararatta/marketing_mcp",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://marketing-mcp.mcpize.run/mcp"
-        }
-       ],
-       "repository": "https://github.com/varvararatta/botfactory-mcp",
-       "title": "Marketing Mcp",
-       "version": "1.0.0",
-       "website": null
-      }
-     },
-     "install": "remote (streamable-http): https://marketing-mcp.mcpize.run/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-07-27",
-      "registry_updated_at": "2026-06-19"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-21T00:40:03Z",
-     "updated_at": "2026-10-21T00:40:03Z",
-     "checked_at": "2026-12-07T23:50:13Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-varvararatta-marketing-mcp/",
-     "source": "mcp-registry"
     }
    ]
   },
@@ -3229,7 +3229,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -3274,7 +3274,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -3319,7 +3319,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65073,
+      "repo_stars": 65215,
       "repo_pushed_at": "2026-12-06"
      },
      "course_step": "3-learn-rules",
@@ -3364,8 +3364,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43338,
-      "repo_pushed_at": "2026-12-07"
+      "repo_stars": 43353,
+      "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3409,8 +3409,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43338,
-      "repo_pushed_at": "2026-12-07"
+      "repo_stars": 43353,
+      "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3454,8 +3454,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43338,
-      "repo_pushed_at": "2026-12-07"
+      "repo_stars": 43353,
+      "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
      "status": "active",

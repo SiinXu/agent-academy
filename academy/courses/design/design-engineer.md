@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-08
-updated_at: 2026-12-08T07:45:01Z
+updated_at: 2026-12-08T21:56:45Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -311,7 +311,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://gentleface.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] Ibaldo Icons. Your AI has no taste in icons. Lend it yours. 6,325 hand-drawn icons, SVG and code. Free, no key.
+- [mcp] Ibaldo Icons. Hand-drawn line icons with several drawings per idea. Search, compare, get SVG or code. Free.
   source: https://github.com/h-ibaldo/ibaldo-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-h-ibaldo-ibaldo-icons.md
   license: MIT

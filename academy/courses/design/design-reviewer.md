@@ -2,7 +2,7 @@
 name: design-design-reviewer
 description: Agent Academy course for Design review and accessibility (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-08
-updated_at: 2026-12-08T07:45:01Z
+updated_at: 2026-12-08T21:56:45Z
 source: https://academy.incidental.site/courses/design/design-reviewer/
 ---
 
@@ -213,6 +213,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-curlymolelabs-supericons.md
   license: MIT
   install: npx -y @supericons/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Favicon & App Icons. Audit, generate and fix favicons, Apple touch icons and PWA icon sets from a URL, logo or emoji.
+  source: https://github.com/mewc/favicontools-plugin
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://favicontools.com/api/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

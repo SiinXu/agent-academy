@@ -8,6 +8,10 @@ Remote MCP servers for the insanedev Actors on Apify. Each one runs on Apify's h
 | [Shopify Store Leads](shopify-store-leads/) | Shopify stores by country, installed apps, theme or brand, with public e-mails, phones and social profiles | `https://mcp.apify.com/?tools=insanedev/shopify-store-list` |
 | [1688 Scraper](1688-scraper/) | 1688.com (Alibaba China wholesale) products and suppliers by keyword, offer link or photo | `https://mcp.apify.com/?tools=insanedev/1688-scraper` |
 | [Contact Details Scraper](contact-details-scraper/) | Emails by role, phones, socials, legal name, address and VAT from company websites | `https://mcp.apify.com/?tools=insanedev/contact-details-scraper` |
+| [WooCommerce Store Leads](woocommerce-store-leads/) | WooCommerce stores by country, niche, plugin or theme, with public emails, phones and socials | `https://mcp.apify.com/?tools=insanedev/woocommerce-store-leads` |
+| [1688 Supplier Finder](1688-supplier-finder/) | The 1688 factories behind a product link or photo, sorted by landed cost and margin | `https://mcp.apify.com/?tools=insanedev/1688-supplier-finder` |
+| [Tennis Odds & Stats](tennis-data/) | ATP, WTA, Challenger and ITF scores, stats, point-by-point, H2H and odds from up to 175 bookmakers | `https://mcp.apify.com/?tools=insanedev/tennis-data` |
+| [Instagram Reels Transcript](instagram-reels-transcript/) | Instagram reels to text with the hook, timestamps, SRT and language | `https://mcp.apify.com/?tools=insanedev/instagram-reels-transcript` |
 
 Runs are billed to your own Apify account at the Actor's Store price. Apify gives every account $5 of free usage a month.
 

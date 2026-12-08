@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-08
-updated_at: 2026-12-08T07:45:01Z
+updated_at: 2026-12-08T21:56:45Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -380,18 +380,18 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-mcp-server
   needs_credentials: true, writes_external: false
-- [mcp] figmanage. Let agents manage your Figma workspace. 102 tools for seats, teams, offboarding, and cleanup.
-  source: https://github.com/dannykeane/figmanage
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-dannykeane-figmanage.md
-  license: MIT
-  install: npx -y figmanage
-  needs_credentials: false, writes_external: true
 - [mcp] Figma Unlimited (FigJam). Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.
   source: https://github.com/AlexZai007/figma-unlimited-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alexzai007-figma-unlimited-mcp.md
   license: MIT
   install: npx -y figma-unlimited-mcp
   needs_credentials: false, writes_external: false
+- [mcp] figmanage. Let agents manage your Figma workspace. 102 tools for seats, teams, offboarding, and cleanup.
+  source: https://github.com/dannykeane/figmanage
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-dannykeane-figmanage.md
+  license: MIT
+  install: npx -y figmanage
+  needs_credentials: false, writes_external: true
 - [mcp] io.github.felixAnhalt/Figma-Context-MCP. LLM-optimized Figma MCP server.
   source: https://github.com/felixAnhalt/figma-to-code-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-felixanhalt-figma-context-mcp.md
