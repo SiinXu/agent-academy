@@ -1,8 +1,8 @@
 ---
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-08
-updated_at: 2026-12-08T21:56:45Z
+version: 2026-12-09
+updated_at: 2026-12-09T06:48:26Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 

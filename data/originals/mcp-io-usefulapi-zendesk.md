@@ -201,10 +201,10 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Printful](servers/printful/) | ecommerce | 25 | API token | [servers/printful/](servers/printful/) |
 | [Recruitee](servers/recruitee/) | recruiting | 29 | API token | [servers/recruitee/](servers/recruitee/) |
 | [Rewardful](servers/rewardful/) | marketing | 24 | API token | [servers/rewardful/](servers/rewardful/) |
-| [sevdesk](servers/sevdesk/) | billing | 39 | API token | [servers/sevdesk/](servers/sevdesk/) |
+| [sevdesk](servers/sevdesk/) | billing | 42 | API token | [servers/sevdesk/](servers/sevdesk/) |
 | [Shopmonkey](servers/shopmonkey/) | repair-shop | 51 | API token | [servers/shopmonkey/](servers/shopmonkey/) |
 | [Smile.io](servers/smile-io/) | ecommerce | 18 | API token | [servers/smile-io/](servers/smile-io/) |
-| [Smoobu](servers/smoobu/) | vacation-rental | 26 | API token | [servers/smoobu/](servers/smoobu/) |
+| [Smoobu](servers/smoobu/) | vacation-rental | 27 | API token | [servers/smoobu/](servers/smoobu/) |
 | [Sortly](servers/sortly/) | inventory | 24 | API token | [servers/sortly/](servers/sortly/) |
 | [StatusCake](servers/statuscake/) | observability | 25 | API token | [servers/statuscake/](servers/statuscake/) |
 | [Tito](servers/tito/) | ecommerce | 24 | API token | [servers/tito/](servers/tito/) |
