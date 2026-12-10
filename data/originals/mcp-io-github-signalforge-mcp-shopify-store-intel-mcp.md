@@ -6,7 +6,7 @@ Deterministic, pure-HTTP data pipelines and Streamable HTTP **Model Context Prot
 
 ## Hosted Remote MCP Servers (Streamable HTTP)
 
-All five servers run on Apify Standby (`Streamable HTTP`) and Batch mode. Pass your free or paid Apify API token via `Authorization: Bearer <APIFY_API_TOKEN>`.
+All six servers run on Apify Standby (`Streamable HTTP`) and Batch mode. Pass your free or paid Apify API token via `Authorization: Bearer <APIFY_API_TOKEN>`.
 
 | Server | MCP Tool Name | Streamable HTTP Endpoint | Transparent Pricing | Store Page |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ All five servers run on Apify Standby (`Streamable HTTP`) and Batch mode. Pass y
 | **SEO & AI Search Audit (GEO) MCP** | `audit_ai_search_readiness` | `https://signalforge-mcp--ai-search-geo-auditor-mcp.apify.actor/mcp` | `$8 / 1,000` (`$0` on retryable errors) | [Apify Store](https://apify.com/signalforge_mcp/ai-search-geo-auditor-mcp) |
 | **Website Contact & Email Extractor MCP** | `verify_b2b_domain` | `https://signalforge-mcp--b2b-domain-verifier-mcp.apify.actor/mcp` | `$3 / 1,000` (`$0` on retryable errors) | [Apify Store](https://apify.com/signalforge_mcp/b2b-domain-verifier-mcp) |
 | **Shopify Store Scraper & Analyzer MCP** | `analyze_shopify_store` | `https://signalforge-mcp--shopify-store-intel.apify.actor/mcp` | `$4 / 1,000` (`$0` on non-Shopify/locked) | [Apify Store](https://apify.com/signalforge_mcp/shopify-store-intel) |
+| **B2B Trust Center Audit MCP** | `audit_b2b_trust_center` | `https://signalforge-mcp--b2b-trust-center-mcp.apify.actor/mcp` | `$8 / 1,000` (`$0` on retryable errors) | [Apify Store](https://apify.com/signalforge_mcp/b2b-trust-center-mcp) |
 
 ---
 
@@ -43,7 +44,7 @@ Deterministic HTTP audit across 50 major B2B SaaS, DevTools, and AI homepages (`
 ## Quick Start
 
 ### Cursor (`.cursor/mcp.json`)
-See [`configs/cursor-mcp.json`](./configs/cursor-mcp.json):
+See [`mcp-clients/cursor-mcp.json`](./mcp-clients/cursor-mcp.json) (also [`mcp-clients/claude-code-mcp.json`](./mcp-clients/claude-code-mcp.json), [`mcp-clients/windsurf-mcp.json`](./mcp-clients/windsurf-mcp.json), and legacy [`configs/cursor-mcp.json`](./configs/cursor-mcp.json)):
 
 ```json
 {
@@ -77,6 +78,12 @@ See [`configs/cursor-mcp.json`](./configs/cursor-mcp.json):
       "headers": {
         "Authorization": "Bearer ${APIFY_API_TOKEN}"
       }
+    },
+    "signalforge-trust-center": {
+      "url": "https://signalforge-mcp--b2b-trust-center-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_API_TOKEN}"
+      }
     }
   }
 }
@@ -92,9 +99,13 @@ claude mcp add --transport http signalforge-pdf-markdown \
 ```
 
 ### n8n Workflow Templates
-- [`workflows/n8n-ai-labs-salary-monitor.json`](./workflows/n8n-ai-labs-salary-monitor.json) — Daily high-salary AI lab roles monitor across 20 Greenhouse/Lever/Ashby boards
+- [`workflows/n8n-b2b-account-research-ai-agent.json`](./workflows/n8n-b2b-account-research-ai-agent.json) — Autonomous Multi-MCP B2B account research AI Agent (combines B2B Domain Verifier, GEO Auditor & ATS Jobs MCPs with Google Sheets ledger, Slack alerts & Gmail drafts)
+- [`workflows/n8n-ai-labs-salary-monitor.json`](./workflows/n8n-ai-labs-salary-monitor.json) — Daily high-salary AI lab roles monitor across Greenhouse, Lever & Ashby boards
 - [`workflows/n8n-b2b-contact-tech-enricher.json`](./workflows/n8n-b2b-contact-tech-enricher.json) — Batch B2B domain email, tech stack & DACH Impressum enrichment
-- [`workflows/n8n-geo-audit-outbound.json`](./workflows/n8n-geo-audit-outbound.json) — Batch AI search readiness (GEO) prospect audit
+- [`workflows/n8n-geo-competitor-monitor.json`](./workflows/n8n-geo-competitor-monitor.json) — Scheduled AI search readiness (GEO) competitor monitor
+- [`workflows/n8n-pdf-to-rag-pipeline.json`](./workflows/n8n-pdf-to-rag-pipeline.json) — Pure-HTTP PDF to Markdown & RAG chunking pipeline
+- [`workflows/n8n-shopify-competitor-store-monitor.json`](./workflows/n8n-shopify-competitor-store-monitor.json) — Scheduled Shopify competitor catalog, pricing & app monitor
+- [`workflows/n8n-trust-center-vendor-monitor.json`](./workflows/n8n-trust-center-vendor-monitor.json) — Scheduled vendor Trust Center, SOC 2 / ISO 27001 & security.txt monitor
 
 ---
 
@@ -106,6 +117,7 @@ Schema-validated (`2025-12-11`) `server.json` files live under [`registry/`](./r
 - [`registry/ai-search-geo-auditor-mcp/server.json`](./registry/ai-search-geo-auditor-mcp/server.json)
 - [`registry/b2b-domain-verifier-mcp/server.json`](./registry/b2b-domain-verifier-mcp/server.json)
 - [`registry/shopify-store-intel/server.json`](./registry/shopify-store-intel/server.json)
+- [`registry/b2b-trust-center-mcp/server.json`](./registry/b2b-trust-center-mcp/server.json)
 
 ## License
 

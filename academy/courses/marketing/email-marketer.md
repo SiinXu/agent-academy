@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-10
-updated_at: 2026-12-10T00:54:50Z
+updated_at: 2026-12-10T10:29:01Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 

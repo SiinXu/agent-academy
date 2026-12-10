@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-10
-updated_at: 2026-12-10T00:54:50Z
+updated_at: 2026-12-10T10:29:01Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -325,10 +325,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://api.adslibraryapi.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] Ahrefs. Official Ahrefs MCP server. Access SEO data, including backlinks, keywords, and competitor research.
-  source: https://ahrefs.com/mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.ahrefs.com/mcp/mcp
+- [mcp] AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP. 1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.
+  source: https://github.com/agentapigate-dev/agentapigate-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-agentapigate-global-backlinks-subdomains-seo-intel-mcp.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.agentapigate.ai/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
