@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-09T06:48:26Z",
+ "updated_at": "2026-12-10T00:54:50Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 206049,
+      "repo_stars": 206384,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 127313,
+      "repo_stars": 127617,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -605,8 +605,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63910,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 64134,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -650,8 +650,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63910,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 64134,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -875,8 +875,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37757,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 37793,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27036,
+      "repo_stars": 27057,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
@@ -1928,7 +1928,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "4-do-it",
@@ -1991,8 +1991,8 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2505,
-      "repo_pushed_at": "2026-12-08",
+      "repo_stars": 2528,
+      "repo_pushed_at": "2026-12-09",
       "registry_updated_at": "2025-10-16"
      },
      "course_step": "4-do-it",
@@ -2670,6 +2670,69 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-com-oma-kase-icons",
+     "title": "Omakase Icons",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/neueworld/omakase-icons",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md",
+     "upstream_raw_url": null,
+     "repo": "neueworld/omakase-icons",
+     "author": "com.oma-kase",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/neueworld/omakase-icons/blob/HEAD/README.md",
+      "record": {
+       "description": "Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.",
+       "name": "com.oma-kase/icons",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://icons.oma-kase.com/mcp"
+        }
+       ],
+       "repository": "https://github.com/neueworld/omakase-icons",
+       "title": "Omakase Icons",
+       "version": "0.10.0",
+       "website": "https://icons.oma-kase.com/mcp-server"
+      }
+     },
+     "install": "remote (streamable-http): https://icons.oma-kase.com/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-11-13",
+      "registry_updated_at": "2026-11-13"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-11-10T17:50:52Z",
+     "updated_at": "2026-11-14T02:28:51Z",
+     "checked_at": "2026-12-07T23:50:13Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-oma-kase-icons/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-com-nodoicons-nodo-icons",
      "title": "com.nodoicons/nodo-icons",
      "type": "mcp",
@@ -2926,69 +2989,6 @@
      "source": "mcp-registry"
     },
     {
-     "id": "mcp-com-oma-kase-icons",
-     "title": "Omakase Icons",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/neueworld/omakase-icons",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md",
-     "upstream_raw_url": null,
-     "repo": "neueworld/omakase-icons",
-     "author": "com.oma-kase",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/neueworld/omakase-icons/blob/HEAD/README.md",
-      "record": {
-       "description": "Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.",
-       "name": "com.oma-kase/icons",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://icons.oma-kase.com/mcp"
-        }
-       ],
-       "repository": "https://github.com/neueworld/omakase-icons",
-       "title": "Omakase Icons",
-       "version": "0.10.0",
-       "website": "https://icons.oma-kase.com/mcp-server"
-      }
-     },
-     "install": "remote (streamable-http): https://icons.oma-kase.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-11-13",
-      "registry_updated_at": "2026-11-13"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-10T17:50:52Z",
-     "updated_at": "2026-11-14T02:28:51Z",
-     "checked_at": "2026-12-07T23:50:13Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-oma-kase-icons/",
-     "source": "mcp-registry"
-    },
-    {
      "id": "mcp-ai-tailwind-tailwind-mcp",
      "title": "Tailwind App",
      "type": "mcp",
@@ -3215,7 +3215,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 161318,
+      "repo_stars": 161704,
       "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
@@ -3260,7 +3260,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 161318,
+      "repo_stars": 161704,
       "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
@@ -3305,13 +3305,13 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 63910,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 64134,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-11-14T02:28:51Z",
+     "updated_at": "2026-12-10T00:54:50Z",
      "checked_at": "2026-12-07T23:50:13Z",
      "http_status": {
       "source": 200
@@ -3350,7 +3350,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -3395,7 +3395,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -3440,7 +3440,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -3485,7 +3485,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -3530,8 +3530,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37757,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 37793,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3575,8 +3575,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37757,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 37793,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3620,8 +3620,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37757,
-      "repo_pushed_at": "2026-12-08"
+      "repo_stars": 37793,
+      "repo_pushed_at": "2026-12-09"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3665,7 +3665,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27036,
+      "repo_stars": 27057,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",

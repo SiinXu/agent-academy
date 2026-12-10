@@ -34,6 +34,13 @@ claude mcp add --transport http toffu https://mcp.toffu.ai/mcp \
   --header "Authorization: Bearer <api_key>"
 ```
 
+Claude Code plugin (the server and the 8 [skills](#agent-skills); signs in with OAuth on first use):
+
+```
+/plugin marketplace add toffu-ai/toffu-mcp
+/plugin install toffu@toffu
+```
+
 Generic client config (Claude Desktop, Cursor, etc.):
 
 ```json
@@ -73,6 +80,27 @@ install config for each client, the tool list and example prompts.
 | X Ads | [`https://mcp.toffu.ai/mcp/x-ads`](x-ads-mcp/README.md) |
 | Pinterest Ads | [`https://mcp.toffu.ai/mcp/pinterest-ads`](pinterest-ads-mcp/README.md) |
 
+
+## Agent skills
+
+`skills/` holds 8 marketing skills for Claude Code, Cursor, Codex and other
+agents. Each one reads the user's live ad accounts through the Toffu tools
+(see [Tools](#tools)), and proposes changes that run only after the user confirms them.
+
+```bash
+npx skills add toffu-ai/toffu-mcp
+```
+
+| Skill | Use it for |
+| --- | --- |
+| `spend-anomaly-detection` | Spend spikes, drops to zero and drift across platforms |
+| `pacing-report` | Month-to-date pacing and projected month-end spend |
+| `budget-allocation` | Where to move budget between platforms and campaigns |
+| `meta-ads-creative-fatigue` | Which Meta ads to keep, refresh or stop |
+| `meta-ads-optimization` | Meta creative testing, audiences, budgets and placements |
+| `google-ads-strategy` | Google Ads structure, bidding and ad copy |
+| `reporting-best-practices` | Weekly, monthly or client performance reports |
+| `attribution-modeling` | Attribution models, windows and incrementality |
 
 ## CLI
 

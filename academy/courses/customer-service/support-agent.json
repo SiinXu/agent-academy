@@ -2,7 +2,7 @@
  "id": "customer-service/support-agent",
  "industry": "customer-service",
  "role": "support-agent",
- "updated_at": "2026-12-09T06:48:26Z",
+ "updated_at": "2026-12-10T00:54:50Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -1363,7 +1363,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43369,
+      "repo_stars": 43387,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -1510,6 +1510,51 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/prompts-chat-customer-support-reply-drafter-empathy-policy/",
+     "source": "prompts.chat"
+    },
+    {
+     "id": "prompts-chat-home-internet-speed-test-log-analyzer",
+     "title": "Home Internet Speed Test Log Analyzer",
+     "type": "system-prompt",
+     "industry": "customer-service",
+     "roles": [
+      "support-agent"
+     ],
+     "summary": "Analyzes a home internet speed test log against the contract: wired vs Wi-Fi medians, tests below the minimum speed, peak-hour drops, latency, packet loss and outages, with a verdict (provider problem, home Wi-Fi problem or within plan) and evidence for a complaint. Stdlib Python.",
+     "summary_lang": "en",
+     "source_url": "https://prompts.chat/prompts/cmxft2xtk0005jw085nmwx7z6_home-internet-speed-test-log-analyzer",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-home-internet-speed-test-log-analyzer.md",
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "f",
+     "license": "CC0-1.0",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "CC0-1.0",
+      "url": "https://prompts.chat/prompts/cmxft2xtk0005jw085nmwx7z6_home-internet-speed-test-log-analyzer"
+     },
+     "install": null,
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "votes": 0,
+      "created_at": "2026-12-09"
+     },
+     "course_step": "3-learn-rules",
+     "status": "active",
+     "first_seen": "2026-12-10T00:54:50Z",
+     "updated_at": "2026-12-10T00:54:50Z",
+     "checked_at": "2026-12-10T00:54:50Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/prompts-chat-home-internet-speed-test-log-analyzer/",
      "source": "prompts.chat"
     }
    ]
@@ -1728,7 +1773,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 147345,
+      "repo_stars": 147466,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "4-do-it",
@@ -1773,8 +1818,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 31120,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 31123,
+      "repo_pushed_at": "2026-12-10"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -1984,7 +2029,7 @@
      },
      "metrics": {
       "repo_stars": 96,
-      "repo_pushed_at": "2026-12-08",
+      "repo_pushed_at": "2026-12-09",
       "registry_updated_at": "2026-11-14"
      },
      "course_step": "4-do-it",
@@ -2390,28 +2435,34 @@
            "secret": null
           },
           {
-           "description": "Optional OAuth client ID for legacy token refresh flows",
+           "description": "OAuth client ID for token files that don't carry their own client_id",
            "name": "ZENDESK_CLIENT_ID",
            "required": null,
            "secret": null
           },
           {
-           "description": "Optional OAuth client secret for legacy token refresh flows",
+           "description": "Only for confidential OAuth clients; public (PKCE) clients need none",
            "name": "ZENDESK_CLIENT_SECRET",
            "required": null,
            "secret": true
+          },
+          {
+           "description": "Optional host renewal coordinator state file containing its loopback port and bearer token",
+           "name": "MCP_RENEWAL_COORDINATOR_STATE",
+           "required": null,
+           "secret": null
           }
          ],
          "id": "@mindstone/mcp-server-zendesk",
          "transport": "stdio",
          "type": "npm",
-         "version": "0.4.1"
+         "version": "0.4.2"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/mindstone/mcp-servers",
        "title": "Zendesk",
-       "version": "0.4.1",
+       "version": "0.4.2",
        "website": null
       }
      },
@@ -2424,18 +2475,19 @@
       "credential_names": [
        "ZENDESK_CONFIG_PATH",
        "ZENDESK_CLIENT_ID",
-       "ZENDESK_CLIENT_SECRET"
+       "ZENDESK_CLIENT_SECRET",
+       "MCP_RENEWAL_COORDINATOR_STATE"
       ]
      },
      "metrics": {
       "repo_stars": 15,
-      "repo_pushed_at": "2026-12-08",
-      "registry_updated_at": "2026-08-09"
+      "repo_pushed_at": "2026-12-09",
+      "registry_updated_at": "2026-12-09"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-10-22T00:43:10Z",
-     "updated_at": "2026-11-17T04:33:55Z",
+     "updated_at": "2026-12-10T00:54:50Z",
      "checked_at": "2026-12-07T23:50:13Z",
      "http_status": {
       "source": 200
@@ -2655,7 +2707,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 5,
+      "repo_stars": 6,
       "repo_pushed_at": "2026-12-08",
       "registry_updated_at": "2026-12-02"
      },

@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-09
-updated_at: 2026-12-09T06:48:26Z
+version: 2026-12-10
+updated_at: 2026-12-10T00:54:50Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,13 +46,13 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1767 items
+- minimal: 1768 items
 - 3d: 680 items
 - motion: 656 items
-- editorial: 596 items
-- playful: 580 items
+- editorial: 597 items
+- playful: 581 items
 - gradient: 300 items
-- retro: 122 items
+- retro: 123 items
 - dark-tech: 111 items
 - glass: 58 items
 - enterprise: 45 items
@@ -322,6 +322,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y @mrfentmen/adobe-font-metrics-mcp
   needs_credentials: false, writes_external: false
+- [mcp] Omakase Icons. Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.
+  source: https://github.com/neueworld/omakase-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
+  license: MIT
+  install: remote (streamable-http): https://icons.oma-kase.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.
   source: https://nodoicons.com/docs/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -344,12 +350,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @hanoilab/figma-bridge-mcp
   needs_credentials: false, writes_external: false
-- [mcp] Omakase Icons. Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.
-  source: https://github.com/neueworld/omakase-icons
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
-  license: MIT
-  install: remote (streamable-http): https://icons.oma-kase.com/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] Tailwind App. Tailwind MCP server — list Pinterest accounts and create, schedule, and manage Pinterest posts.
   source: https://api-docs.tailwind.ai/mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)

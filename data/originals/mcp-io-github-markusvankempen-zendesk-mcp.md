@@ -27,7 +27,7 @@ zendesk, zendesk-api, zendesk-mcp, zendesk-support, zendesk-tickets, mcp, mcp-se
   <a href="https://github.com/markusvankempen/zendesk-mcp/blob/main/docs/ide/antigravity-local.md#step-by-step-npx-from-npm-option-a"><img src="https://img.shields.io/badge/Add_to_Antigravity-Zendesk%20MCP-4285F4?style=for-the-badge" alt="Add MCP server to Antigravity" /></a>
 </p>
 
-> **Model Context Protocol (MCP) server for Zendesk Support** — connect AI agents in **Cursor**, **VS Code**, **Claude Desktop**, **Windsurf**, **watsonx Orchestrate**, **Vercel**, and **IBM Code Engine** to 14 Zendesk ticket tools (33 total in the TypeScript server, including live event streaming, timers, admin/ops, resources, prompts, and skills). Install: `npx @markusvankempen/zendesk-mcp-server` · `pip install zendesk-mcp-server-py`
+> **Model Context Protocol (MCP) server for Zendesk Support** — connect AI agents in **Cursor**, **VS Code**, **Claude Desktop**, **Windsurf**, **watsonx Orchestrate**, **Vercel**, and **IBM Code Engine** to 14 Zendesk ticket tools (33 total in the TypeScript server, including live event streaming, timers, idempotent ticket creation, admin/ops, resources, prompts, and skills). Install: `npx -y @markusvankempen/zendesk-mcp-server` · `npx -y zendesk-mcp-server` · `pip install zendesk-mcp-server-py`
 
 `zendesk` · `mcp` · `cursor` · `github-copilot` · `claude` · `ai-agents` · `customer-support` · `helpdesk` · `watsonx-orchestrate` · `typescript` · `python`
 
@@ -361,7 +361,8 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](./CODE_OF_COND
 
 ## Links
 
-- **npm:** [@markusvankempen/zendesk-mcp-server](https://www.npmjs.com/package/@markusvankempen/zendesk-mcp-server)
+- **npm (scoped):** [@markusvankempen/zendesk-mcp-server](https://www.npmjs.com/package/@markusvankempen/zendesk-mcp-server)
+- **npm (unscoped alias):** [zendesk-mcp-server](https://www.npmjs.com/package/zendesk-mcp-server)
 - **PyPI:** [zendesk-mcp-server-py](https://pypi.org/project/zendesk-mcp-server-py/)
 - **GitHub (docs):** [markusvankempen/zendesk-mcp](https://github.com/markusvankempen/zendesk-mcp)
 - **MCP examples:** [examples/mcp/](./examples/mcp/README.md)

@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-09
-updated_at: 2026-12-09T06:48:26Z
+version: 2026-12-10
+updated_at: 2026-12-10T00:54:50Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -165,6 +165,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Customer Support Reply Drafter (Empathy + Policy). Drafts support replies that stay warm, accurate, and policy-safe.
   source: https://prompts.chat/prompts/cmuvobkhb0004l307voj326w7_customer-support-reply-drafter-empathy-policy
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-customer-support-reply-drafter-empathy-policy.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Home Internet Speed Test Log Analyzer. Analyzes a home internet speed test log against the contract: wired vs Wi-Fi medians, tests below the minimum speed, peak-hour drops, latency, packet loss and outages, with a verdict (provider problem, home Wi-Fi problem
+  source: https://prompts.chat/prompts/cmxft2xtk0005jw085nmwx7z6_home-internet-speed-test-log-analyzer
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-home-internet-speed-test-log-analyzer.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 
