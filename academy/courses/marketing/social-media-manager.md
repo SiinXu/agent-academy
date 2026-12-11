@@ -2,7 +2,7 @@
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-11
-updated_at: 2026-12-11T03:28:45Z
+updated_at: 2026-12-11T11:36:07Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -255,6 +255,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://groundedkit.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Velora Influencer Marketing. Manage Velora influencer campaigns and creator data from AI agents.
+  source: https://myvelora.top/mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://myvelora.top/api/v1/mcp
+  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

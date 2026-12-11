@@ -10761,7 +10761,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "8 read-only MCP tools: B2B company enrich, 50-email MX verify, URL-to-Markdown, tech stack.",
+"description": "Zero-signup Shopify scraping, URL-to-Markdown, MX email verify, and B2B enrichment via x402.",
 "name": "com.plucklive/shopify-b2b-enrichment-x402",
 "packages": [],
 "remotes": [
@@ -10772,8 +10772,8 @@
 }
 ],
 "repository": null,
-"title": "Shopify Store Audit & B2B Company Enrichment (x402)",
-"version": "1.5.1",
+"title": "Shopify Store Extractor, URL Markdown & B2B Enrichment (x402 / MPP)",
+"version": "1.5.2",
 "website": "https://plucklive.com/agents"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plucklive/shopify-b2b-enrichment-x402&version=latest"
@@ -10783,7 +10783,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Scan Shopify catalogs against 18 TikTok Shop US rules, AHR milestones, and SPS appeal risks.",
+"description": "Scan Shopify/TikTok Shop US catalogs for 18 rules, 90d fund holds, OVL caps & appeals.",
 "name": "com.plucklive/tiktok-shop-compliance-guard",
 "packages": [],
 "remotes": [
@@ -10794,9 +10794,9 @@
 }
 ],
 "repository": null,
-"title": "TikTok Shop US Compliance Guard & AHR/SPS Scanner",
-"version": "1.5.1",
-"website": "https://plucklive.com/compliance"
+"title": "TikTok Shop US Compliance Guard: Post-Dec 8 AHR, 90d Hold & Appeals",
+"version": "1.5.3",
+"website": "https://plucklive.com/tiktok-shop-appeal-generator"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plucklive/tiktok-shop-compliance-guard&version=latest"
 },
@@ -10805,20 +10805,20 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "6 read-only MCP tools: Jev 3s hook scorer, UGC scripts, buyer intent, 7-day campaign packs.",
+"description": "Score 3-second TikTok hooks via Jev, generate UGC scripts, and audit competitor storefronts.",
 "name": "com.plucklive/tiktok-shop-hook-script-mcp",
 "packages": [],
 "remotes": [
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://plucklive.com/api/mcp/tiktok-growth"
+"url": "https://plucklive.com/api/mcp/tiktok"
 }
 ],
 "repository": null,
-"title": "TikTok Shop Hook Scorer, Script & Campaign Pack",
-"version": "1.5.1",
-"website": "https://plucklive.com/tools/tiktok-hook-scorer"
+"title": "TikTok Shop Hook Scorer, UGC Scripts & 7-Day Campaign Pack MCP",
+"version": "1.5.2",
+"website": "https://plucklive.com/tiktok-shop-ahr-calculator"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plucklive/tiktok-shop-hook-script-mcp&version=latest"
 },
@@ -14614,7 +14614,7 @@
 ],
 "repository": "https://github.com/iKrelve/krelve-mcp-servers",
 "title": "Krelve Shopify Store Intel MCP",
-"version": "1.0.0",
+"version": "1.2.1",
 "website": "https://apify.com/krelve/shopify-store-intel-mcp"
 },
 "truncated": false,
@@ -17601,6 +17601,30 @@
 "truncated": false,
 "url": "https://github.com/sourabhjagga/marketing-playbooks-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-storewatch-tools-shopify-app-watch": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Which apps on a Shopify store load through script tags that stop on March 1, 2027.",
+"name": "io.github.storewatch-tools/shopify-app-watch",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=fabricable_steel/shopify-app-watch"
+}
+],
+"repository": null,
+"title": "Shopify App Watch: Script Tag Audit for March 2027",
+"version": "1.1.0",
+"website": "https://apify.com/fabricable_steel/shopify-app-watch"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.storewatch-tools/shopify-app-watch&version=latest"
+},
 "mcp-io-github-storewatch-tools-shopify-price-stock-monitor": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18743,6 +18767,30 @@
 "website": "https://tiktok.fetcher.sh"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=sh.fetcher.tiktok/mcp&version=latest"
+},
+"mcp-top-myvelora-influencer-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Manage Velora influencer campaigns and creator data from AI agents.",
+"name": "top.myvelora/influencer-marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://myvelora.top/api/v1/mcp"
+}
+],
+"repository": null,
+"title": "Velora Influencer Marketing",
+"version": "1.0.0",
+"website": "https://myvelora.top/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=top.myvelora/influencer-marketing&version=latest"
 },
 "mcp-uk-co-digitalmarketingagencyswindon-site": {
 "kind": "excerpt",
@@ -31236,6 +31284,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-e4rl7q4-dashboard-banner-component": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-e4yk23h-morphing-tooltip-components": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -34353,6 +34408,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-ps5kedn-internets-gashapon": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-pssq4er-worm-motion-study": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

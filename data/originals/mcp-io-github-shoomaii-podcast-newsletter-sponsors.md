@@ -1,6 +1,6 @@
 # Shoomaii Real-Time Data MCP Servers
 
-Eight hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers running on Apify Standby infrastructure. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
+Nine hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers running on Apify Standby infrastructure. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
 
 > This repository hosts the official documentation, client setup snippets, and [Official MCP Registry](https://registry.modelcontextprotocol.io) manifests (`server.json`) for Shoomaii's live remote MCP servers on Apify.
 
@@ -18,6 +18,7 @@ Eight hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcon
 | **US WARN Act Layoff Tracker** | `https://shoomaii--us-warn-act-layoffs.apify.actor/mcp` | `search_warn_layoffs` | [Apify Store](https://apify.com/shoomaii/us-warn-act-layoffs) | [`servers/us-warn-act-layoffs`](./servers/us-warn-act-layoffs/) |
 | **Company Dossier & Signals API** | `https://shoomaii--company-dossier.apify.actor/mcp` | `get_company_dossier` | [Apify Store](https://apify.com/shoomaii/company-dossier) | [`servers/company-dossier`](./servers/company-dossier/) |
 | **B2B SaaS Pricing Extractor & Change Monitor** | `https://shoomaii--saas-pricing-monitor.apify.actor/mcp` | `extract_saas_pricing` | [Apify Store](https://apify.com/shoomaii/saas-pricing-monitor) | [`servers/saas-pricing-monitor`](./servers/saas-pricing-monitor/) |
+| **Perspective API Alternative: Toxicity & Moderation API** | `https://shoomaii--perspective-api-alternative.apify.actor/mcp` | `analyze_comments_toxicity` | [Apify Store](https://apify.com/shoomaii/perspective-api-alternative) | [`servers/perspective-api-alternative`](./servers/perspective-api-alternative/) |
 
 ---
 
@@ -52,10 +53,10 @@ claude mcp add --transport http company-jobs-salaries \
 ```
 
 #### Unified Apify MCP Gateway (OAuth — No Token Required in Config)
-Prefer one OAuth connection for all eight Actors through Apify's hosted gateway?
+Prefer one OAuth connection for all nine Actors through Apify's hosted gateway?
 
 ```
-https://mcp.apify.com/?actors=shoomaii/ats-jobs-actor,shoomaii/prediction-markets-odds,shoomaii/prediction-markets-arb,shoomaii/company-hiring-intelligence,shoomaii/podcast-newsletter-sponsor-intel,shoomaii/us-warn-act-layoffs,shoomaii/company-dossier,shoomaii/saas-pricing-monitor
+https://mcp.apify.com/?actors=shoomaii/ats-jobs-actor,shoomaii/prediction-markets-odds,shoomaii/prediction-markets-arb,shoomaii/company-hiring-intelligence,shoomaii/podcast-newsletter-sponsor-intel,shoomaii/us-warn-act-layoffs,shoomaii/company-dossier,shoomaii/saas-pricing-monitor,shoomaii/perspective-api-alternative
 ```
 
 ---
@@ -101,6 +102,11 @@ Assemble a complete company intelligence dossier in `<3s` per domain: site summa
 Auto-discover SaaS `/pricing` pages and deterministically extract structured plan tiers (monthly/annual price, seat vs. usage, free tier, trial, Contact Sales, and Enterprise SSO paywall).
 - **Tool:** `extract_saas_pricing`
 - **Store:** https://apify.com/shoomaii/saas-pricing-monitor
+
+### 9. Perspective API Alternative: Toxicity & Moderation API (`io.github.Shoomaii/perspective-api-alternative`)
+Score comments for toxicity with the same attributes and response shape as Google's Perspective API, which shuts down on December 31, 2026. Seven attributes come from a multilingual model; the rest of Perspective's attributes are approximate English-only scores, flagged as such. $0.25 per 1,000 scored comments.
+- **Tool:** `analyze_comments_toxicity`
+- **Store:** https://apify.com/shoomaii/perspective-api-alternative
 
 ---
 
