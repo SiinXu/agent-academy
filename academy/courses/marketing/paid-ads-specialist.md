@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-10
-updated_at: 2026-12-10T10:29:01Z
+version: 2026-12-11
+updated_at: 2026-12-11T03:28:45Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -240,7 +240,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://sanasiniai.com/api/ai-mcp
   needs_credentials: true, writes_external: false
-- [mcp] TikTok Ads. TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.
+- [mcp] TikTok Ads. TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes.
   source: https://github.com/get-mcp-ads/tiktok-ads-mcp-server
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getmcpads-tiktok-ads.md
   license: Apache-2.0

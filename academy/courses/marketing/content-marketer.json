@@ -2,7 +2,7 @@
  "id": "marketing/content-marketer",
  "industry": "marketing",
  "role": "content-marketer",
- "updated_at": "2026-12-10T10:29:01Z",
+ "updated_at": "2026-12-11T03:28:45Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -1176,7 +1176,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 206551,
+      "repo_stars": 206820,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -1221,8 +1221,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1266,8 +1266,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1311,13 +1311,13 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-05T03:40:11Z",
+     "updated_at": "2026-12-11T03:28:45Z",
      "checked_at": "2026-12-07T23:50:13Z",
      "http_status": {
       "source": 200
@@ -1351,18 +1351,18 @@
      "install": "npx skills add coreyhaines31/marketingskills --skill image",
      "security": {
       "audited": false,
-      "executes_code": false,
+      "executes_code": true,
       "needs_credentials": false,
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-11-20T03:26:17Z",
+     "updated_at": "2026-12-11T03:28:45Z",
      "checked_at": "2026-12-07T23:50:13Z",
      "http_status": {
       "source": 200
@@ -1401,8 +1401,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1446,8 +1446,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1491,8 +1491,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1536,8 +1536,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1581,8 +1581,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37829,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 37856,
+      "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1626,8 +1626,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37829,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 37856,
+      "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1671,8 +1671,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37829,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 37856,
+      "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2434,69 +2434,6 @@
      "source": "mcp-registry"
     },
     {
-     "id": "mcp-app-universalmcp-brevo",
-     "title": "Brevo (Universal MCP)",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "content-marketer"
-     ],
-     "summary": "Connect Brevo to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.",
-     "summary_lang": "en",
-     "source_url": "https://universalmcp.app/mcp/brevo",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "app.universalmcp",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.universalmcp/brevo&version=latest",
-      "record": {
-       "description": "Connect Brevo to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.",
-       "name": "app.universalmcp/brevo",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.universalmcp.app/mcp/brevo"
-        }
-       ],
-       "repository": null,
-       "title": "Brevo (Universal MCP)",
-       "version": "1.0.0",
-       "website": "https://universalmcp.app/mcp/brevo"
-      }
-     },
-     "install": "remote (streamable-http): https://api.universalmcp.app/mcp/brevo",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-04"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-04T11:05:11Z",
-     "updated_at": "2026-12-04T11:05:11Z",
-     "checked_at": "2026-12-07T23:50:13Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-app-universalmcp-brevo/",
-     "source": "mcp-registry"
-    },
-    {
      "id": "mcp-co-civai-nova-mcp-brevo",
      "title": "Brevo by Nova (CIVAI)",
      "type": "mcp",
@@ -3102,6 +3039,69 @@
      },
      "page": "https://academy.incidental.site/r/mcp-io-marketingarena-marketingarena/",
      "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-varvararatta-marketing-mcp",
+     "title": "Marketing Mcp",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "content-marketer"
+     ],
+     "summary": "MCP server for Marketing",
+     "summary_lang": "en",
+     "source_url": "https://github.com/varvararatta/botfactory-mcp",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": "varvararatta/botfactory-mcp",
+     "author": "io.github.varvararatta",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.varvararatta/marketing_mcp&version=latest",
+      "record": {
+       "description": "MCP server for Marketing",
+       "name": "io.github.varvararatta/marketing_mcp",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://marketing-mcp.mcpize.run/mcp"
+        }
+       ],
+       "repository": "https://github.com/varvararatta/botfactory-mcp",
+       "title": "Marketing Mcp",
+       "version": "1.0.0",
+       "website": null
+      }
+     },
+     "install": "remote (streamable-http): https://marketing-mcp.mcpize.run/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 0,
+      "repo_pushed_at": "2026-07-27",
+      "registry_updated_at": "2026-06-19"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-21T00:40:03Z",
+     "updated_at": "2026-10-21T00:40:03Z",
+     "checked_at": "2026-12-07T23:50:13Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-varvararatta-marketing-mcp/",
+     "source": "mcp-registry"
     }
    ]
   },
@@ -3229,8 +3229,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3274,8 +3274,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3319,8 +3319,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 65530,
-      "repo_pushed_at": "2026-12-09"
+      "repo_stars": 65668,
+      "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3364,7 +3364,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43406,
+      "repo_stars": 43436,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -3409,7 +3409,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43406,
+      "repo_stars": 43436,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",
@@ -3454,7 +3454,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43406,
+      "repo_stars": 43436,
       "repo_pushed_at": "2026-12-08"
      },
      "course_step": "3-learn-rules",

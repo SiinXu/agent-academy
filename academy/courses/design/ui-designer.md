@@ -1,8 +1,8 @@
 ---
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-10
-updated_at: 2026-12-10T10:29:01Z
+version: 2026-12-11
+updated_at: 2026-12-11T03:28:45Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,7 +94,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1768 items
+- minimal: 1769 items
 - 3d: 681 items
 - motion: 656 items
 - editorial: 597 items
@@ -434,12 +434,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-vault
   needs_credentials: false, writes_external: false
-- [mcp] Fos Icons. Search Fos Icons, get SVGs and framework imports, and verify icon names. No API key required.
-  source: https://github.com/fos-icons/fos-icons
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-fos-icons-fos-icons.md
-  license: MIT
-  install: remote (streamable-http): https://www.fosicons.com/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] io.github.compassalessandrolorenz/Figma-Context-MCP-AIR. Figma MCP server for AI agents. 9 tools: design context, variables, screenshots, and FigJam.
   source: https://github.com/compassalessandrolorenz/Figma-Context-MCP-AIR
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-compassalessandrolorenz-figma-context-mcp-air.md
@@ -460,6 +454,10 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
 - [tool] 21st-dev/magic-mcp. Use 10k+ React/Tailwind components inside Cursor (21st’s MCP)
   source: https://github.com/21st-dev/magic-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/uihub-ued-magic-mcp.md
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [tool] 3Dicons. Free 3D icons
+  source: https://3dicons.co
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 

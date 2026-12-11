@@ -1,8 +1,8 @@
 ---
 name: design-design-reviewer
 description: Agent Academy course for Design review and accessibility (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-10
-updated_at: 2026-12-10T10:29:01Z
+version: 2026-12-11
+updated_at: 2026-12-11T03:28:45Z
 source: https://academy.incidental.site/courses/design/design-reviewer/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1768 items
+- minimal: 1769 items
 - 3d: 681 items
 - motion: 656 items
 - editorial: 597 items

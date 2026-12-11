@@ -7902,49 +7902,29 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toptik/tiktok&version=latest"
 },
-"mcp-app-universalmcp-brevo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"mcp-app-universalmcp-hubspot": {
+"file": "data/originals/mcp-app-universalmcp-hubspot.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
-"description": "Connect Brevo to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.",
-"name": "app.universalmcp/brevo",
+"description": "Connect HubSpot to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.",
+"name": "app.universalmcp/hubspot",
 "packages": [],
 "remotes": [
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://api.universalmcp.app/mcp/brevo"
+"url": "https://api.universalmcp.app/mcp/hubspot"
 }
 ],
-"repository": null,
-"title": "Brevo (Universal MCP)",
+"repository": "https://github.com/LancasterAgentic/universalmcp",
+"title": "HubSpot (Universal MCP)",
 "version": "1.0.0",
-"website": "https://universalmcp.app/mcp/brevo"
+"website": "https://universalmcp.app/mcp/hubspot"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.universalmcp/brevo&version=latest"
-},
-"mcp-app-universalmcp-sendgrid": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Connect SendGrid to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.",
-"name": "app.universalmcp/sendgrid",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://api.universalmcp.app/mcp/sendgrid"
-}
-],
-"repository": null,
-"title": "SendGrid (Universal MCP)",
-"version": "1.0.0",
-"website": "https://universalmcp.app/mcp/sendgrid"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.universalmcp/sendgrid&version=latest"
+"truncated": false,
+"url": "https://github.com/LancasterAgentic/universalmcp/blob/HEAD/README.md"
 },
 "mcp-at-honeyfield-marketing-mcp": {
 "kind": "excerpt",
@@ -8396,7 +8376,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Check whether ChatGPT, Claude and Perplexity can read a public web page. One tool, no sign-in.",
+"description": "Check whether ChatGPT, Claude and Perplexity can read a web page, and look up our notes. No sign-in.",
 "name": "com.aiseolabnotes/check",
 "packages": [],
 "remotes": [
@@ -8408,7 +8388,7 @@
 ],
 "repository": null,
 "title": "AI SEO Lab Notes: AI crawler check",
-"version": "1.0.1",
+"version": "1.1.0",
 "website": "https://aiseolabnotes.com/check/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aiseolabnotes/check&version=latest"
@@ -9269,7 +9249,7 @@
 "label": "readme",
 "license": "Apache-2.0",
 "record": {
-"description": "TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.",
+"description": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes.",
 "name": "com.getmcpads/tiktok-ads",
 "packages": [
 {
@@ -9317,7 +9297,7 @@
 "secret": null
 },
 {
-"description": "true exposes 30 write tools. Defaults to false. Calls preview unless confirm is true.",
+"description": "true exposes 43 write tools. Defaults to false. Calls preview unless confirm is true.",
 "name": "TIKTOK_ENABLE_WRITES",
 "required": null,
 "secret": null
@@ -9338,13 +9318,13 @@
 "id": "@getmcpads/tiktok-ads-mcp-server",
 "transport": "stdio",
 "type": "npm",
-"version": "2.1.2"
+"version": "2.2.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/get-mcp-ads/tiktok-ads-mcp-server",
 "title": "TikTok Ads",
-"version": "2.1.2",
+"version": "2.2.0",
 "website": "https://www.getmcpads.com/tools/tiktok-ads"
 },
 "truncated": false,
@@ -9728,6 +9708,28 @@
 "truncated": false,
 "url": "https://github.com/HasData/trustpilot-mcp/blob/HEAD/README.md"
 },
+"mcp-com-hubtoolify-icons": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search 4,811 original SVG icons and get ready-to-paste React, Svelte, Angular, CDN or SVG code.",
+"name": "com.hubtoolify/icons",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://hubtoolify.com/mcp"
+}
+],
+"repository": null,
+"title": "HubToolify Icons",
+"version": "1.0.0",
+"website": "https://hubtoolify.com/icons/ai-agents"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.hubtoolify/icons&version=latest"
+},
 "mcp-com-icons8-icons8": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10060,13 +10062,13 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.4.0"
+"version": "3.5.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "3.4.0",
+"version": "3.5.0",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
@@ -10753,6 +10755,72 @@
 "website": "https://seo.penguindriver.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.penguindriver/seo&version=latest"
+},
+"mcp-com-plucklive-shopify-b2b-enrichment-x402": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "8 read-only MCP tools: B2B company enrich, 50-email MX verify, URL-to-Markdown, tech stack.",
+"name": "com.plucklive/shopify-b2b-enrichment-x402",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://plucklive.com/api/mcp/enrichment"
+}
+],
+"repository": null,
+"title": "Shopify Store Audit & B2B Company Enrichment (x402)",
+"version": "1.5.1",
+"website": "https://plucklive.com/agents"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plucklive/shopify-b2b-enrichment-x402&version=latest"
+},
+"mcp-com-plucklive-tiktok-shop-compliance-guard": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Scan Shopify catalogs against 18 TikTok Shop US rules, AHR milestones, and SPS appeal risks.",
+"name": "com.plucklive/tiktok-shop-compliance-guard",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://plucklive.com/api/mcp/compliance"
+}
+],
+"repository": null,
+"title": "TikTok Shop US Compliance Guard & AHR/SPS Scanner",
+"version": "1.5.1",
+"website": "https://plucklive.com/compliance"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plucklive/tiktok-shop-compliance-guard&version=latest"
+},
+"mcp-com-plucklive-tiktok-shop-hook-script-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "6 read-only MCP tools: Jev 3s hook scorer, UGC scripts, buyer intent, 7-day campaign packs.",
+"name": "com.plucklive/tiktok-shop-hook-script-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://plucklive.com/api/mcp/tiktok-growth"
+}
+],
+"repository": null,
+"title": "TikTok Shop Hook Scorer, Script & Campaign Pack",
+"version": "1.5.1",
+"website": "https://plucklive.com/tools/tiktok-hook-scorer"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plucklive/tiktok-shop-hook-script-mcp&version=latest"
 },
 "mcp-com-posthog-mcp": {
 "file": "data/originals/mcp-com-posthog-mcp.md",
@@ -13249,7 +13317,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.2.0"
+"version": "4.3.0"
 }
 ],
 "remotes": [
@@ -13261,7 +13329,7 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "4.2.0",
+"version": "4.3.0",
 "website": null
 },
 "truncated": false,
@@ -14525,6 +14593,32 @@
 },
 "truncated": false,
 "url": "https://github.com/iframefonts/sinqlo-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-ikrelve-shopify-store-intel-mcp": {
+"file": "data/originals/mcp-io-github-ikrelve-shopify-store-intel-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Pure-HTTP Shopify MCP for product catalogs, 42+ app fingerprints, pricing stats & contacts.",
+"name": "io.github.iKrelve/shopify-store-intel-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://krelve--shopify-store-intel-mcp.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/iKrelve/krelve-mcp-servers",
+"title": "Krelve Shopify Store Intel MCP",
+"version": "1.0.0",
+"website": "https://apify.com/krelve/shopify-store-intel-mcp"
+},
+"truncated": false,
+"url": "https://github.com/iKrelve/krelve-mcp-servers/blob/HEAD/README.md"
 },
 "mcp-io-github-imran0786-tiktok-scripts": {
 "kind": "excerpt",
@@ -15792,16 +15886,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.41/figmamcp-0.1.41-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.42/figmamcp-0.1.42-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.41"
+"version": "0.1.42"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.41",
+"version": "0.1.42",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -17525,8 +17619,8 @@
 }
 ],
 "repository": null,
-"title": "Shopify Price & Stock Monitor",
-"version": "1.0.0",
+"title": "Shopify Scraper: Products, Prices & Stock + Change Alerts",
+"version": "1.1.0",
 "website": "https://apify.com/fabricable_steel/shopify-price-stock-monitor"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.storewatch-tools/shopify-price-stock-monitor&version=latest"
@@ -18494,25 +18588,25 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=marketing.levered/levered&version=latest"
 },
-"mcp-marketing-wall-platform": {
-"file": "data/originals/mcp-marketing-wall-platform.md",
+"mcp-marketing-wall-guide": {
+"file": "data/originals/mcp-marketing-wall-guide.md",
 "kind": "full",
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Book ads on e-paper screens in venues, or earn commission signing venues up as an ambassador.",
-"name": "marketing.wall/platform",
+"description": "Ask about local screen advertising or hosting a screen. Public facts, FAQ, questions; no account.",
+"name": "marketing.wall/guide",
 "packages": [],
 "remotes": [
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://www.wall.marketing/mcp"
+"url": "https://www.wall.marketing/mcp/guide"
 }
 ],
 "repository": "https://github.com/WallMarketing/wall-marketing-mcp",
-"title": "Wall Marketing",
-"version": "1.1.1",
+"title": "Wall Marketing guide",
+"version": "1.0.0",
 "website": "https://www.wall.marketing/developers"
 },
 "truncated": false,
@@ -18583,6 +18677,28 @@
 "website": "https://aisa.one"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=one.aisa/similarweb&version=latest"
+},
+"mcp-org-nodexi-tiktok-shop-amazon-poa-compliance": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Scan TikTok Shop & Amazon listings for Schedule-A trademark traps, FDA claims, and build POAs.",
+"name": "org.nodexi/tiktok-shop-amazon-poa-compliance",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://listing.nodexi.org/mcp"
+}
+],
+"repository": null,
+"title": "TikTok Shop & Amazon Section-3 POA Compliance Scanner — ListingShield",
+"version": "1.0.0",
+"website": "https://listing.nodexi.org"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.nodexi/tiktok-shop-amazon-poa-compliance&version=latest"
 },
 "mcp-photos-crisp-image-tools": {
 "kind": "excerpt",
@@ -26272,6 +26388,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-react-component-slider": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-gh-react-react-native-web": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

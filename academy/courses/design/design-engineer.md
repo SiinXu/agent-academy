@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-10
-updated_at: 2026-12-10T10:29:01Z
+version: 2026-12-11
+updated_at: 2026-12-11T03:28:45Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1768 items
+- minimal: 1769 items
 - 3d: 681 items
 - motion: 656 items
 - editorial: 597 items
@@ -343,6 +343,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://draw.404040.net/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://draw.404040.net/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] HubToolify Icons. Search 4,811 original SVG icons and get ready-to-paste React, Svelte, Angular, CDN or SVG code.
+  source: https://hubtoolify.com/icons/ai-agents
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://hubtoolify.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] io.github.nguyendinhphongdx/figma-bridge-mcp. Bidirectional Figma MCP — AI draws UI on Figma canvas, reads designs back
   source: https://github.com/nguyendinhphongdx/figma-bridge-mcp
