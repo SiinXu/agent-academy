@@ -12,6 +12,24 @@ open-source series of MCP servers for creative software. The
 client, and the [Creative MCP repository](https://github.com/zachshallbetter/creative-mcp)
 holds the installer, the registry and the website.
 
+## How a tool call reaches Adobe
+
+Your MCP client sends the call to the suite over stdio. The suite dispatches it
+by tool name. InDesign runs the script through ExtendScript, while Premiere
+Pro runs it in its MCP Bridge panel over a local WebSocket.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/diagrams/request-flow/routes-still-dark.png">
+  <img alt="The suite sends an MCP request to InDesign via ExtendScript or Premiere Pro via the UXP bridge panel." src="docs/diagrams/request-flow/routes-dark.png">
+</picture>
+
+[Still image](docs/diagrams/request-flow/routes-still-dark.png) ·
+[Source and replay](docs/diagrams/request-flow/README.md) ·
+[Connection help](#connection-help) · [Tool contract changes](#how-tool-contracts-change) · [Workspace map](#how-the-repository-is-organised).
+Rendered with [GitHub Next Projections](https://github.com/githubnext/projections).
+
+## Packages
+
 The InDesign server was published as `indesign-mcp-server` up to 2.3.0. It is
 now `adobe-mcp-indesign`, with the same tools; replace the package name in your
 client configuration.
@@ -165,6 +183,25 @@ Marketplace listing: [mcprush.com/zachshallbetter/adobe-mcp-suite](https://mcpru
 
 Each package's README covers its tools, conventions and per-app configuration.
 
+### Connection help
+
+| What you see | Where to check |
+| --- | --- |
+| The suite's tools don't appear | Check that the MCP client can start the configured command and that the app is included in the suite's [app selection](#choosing-applications-suite-only). |
+| InDesign, Illustrator, Photoshop, or After Effects is unreachable | Open the target app and check the platform setup in its package README. |
+| Premiere tools appear but calls time out | Open Premiere Pro and its MCP Bridge panel. Confirm the panel is connected and uses the port and any token configured on the server. See the [Premiere connection setup](packages/premiere/README.md). |
+
+## How tool contracts change
+
+The Premiere export update added four tools and gave `premiere_export_sequence`
+two optional inputs for importing the exported file back into the project.
+
+[![Premiere MCP tool changes showing four new tools and the two optional export inputs](docs/diagrams/tool-contract/premiere-tools-compact-dark.png)](docs/diagrams/tool-contract/premiere-tools-dark.png)
+
+[Exact schema changes](docs/diagrams/tool-contract/report.json) ·
+[Replay the comparison](docs/diagrams/tool-contract/README.md).
+Rendered with [GitHub Next Projections](https://github.com/githubnext/projections).
+
 ## Usage
 
 ### Choosing applications (suite only)
@@ -283,6 +320,12 @@ Point a client at the monorepo entry instead of `npx`:
 
 ## How the repository is organised
 
+[![Adobe MCP workspace showing the suite, five app packages, and shared core](docs/diagrams/workspace/workspace-dark.png)](docs/diagrams/workspace/workspace-dark.png)
+
+See the [source revision and refresh command](docs/diagrams/workspace/README.md).
+Rendered with [GitHub Next Projections](https://github.com/githubnext/projections).
+The separate [Effect bridge field trial](https://github.com/githubnext/projections/discussions/901) is experimental.
+
 ```
 packages/
   core/          adobe-mcp-core           shared by every server
@@ -301,6 +344,17 @@ its instructions, and how the application is told to run a script. Each
 application package exports a module (its tools, handlers, instructions and
 script runner); its own server and the suite are both built from it, so a tool
 is written once.
+
+## Workspace change
+
+Premiere Pro joins the workspace and connects to the shared MCP core.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/diagrams/animated/still-dark.png">
+  <img alt="Premiere Pro joins the workspace and connects to the shared MCP core." src="docs/diagrams/animated/change-dark.png">
+</picture>
+
+[Still image](docs/diagrams/animated/still-dark.png) · [Source comparison and replay](docs/diagrams/animated/README.md) · [GitHub Next’s Projections](https://github.com/githubnext/projections)
 
 ## Development
 

@@ -8,8 +8,8 @@ supports the Model Context Protocol (MCP).
 
 DidYouSEO runs a **remote MCP server** at `https://didyouseo.com/mcp`. Clients
 that support remote MCP servers (Claude, ChatGPT, Cursor) can connect to that
-URL directly and sign in with OAuth — no install needed. This package is a small
-**stdio bridge** for clients that only support local MCP servers.
+URL directly and sign in with OAuth — no install needed. The Claude plugin in
+[`plugins/didyouseo`](plugins/didyouseo) uses only this remote server.
 
 ## Tools
 
@@ -90,31 +90,12 @@ Skills run as `/didyouseo:<skill>`, for example `/didyouseo:weekly-seo-report`.
 The plugin lives in [`plugins/didyouseo`](plugins/didyouseo); the skills are copied
 from the web repo with `sh scripts/sync-skills.sh`.
 
-## Use the stdio bridge
+## Clients that only run local servers
 
-For clients that only support local (stdio) servers, add this to the client's
-MCP config:
-
-```json
-{
-  "mcpServers": {
-    "didyouseo": {
-      "command": "npx",
-      "args": ["-y", "@didyouseo/mcp"]
-    }
-  }
-}
-```
-
-A browser window opens for sign-in on first run.
-
-### Local development
-
-Point the bridge at a local DidYouSEO instance:
-
-```bash
-DIDYOUSEO_MCP_URL=http://localhost:3000/mcp npx @didyouseo/mcp
-```
+This repository also holds the source of the
+[`@didyouseo/mcp`](https://www.npmjs.com/package/@didyouseo/mcp) npm package, a
+small bridge for MCP clients that cannot connect to a remote server. Its setup
+steps are on its npm page. The Claude plugin does not use or install it.
 
 ## License
 

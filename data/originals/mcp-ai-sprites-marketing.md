@@ -286,6 +286,7 @@ Ready-made skills in [`skills/`](skills) (Agent Skills format) for Claude Code, 
 | [`competitor-ad-research`](skills/competitor-ad-research) | A competitor's live ads turned into test ideas |
 | [`linkedin-ads-forecast`](skills/linkedin-ads-forecast) | LinkedIn's own forecast before you spend |
 | [`launch-search-campaign`](skills/launch-search-campaign) | Keyword research to a Google search campaign |
+| [`ai-video-ads`](skills/ai-video-ads) | Finished UGC, product and explainer video ads from a brief (Director) |
 
 Install with `npx skills add sprites-ai/ads-mcp-servers`, or copy a folder into your client's skills directory.
 

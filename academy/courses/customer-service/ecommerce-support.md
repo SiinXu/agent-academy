@@ -2,7 +2,7 @@
 name: customer-service-ecommerce-support
 description: Agent Academy course for E-commerce support (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-12
-updated_at: 2026-12-12T03:23:03Z
+updated_at: 2026-12-12T11:52:16Z
 source: https://academy.incidental.site/courses/customer-service/ecommerce-support/
 ---
 
