@@ -168,7 +168,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Mindbody](servers/mindbody/) | calendar | 24 | API token | [servers/mindbody/](servers/mindbody/) |
 | [Buildium](servers/buildium/) | property-management | 35 | API token | [servers/buildium/](servers/buildium/) |
 | [Housecall Pro](servers/housecall-pro/) | field-service | 32 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
-| [Hostaway](servers/hostaway/) | vacation-rental | 31 | API token | [servers/hostaway/](servers/hostaway/) |
+| [Hostaway](servers/hostaway/) | vacation-rental | 32 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 25 | API token | [servers/atera/](servers/atera/) |
 | [Beds24](servers/beds24/) | vacation-rental | 23 | API token | [servers/beds24/](servers/beds24/) |
@@ -512,7 +512,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [bol.com](servers/bol-com/) | ecommerce | 22 | OAuth | [servers/bol-com/](servers/bol-com/) |
 | [Pin Payments](servers/pin-payments/) | payments | 39 | OAuth | [servers/pin-payments/](servers/pin-payments/) |
 | [Tillhub](servers/tillhub/) | retail | 31 | OAuth | [servers/tillhub/](servers/tillhub/) |
-| [Jackrabbit Class](servers/jackrabbit-class/) | education | 31 | OAuth | [servers/jackrabbit-class/](servers/jackrabbit-class/) |
+| [Jackrabbit Class](servers/jackrabbit-class/) | education | 32 | OAuth | [servers/jackrabbit-class/](servers/jackrabbit-class/) |
 | [Bsale](servers/bsale/) | retail | 29 | OAuth | [servers/bsale/](servers/bsale/) |
 | [Glue Up](servers/glue-up/) | crm | 17 | OAuth | [servers/glue-up/](servers/glue-up/) |
 | [Extensiv](servers/extensiv/) | inventory | 20 | OAuth | [servers/extensiv/](servers/extensiv/) |

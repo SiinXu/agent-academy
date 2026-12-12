@@ -1,8 +1,8 @@
 ---
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-11
-updated_at: 2026-12-11T11:36:07Z
+version: 2026-12-12
+updated_at: 2026-12-12T03:23:03Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -266,6 +266,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0
   install: npx -y @workpods/local-seo
   needs_credentials: false, writes_external: false
+- [mcp] Agency Autopilot. Run client marketing from your AI assistant, or let Autopilot: Google Ads, GA4, SEO, Meta, CRM
+  source: https://github.com/agency-autopilot/agency-mcp-plugin
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.jiyumarketing.com/mcp?src=registry
+  needs_credentials: true, writes_external: false
 - [mcp] SEOcrawl AI. SEO MCP server: Search Console, GA4, Crawler and AI visibility across 6 AI engines
   source: https://github.com/SEOcrawl/seocrawl-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-seocrawl-mcp.md
@@ -277,12 +283,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-afterlaunch-agentic-growth-marketing.md
   license: MIT
   install: remote (streamable-http): https://afterlaunch.io/api/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Agency Autopilot. Run client marketing from your AI assistant, or let Autopilot: Google Ads, GA4, SEO, Meta, CRM
-  source: https://github.com/agency-autopilot/agency-mcp-plugin
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.jiyumarketing.com/mcp?src=registry
   needs_credentials: true, writes_external: false
 - [mcp] CallAI SEO. Live SEO data: Google/Bing SERP, AI Overview sources, keyword difficulty, backlinks, page audits.
   source: https://github.com/hanshengcc/callai-seo-mcp

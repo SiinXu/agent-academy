@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs TikTok Shop Products actor on Apify. TikTok Sho
 
 ## What it does
 
-Takes keywords or TikTok Shop category links and returns one row per product with price, discount, rating, reviews, units sold, and shop, sorted by units sold.
+Takes keywords or TikTok Shop category links and returns one row per product with price, discount, rating, reviews, units sold, estimated gross sales (`est_gross_sales`, price times units sold), and shop, sorted by units sold.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

@@ -1,8 +1,8 @@
 ---
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-11
-updated_at: 2026-12-11T11:36:07Z
+version: 2026-12-12
+updated_at: 2026-12-12T03:23:03Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -302,6 +302,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://api.allahub.com/agent-marketing/mcp
   needs_credentials: true, writes_external: false
+- [mcp] io.github.aihlp/ha2ah-marketing. marketing on ha2ah.com: Asia Marketing Agencies, Design First Agency, Edicoo, media.Xchange…
+  source: https://ha2ah.com/marketing
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.ha2ah.com/marketing/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.Autostackup/marketing. Kotler 9-element audit, IMC campaign planning, Meta & Google, audience segmentation for Claude.
   source: https://github.com/Autostackup/autostackup
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -322,11 +327,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://marketingarena.io/mcp
   needs_credentials: true, writes_external: true
-- [mcp] Marketing Mcp. MCP server for Marketing
-  source: https://github.com/varvararatta/botfactory-mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://marketing-mcp.mcpize.run/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

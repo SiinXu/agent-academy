@@ -39,6 +39,12 @@ Deterministic HTTP audit across 50 major B2B SaaS, DevTools, and AI homepages (`
 - **Full 50-Domain Report**: [`benchmarks/top50-saas-geo-2026-12.md`](./benchmarks/top50-saas-geo-2026-12.md)
 - **Highlights**: `cal.com` / `cloudflare.com` / `zapier.com` tied at `96/100`; `openai.com` & `anthropic.com` tied last at `55/100`; `80.9%` publish `/llms.txt`; only `12.8%` expose `/.well-known/mcp.json`.
 
+### 4. Top 50 Enterprise SaaS Trust Center Transparency Benchmark (SOC 2, ISO 27001, ISO 42001 & `security.txt`)
+Pure-HTTP public-disclosure audit (`2026-12-10`, Build `0.1.2`, `64.8s` wall time, zero browsers/logins/NDA forms) across the exact same 50 B2B SaaS, AI, DevTools, Fintech, and GTM websites (`45` audited `ok` + `5` `error_retryable` at `$0`):
+- **CSV Dataset**: [`benchmarks/top50-saas-trust-center-benchmark-2026-12.csv`](./benchmarks/top50-saas-trust-center-benchmark-2026-12.csv)
+- **Full 50-Domain Report**: [`benchmarks/top50-saas-trust-center-benchmark-2026-12.md`](./benchmarks/top50-saas-trust-center-benchmark-2026-12.md)
+- **Highlights**: `cal.com` (`93/A`) tops both Top 50 benchmarks; `75.6%` expose a pure-HTTP Trust Center (`51.1%` custom, `13.3%` Vanta, `11.1%` Conveyor); `77.8%` disclose SOC 2 (`57.8%` Type II), `60.0%` ISO 27001, `24.4%` ISO 42001; `6` major vendors (`hubspot.com`, `slack.com`, `supabase.com`, `shopify.com`, `openai.com`, `cloudflare.com`) omit RFC 9116 mandatory `Expires:` in `security.txt`.
+
 ---
 
 ## Quick Start
@@ -99,7 +105,7 @@ claude mcp add --transport http signalforge-pdf-markdown \
 ```
 
 ### n8n Workflow Templates
-- [`workflows/n8n-b2b-account-research-ai-agent.json`](./workflows/n8n-b2b-account-research-ai-agent.json) — Autonomous Multi-MCP B2B account research AI Agent (combines B2B Domain Verifier, GEO Auditor & ATS Jobs MCPs with Google Sheets ledger, Slack alerts & Gmail drafts)
+- [`workflows/n8n-b2b-account-research-ai-agent.json`](./workflows/n8n-b2b-account-research-ai-agent.json) — Autonomous Multi-MCP B2B account research AI Agent (n8n 3.0 compatible: AI Agent v3.1 + 3 live Streamable HTTP MCP tools with Google Sheets ledger, Slack alerts & Gmail drafts)
 - [`workflows/n8n-ai-labs-salary-monitor.json`](./workflows/n8n-ai-labs-salary-monitor.json) — Daily high-salary AI lab roles monitor across Greenhouse, Lever & Ashby boards
 - [`workflows/n8n-b2b-contact-tech-enricher.json`](./workflows/n8n-b2b-contact-tech-enricher.json) — Batch B2B domain email, tech stack & DACH Impressum enrichment
 - [`workflows/n8n-geo-competitor-monitor.json`](./workflows/n8n-geo-competitor-monitor.json) — Scheduled AI search readiness (GEO) competitor monitor

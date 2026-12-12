@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs TikTok Video Stats actor on Apify. Read public stats for TikTok posts by URL.
 
+![TikTok Video Stats output sample](docs/screenshots/tiktok-video-stats.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
@@ -18,7 +20,7 @@ An MCP server for the Mamba Labs TikTok Video Stats actor on Apify. Read public 
 
 ## What it does
 
-Give TikTok video or photo post URLs or post IDs. You get one flat row per post with plays, likes, comments, shares, saves, caption, hashtags, post date, sound, and the author's public follower and like totals.
+Give TikTok video or photo post URLs or post IDs. You get one flat row per post with plays, likes, comments, shares, saves, engagement rate (`engagement_rate`), plays per follower (`views_to_followers`), caption, hashtags, post date, sound, and the author's public follower and like totals.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

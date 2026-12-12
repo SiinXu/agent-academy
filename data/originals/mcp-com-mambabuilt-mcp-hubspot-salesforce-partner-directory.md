@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs HubSpot and Salesforce Partner Directory actor on Apify. Find CRM partner agencies in the HubSpot and Salesforce directories.
 
+![HubSpot and Salesforce Partner Directory output sample](docs/screenshots/hubspot-salesforce-partner-directory.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
@@ -86,6 +88,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `include_details` | boolean | no | true (default): read each profile for website, countries, regions, industries, services, certifications, and for Salesforce the published company email and phone; charged as a partner detail row. false: list fields only, charged as a partner row. |
 | `max_results_per_search` | number | no | Partners returned per directory and keyword, 1 to 5000. Default 50. |
 | `dedupe` | boolean | no | true (default): a partner already returned in this run is skipped and not charged. |
+| `check_websites` | boolean | no | false (default). true: open each partner's home page once to report website_status (live, redirected, dead, or refused) and the LinkedIn company page it links to. No extra charge. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

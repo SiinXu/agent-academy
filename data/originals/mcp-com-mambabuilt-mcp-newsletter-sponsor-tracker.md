@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Newsletter Sponsor Tracker actor on Apify. Give it newsletter links to see who sponsors them, or a brand to see which newsletters it sponsors.
 
+![Newsletter Sponsor Tracker output sample](docs/screenshots/newsletter-sponsor-tracker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
@@ -23,7 +25,7 @@ An MCP server for the Mamba Labs Newsletter Sponsor Tracker actor on Apify. Give
 
 Two modes:
 
-- **newsletter**: give `newsletter_urls`. You get one row per sponsor found in the newest issues: sponsor name, domain, link without tracking, placements, share of issues, first and last issue seen, and issue links, plus one free summary row per newsletter.
+- **newsletter**: give `newsletter_urls`. You get one row per sponsor found in the newest issues: sponsor name, domain, link without tracking, placements, share of issues, first and last issue seen, `days_since_last_seen`, `sponsor_status` (`active`, `lapsed`, `one_off`), and issue links, plus one free summary row per newsletter.
 - **brand**: give `brand_name` and `brand_domain`. You get the newsletters whose recent issues carry a sponsor placement for the brand, found through Google results and confirmed in each newsletter's own issues.
 
 Archives are read from Substack archive JSON, beehiiv and other sitemaps, or RSS. A placement is a short block with a sponsor label and the first outside link beside it.

@@ -10,6 +10,8 @@ client, with every change approved by you first.
 
 **Server URL:** `https://mcp.sprites.ai/mcp` · streamable HTTP · OAuth sign-in · 6 read tools · 14 write tools
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=sprites&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.sprites.ai%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 > The server is hosted by [Sprites](https://www.sprites.ai) at `https://mcp.sprites.ai/mcp`. This repository holds
 > its documentation, client configs, MCP Registry metadata and a small local launcher (`bin/server.js`) for
 > clients that only run local stdio servers.
@@ -212,6 +214,20 @@ Run **Auth** above the entry, sign in, then switch Copilot Chat to **Agent** mod
 
 Restart the CLI; the first call opens the sign-in. Check with `gemini mcp list`.
 
+### Agent platforms (Zapier, Gumloop, Lindy, Relevance AI, Dust, Notion, ClickUp)
+
+Each of these adds a remote MCP server by URL. Use `https://mcp.sprites.ai/mcp` and sign in to Sprites when the OAuth window opens.
+
+| Platform | Where to add it |
+|---|---|
+| Zapier | MCP Client app, add a server with the URL and turn on OAuth ([Zapier help](https://help.zapier.com/hc/en-us/articles/38777069364109)) |
+| Gumloop | Settings > Credentials > Custom > Add MCP Server ([Gumloop docs](https://docs.gumloop.com/nodes/mcp/custom_mcp_servers)) |
+| Lindy | Integrations > + Add > MCP, paste the URL ([Lindy docs](https://docs.lindy.ai/integrations/mcp)) |
+| Relevance AI | MCP > Connect my own, URL and label, Streamable HTTP ([Relevance docs](https://relevanceai.com/docs/integrations/mcp/mcp-client)) |
+| Dust | Spaces > Tools > Add MCP server ([Dust docs](https://docs.dust.tt/docs/remote-mcp-server)) |
+| Notion AI | Settings > Notion AI > AI connectors (Business and Enterprise; an admin enables it) ([Notion help](https://www.notion.com/en-gb/help/mcp-connections-for-custom-agents)) |
+| ClickUp | App Center > MCP Servers > Add Custom MCP Server ([ClickUp help](https://help.clickup.com/hc/en-us/articles/38503227973655)) |
+
 ### Other clients
 
 | Client | How |
@@ -257,6 +273,22 @@ Task tools take `goal`, `title`, `channel` and `today`. `channel` is one of `goo
 visibility), `social`, `shopify`, `gbp`, `all` (two or more together) or `unknown` (Sprites resolves it; Apple
 Ads requests use this).
 
+## Agent skills
+
+Ready-made skills in [`skills/`](skills) (Agent Skills format) for Claude Code, Codex, OpenClaw and any client that loads `SKILL.md`. Each one runs through the Sprites MCP server.
+
+| Skill | What it does |
+|---|---|
+| [`sprites-ads`](skills/sprites-ads) | Connect the server and pick the right tool |
+| [`google-ads-wasted-spend-audit`](skills/google-ads-wasted-spend-audit) | Cut wasted Google Ads spend, queue negatives and budget moves |
+| [`meta-ads-creative-fatigue`](skills/meta-ads-creative-fatigue) | Find fatigued Meta ads and draft replacements |
+| [`weekly-ads-report`](skills/weekly-ads-report) | Cross-channel weekly report, optionally scheduled |
+| [`competitor-ad-research`](skills/competitor-ad-research) | A competitor's live ads turned into test ideas |
+| [`linkedin-ads-forecast`](skills/linkedin-ads-forecast) | LinkedIn's own forecast before you spend |
+| [`launch-search-campaign`](skills/launch-search-campaign) | Keyword research to a Google search campaign |
+
+Install with `npx skills add sprites-ai/ads-mcp-servers`, or copy a folder into your client's skills directory.
+
 ## FAQ
 
 **Which agents does it work with?**
@@ -284,5 +316,7 @@ It is included in every Sprites plan, and every plan starts with a short trial. 
 
 Built and run by [Sprites](https://www.sprites.ai). Setup guides for every client: [sprites.ai/mcp](https://www.sprites.ai/mcp).
 Every account Sprites connects to: [sprites.ai/integrations](https://www.sprites.ai/integrations).
+
+Support: [contact@sprites.ai](mailto:contact@sprites.ai) · Privacy policy: [sprites.ai/privacy-policy](https://www.sprites.ai/privacy-policy)
 
 Licensed under the [MIT License](LICENSE). The license covers the documentation and configuration files in this repository.
