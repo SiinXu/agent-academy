@@ -7665,7 +7665,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Extract live Shopify product prices, SKUs, discounts & stock status. Free 50/call.",
+"description": "Extract live Shopify product prices, SKUs, discounts & stock status. Free 20/call.",
 "name": "app.datatoll/shopify-storefront",
 "packages": [
 {
@@ -7673,7 +7673,7 @@
 "id": "shopify-storefront-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.2.0"
+"version": "0.2.1"
 }
 ],
 "remotes": [
@@ -7685,7 +7685,7 @@
 ],
 "repository": "https://github.com/ByKite/datatoll-mcp",
 "title": "Shopify Storefront MCP · Live Prices, Variants & Stock",
-"version": "0.2.0",
+"version": "0.2.1",
 "website": "https://datatoll.app/"
 },
 "truncated": false,
@@ -17341,6 +17341,32 @@
 "website": "https://apify.com/prometheusagency/shopify-app-store-scraper"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
+},
+"mcp-io-github-rilafish-shopify-app-store-leads-mcp": {
+"file": "data/originals/mcp-io-github-rilafish-shopify-app-store-leads-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Extract Shopify App Store apps, USD pricing plans, developer emails, and competitor churn reviews.",
+"name": "io.github.RilaFish/shopify-app-store-leads-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?actors=rilafish/shopify-app-store-leads-mcp"
+}
+],
+"repository": "https://github.com/RilaFish/shopify-app-store-leads-mcp",
+"title": "Shopify App Store Scraper — Pricing, Emails & Reviews MCP",
+"version": "1.0.0",
+"website": "https://apify.com/rilafish/shopify-app-store-leads-mcp"
+},
+"truncated": false,
+"url": "https://github.com/RilaFish/shopify-app-store-leads-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-sadri-dridi-agent-marketing-index": {
 "kind": "excerpt",
@@ -28412,6 +28438,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-29eq4sm-ice-crystal-render-study": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-2b9hsu6-drawesome": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -31450,6 +31483,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-dr4feel-black-hole-minimalist-series": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-dr4g2rs-macos-custom-shelf-utility": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -31780,6 +31820,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-f18esai-glassy-tunnel-forms": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-f1kx8g8-dune-summon-button": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -36092,6 +36139,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-vafwopr-gradient-bubble-cluster-simulation": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-vb7wz5n-pokemon-receipt-collage": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -36884,6 +36938,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-yrm537c-kinetic-tile-study": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-ys6jgvf-pixel-pack-opening-app": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-13
-updated_at: 2026-12-13T02:00:22Z
+updated_at: 2026-12-13T09:41:25Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -174,6 +174,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] High Conversion Cold Email. High Conversion Cold Email
   source: https://prompts.chat/prompts/cmlgosm1s000bl504ae9sxlfq_high-conversion-cold-email
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-high-conversion-cold-email.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Year-End Product Recap Post and Customer Email Plan (YAML). Write an honest year-end recap for a SaaS or indie product, in YAML: customer-side story angle, benefits, what went wrong, approved numbers, blog post, segmented customer emails, social posts, in-app banner, schedule, me
+  source: https://prompts.chat/prompts/cmxlj0yrd0001lc08lk2vwzt4_year-end-product-recap-post-and-customer-email-plan-yaml
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-year-end-product-recap-post-and-customer-email-plan-yaml.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 

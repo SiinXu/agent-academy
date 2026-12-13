@@ -2,7 +2,7 @@
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
+[![Pricing: Free for everyday apps · 14-day ERP trial](https://img.shields.io/badge/Pricing-Free%20for%20everyday%20apps%20%C2%B7%2014--day%20ERP%20trial-16a34a)](https://universalmcp.app/pricing)
 [![npm @universalmcp/mcp](https://img.shields.io/npm/v/@universalmcp/mcp)](https://www.npmjs.com/package/@universalmcp/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/universalmcp/blob/main/LICENSE)
 
@@ -17,7 +17,7 @@ Universal MCP gives your AI assistant live, permission-controlled access to your
 - **Public Directory Search MCP (No Login):** `https://universalmcp.app/mcp/directory`
 - **CLI Bridge (`npm`):** `npx @universalmcp/mcp login`
 - **Authentication & Security:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials. Zero business records are stored at rest; API keys and OAuth tokens are envelope-encrypted in our vault with view-only defaults and per-user/per-area permissions.
-- **Pricing:** **100% Free** for individuals and teams (unlimited software tools, shared company connections, per-user/per-area permissions, no credit card required; subject to our [Terms of Service](https://universalmcp.app/terms)).
+- **Pricing:** **Free for everyday apps · 14-day free trial on ERPs & enterprise systems** (shared company connections, per-user/per-area permissions; see [Pricing](https://universalmcp.app/pricing) & [Terms of Service](https://universalmcp.app/terms)).
 - **Operator:** **[Lancaster Agentic LLC](https://lancasteragentic.com/)** (`Sarasota, FL, USA`; `support@universalmcp.app`)
 
 > **Important Compliance Notice (No HIPAA / No BAA):** Universal MCP is **not** HIPAA-compliant, is **not** PCI-DSS certified for payment cardholder data, and **Lancaster Agentic LLC does not execute Business Associate Agreements (BAAs)** for the free Universal MCP service. Do **not** connect clinical EHRs or transmit Protected Health Information (PHI), patient medical records, payment card numbers, or Social Security numbers through Universal MCP.

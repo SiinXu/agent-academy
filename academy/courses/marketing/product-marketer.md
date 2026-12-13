@@ -2,7 +2,7 @@
 name: marketing-product-marketer
 description: Agent Academy course for Product marketing (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-13
-updated_at: 2026-12-13T02:00:22Z
+updated_at: 2026-12-13T09:41:25Z
 source: https://academy.incidental.site/courses/marketing/product-marketer/
 ---
 

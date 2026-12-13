@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-13
-updated_at: 2026-12-13T02:00:22Z
+updated_at: 2026-12-13T09:41:25Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,12 +46,12 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1776 items
-- 3d: 685 items
+- minimal: 1777 items
+- 3d: 689 items
 - motion: 656 items
 - editorial: 598 items
-- playful: 583 items
-- gradient: 300 items
+- playful: 584 items
+- gradient: 301 items
 - retro: 123 items
 - dark-tech: 111 items
 - glass: 58 items
