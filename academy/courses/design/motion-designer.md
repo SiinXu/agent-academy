@@ -1,8 +1,8 @@
 ---
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-12
-updated_at: 2026-12-12T11:52:16Z
+version: 2026-12-13
+updated_at: 2026-12-13T02:00:22Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -232,6 +232,12 @@ Read the required skills, prompts and standards in order.
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/wshobson-agents-plugins-ui-design-skills-react-native-design.md
   license: MIT
   install: npx skills add wshobson/agents --skill react-native-design
+  needs_credentials: false, writes_external: false
+- [skill] shot-sheet-qc. Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished re
+  source: https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/wshobson-agents-plugins-motion-design-skills-shot-sheet-qc.md
+  license: MIT
+  install: npx skills add wshobson/agents --skill shot-sheet-qc
   needs_credentials: false, writes_external: false
 - [system-prompt] Apple-Level UI System Designer (2026 Standard). Transforms any idea into a clean, premium, Apple-inspired UI system with real design discipline and production-ready structure. It avoids “AI-vibe coded” outputs by enforcing disciplined layout systems, intentional spaci
   source: https://prompts.chat/prompts/cmmxtz3690005l704lv6dp3h5_apple-level-ui-system-designer-2026-standard

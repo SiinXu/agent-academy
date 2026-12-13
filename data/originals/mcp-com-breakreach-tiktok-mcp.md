@@ -58,6 +58,7 @@ These are the platform's rules, not ours, and they are the part that usually bre
 
 - **Privacy level defaults to `SELF_ONLY`.** TikTok requires a posting app to be audited before it can publish publicly; pass `privacyLevel: "PUBLIC_TO_EVERYONE"` to post to the feed, or leave it alone to upload a private draft you review first.
 - **Comment, duet and stitch** can each be switched off per post.
+- **AI label.** Pass `aiGenerated: true` on a post made with AI and it goes out with TikTok's own "AI-generated" label.
 - **Photo posts** hold up to 35 images, and TikTok treats them as a slideshow rather than a video.
 - **Direct post, not an upload to the drafts box.** The video appears published, with the caption you gave.
 - **No comments tools yet.** TikTok's comment API sits behind a separate application that is still open, so reading and replying is not here. The hosted server covers comments on Instagram, Facebook, Threads, X, YouTube and Google Business Profile.
@@ -67,7 +68,7 @@ These are the platform's rules, not ours, and they are the part that usually bre
 
 An assistant handed two dozen tools spread over twenty-one networks spends its first turn working out which one it wants. Handed `post_to_tiktok`, it posts. If you do want every network in one place (TikTok, Instagram, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky, Reddit, Telegram, Discord, Slack, Mastodon, Pixelfed, WordPress, Ghost, Dev.to, Hashnode, Tumblr, Google Business Profile), that is the hosted server at `https://api.breakreach.com/mcp`.
 
-Sister servers, same shape: [instagram-mcp](https://github.com/Breakreach/instagram-mcp), [linkedin-mcp](https://github.com/Breakreach/linkedin-mcp).
+Sister servers, same shape: [instagram-mcp](https://github.com/Breakreach/instagram-mcp), [linkedin-mcp](https://github.com/Breakreach/linkedin-mcp), [youtube-mcp](https://github.com/Breakreach/youtube-mcp), [twitter-mcp](https://github.com/Breakreach/twitter-mcp), [facebook-mcp](https://github.com/Breakreach/facebook-mcp), [threads-mcp](https://github.com/Breakreach/threads-mcp), [pinterest-mcp](https://github.com/Breakreach/pinterest-mcp).
 
 ## Questions people actually ask
 

@@ -8609,13 +8609,13 @@
 "id": "@breakreach/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.1.1"
+"version": "0.2.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/Breakreach/tiktok-mcp",
 "title": "TikTok MCP Server",
-"version": "0.1.1",
+"version": "0.2.0",
 "website": "https://github.com/Breakreach/tiktok-mcp"
 },
 "truncated": false,
@@ -10233,7 +10233,7 @@
 "id": "@mambalabsdev/mcp-hubspot-salesforce-partner-directory",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.4"
+"version": "1.0.6"
 }
 ],
 "remotes": [
@@ -10245,7 +10245,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-hubspot-salesforce-partner-directory",
 "title": null,
-"version": "1.0.5",
+"version": "1.0.6",
 "website": null
 },
 "truncated": false,
@@ -10272,7 +10272,7 @@
 "id": "@mambalabsdev/mcp-link-in-bio-newsletter-checker",
 "transport": "stdio",
 "type": "npm",
-"version": "1.2.1"
+"version": "1.2.3"
 }
 ],
 "remotes": [
@@ -10284,7 +10284,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-link-in-bio-newsletter-checker",
 "title": null,
-"version": "1.2.2",
+"version": "1.2.3",
 "website": null
 },
 "truncated": false,
@@ -10311,7 +10311,7 @@
 "id": "@mambalabsdev/mcp-newsletter-sponsor-tracker",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.2"
+"version": "1.0.4"
 }
 ],
 "remotes": [
@@ -10323,7 +10323,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker",
 "title": null,
-"version": "1.0.3",
+"version": "1.0.4",
 "website": null
 },
 "truncated": false,
@@ -10350,7 +10350,7 @@
 "id": "@mambalabsdev/mcp-semrush-domain-metrics",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.3"
+"version": "1.0.5"
 }
 ],
 "remotes": [
@@ -10362,7 +10362,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
 "title": null,
-"version": "1.0.4",
+"version": "1.0.5",
 "website": null
 },
 "truncated": false,
@@ -10389,7 +10389,7 @@
 "id": "@mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.2"
+"version": "1.0.4"
 }
 ],
 "remotes": [
@@ -10401,7 +10401,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings",
 "title": null,
-"version": "1.0.3",
+"version": "1.0.4",
 "website": null
 },
 "truncated": false,
@@ -10428,7 +10428,7 @@
 "id": "@mambalabsdev/mcp-tiktok-brand-presence-mapper",
 "transport": "stdio",
 "type": "npm",
-"version": "1.2.2"
+"version": "1.2.4"
 }
 ],
 "remotes": [
@@ -10440,7 +10440,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-tiktok-brand-presence-mapper",
 "title": null,
-"version": "1.2.3",
+"version": "1.2.4",
 "website": null
 },
 "truncated": false,
@@ -10467,7 +10467,7 @@
 "id": "@mambalabsdev/mcp-tiktok-shop-products",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.1"
+"version": "1.0.3"
 }
 ],
 "remotes": [
@@ -10479,7 +10479,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-tiktok-shop-products",
 "title": null,
-"version": "1.0.2",
+"version": "1.0.3",
 "website": null
 },
 "truncated": false,
@@ -10506,7 +10506,7 @@
 "id": "@mambalabsdev/mcp-tiktok-video-stats",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.3"
+"version": "1.0.5"
 }
 ],
 "remotes": [
@@ -10518,11 +10518,33 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-tiktok-video-stats",
 "title": null,
-"version": "1.0.4",
+"version": "1.0.5",
 "website": null
 },
 "truncated": false,
 "url": "https://github.com/mambalabsdev/mcp-tiktok-video-stats/blob/HEAD/README.md"
+},
+"mcp-com-marketingdata-marketing-data": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Count Belgian and Dutch companies by activity and region, and how many you can email.",
+"name": "com.marketingdata/marketing-data",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://export.marketingdata.com/mcp.php"
+}
+],
+"repository": null,
+"title": "Marketing Data",
+"version": "1.0.0",
+"website": "https://marketingdata.com/en/ai-assistant/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.marketingdata/marketing-data&version=latest"
 },
 "mcp-com-mcparmory-shopify-admin": {
 "file": "data/originals/mcp-com-mcparmory-shopify-admin.md",
@@ -11344,7 +11366,7 @@
 ],
 "repository": null,
 "title": "So Many Icons",
-"version": "0.2.0",
+"version": "0.2.1",
 "website": "https://www.somanyicons.com/docs"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.somanyicons/icons&version=latest"
@@ -17465,6 +17487,32 @@
 "truncated": false,
 "url": "https://github.com/Semmargl/figma-proxy-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-seoul-signal-labs-marketing-data": {
+"file": "data/originals/mcp-io-github-seoul-signal-labs-marketing-data.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Korean and global marketing data: Naver bloggers, Google Ads, app reviews, keywords, Maps, YouTube",
+"name": "io.github.seoul-signal-labs/marketing-data",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com?tools=riversea/naver-blog-influencer-finder,riversea/google-ads-competitor-monitor,riversea/app-review-insights,riversea/keyword-suggestions-miner,riversea/youtube-comment-insights,riversea/google-maps-rating-benchmark"
+}
+],
+"repository": "https://github.com/seoul-signal-labs/apify-mcp",
+"title": "Seoul Signal Labs marketing data (via official Apify MCP)",
+"version": "1.0.0",
+"website": "https://apify.com/riversea"
+},
+"truncated": false,
+"url": "https://github.com/seoul-signal-labs/apify-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-serenido-tiktok-shop-product-details": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18881,6 +18929,30 @@
 "website": "https://crisp.photos"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=photos.crisp/image-tools&version=latest"
+},
+"mcp-pro-valkiria-tiktok-ads": {
+"file": "data/originals/mcp-pro-valkiria-tiktok-ads.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Ads: campaign results, wasted spend, creative fatigue; changes wait for owner approval.",
+"name": "pro.valkiria/tiktok-ads",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://valkiria.pro/mcp/tiktok-ads"
+}
+],
+"repository": "https://github.com/valkiria-pro/valkiria-ai-plugins",
+"title": "Valkiria for TikTok Ads",
+"version": "1.0.0",
+"website": "https://valkiria.pro/en/ai/plugins/"
+},
+"truncated": false,
+"url": "https://github.com/valkiria-pro/valkiria-ai-plugins/blob/HEAD/README.md"
 },
 "mcp-sh-fetcher-tiktok-mcp": {
 "kind": "excerpt",

@@ -2,7 +2,7 @@
  "id": "design/motion-designer",
  "industry": "design",
  "role": "motion-designer",
- "updated_at": "2026-12-12T11:52:16Z",
+ "updated_at": "2026-12-13T02:00:22Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -1429,7 +1429,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 207250,
+      "repo_stars": 207450,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -1474,7 +1474,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1519,7 +1519,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1564,7 +1564,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1609,7 +1609,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1654,7 +1654,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1699,7 +1699,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1744,7 +1744,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -1789,7 +1789,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43486,
+      "repo_stars": 43517,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -1834,7 +1834,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43486,
+      "repo_stars": 43517,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -1846,6 +1846,51 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/wshobson-agents-plugins-ui-design-skills-react-native-design/",
+     "source": "github"
+    },
+    {
+     "id": "wshobson-agents-plugins-motion-design-skills-shot-sheet-qc",
+     "title": "shot-sheet-qc",
+     "type": "skill",
+     "industry": "design",
+     "roles": [
+      "motion-designer"
+     ],
+     "summary": "Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/wshobson-agents-plugins-motion-design-skills-shot-sheet-qc.md",
+     "upstream_raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md",
+     "repo": "wshobson/agents",
+     "author": "wshobson",
+     "license": "MIT",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md"
+     },
+     "install": "npx skills add wshobson/agents --skill shot-sheet-qc",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "repo_stars": 43517,
+      "repo_pushed_at": "2026-12-12"
+     },
+     "course_step": "3-learn-rules",
+     "status": "active",
+     "first_seen": "2026-12-13T02:00:22Z",
+     "updated_at": "2026-12-13T02:00:22Z",
+     "checked_at": "2026-12-13T02:00:22Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/wshobson-agents-plugins-motion-design-skills-shot-sheet-qc/",
      "source": "github"
     },
     {
@@ -2154,7 +2199,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 15,
+      "repo_stars": 16,
       "repo_pushed_at": "2026-12-03",
       "registry_updated_at": "2026-07-15"
      },
@@ -2663,7 +2708,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 162799,
+      "repo_stars": 163003,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -2708,7 +2753,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 162799,
+      "repo_stars": 163003,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -2753,7 +2798,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 64857,
+      "repo_stars": 64990,
       "repo_pushed_at": "2026-12-10"
      },
      "course_step": "3-learn-rules",
@@ -2798,7 +2843,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43486,
+      "repo_stars": 43517,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -2843,7 +2888,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43486,
+      "repo_stars": 43517,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -2888,7 +2933,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43486,
+      "repo_stars": 43517,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
@@ -2933,13 +2978,13 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43486,
+      "repo_stars": 43517,
       "repo_pushed_at": "2026-12-12"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-12-13T02:00:22Z",
      "checked_at": "2026-12-07T23:50:13Z",
      "http_status": {
       "source": 200
@@ -2978,7 +3023,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37925,
+      "repo_stars": 37958,
       "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
@@ -3023,7 +3068,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37925,
+      "repo_stars": 37958,
       "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
@@ -3068,7 +3113,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 37925,
+      "repo_stars": 37958,
       "repo_pushed_at": "2026-12-11"
      },
      "course_step": "3-learn-rules",
@@ -3113,7 +3158,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27183,
+      "repo_stars": 27220,
       "repo_pushed_at": "2026-11-02"
      },
      "course_step": "3-learn-rules",
