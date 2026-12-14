@@ -1,6 +1,6 @@
 # Shoomaii Real-Time Data MCP Servers
 
-Ten hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers running on Apify Standby infrastructure. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
+Eleven hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers running on Apify Standby infrastructure. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
 
 > This repository hosts the official documentation, client setup snippets, and [Official MCP Registry](https://registry.modelcontextprotocol.io) manifests (`server.json`) for Shoomaii's live remote MCP servers on Apify.
 
@@ -20,6 +20,7 @@ Ten hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelconte
 | **B2B SaaS Pricing Extractor & Change Monitor** | `https://shoomaii--saas-pricing-monitor.apify.actor/mcp` | `extract_saas_pricing` | [Apify Store](https://apify.com/shoomaii/saas-pricing-monitor) | [`servers/saas-pricing-monitor`](./servers/saas-pricing-monitor/) |
 | **Perspective API Alternative: Toxicity & Moderation API** | `https://shoomaii--perspective-api-alternative.apify.actor/mcp` | `analyze_comments_toxicity` | [Apify Store](https://apify.com/shoomaii/perspective-api-alternative) | [`servers/perspective-api-alternative`](./servers/perspective-api-alternative/) |
 | **Website Contact Details, Email & Company Dossier Extractor** | `https://shoomaii--contact-info-dossier.apify.actor/mcp` | `extract_website_contacts_and_dossier` | [Apify Store](https://apify.com/shoomaii/contact-info-dossier) | [`servers/contact-info-dossier`](./servers/contact-info-dossier/) |
+| **Store Return & Shipping Policy Extractor** | `https://shoomaii--store-return-shipping-policy-extractor.apify.actor/mcp` | `get_store_policies` | [Apify Store](https://apify.com/shoomaii/store-return-shipping-policy-extractor) | [`servers/store-return-shipping-policy-extractor`](./servers/store-return-shipping-policy-extractor/) |
 
 ---
 
@@ -54,10 +55,10 @@ claude mcp add --transport http company-jobs-salaries \
 ```
 
 #### Unified Apify MCP Gateway (OAuth — No Token Required in Config)
-Prefer one OAuth connection for all ten Actors through Apify's hosted gateway?
+Prefer one OAuth connection for all eleven Actors through Apify's hosted gateway?
 
 ```
-https://mcp.apify.com/?actors=shoomaii/ats-jobs-actor,shoomaii/prediction-markets-odds,shoomaii/prediction-markets-arb,shoomaii/company-hiring-intelligence,shoomaii/podcast-newsletter-sponsor-intel,shoomaii/us-warn-act-layoffs,shoomaii/company-dossier,shoomaii/saas-pricing-monitor,shoomaii/perspective-api-alternative,shoomaii/contact-info-dossier
+https://mcp.apify.com/?actors=shoomaii/ats-jobs-actor,shoomaii/prediction-markets-odds,shoomaii/prediction-markets-arb,shoomaii/company-hiring-intelligence,shoomaii/podcast-newsletter-sponsor-intel,shoomaii/us-warn-act-layoffs,shoomaii/company-dossier,shoomaii/saas-pricing-monitor,shoomaii/perspective-api-alternative,shoomaii/contact-info-dossier,shoomaii/store-return-shipping-policy-extractor
 ```
 
 ---
@@ -113,6 +114,11 @@ Score comments for toxicity with the same attributes and response shape as Googl
 Emails, phones, social profiles, mail setup (MX, SPF, DMARC), tech stack and contact, pricing and careers links for any list of company websites. One flat $0.002 per domain, however many pages are read. No browser or proxies.
 - **Tool:** `extract_website_contacts_and_dossier`
 - **Store:** https://apify.com/shoomaii/contact-info-dossier
+
+### 11. Store Return & Shipping Policy Extractor (`io.github.Shoomaii/store-return-shipping-policy-extractor`)
+Return and shipping terms from any online store as fields: return window, exchanges, who pays return shipping, restocking fee, refund method, free-shipping threshold and delivery days, each with the sentence it was read from. Also fills ChatGPT and Google Merchant Center return fields. $0.006 per store read; unreadable stores are free.
+- **Tool:** `get_store_policies`
+- **Store:** https://apify.com/shoomaii/store-return-shipping-policy-extractor
 
 ---
 

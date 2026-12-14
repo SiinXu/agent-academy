@@ -2,7 +2,7 @@
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-14
-updated_at: 2026-12-14T01:55:33Z
+updated_at: 2026-12-14T10:00:27Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -46,14 +46,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1776 items
-- 3d: 689 items
-- motion: 656 items
-- editorial: 598 items
-- playful: 584 items
+- minimal: 1755 items
+- 3d: 688 items
+- motion: 651 items
+- editorial: 593 items
+- playful: 583 items
 - gradient: 301 items
 - retro: 123 items
-- dark-tech: 111 items
+- dark-tech: 110 items
 - glass: 58 items
 - enterprise: 45 items
 - swiss: 27 items
@@ -242,6 +242,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Apple-Level UI System Designer (2026 Standard). Transforms any idea into a clean, premium, Apple-inspired UI system with real design discipline and production-ready structure. It avoids “AI-vibe coded” outputs by enforcing disciplined layout systems, intentional spaci
   source: https://prompts.chat/prompts/cmmxtz3690005l704lv6dp3h5_apple-level-ui-system-designer-2026-standard
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-apple-level-ui-system-designer-2026-standard.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Six Transformations, One Escape: 30-Second Human-to-Animal Chase (Man → Cheetah → Wolf → Eagle → Falcon → Dolphin →…. A photorealistic three-shot 29.71-second chase where a fleeing man morphs species by species as the terrain changes, from a cobbled alley to woodland, sky, sea and finally a jet ski. Includes exact cut points, camera mov
+  source: https://prompts.chat/prompts/cmxn3stkp0001lb08fc1pegg7_six-transformations-one-escape-30-second-human-to-animal-chase-man-cheetah-wolf-eagle-falcon-dolphin
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-six-transformations-one-escape-30-second-human-to-animal-chase-man-cheetah-wo.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Visual QA & Cross-Browser Audit. Systematically checks a built design against its intended specification across browsers, devices, and edge cases. This is the designer's QA not functional testing, but visual fidelity and interaction quality. Produces a 

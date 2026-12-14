@@ -456,7 +456,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Semble](servers/semble/) | healthcare | 23 | API token | [servers/semble/](servers/semble/) |
 | [Yuki](servers/yuki/) | billing | 20 | API token | [servers/yuki/](servers/yuki/) |
 | [KiotViet](servers/kiotviet/) | ecommerce | 34 | API token | [servers/kiotviet/](servers/kiotviet/) |
-| [Bukku](servers/bukku/) | billing | 30 | API token | [servers/bukku/](servers/bukku/) |
+| [Bukku](servers/bukku/) | billing | 31 | API token | [servers/bukku/](servers/bukku/) |
 | [Laudus](servers/laudus/) | billing | 42 | API token | [servers/laudus/](servers/laudus/) |
 | [NewsMAN](servers/newsman/) | email | 30 | API token | [servers/newsman/](servers/newsman/) |
 | [Sellasist](servers/sellasist/) | ecommerce | 31 | API token | [servers/sellasist/](servers/sellasist/) |

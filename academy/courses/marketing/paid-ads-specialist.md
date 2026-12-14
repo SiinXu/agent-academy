@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-14
-updated_at: 2026-12-14T01:55:33Z
+updated_at: 2026-12-14T10:00:27Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -156,6 +156,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Act as a Performance Marketer. Gives you 10 ad angles for any offer, from pain point to customer proof, each with a headline, one line of ad text and why it might work. From 100 Master Prompts for Business: https://consistsystemsgroup.com/100-master-p
   source: https://prompts.chat/prompts/cmw9w2wmq0001jq08yacuiqxs_act-as-a-performance-marketer
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-act-as-a-performance-marketer.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Award-Winning Luxury Social Media Advertising Designer. A professional creative direction prompt for designing award-winning, luxury-quality social media advertisements and promotional templates. Create agency-level visuals with sophisticated typography, premium layouts, cine
+  source: https://prompts.chat/prompts/cmxmvk9h60001jp07h8wlinaj_award-winning-luxury-social-media-advertising-designer
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-award-winning-luxury-social-media-advertising-designer.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] E book advertisement. I want to advertise my e book on instagram with video using the pdf guild I created and my image , give me climatic video prompt that do , and make each scene 10s for 1 minion long

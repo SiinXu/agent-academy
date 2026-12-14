@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-14
-updated_at: 2026-12-14T01:55:33Z
+updated_at: 2026-12-14T10:00:27Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,14 +46,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1776 items
-- 3d: 689 items
-- motion: 656 items
-- editorial: 598 items
-- playful: 584 items
+- minimal: 1755 items
+- 3d: 688 items
+- motion: 651 items
+- editorial: 593 items
+- playful: 583 items
 - gradient: 301 items
 - retro: 123 items
-- dark-tech: 111 items
+- dark-tech: 110 items
 - glass: 58 items
 - enterprise: 45 items
 - swiss: 27 items
@@ -327,6 +327,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
   license: MIT
   install: remote (streamable-http): https://icons.oma-kase.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] BlendIcons. Search 178K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.
+  source: https://blendicons.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.blendicons.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.
   source: https://nodoicons.com/docs/
