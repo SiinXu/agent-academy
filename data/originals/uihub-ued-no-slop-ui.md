@@ -6,15 +6,19 @@
 
 Use `no-slop-ui` to catch generic AI slop in dashboards, forms and tables. It gives your coding agent concrete design rules and a checklist to show whether the screen works for the person using it.
 
-**[Compare the release queue](https://no-slop-ui.dev/compare/)** · [Dashboard](https://no-slop-ui.dev/dashboard-ui-review/) · [Invite form](https://no-slop-ui.dev/invite-form-design/) · [Empty state](https://no-slop-ui.dev/empty-state-design/) · [Install](#install-the-skill)
+**[Try the release queue](https://no-slop-ui.dev/compare/)** or [install the skill](#install-the-skill).
+
+Explore the [dashboard](https://no-slop-ui.dev/dashboard-ui-review/), [invite form](https://no-slop-ui.dev/invite-form-design/) and [empty states](https://no-slop-ui.dev/empty-state-design/).
 
 ## Before and after
 
 Find the blocked release and its owner. Try the [first draft](https://no-slop-ui.dev/queue.html?before) and the [redesign](https://no-slop-ui.dev/queue.html) with the same eight sample releases.
 
-[![Relay release queue mock app before and after UI review. Three complete cards versus eight rows and a detail panel.](https://no-slop-ui.dev/comparison.png?v=3)](https://no-slop-ui.dev/compare/)
+[![Relay release queue mock app before and after UI review. Three complete cards versus eight rows with review notes.](https://no-slop-ui.dev/comparison.png?v=5)](https://no-slop-ui.dev/compare/)
 
-At 1280 × 800, the first draft shows three complete cards. The redesign shows all eight releases, the owner of the blocked one and the reason it is on hold. [Switch to Phone in the comparison](https://no-slop-ui.dev/compare/) or [read the smaller dashboard walkthrough](docs/conversion-proof.md).
+At 1280 × 800, the first draft shows three complete cards. The redesign shows all eight releases. Neither starts with a release selected. [See the original Show HN redesign and what changed](https://no-slop-ui.dev/hn-feedback/).
+
+For a different kind of task, [choose a walk in the Place17 field guide](https://no-slop-ui.dev/field-guide/). Try switching between the list and the map after selecting a route. These examples include human design decisions and edits.
 
 ## Try a UI review
 
@@ -30,7 +34,9 @@ Use the no-slop-ui checklist. Show the smallest useful fix and give
 a PASS, REVISE or ESCALATE verdict with evidence.
 ```
 
-[Review checklist](examples/review-checklist.md) · [Prompts for Codex, Claude Code and Cursor](docs/agent-snippets.md) · [Local example](#run-the-example-locally)
+- [Review checklist](examples/review-checklist.md)
+- [Prompts for Codex, Claude Code and Cursor](docs/agent-snippets.md)
+- [Local example](#run-the-example-locally)
 
 ## Install the skill
 

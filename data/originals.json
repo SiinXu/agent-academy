@@ -7868,14 +7868,16 @@
 "url": "https://api.tiktoksongfinder.app/mcp"
 },
 {
-"headers": [],
+"headers": [
+"Authorization"
+],
 "type": "sse",
 "url": "https://api.tiktoksongfinder.app/sse"
 }
 ],
 "repository": null,
 "title": "TikTok Song Finder MCP",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://tiktoksongfinder.app/mcp-server"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.tiktoksongfinder/song-finder&version=latest"
@@ -8092,6 +8094,30 @@
 },
 "truncated": false,
 "url": "https://github.com/ssavecc/ssave-mcp-server/blob/HEAD/README.md"
+},
+"mcp-cd-bot-novalabs-ai-seo-aeo-auditor": {
+"file": "data/originals/mcp-cd-bot-novalabs-ai-seo-aeo-auditor.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "45-signal AI Search/AEO & /llms.txt auditor, n8n workflow QA, and Solana SPL token safety tools.",
+"name": "cd.bot.novalabs/ai-seo-aeo-auditor",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://novalabs.bot.cd/mcp"
+}
+],
+"repository": "https://github.com/shahnazsantamariaeboc-del/ai-seo-aeo-llms-auditor",
+"title": "NovaLabs AI SEO, /llms.txt, n8n QA & Solana Risk MCP",
+"version": "1.0.0",
+"website": "https://novalabs.bot.cd"
+},
+"truncated": false,
+"url": "https://github.com/shahnazsantamariaeboc-del/ai-seo-aeo-llms-auditor/blob/HEAD/README.md"
 },
 "mcp-click-myagents-tiktok-ads": {
 "kind": "excerpt",
@@ -12000,13 +12026,13 @@
 "id": "@wirecat/hubspot-cli",
 "transport": "stdio",
 "type": "npm",
-"version": "0.13.1"
+"version": "0.14.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/WireCatLabs/hubspot-cli",
 "title": "WireCat hubspot",
-"version": "0.13.1",
+"version": "0.14.0",
 "website": "https://wirecat.dev/en/docs/hubspot"
 },
 "truncated": false,
@@ -14318,6 +14344,30 @@
 },
 "truncated": false,
 "url": "https://github.com/fernandoguiraud16-coder/data-tools/blob/HEAD/README.md"
+},
+"mcp-io-github-forgekit-mcp-shopify-storefront-monitor": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Fetch Shopify product catalogs, variants, currencies & price diffs without a browser ($0.50/1K).",
+"name": "io.github.forgekit-mcp/shopify-storefront-monitor",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://forgekit--shopify-storefront-products-monitor.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/forgekit-mcp/mcp-servers",
+"title": "ForgeKit Shopify Storefront Products & Price Monitor MCP",
+"version": "1.0.0",
+"website": "https://apify.com/forgekit/shopify-storefront-products-monitor"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.forgekit-mcp/shopify-storefront-monitor&version=latest"
 },
 "mcp-io-github-fos-icons-fos-icons": {
 "file": "data/originals/mcp-io-github-fos-icons-fos-icons.md",
@@ -18080,6 +18130,30 @@
 "truncated": false,
 "url": "https://github.com/TranHoaiHung/figma-ui-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-tuan10208-prog-shopify-products-price-drift-mcp": {
+"file": "data/originals/mcp-io-github-tuan10208-prog-shopify-products-price-drift-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Pure-HTTP Shopify products, prices, stock availability & batch drift monitor MCP.",
+"name": "io.github.tuan10208-prog/shopify-products-price-drift-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com?tools=aurelia-labs/shopify-products-price-drift-mcp"
+}
+],
+"repository": "https://github.com/tuan10208-prog/shopify-products-price-drift-mcp",
+"title": "Shopify Products, Prices & Drift Monitor (MCP)",
+"version": "1.0.0",
+"website": "https://apify.com/aurelia-labs/shopify-products-price-drift-mcp"
+},
+"truncated": false,
+"url": "https://github.com/tuan10208-prog/shopify-products-price-drift-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-tunglt1810-figma-mcp-go": {
 "file": "data/originals/mcp-io-github-tunglt1810-figma-mcp-go.md",
 "kind": "full",
@@ -18448,6 +18522,28 @@
 "website": "https://zk16k123-svg.github.io/quant-b2b-intel-hub/shopify-leads-tech-stack-api.html"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zk16k123-svg/shopify-leads-tech-stack&version=latest"
+},
+"mcp-io-llm-cost-shopify-store-intelligence-radar": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Extract verified Shopify merchant contacts, 40+ SaaS apps, ad pixels & ranked best-sellers.",
+"name": "io.llm-cost/shopify-store-intelligence-radar",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=dataradar-labs/shopify-store-intelligence-radar"
+}
+],
+"repository": null,
+"title": "Shopify Store Leads, Tech Stack & Best-Sellers",
+"version": "1.4.0",
+"website": "https://apify.com/dataradar-labs/shopify-store-intelligence-radar"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.llm-cost/shopify-store-intelligence-radar&version=latest"
 },
 "mcp-io-marketingarena-marketingarena": {
 "kind": "excerpt",
