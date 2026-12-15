@@ -48,15 +48,15 @@
 | **Grok Bot / Mistral Le Chat** | Add an MCP server by URL: `https://api.livecore.ai/api/v1/misc/mcp` |
 | **OpenClaw** | `openclaw plugins install clawhub:openclaw-ai-video-editor` and `clawhub install levea-ai-video-editor` |
 | **Hermes** | `hermes plugins install levea-video-editor && hermes plugins enable levea-video-editor` |
-| **No MCP at all** | Web studio at [livecore.ai](https://livecore.ai/?openclaw=1&utm_source=github&utm_medium=readme&utm_campaign=agentic-ai-video-production) · Telegram [@Levea_editing_bot](https://telegram.me/Levea_editing_bot) |
+| **No MCP at all** | Web studio at [livecore.ai](https://livecore.ai/?openclaw=1&utm_source=github&utm_medium=listing&utm_campaign=mcp) · Telegram [@Levea_editing_bot](https://telegram.me/Levea_editing_bot) |
 
-> Client can't do OAuth? Send `Authorization: Bearer <your Levea API key>` to the same URL, or use the [local stdio server](#local-stdio-server-fallback). Get a free key at [livecore.ai](https://livecore.ai/?openclaw=1&utm_source=github&utm_medium=readme&utm_campaign=agentic-ai-video-production).
+> Client can't do OAuth? Send `Authorization: Bearer <your Levea API key>` to the same URL, or use the [local stdio server](#local-stdio-server-fallback). Get a free key at [livecore.ai](https://livecore.ai/?openclaw=1&utm_source=github&utm_medium=listing&utm_campaign=mcp).
 
 **2. Ask.** Paste this into your agent, with your own video link:
 
 > *"Take https://example.com/talk.mp4, cut it to a 30-second vertical clip with the strongest hook first, remove silences, add word-by-word captions and soft background music, show me a preview frame, then export the MP4."*
 
-**3. Get your video.** The agent returns preview frames while it works and an MP4 link at the end. The same project opens in the [web studio](https://livecore.ai/) if you want to drag a caption or nudge a cut by hand.
+**3. Get your video.** The agent returns preview frames while it works and an MP4 link at the end. The same project opens in the [web studio](https://livecore.ai/?utm_source=github&utm_medium=listing&utm_campaign=mcp) if you want to drag a caption or nudge a cut by hand.
 
 ---
 
@@ -77,6 +77,23 @@
 | *"Blur the faces, hide the license plate and bleep the swearing"* | Tracked face blur, redaction boxes for plates/screens/documents, bleeped words masked in the captions too |
 | *"Make a 15-second 3D animation of a robot racing a deadline"* | An original motion-graphics film with camera moves, music and sound design |
 | *"Export for TikTok, Reels, Shorts and YouTube"* | Every aspect ratio in one pass, loudness-mastered per platform |
+
+---
+
+## 🆕 What's new
+
+Server-side changes reach every client without an update. The full list, with editor PR numbers, is in the [changelog](./mcp-server/CHANGELOG.md#server-side-hosted-changes-2026-12-07-to-2026-12-15).
+
+**Live on the hosted endpoint (2026-12-15):**
+- **Direct calls keep what you set.** Placements, clip edges and keyframes your agent set are never silently rewritten by finishing or export polish; what a pass would have changed is reported (`polish.kept_for_caller`).
+- **Reference parts of the edit by name:** `@track:A2`, `@marker:"Key moment"+0.5`, `@word:"so"#3.start`, `@caption_word:<group>#12`, `@kf:title_1.opacity[1]`, `@mask:<layer>[0]`.
+- **Smaller schemas** from `get_action_schema` (`params_for_fx`, `params_for_template`, `params_for_category`), and typed time budgets per action with honest progress.
+- **Hand-off to other tools:** `EXPORT_INTERCHANGE` (FCPXML, Premiere XML, OTIO, EDL), `EXPORT_SUBTITLES` (SRT, VTT, ASS, SCC, TTML), `IMPORT_INTERCHANGE`, `EXPORT_LOTTIE` / `IMPORT_LOTTIE`.
+- **Delivery:** ProRes Proxy to 4444 XQ, animated GIF, OpenEXR sequences, alpha kept through effects, opt-in `frame_rate_mode: "ultra_smooth"` (interpolated 50–60 fps), camera-log input profiles (`COLOR_SPACE_TRANSFORM`) and `broadcast_safe` legal-range delivery.
+- **VFX and motion:** `REMOVE_OBJECT` (tracked content-aware fill), `ROTO_OBJECT` (AI roto with tracked effects), keyframed mask paths, path keyframes with morph, layer-wide character animators, new GPU effect families (`search_tools { catalog: "vfx" }`), squash-and-stretch and kinetic-type physics.
+- **Reels and rhythm:** the `reel-styles` craft skill, one-call reel layouts (beat-built grids, sticker collage, nested photo zoom), measured music beats and energy in `source_map`, and a rhythm check in `VERIFY_EDIT`.
+
+**In the next hosted release:** `reference_text` reaching the edit (0.8.12), image generation for API-key and OAuth callers, multi-GB sources analysed through stand-ins, dry runs that execute on a copy of the scene, autonomous edits that withhold an export with a face cut off, and faster exports.
 
 ---
 
@@ -118,7 +135,7 @@ execute_batch { "video_url": "https://example.com/talk.mp4",
 execute_batch { "project_id": "…", "actions": [
   { "action": "REMOVE_SILENCES",   "params": { "layer_id": "@primary", "remove_filler_words": true, "crossfade_ms": 20 } },
   { "action": "VERTICAL_REFRAME",  "params": { "aspect_ratio": "9:16", "mode": "track_face" } },
-  { "action": "GENERATE_CAPTIONS", "params": { "style": "hormozi", "max_words_per_chunk": 3, "position": "bottom" } },
+  { "action": "GENERATE_CAPTIONS", "params": { "style": "impact", "max_words_per_chunk": 3, "position": "bottom" } },
   { "action": "COLOR_GRADE",       "params": { "color_preset": "teal_orange", "look_intensity": 0.6 } },
   { "action": "GENERATE_MUSIC",    "params": { "prompt": "warm lo-fi 90 BPM", "mix_role": "under_dialogue" } },
   { "action": "AUTO_DUCK",         "params": { "mode": "music_under_speech", "duck_db": -14 } }
@@ -148,7 +165,7 @@ Useful things to know:
 Through the direct tools your agent reaches **190+ editing actions**, **read and inspection tools**, and **100+ craft skills**.
 
 <!-- surface:start name=surface-summary -->
-`levea-mcp-server` 0.8.11 lists **37 tools** by default — on the hosted endpoint and with `npx -y levea-mcp-server`. Autonomous mode (`autonomous_edit`, `autonomous_edit_streaming`, `queue_edit`, `get_active_task`) is opt-in on the local package only (`LEVEA_ENABLE_AUTONOMOUS=1`, 41 tools); the hosted endpoint does not offer it.
+`levea-mcp-server` 0.8.12 lists **37 tools** by default — on the hosted endpoint and with `npx -y levea-mcp-server`. Autonomous mode (`autonomous_edit`, `autonomous_edit_streaming`, `queue_edit`, `get_active_task`) is opt-in on the local package only (`LEVEA_ENABLE_AUTONOMOUS=1`, 41 tools); the hosted endpoint does not offer it.
 <!-- surface:end -->
 
 <!-- surface:start name=tool-groups -->
@@ -169,7 +186,7 @@ Through the direct tools your agent reaches **190+ editing actions**, **read and
 
 37 tools by default, 41 with autonomous mode. Read tools such as `timeline_view`, `list_layers`, `query_transcript` and `measure_audio` also run inside `execute_batch` / `execute_action`; `search_tools` lists them.
 
-<sub>Generated from the tool snapshot in [`mcp-server/surface/`](https://github.com/brajendrak00068/agentic-ai-video-production/tree/main/mcp-server/surface) (`levea-mcp-server` 0.8.11); edit the table by changing the server or `scripts/`, then run `npm run docs:generate` in `mcp-server/`.</sub>
+<sub>Generated from the tool snapshot in [`mcp-server/surface/`](https://github.com/brajendrak00068/agentic-ai-video-production/tree/main/mcp-server/surface) (`levea-mcp-server` 0.8.12); edit the table by changing the server or `scripts/`, then run `npm run docs:generate` in `mcp-server/`.</sub>
 <!-- surface:end -->
 
 How to call them well (the loop, long calls, history, errors, autonomous mode): the [Agent guide](./mcp-server/README.md#agent-guide), also in [`llms.txt`](./llms.txt).
@@ -217,6 +234,7 @@ clawhub install levea-ai-video-editor                         # OpenClaw
 | [`ai-b-roll-motion-graphics`](./skills/ai-b-roll-motion-graphics/SKILL.md) | B-roll cutaways, charts, lower thirds, callouts |
 | [`after-effects-motion-graphics`](./skills/after-effects-motion-graphics/SKILL.md) | Shape layers (Trim Paths, Repeaters, Merge Paths, gradients), 3D Null rigs, 3D lights, camera DOF, text animators, C1/roving/hold/loop motion paths & 180° shutter motion blur |
 | [`vfx-compositing-keying`](./skills/vfx-compositing-keying/SKILL.md) | Keylight keying, Matte Choker, Light Wrap, AI mattes, depth bokeh, AE distort & fractal noise, optical-flow `pixel_motion` slow-mo, LUTs, GPU VFX & 10-bit/ProRes 4444 export |
+| [`nle-interchange-delivery`](./skills/nle-interchange-delivery/SKILL.md) | Hand-off to other editors and delivery: FCPXML, Premiere XML, OTIO, EDL, SCC / TTML / SRT subtitle files, Lottie, ProRes / EXR / alpha masters, broadcast-safe levels, timecode |
 | [`motion-tracking-stabilization`](./skills/motion-tracking-stabilization/SKILL.md) | Tracking, hand attachment, 3D camera solve, stabilization |
 | [`shaderfx-effects`](./skills/shaderfx-effects/SKILL.md) | Write your own WGSL filters, transitions, generators |
 
@@ -471,7 +489,7 @@ When the user asks to edit a clip in our house style:
    - REMOVE_SILENCES   { layer_id: "@primary", min_silence_duration: 0.4, padding: 80, remove_filler_words: true }
    - VERTICAL_REFRAME  { aspect_ratio: "9:16", mode: "track_face" }
    - COLOR_GRADE       { color_preset: "warm", contrast: 1.08, saturation: 1.05 }
-   - GENERATE_CAPTIONS { style: "hormozi", max_words_per_chunk: 3, position: "bottom" }
+   - GENERATE_CAPTIONS { style: "impact", max_words_per_chunk: 3, position: "bottom" }
    - TITLE_CARD        { template: "lower_third", headline: "<guest name>", subline: "<role>", start_time: 2, duration_sec: 4 }
    - GENERATE_MUSIC    { prompt: "upbeat", mix_role: "under_dialogue" }
    - AUTO_DUCK         { mode: "music_under_speech", duck_db: -14 }
@@ -504,7 +522,7 @@ Install both: the plugin makes Levea callable, and the skill makes your agent us
 
 ## 🔗 Links
 
-- **Studio & API keys:** [livecore.ai](https://livecore.ai/?openclaw=1&utm_source=github&utm_medium=readme&utm_campaign=agentic-ai-video-production)
+- **Studio & API keys:** [livecore.ai](https://livecore.ai/?openclaw=1&utm_source=github&utm_medium=listing&utm_campaign=mcp)
 - **Guide for AI agents:** [AGENTS.md](./AGENTS.md)
 - **MCP server reference & HTTP API:** [mcp-server/README.md](./mcp-server/README.md)
 - **npm:** [`levea-mcp-server`](https://www.npmjs.com/package/levea-mcp-server)

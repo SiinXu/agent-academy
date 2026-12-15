@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-15
-updated_at: 2026-12-15T07:40:32Z
+updated_at: 2026-12-15T16:03:59Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,14 +46,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1708 items
-- 3d: 687 items
-- motion: 647 items
-- editorial: 593 items
-- playful: 583 items
+- minimal: 1758 items
+- 3d: 689 items
+- motion: 653 items
+- editorial: 596 items
+- playful: 585 items
 - gradient: 301 items
 - retro: 123 items
-- dark-tech: 110 items
+- dark-tech: 111 items
 - glass: 58 items
 - enterprise: 45 items
 - swiss: 27 items
@@ -213,6 +213,11 @@ Read the required skills, prompts and standards in order.
   source: https://www.ui-skills.com/skills/jakubkrehel/better-interface
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
+- [skill] Blender Agent Skills. Professional Blender workflows packaged as MIT-licensed agent skills — modeling, UVs, materials, rigging, animation, export and QA — for Claude Code, Codex, Cursor and others
+  source: https://github.com/EL4CTEO/blender-skills
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/uihub-el4cteo-blender-skills.md
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
 - [system-prompt] Comprehensive UI/UX Mobile App Analysis. Perform a detailed UI/UX analysis on mobile app screenshots, providing feedback from multiple perspectives including designer, engineer, and user.
   source: https://prompts.chat/prompts/cmj9yexu6000ns80rshl4m7vr_comprehensive-uiux-mobile-app-analysis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-comprehensive-uiux-mobile-app-analysis.md
@@ -242,10 +247,6 @@ Read the required skills, prompts and standards in order.
   needs_credentials: false, writes_external: false
 - [skill] emil-design-eng（Emil Kowalski）. Design engineering details
   source: https://www.ui-skills.com/skills/emilkowalski/emil-design-eng
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [skill] emilkowalski/animate. Animate from scratch, deciding in the right order whether and how things move
-  source: https://www.ui-skills.com/skills/emilkowalski/animate
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
@@ -328,8 +329,9 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   install: remote (streamable-http): https://icons.ibald.ooo/mcp
   needs_credentials: true, writes_external: false
 - [mcp] BlendIcons. Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.
-  source: https://blendicons.com
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  source: https://github.com/blendicons/blendicons-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-blendicons-mcp-icons.md
+  license: MIT
   install: remote (streamable-http): https://mcp.blendicons.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.

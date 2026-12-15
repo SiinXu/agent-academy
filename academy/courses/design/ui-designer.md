@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-15
-updated_at: 2026-12-15T07:40:32Z
+updated_at: 2026-12-15T16:03:59Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -37,6 +37,10 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   needs_credentials: false, writes_external: false
 - [tutorial] 8pt Grid（spec.fm）. The classic explanation of the 8-point spacing grid
   source: https://spec.fm/specifics/8-pt-grid
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [tutorial] AI × Design Weekly（Jason Cyr）. Weekly AI × design news: Figma MCP, Codex ↔ Figma, design-system skills
+  source: https://jasoncyr.substack.com/p/ai-design-weekly-issue-005
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 - [tutorial] Airbnb DLS (Karri Saarinen retrospective). Airbnb’s DLS isn’t public; its lead explains how the cross-platform component system was built
@@ -83,10 +87,6 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://www.figma.com/resource-library/claude-code-for-designers/
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] Figma: writing custom Skills for MCP. How to write a skill so the agent checks your component library first and follows your Variables naming and patterns
-  source: https://developers.figma.com/docs/figma-mcp-server/create-skills/
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 
 ## Step 2: Pick a direction
 
@@ -94,14 +94,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1708 items
-- 3d: 687 items
-- motion: 647 items
-- editorial: 593 items
-- playful: 583 items
+- minimal: 1758 items
+- 3d: 689 items
+- motion: 653 items
+- editorial: 596 items
+- playful: 585 items
 - gradient: 301 items
 - retro: 123 items
-- dark-tech: 110 items
+- dark-tech: 111 items
 - glass: 58 items
 - enterprise: 45 items
 - swiss: 27 items

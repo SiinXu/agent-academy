@@ -209,14 +209,14 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [StatusCake](servers/statuscake/) | observability | 25 | API token | [servers/statuscake/](servers/statuscake/) |
 | [Tito](servers/tito/) | ecommerce | 24 | API token | [servers/tito/](servers/tito/) |
 | [Trengo](servers/trengo/) | support | 28 | API token | [servers/trengo/](servers/trengo/) |
-| [Unleashed Software](servers/unleashed-software/) | ecommerce | 24 | API token | [servers/unleashed-software/](servers/unleashed-software/) |
+| [Unleashed Software](servers/unleashed-software/) | ecommerce | 33 | API token | [servers/unleashed-software/](servers/unleashed-software/) |
 | [UpCloud](servers/upcloud/) | cloud | 26 | API token | [servers/upcloud/](servers/upcloud/) |
 | [updown.io](servers/updown-io/) | observability | 18 | API token | [servers/updown-io/](servers/updown-io/) |
 | [Virtuous](servers/virtuous-crm/) | fundraising | 27 | API token | [servers/virtuous-crm/](servers/virtuous-crm/) |
 | [When I Work](servers/when-i-work/) | shift-scheduling | 27 | API token | [servers/when-i-work/](servers/when-i-work/) |
 | [Wild Apricot](servers/wild-apricot/) | membership | 25 | API token | [servers/wild-apricot/](servers/wild-apricot/) |
 | [Wufoo](servers/wufoo/) | forms-surveys | 22 | API token | [servers/wufoo/](servers/wufoo/) |
-| [Lightspeed Retail (R-Series)](servers/lightspeed-r-series/) | ecommerce | 28 | OAuth | [servers/lightspeed-r-series/](servers/lightspeed-r-series/) |
+| [Lightspeed Retail (R-Series)](servers/lightspeed-r-series/) | ecommerce | 29 | OAuth | [servers/lightspeed-r-series/](servers/lightspeed-r-series/) |
 | [Lightspeed Retail (X-Series)](servers/lightspeed-x-series/) | ecommerce | 34 | OAuth | [servers/lightspeed-x-series/](servers/lightspeed-x-series/) |
 | [FreeAgent](servers/freeagent/) | billing | 36 | OAuth | [servers/freeagent/](servers/freeagent/) |
 | [Airbrake](servers/airbrake/) | observability | 17 | API token | [servers/airbrake/](servers/airbrake/) |
@@ -508,7 +508,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [SOS Inventory](servers/sos-inventory/) | ecommerce | 24 | OAuth | [servers/sos-inventory/](servers/sos-inventory/) |
 | [Arthur Online](servers/arthur-online/) | real-estate | 24 | OAuth | [servers/arthur-online/](servers/arthur-online/) |
 | [pretix](servers/pretix/) | ecommerce | 23 | OAuth | [servers/pretix/](servers/pretix/) |
-| [EasyStore](servers/easystore/) | ecommerce | 33 | OAuth | [servers/easystore/](servers/easystore/) |
+| [EasyStore](servers/easystore/) | ecommerce | 34 | OAuth | [servers/easystore/](servers/easystore/) |
 | [bol.com](servers/bol-com/) | ecommerce | 22 | OAuth | [servers/bol-com/](servers/bol-com/) |
 | [Pin Payments](servers/pin-payments/) | payments | 39 | OAuth | [servers/pin-payments/](servers/pin-payments/) |
 | [Tillhub](servers/tillhub/) | retail | 31 | OAuth | [servers/tillhub/](servers/tillhub/) |

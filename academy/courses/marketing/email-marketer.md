@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-15
-updated_at: 2026-12-15T07:40:32Z
+updated_at: 2026-12-15T16:03:59Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -252,6 +252,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://merge.email/mcp
   needs_credentials: true, writes_external: true
+- [mcp] GMV Email Lifecycle & Klaviyo MCP (Offline). Offline Klaviyo email audits, warmup, RFM churn cohorts, flow profit and subject line checks.
+  source: https://github.com/gmvdotdev/email-lifecycle-klaviyo-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-dev-gmv-email-lifecycle-klaviyo-mcp.md
+  license: MIT
+  install: docker run -i --rm ghcr.io/gmvdotdev/email-lifecycle-klaviyo-mcp:1.0.0
+  needs_credentials: false, writes_external: false
 - [mcp] io.github.closermethod/newsletter-growth-mcp. Newsletter growth loops, welcome-sequence architecture, subject-line and list-metric guidance.
   source: https://github.com/closermethod/newsletter-growth-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -267,12 +273,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-klaviyo.md
   license: MIT
   install: npx -y @pipeworx/mcp-klaviyo
-  needs_credentials: true, writes_external: false
-- [mcp] Klaviyo MCP. Klaviyo MCP: campaigns, flows, segments, metrics, reports, profiles across many accounts. 24 tools.
-  source: https://github.com/scalably-io/klaviyo-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-scalably-klaviyo-mcp.md
-  license: MIT
-  install: npx -y @scalably-io/klaviyo-mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

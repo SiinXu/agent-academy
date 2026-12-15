@@ -2,7 +2,7 @@
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-15
-updated_at: 2026-12-15T07:40:32Z
+updated_at: 2026-12-15T16:03:59Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -282,11 +282,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://nova.civai.co/mcp/agents/mcp-brevo
   needs_credentials: true, writes_external: false
-- [mcp] China Marketing AI Intelligence MCP. China flight and spending data. Seven free tools, nine paid tools at 0.10 or 0.16 USDC on Base.
-  source: https://www.chinamarketing.ai
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.chinamarketing.ai/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] genpark-jitter-buffer. Packet ordering simulation and inter-arrival jitter telemetry.
   source: https://github.com/Alpha-Park/genpark-audio-packet-jitter-resilience-buffer-skill
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alpha-park-genpark-jitter-buffer.md
@@ -327,6 +322,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://marketingarena.io/mcp
   needs_credentials: true, writes_external: true
+- [mcp] Marketing Mcp. MCP server for Marketing
+  source: https://github.com/varvararatta/botfactory-mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://marketing-mcp.mcpize.run/mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

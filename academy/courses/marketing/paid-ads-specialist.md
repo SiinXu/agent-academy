@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-15
-updated_at: 2026-12-15T07:40:32Z
+updated_at: 2026-12-15T16:03:59Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -166,6 +166,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] E book advertisement. I want to advertise my e book on instagram with video using the pdf guild I created and my image , give me climatic video prompt that do , and make each scene 10s for 1 minion long
   source: https://prompts.chat/prompts/cmx36i4n80001jy07fsfd0emc_e-book-advertisement
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-e-book-advertisement.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Google Ads Account Audit. Act as a senior Google Ads consultant. I will paste exports from my Google Ads account (campaigns, keywords, search terms, conversions). Audit the account and give me: 1. The 5 biggest sources of wasted spend (irrelevant
+  source: https://prompts.chat/prompts/cmxow4aiy0001o402cj2yp22o_google-ads-account-audit
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-google-ads-account-audit.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Local Buzz. Create a premium 3D smartphone advertisement. A sleek purple smartphone floats in a dark purple studio. The phone smoothly separates into individual parts: screen, frame, camera lenses and internal components. Each piece
