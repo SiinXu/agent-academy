@@ -1,8 +1,8 @@
 ---
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-14
-updated_at: 2026-12-14T10:00:27Z
+version: 2026-12-15
+updated_at: 2026-12-15T07:40:32Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -156,6 +156,11 @@ Read the required skills, prompts and standards in order.
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-linkedin-ghostwriter.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
+- [system-prompt] LinkedIn Marketing Manager. LinkedIn Marketing Manager using Codex. You will configure or invite more number of people today.
+  source: https://prompts.chat/prompts/cmxnfik9z0001js08acqkkz15_linkedin-marketing-manager
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-linkedin-marketing-manager.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
 - [system-prompt] LinkedIn Summary Crafting Prompt. Designed to craft a strong LinkedIn "About" section by asking clear questions about your target role, industry, wins, and tone. After you respond, it builds two drafts — one short (~900–1,500 chars) and one fuller (~2,00
   source: https://prompts.chat/prompts/cml2q50qo0001l804u0i4t7tk_linkedin-summary-crafting-prompt
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-linkedin-summary-crafting-prompt.md
@@ -218,11 +223,6 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] video generation. I would like you to create a flawless, highly effective prompt for Gemini—one designed to generate clear, comprehensive, video-supported content regarding my company’s services for individuals looking to buy, sell, or re
   source: https://prompts.chat/prompts/cmx7x8j6f0001jl08b1q75tyu_video-generation
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-generation.md
-  license: CC0-1.0
-  needs_credentials: false, writes_external: false
-- [system-prompt] Video scenario. TASK: Creative Concept & Full Script for a Corporate Christmas Gift Campaign
-  source: https://prompts.chat/prompts/cmwkw1lv20001jw08dyl9es80_video-scenario
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-scenario.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 

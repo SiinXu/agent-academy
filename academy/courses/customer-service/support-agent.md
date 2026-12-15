@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-14
-updated_at: 2026-12-14T10:00:27Z
+version: 2026-12-15
+updated_at: 2026-12-15T07:40:32Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 

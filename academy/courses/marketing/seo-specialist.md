@@ -1,8 +1,8 @@
 ---
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-14
-updated_at: 2026-12-14T10:00:27Z
+version: 2026-12-15
+updated_at: 2026-12-15T07:40:32Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -254,6 +254,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-email-gtm-reachout-a.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
+- [mcp] HeatmapSEO. Google Maps rank heatmaps, GBP audits, citations, reviews and AI visibility for local SEO agencies.
+  source: https://github.com/BennettBlackCode/heatmapseo
+  license: AGPL-3.0
+  install: remote (streamable-http): https://app.heatmapseo.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] HasData TikTok. Public TikTok profiles, videos, comments, transcripts and search as JSON. No developer account.
   source: https://github.com/HasData/tiktok-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-hasdata-tiktok.md
@@ -324,12 +329,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://adslibraryapi.com
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://api.adslibraryapi.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP. 1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.
-  source: https://github.com/agentapigate-dev/agentapigate-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-agentapigate-global-backlinks-subdomains-seo-intel-mcp.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.agentapigate.ai/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

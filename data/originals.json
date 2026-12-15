@@ -6918,7 +6918,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Remote MCP server for China brand visibility, destination demand, and KOL discovery workflows.",
+"description": "China flight and spending data. Seven free tools, nine paid tools at 0.10 or 0.16 USDC on Base.",
 "name": "ai.chinamarketing/intelligence",
 "packages": [],
 "remotes": [
@@ -6930,7 +6930,7 @@
 ],
 "repository": null,
 "title": "China Marketing AI Intelligence MCP",
-"version": "1.0.1",
+"version": "1.2.0",
 "website": "https://www.chinamarketing.ai"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chinamarketing/intelligence&version=latest"
@@ -8589,7 +8589,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Search 178K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.",
+"description": "Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.",
 "name": "com.blendicons.mcp/icons",
 "packages": [],
 "remotes": [
@@ -8601,7 +8601,7 @@
 ],
 "repository": null,
 "title": "BlendIcons",
-"version": "0.1.0",
+"version": "0.1.1",
 "website": "https://blendicons.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.blendicons.mcp/icons&version=latest"
@@ -9756,6 +9756,30 @@
 "truncated": false,
 "url": "https://github.com/HasData/trustpilot-mcp/blob/HEAD/README.md"
 },
+"mcp-com-heatmapseo-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Google Maps rank heatmaps, GBP audits, citations, reviews and AI visibility for local SEO agencies.",
+"name": "com.heatmapseo/mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://app.heatmapseo.com/mcp"
+}
+],
+"repository": "https://github.com/BennettBlackCode/heatmapseo",
+"title": "HeatmapSEO",
+"version": "1.0.0",
+"website": "https://heatmapseo.com"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.heatmapseo/mcp&version=latest"
+},
 "mcp-com-hubtoolify-icons": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10515,7 +10539,7 @@
 "id": "@mambalabsdev/mcp-tiktok-shop-products",
 "transport": "stdio",
 "type": "npm",
-"version": "1.0.3"
+"version": "1.0.4"
 }
 ],
 "remotes": [
@@ -10527,7 +10551,7 @@
 ],
 "repository": "https://github.com/mambalabsdev/mcp-tiktok-shop-products",
 "title": null,
-"version": "1.0.3",
+"version": "1.0.4",
 "website": null
 },
 "truncated": false,
@@ -12012,6 +12036,32 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.wagner-data-services/shopify-catalog-import&version=latest"
 },
+"mcp-dev-rilafish-shopify-app-store-leads-mcp": {
+"file": "data/originals/mcp-dev-rilafish-shopify-app-store-leads-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Extract Shopify App Store apps, USD pricing plans, developer emails, and competitor churn reviews.",
+"name": "dev.rilafish/shopify-app-store-leads-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=rilafish/shopify-app-store-leads-mcp"
+}
+],
+"repository": "https://github.com/RilaFish/shopify-app-store-leads-mcp",
+"title": "Shopify App Store Scraper - Pricing, Emails & Reviews MCP",
+"version": "1.0.0",
+"website": "https://rilafish.dev/shopify-app-store-leads-mcp/"
+},
+"truncated": false,
+"url": "https://github.com/RilaFish/shopify-app-store-leads-mcp/blob/HEAD/README.md"
+},
 "mcp-dev-technic-newsletter": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -12083,136 +12133,6 @@
 "website": "https://cybermaxtools.com/store/cartlark-shopify-scraper/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.cybermax-tools.cybermax/shopify-scraper&version=latest"
-},
-"mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper": {
-"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain",
-"name": "dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://pom-data-api.pomlabs.workers.dev/mcp/semrush"
-}
-],
-"repository": "https://github.com/pomexplica/semrush-domain-overview-scraper",
-"title": "Semrush Scraper - Website Traffic, Authority & Competitors",
-"version": "1.0.2",
-"website": "https://apify.com/pomlabs/semrush-domain-overview-scraper"
-},
-"truncated": false,
-"url": "https://github.com/pomexplica/semrush-domain-overview-scraper/blob/HEAD/README.md"
-},
-"mcp-dev-workers-pomlabs-pom-data-api-similarweb-website-traffic-scraper": {
-"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-similarweb-website-traffic-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Website traffic, global and country ranks, top countries, traffic sources and similar sites",
-"name": "dev.workers.pomlabs.pom-data-api/similarweb-website-traffic-scraper",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://pom-data-api.pomlabs.workers.dev/mcp/similarweb"
-}
-],
-"repository": "https://github.com/pomexplica/similarweb-website-traffic-scraper",
-"title": "Similarweb Scraper - Website Traffic, Ranks & Similar Sites",
-"version": "1.0.3",
-"website": "https://apify.com/pomlabs/similarweb-website-traffic-scraper"
-},
-"truncated": false,
-"url": "https://github.com/pomexplica/similarweb-website-traffic-scraper/blob/HEAD/README.md"
-},
-"mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper": {
-"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "TikTok Ad Library: ads by keyword, advertiser or ID, with media, payer, targeting and viewers",
-"name": "dev.workers.pomlabs.pom-data-api/tiktok-ad-library-scraper",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://pom-data-api.pomlabs.workers.dev/mcp/tiktok-ads"
-}
-],
-"repository": "https://github.com/pomexplica/tiktok-ad-library-scraper",
-"title": "TikTok Ad Library Scraper: Ads & Targeting · $0.30/1K",
-"version": "1.0.5",
-"website": "https://apify.com/pomlabs/tiktok-ad-library-scraper"
-},
-"truncated": false,
-"url": "https://github.com/pomexplica/tiktok-ad-library-scraper/blob/HEAD/README.md"
-},
-"mcp-dev-workers-pomlabs-pom-data-api-tiktok-shop-brazil-scraper": {
-"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-tiktok-shop-brazil-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "TikTok Shop Brazil without login (Trawlyard)",
-"name": "dev.workers.pomlabs.pom-data-api/tiktok-shop-brazil-scraper",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://pom-data-api.pomlabs.workers.dev/mcp/tiktok-shop"
-}
-],
-"repository": "https://github.com/pomexplica/tiktok-shop-brazil-scraper",
-"title": "TikTok Shop Brazil Scraper - Prices, Sold, Cart Saver",
-"version": "1.0.1",
-"website": "https://apify.com/pomlabs/tiktok-shop-brazil-scraper"
-},
-"truncated": false,
-"url": "https://github.com/pomexplica/tiktok-shop-brazil-scraper/blob/HEAD/README.md"
-},
-"mcp-dev-workers-pomlabs-pom-data-api-trustpilot-reviews-scraper": {
-"file": "data/originals/mcp-dev-workers-pomlabs-pom-data-api-trustpilot-reviews-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Trustpilot reviews of any company: rating, text, reviewer, company reply, TrustScore and AI summary",
-"name": "dev.workers.pomlabs.pom-data-api/trustpilot-reviews-scraper",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://pom-data-api.pomlabs.workers.dev/mcp/trustpilot-reviews"
-}
-],
-"repository": "https://github.com/pomexplica/trustpilot-reviews-scraper",
-"title": "Trustpilot Reviews Scraper - Reviews, Replies & AI Summary",
-"version": "1.0.5",
-"website": "https://apify.com/pomlabs/trustpilot-reviews-scraper"
-},
-"truncated": false,
-"url": "https://github.com/pomexplica/trustpilot-reviews-scraper/blob/HEAD/README.md"
 },
 "mcp-email-marketing-mcp": {
 "kind": "excerpt",
@@ -13611,6 +13531,30 @@
 },
 "truncated": false,
 "url": "https://github.com/Choppaaahh/sendgrid-mcp-secure/blob/HEAD/README.md"
+},
+"mcp-io-github-chunyunglo-shopify-store-email-extractor": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Paste Shopify store URLs and get each store's public business emails, phone numbers, social...",
+"name": "io.github.chunyunglo/shopify-store-email-extractor",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://chun-yung-lo--shopify-store-email-extractor.apify.actor/mcp"
+}
+],
+"repository": null,
+"title": "Shopify Store Email Extractor",
+"version": "0.1.1",
+"website": "https://apify.com/chun_yung_lo/shopify-store-email-extractor"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.chunyunglo/shopify-store-email-extractor&version=latest"
 },
 "mcp-io-github-closermethod-newsletter-growth-mcp": {
 "kind": "excerpt",
@@ -17414,32 +17358,6 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
 },
-"mcp-io-github-rilafish-shopify-app-store-leads-mcp": {
-"file": "data/originals/mcp-io-github-rilafish-shopify-app-store-leads-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Extract Shopify App Store apps, USD pricing plans, developer emails, and competitor churn reviews.",
-"name": "io.github.RilaFish/shopify-app-store-leads-mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?actors=rilafish/shopify-app-store-leads-mcp"
-}
-],
-"repository": "https://github.com/RilaFish/shopify-app-store-leads-mcp",
-"title": "Shopify App Store Scraper — Pricing, Emails & Reviews MCP",
-"version": "1.0.0",
-"website": "https://apify.com/rilafish/shopify-app-store-leads-mcp"
-},
-"truncated": false,
-"url": "https://github.com/RilaFish/shopify-app-store-leads-mcp/blob/HEAD/README.md"
-},
 "mcp-io-github-sadri-dridi-agent-marketing-index": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18076,6 +17994,39 @@
 "website": null
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.teamsincetoday/newsletter-commerce-mcp&version=latest"
+},
+"mcp-io-github-tiktooldev-tiktok-live-mcp": {
+"file": "data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.",
+"name": "io.github.tiktooldev/tiktok-live-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "tik.tools API key from https://tik.tools/pricing (Sandbox: 7-day evaluation, no credit card)",
+"name": "TIKTOOLS_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "tiktok-live-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.2.5"
+}
+],
+"remotes": [],
+"repository": "https://github.com/tiktooldev/tiktok-live-mcp",
+"title": "TikTok LIVE",
+"version": "0.2.5",
+"website": "https://tik.tools/mcp"
+},
+"truncated": false,
+"url": "https://github.com/tiktooldev/tiktok-live-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-toffu-ai-tiktok-ads": {
 "file": "data/originals/mcp-io-github-toffu-ai-tiktok-ads.md",
@@ -19568,6 +19519,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-design-helpmarq-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-diarmuradi-com": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -19675,55 +19633,6 @@
 "truncated": false,
 "url": "https://github.com/7ovr/shadcn-vite-starter/blob/master/README.md"
 },
-"uihub-aw-github-com-abderrahimghazali-shadcn-fintech": {
-"file": "data/originals/uihub-aw-github-com-abderrahimghazali-shadcn-fintech.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/abderrahimghazali/shadcn-fintech/blob/main/README.md"
-},
-"uihub-aw-github-com-abuarchiv-manawg": {
-"file": "data/originals/uihub-aw-github-com-abuarchiv-manawg.md",
-"kind": "full",
-"label": "readme",
-"license": "Apache-2.0",
-"truncated": false,
-"url": "https://github.com/Abuarchiv/manawg/blob/main/README.md"
-},
-"uihub-aw-github-com-agmmnn-tauri-ui": {
-"file": "data/originals/uihub-aw-github-com-agmmnn-tauri-ui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/agmmnn/tauri-ui/blob/master/README.md"
-},
-"uihub-aw-github-com-agusmdev-fullstack-ai-template": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-akii09-pdfx": {
-"file": "data/originals/uihub-aw-github-com-akii09-pdfx.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/akii09/pdfx/blob/main/README.md"
-},
-"uihub-aw-github-com-alan-donk-tree-ui": {
-"file": "data/originals/uihub-aw-github-com-alan-donk-tree-ui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/Alan-donk/tree-ui/blob/main/README.md"
-},
 "uihub-aw-github-com-amanshakya0018-forgeui": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -19732,23 +19641,6 @@
 "repo_license": "NOASSERTION"
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-arnaudvolp-shadcnship": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-arsenehuot-openhive": {
-"file": "data/originals/uihub-aw-github-com-arsenehuot-openhive.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/arseneHuot/openhive/blob/main/README.md"
 },
 "uihub-aw-github-com-avinashid-startx": {
 "file": "data/originals/uihub-aw-github-com-avinashid-startx.md",
@@ -19766,15 +19658,6 @@
 "truncated": false,
 "url": "https://github.com/axadrn/shadcn-templ/blob/main/README.md"
 },
-"uihub-aw-github-com-baxy5-scificn-ui": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
 "uihub-aw-github-com-bettertyped-hype-stack": {
 "file": "data/originals/uihub-aw-github-com-bettertyped-hype-stack.md",
 "kind": "full",
@@ -19782,22 +19665,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/BetterTyped/hype-stack/blob/main/README.md"
-},
-"uihub-aw-github-com-bitjaru-styleseed": {
-"file": "data/originals/uihub-aw-github-com-bitjaru-styleseed.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/bitjaru/styleseed/blob/main/README.md"
-},
-"uihub-aw-github-com-bradgroux-veritas-kanban": {
-"file": "data/originals/uihub-aw-github-com-bradgroux-veritas-kanban.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/BradGroux/veritas-kanban/blob/main/README.md"
 },
 "uihub-aw-github-com-codedthemes-uiable": {
 "file": "data/originals/uihub-aw-github-com-codedthemes-uiable.md",
@@ -19832,46 +19699,11 @@
 "truncated": false,
 "url": "https://github.com/domidex01/tour-kit/blob/main/README.md"
 },
-"uihub-aw-github-com-ephraimduncan-shadcn-play": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
 "uihub-aw-github-com-extension-js-examples-tree-main-examples-sidebar": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
 "record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-f0rextasy-bigbullui": {
-"file": "data/originals/uihub-aw-github-com-f0rextasy-bigbullui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/F0Rextasy/bigbullui/blob/main/README.md"
-},
-"uihub-aw-github-com-fclairamb-solidping": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "AGPL-3.0"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-gluer-space-calendar": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "NOASSERTION"
-},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-github-com-h3rmel-guarahooks": {
@@ -19889,23 +19721,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/harshjdhv/componentry/blob/main/README.md"
-},
-"uihub-aw-github-com-iscale-llc-agentic-react-nextjs-shadcn": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-jacksonkasi1-tablecraft": {
-"file": "data/originals/uihub-aw-github-com-jacksonkasi1-tablecraft.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/jacksonkasi1/TableCraft/blob/main/README.md"
 },
 "uihub-aw-github-com-jakejarvis-cn": {
 "file": "data/originals/uihub-aw-github-com-jakejarvis-cn.md",
@@ -19932,22 +19747,6 @@
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-aw-github-com-johuniq-jolyui": {
-"file": "data/originals/uihub-aw-github-com-johuniq-jolyui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/Johuniq/jolyui/blob/main/README.md"
-},
-"uihub-aw-github-com-lbrdev-night-glass": {
-"file": "data/originals/uihub-aw-github-com-lbrdev-night-glass.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/lbrdev/night-glass/blob/main/README.md"
-},
 "uihub-aw-github-com-leancodebox-gooseforum": {
 "file": "data/originals/uihub-aw-github-com-leancodebox-gooseforum.md",
 "kind": "full",
@@ -19972,30 +19771,6 @@
 "truncated": false,
 "url": "https://github.com/Liamandrew/tetra-ui/blob/main/README.md"
 },
-"uihub-aw-github-com-lirena00-blobz": {
-"file": "data/originals/uihub-aw-github-com-lirena00-blobz.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/lirena00/blobz/blob/main/README.md"
-},
-"uihub-aw-github-com-loootai-looot-crm": {
-"file": "data/originals/uihub-aw-github-com-loootai-looot-crm.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/loootai/looot-crm/blob/main/README.md"
-},
-"uihub-aw-github-com-mekai-ui-mekai-ui": {
-"file": "data/originals/uihub-aw-github-com-mekai-ui-mekai-ui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/mekai-ui/mekai-ui/blob/main/README.md"
-},
 "uihub-aw-github-com-melromyeah-mixcn": {
 "file": "data/originals/uihub-aw-github-com-melromyeah-mixcn.md",
 "kind": "full",
@@ -20004,22 +19779,6 @@
 "truncated": false,
 "url": "https://github.com/melromyeah/MixCN/blob/main/README.md"
 },
-"uihub-aw-github-com-mnove-carouselcn": {
-"file": "data/originals/uihub-aw-github-com-mnove-carouselcn.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/mnove/carouselcn/blob/main/README.md"
-},
-"uihub-aw-github-com-mohdfaizanahmed-arcline-lite": {
-"file": "data/originals/uihub-aw-github-com-mohdfaizanahmed-arcline-lite.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/mohdfaizanahmed/arcline-lite/blob/main/README.md"
-},
 "uihub-aw-github-com-mrdogeco-docs": {
 "file": "data/originals/uihub-aw-github-com-mrdogeco-docs.md",
 "kind": "full",
@@ -20027,22 +19786,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/mrdogeco/docs/blob/main/README.md"
-},
-"uihub-aw-github-com-nikunjsonigara-create-next-shadcn-kit": {
-"file": "data/originals/uihub-aw-github-com-nikunjsonigara-create-next-shadcn-kit.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/NikunjSonigara/create-next-shadcn-kit/blob/main/README.md"
-},
-"uihub-aw-github-com-nikunjsonigara-create-react-shadcn-kit": {
-"file": "data/originals/uihub-aw-github-com-nikunjsonigara-create-react-shadcn-kit.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/NikunjSonigara/create-react-shadcn-kit/blob/main/README.md"
 },
 "uihub-aw-github-com-openstatushq-data-table-filters": {
 "file": "data/originals/uihub-aw-github-com-openstatushq-data-table-filters.md",
@@ -20060,14 +19803,6 @@
 "truncated": false,
 "url": "https://github.com/orwa-mahmoud/adapttable/blob/main/README.md"
 },
-"uihub-aw-github-com-pittaya-ui-ui-kit": {
-"file": "data/originals/uihub-aw-github-com-pittaya-ui-ui-kit.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/pittaya-ui/ui-kit/blob/main/README.md"
-},
 "uihub-aw-github-com-rmahammad-motiq": {
 "file": "data/originals/uihub-aw-github-com-rmahammad-motiq.md",
 "kind": "full",
@@ -20075,15 +19810,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/RMahammad/motiq/blob/main/README.md"
-},
-"uihub-aw-github-com-s5sajid-next-dashcommerce": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "AGPL-3.0"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-github-com-sadmann7-diceui": {
 "file": "data/originals/uihub-aw-github-com-sadmann7-diceui.md",
@@ -20108,15 +19834,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/Sebas-DV/shadcn-theme-editor/blob/main/README.md"
-},
-"uihub-aw-github-com-sekmenahmet-saas-blocks-kit": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-github-com-shadcn-labs-framecn": {
 "file": "data/originals/uihub-aw-github-com-shadcn-labs-framecn.md",
@@ -20159,14 +19876,6 @@
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-aw-github-com-shadcnspace-shadcnspace": {
-"file": "data/originals/uihub-aw-github-com-shadcnspace-shadcnspace.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/shadcnspace/shadcnspace/blob/main/README.md"
-},
 "uihub-aw-github-com-shadcnstore-shadcn-dashboard-landing-template": {
 "file": "data/originals/uihub-aw-github-com-shadcnstore-shadcn-dashboard-landing-template.md",
 "kind": "full",
@@ -20183,14 +19892,6 @@
 "truncated": false,
 "url": "https://github.com/sopo/shadcn-animated/blob/main/README.md"
 },
-"uihub-aw-github-com-ssshooter-mindmapcn": {
-"file": "data/originals/uihub-aw-github-com-ssshooter-mindmapcn.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/SSShooter/mindmapcn/blob/master/README.md"
-},
 "uihub-aw-github-com-studiogridpro-saas-dashboard-starter": {
 "file": "data/originals/uihub-aw-github-com-studiogridpro-saas-dashboard-starter.md",
 "kind": "full",
@@ -20198,30 +19899,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/studiogridpro/saas-dashboard-starter/blob/main/README.md"
-},
-"uihub-aw-github-com-teodoravadani-qodesign-free": {
-"file": "data/originals/uihub-aw-github-com-teodoravadani-qodesign-free.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/teodoravadani/qodesign-free/blob/main/README.md"
-},
-"uihub-aw-github-com-thefrontkit-a11y-starter-kit-code": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "NOASSERTION"
-},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-aw-github-com-thesysdev-openui-tree-main-examples-design-system": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-github-com-type-zero-labs-ouroboros-ui": {
 "file": "data/originals/uihub-aw-github-com-type-zero-labs-ouroboros-ui.md",
@@ -20240,30 +19917,6 @@
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-aw-github-com-vilqor-midnight-lite": {
-"file": "data/originals/uihub-aw-github-com-vilqor-midnight-lite.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/vilqor/midnight-lite/blob/main/README.md"
-},
-"uihub-aw-github-com-vmnog-calendarcn": {
-"file": "data/originals/uihub-aw-github-com-vmnog-calendarcn.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/vmnog/calendarcn/blob/main/README.md"
-},
-"uihub-aw-github-com-w3-kit-ui": {
-"file": "data/originals/uihub-aw-github-com-w3-kit-ui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/w3-kit/ui/blob/main/README.md"
-},
 "uihub-aw-github-com-w3cproject-rivelle-ui": {
 "file": "data/originals/uihub-aw-github-com-w3cproject-rivelle-ui.md",
 "kind": "full",
@@ -20272,14 +19925,6 @@
 "truncated": false,
 "url": "https://github.com/w3cproject/rivelle-ui/blob/main/README.md"
 },
-"uihub-aw-github-com-weatheo-com-weatheo-ui": {
-"file": "data/originals/uihub-aw-github-com-weatheo-com-weatheo-ui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/weatheo-com/weatheo-ui/blob/main/README.md"
-},
 "uihub-aw-github-com-whatisjery-atelier-ui": {
 "file": "data/originals/uihub-aw-github-com-whatisjery-atelier-ui.md",
 "kind": "full",
@@ -20287,38 +19932,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/whatisjery/atelier-ui/blob/main/README.md"
-},
-"uihub-aw-github-com-yaminncco-deska-dashboard-template": {
-"file": "data/originals/uihub-aw-github-com-yaminncco-deska-dashboard-template.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/yaminncco/deska-dashboard-template/blob/main/README.md"
-},
-"uihub-aw-github-com-yayaw-sas-yayaw-table": {
-"file": "data/originals/uihub-aw-github-com-yayaw-sas-yayaw-table.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/Yayaw-SAS/Yayaw-Table/blob/main/README.md"
-},
-"uihub-aw-github-com-yilecoding-fastapi-react-admin": {
-"file": "data/originals/uihub-aw-github-com-yilecoding-fastapi-react-admin.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/yile2020/fastapi-react-admin/blob/main/README.md"
-},
-"uihub-aw-github-com-zippystarter-template-devstarter": {
-"file": "data/originals/uihub-aw-github-com-zippystarter-template-devstarter.md",
-"kind": "full",
-"label": "readme",
-"license": "Apache-2.0",
-"truncated": false,
-"url": "https://github.com/zippystarter/template-devstarter/blob/main/README.md"
 },
 "uihub-aw-glassyui-com": {
 "kind": "excerpt",
@@ -26438,14 +26051,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-el4cteo-blender-skills": {
-"file": "data/originals/uihub-el4cteo-blender-skills.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/EL4CTEO/blender-skills/blob/main/README.md"
-},
 "uihub-getstream-io-chat-solutions-ai-integration": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -26580,14 +26185,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-gh-ganymedenil-keypost": {
-"file": "data/originals/uihub-gh-ganymedenil-keypost.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/GanymedeNil/Keypost/blob/main/README.md"
-},
 "uihub-gh-guiguiyan930-source-game-ui-design-workflow": {
 "file": "data/originals/uihub-gh-guiguiyan930-source-game-ui-design-workflow.md",
 "kind": "full",
@@ -26673,14 +26270,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/nateherkai/scroll-craft/blob/main/README.md"
-},
-"uihub-gh-neoruaa-glasmio": {
-"file": "data/originals/uihub-gh-neoruaa-glasmio.md",
-"kind": "full",
-"label": "readme",
-"license": "Apache-2.0",
-"truncated": false,
-"url": "https://github.com/NEORUAA/Glasmio/blob/main/README.md"
 },
 "uihub-gh-nexu-io-codex-slides": {
 "kind": "excerpt",
@@ -26773,14 +26362,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-gh-sergiobanhos-generate-icons": {
-"file": "data/originals/uihub-gh-sergiobanhos-generate-icons.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/sergiobanhos/generate-icons/blob/main/README.md"
-},
 "uihub-gh-shadcn-labs-mdxcn": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -26795,14 +26376,6 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/shadcn-ui/lint/blob/main/README.md"
-},
-"uihub-gh-skydashnet-material-design-3-ui-skill": {
-"file": "data/originals/uihub-gh-skydashnet-material-design-3-ui-skill.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/skydashnet/material-design-3-ui-skill/blob/main/README.md"
 },
 "uihub-gh-theorcdev-shadscan": {
 "kind": "excerpt",
@@ -26860,14 +26433,6 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-gh-yappologistic-cui": {
-"file": "data/originals/uihub-gh-yappologistic-cui.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/yappologistic/CUI/blob/master/README.md"
-},
 "uihub-gh-ydj515-ui-pattern-atlas": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -26888,14 +26453,6 @@
 "license": "UI Hub entry",
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-gh-zacharyzhang-ny-ely-gpui-components": {
-"file": "data/originals/uihub-gh-zacharyzhang-ny-ely-gpui-components.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/ZacharyZhang-NY/Ely-GPUI-Components/blob/main/README.md"
 },
 "uihub-github-com-huggingface-chat-ui": {
 "file": "data/originals/uihub-github-com-huggingface-chat-ui.md",
@@ -26928,28 +26485,12 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
-"uihub-heygen-com-hyperframes": {
-"file": "data/originals/uihub-heygen-com-hyperframes.md",
-"kind": "full",
-"label": "readme",
-"license": "Apache-2.0",
-"truncated": false,
-"url": "https://github.com/heygen-com/hyperframes/blob/main/README.md"
-},
 "uihub-inspora-design": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-ismnoiet-border-beam-ios": {
-"file": "data/originals/uihub-ismnoiet-border-beam-ios.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/ismnoiet/border-beam-ios/blob/main/README.md"
 },
 "uihub-kokonutui-com": {
 "kind": "excerpt",
@@ -27868,14 +27409,6 @@
 "license": "UI Hub entry",
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-motion-canvas": {
-"file": "data/originals/uihub-motion-canvas.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"truncated": false,
-"url": "https://github.com/motion-canvas/motion-canvas/blob/main/README.md"
 },
 "uihub-motion-dev-plus": {
 "kind": "excerpt",
@@ -37340,15 +36873,6 @@
 "label": "ui-hub",
 "license": "UI Hub entry",
 "record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-remotion-dev-skills": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {
-"repo_license": "none"
-},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rive-app": {

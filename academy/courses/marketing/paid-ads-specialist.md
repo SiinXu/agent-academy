@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-14
-updated_at: 2026-12-14T10:00:27Z
+version: 2026-12-15
+updated_at: 2026-12-15T07:40:32Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -223,6 +223,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y tiktok-agent-publisher
   needs_credentials: true, writes_external: true
+- [mcp] TikTok LIVE. TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.
+  source: https://github.com/tiktooldev/tiktok-live-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md
+  license: MIT
+  install: npx -y tiktok-live-mcp
+  needs_credentials: true, writes_external: false
 - [mcp] TikTok Transcripts, Comments, Video Breakdown & Shot Analysis. TikTok transcripts, comment sentiment by moment, AI breakdowns and director-level shot analysis.
   source: https://github.com/LMSlay/tubetext-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md
@@ -279,12 +285,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mambalabsdev/mcp-tiktok-brand-presence-mapper
   needs_credentials: true, writes_external: false
-- [mcp] com.mambabuilt/mcp-tiktok-video-stats. TikTok video stats by post URL: plays, likes, comments, shares, saves
-  source: https://github.com/mambalabsdev/mcp-tiktok-video-stats
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-video-stats.md
-  license: MIT
-  install: npx -y @mambalabsdev/mcp-tiktok-video-stats
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

@@ -29,7 +29,18 @@ Eleven hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelco
 ### 1. Get an Apify Token (Free Tier Available)
 Create or sign in to an Apify account and copy your Personal API Token from **Settings → API & Integrations** (`https://console.apify.com/settings/integrations`).
 
-### 2. Connect via Any MCP Client (Cursor, Windsurf, VS Code, Claude Code)
+### 2. Choose the configuration for your client
+
+#### VS Code and Copilot
+
+- For editor-managed VS Code workspaces, merge [vscode-mcp.json](./vscode-mcp.json) into `.vscode/mcp.json`. Enter the token at the password prompt.
+- For native Copilot, merge [copilot-mcp.json](./copilot-mcp.json) into `~/.copilot/mcp-config.json`. Set `APIFY_TOKEN` in your local environment before launching the client.
+
+Keep any existing entries and select just the servers you need. See the [VS Code configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration). Keep credentials out of version control.
+
+To check Company Dossier, verify that `https://shoomaii--company-dossier.apify.actor/mcp` lists `get_company_dossier`. Calling the tool for a company can incur Apify usage charges.
+
+#### Clients accepting the streamable-http transport alias
 
 Copy the full config from [`mcp-servers.json`](./mcp-servers.json), or add any single server:
 

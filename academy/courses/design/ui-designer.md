@@ -1,8 +1,8 @@
 ---
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-14
-updated_at: 2026-12-14T10:00:27Z
+version: 2026-12-15
+updated_at: 2026-12-15T07:40:32Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,9 +94,9 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1755 items
-- 3d: 688 items
-- motion: 651 items
+- minimal: 1708 items
+- 3d: 687 items
+- motion: 647 items
 - editorial: 593 items
 - playful: 583 items
 - gradient: 301 items
@@ -422,6 +422,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mishafyi/openfigma-mcp
   needs_credentials: false, writes_external: false
+- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
+  source: https://github.com/mrfentmen/awesome-servers
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: npx -y @mrfentmen/adobe-font-metrics-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] Figma MCP Server. MCP server enabling AI assistants to interact with Figma designs via natural language commands
   source: https://github.com/oabolade/figma_mcp_server_actor
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-oabolade-figma-mcp-server-actor.md
@@ -440,11 +445,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-context-mcp-air
   needs_credentials: true, writes_external: false
-- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
-  source: https://github.com/mrfentmen/awesome-servers
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: npx -y @mrfentmen/adobe-font-metrics-mcp
-  needs_credentials: false, writes_external: false
 - [mcp] Svg/icons MCP. 320K+ open-source SVG icons: 12 tools, anonymous metadata search; SVG, exports, collections via Pro.
   source: https://github.com/svgicons-com/mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-svgicons-mcp.md

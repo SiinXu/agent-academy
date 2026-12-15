@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-14
-updated_at: 2026-12-14T10:00:27Z
+version: 2026-12-15
+updated_at: 2026-12-15T07:40:32Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,9 +46,9 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1755 items
-- 3d: 688 items
-- motion: 651 items
+- minimal: 1708 items
+- 3d: 687 items
+- motion: 647 items
 - editorial: 593 items
 - playful: 583 items
 - gradient: 301 items
@@ -213,11 +213,6 @@ Read the required skills, prompts and standards in order.
   source: https://www.ui-skills.com/skills/jakubkrehel/better-interface
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [skill] Blender Agent Skills. Professional Blender workflows packaged as MIT-licensed agent skills — modeling, UVs, materials, rigging, animation, export and QA — for Claude Code, Codex, Cursor and others
-  source: https://github.com/EL4CTEO/blender-skills
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/uihub-el4cteo-blender-skills.md
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 - [system-prompt] Comprehensive UI/UX Mobile App Analysis. Perform a detailed UI/UX analysis on mobile app screenshots, providing feedback from multiple perspectives including designer, engineer, and user.
   source: https://prompts.chat/prompts/cmj9yexu6000ns80rshl4m7vr_comprehensive-uiux-mobile-app-analysis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-comprehensive-uiux-mobile-app-analysis.md
@@ -247,6 +242,10 @@ Read the required skills, prompts and standards in order.
   needs_credentials: false, writes_external: false
 - [skill] emil-design-eng（Emil Kowalski）. Design engineering details
   source: https://www.ui-skills.com/skills/emilkowalski/emil-design-eng
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [skill] emilkowalski/animate. Animate from scratch, deciding in the right order whether and how things move
+  source: https://www.ui-skills.com/skills/emilkowalski/animate
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
@@ -305,6 +304,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: proprietary
   install: npx -y @readystack/tailwind-v4-upgrade-blocker-lint
   needs_credentials: false, writes_external: false
+- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
+  source: https://github.com/mrfentmen/awesome-servers
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: npx -y @mrfentmen/adobe-font-metrics-mcp
+  needs_credentials: false, writes_external: false
+- [mcp] Omakase Icons. Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.
+  source: https://github.com/neueworld/omakase-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
+  license: MIT
+  install: remote (streamable-http): https://icons.oma-kase.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
   source: https://github.com/andaja/gentleface-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
@@ -317,18 +327,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://icons.ibald.ooo/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
-  source: https://github.com/mrfentmen/awesome-servers
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: npx -y @mrfentmen/adobe-font-metrics-mcp
-  needs_credentials: false, writes_external: false
-- [mcp] Omakase Icons. Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.
-  source: https://github.com/neueworld/omakase-icons
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
-  license: MIT
-  install: remote (streamable-http): https://icons.oma-kase.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] BlendIcons. Search 178K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.
+- [mcp] BlendIcons. Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.
   source: https://blendicons.com
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.blendicons.com/mcp

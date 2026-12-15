@@ -4,6 +4,14 @@
 
 # Shopify Products, Prices & Inventory Scraper + Drift Monitor (`aurelia-labs/shopify-products-price-drift-mcp`)
 
+**Zero-Token Quick Try (1-Line Local MCP via `uvx` — no API token required):**
+
+```bash
+uvx --from git+https://github.com/tuan10208-prog/shopify-products-price-drift-mcp shopify-products-price-drift-mcp
+```
+
+One-click MCP Bundle: [`shopify-products-price-drift-mcp.mcpb`](https://github.com/tuan10208-prog/shopify-products-price-drift-mcp/releases/download/v1.1.0/shopify-products-price-drift-mcp.mcpb) (SHA-256 verified in [`server.json`](https://github.com/tuan10208-prog/shopify-products-price-drift-mcp/blob/main/server.json)).
+
 Extract **normalized Shopify products, Decimal-accurate prices, compare-at prices, and boolean stock availability** via pure HTTP (`<= 256MB` container RAM, zero browser overhead), and track **price/availability drift in batch mode (`onlyChanges`)** with crash-safe named KV snapshots — available both as a **100% free MIT local CLI / stdio MCP server** and an optional **Apify Pay-Per-Event & Multi-Tenant Standby `/mcp`** Actor.
 
 ---
@@ -46,9 +54,9 @@ Extract **normalized Shopify products, Decimal-accurate prices, compare-at price
 | Event | Price (USD) | Role | When Billed |
 |---|---:|---|---|
 | `apify-actor-start` | `$0.00005` | Platform startup (batch) | Managed automatically by Apify on batch run start (never manually charged in code). |
-| `product_extracted` | `$0.0008` | **Primary Event** | Per normalized product delivered in full batch mode (`onlyChanges=false`) or Standby `get_shopify_products`. |
+| `product_extracted` | `$0.0008` (Free) / `$0.0007` (Bronze) / `$0.0006` (Silver) / `$0.0005` (Gold) | **Primary Event** | Per normalized product delivered in full batch mode (`onlyChanges=false`) or Standby `get_shopify_products`. |
 | `store_snapshot_compared` | `$0.005` | Secondary Event (batch drift) | Per store compared against a valid baseline when `onlyChanges=true` (including 0-change comparisons). |
-| `product_drift_detected` | `$0.0008` | Secondary Event (batch drift) | Per product-level drift event (containing `variant_changes[]`) when `onlyChanges=true`. |
+| `product_drift_detected` | `$0.0008` (Free) / `$0.0007` (Bronze) / `$0.0006` (Silver) / `$0.0005` (Gold) | Secondary Event (batch drift) | Per product-level drift event (containing `variant_changes[]`) when `onlyChanges=true`. |
 
 > **Billing Transparency:** `no_baseline` and Tier-3 halts charge **zero result events** (`product_extracted`, `store_snapshot_compared`, `product_drift_detected`); platform startup fees (`apify-actor-start`) may still apply on batch runs.
 
@@ -106,3 +114,13 @@ python -m src.main https://www.allbirds.com --only-changes --snapshot-dir ./snap
   }
 }
 ```
+
+---
+
+## ⚡ Ready-to-Import n8n Automation Template
+
+Automate competitor price and stock monitoring in 60 seconds with [`n8n_workflows/shopify_competitor_price_alert.json`](https://github.com/tuan10208-prog/shopify-products-price-drift-mcp/blob/main/n8n_workflows/shopify_competitor_price_alert.json):
+
+1. Open [Shopify Products, Prices & Inventory Scraper + Drift Monitor on Apify Store](https://apify.com/aurelia-labs/shopify-products-price-drift-mcp) and grab your API token (**Apify includes `$5/mo` in free platform credits** — enough for hundreds of scheduled drift checks at `$0.005`/store comparison + `$0.0008`/drifted product).
+2. In **n8n**, click **Workflows -> Import from File** and upload [`shopify_competitor_price_alert.json`](https://github.com/tuan10208-prog/shopify-products-price-drift-mcp/blob/main/n8n_workflows/shopify_competitor_price_alert.json).
+3. Set `APIFY_API_TOKEN` and `SLACK_WEBHOOK_URL` (or enable the optional Telegram node with `TELEGRAM_BOT_TOKEN` & `TELEGRAM_CHAT_ID`), seed your store baseline once with `baselineOnly: true`, and receive instant Slack/Telegram alerts whenever competitor prices, compare-at discounts, or stock availability change.
