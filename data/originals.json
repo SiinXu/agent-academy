@@ -8514,9 +8514,10 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.anotherseoguru/mcp&version=latest"
 },
 "mcp-com-apikeg-seo-graph": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-com-apikeg-seo-graph.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
 "description": "Domain authority, backlink graph, keyword volume & difficulty, and website traffic metrics.",
 "name": "com.apikeg/seo-graph",
@@ -8528,12 +8529,13 @@
 "url": "https://seo-graph.apikeg.com/mcp"
 }
 ],
-"repository": null,
+"repository": "https://github.com/doco-studios/apikeg-mcp",
 "title": "API Keg — SEO Web Graph, Backlinks, Keywords & Traffic",
-"version": "1.0.0",
-"website": "https://seo-graph.apikeg.com/llms.txt"
+"version": "1.1.0",
+"website": "https://seo-graph.apikeg.com/"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.apikeg/seo-graph&version=latest"
+"truncated": false,
+"url": "https://github.com/doco-studios/apikeg-mcp/blob/HEAD/README.md"
 },
 "mcp-com-ariadnemarketing-therapist-marketing": {
 "file": "data/originals/mcp-com-ariadnemarketing-therapist-marketing.md",
@@ -9018,6 +9020,30 @@
 "website": "https://datafluxor.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafluxor/seo&version=latest"
+},
+"mcp-com-datafortok-tiktok": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok profiles and videos as JSON for AI agents; profile videos, comments and search coming soon.",
+"name": "com.datafortok/tiktok",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://api.datafortok.com/mcp"
+}
+],
+"repository": null,
+"title": "DataForTok",
+"version": "1.0.0",
+"website": "https://datafortok.com/docs/mcp-server"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafortok/tiktok&version=latest"
 },
 "mcp-com-deepseoanalysis-seo-audit": {
 "kind": "excerpt",
@@ -13305,12 +13331,12 @@
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://agsuleyeonapmldynizb.supabase.co/functions/v1/mcp"
+"url": "https://mcp.marketerprompts.com"
 }
 ],
 "repository": "https://github.com/beknownllc/the-marketing-vault-mcp",
 "title": "The Marketing Vault",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://marketerprompts.com/mcp"
 },
 "truncated": false,
@@ -14952,6 +14978,30 @@
 "truncated": false,
 "url": "https://github.com/headlessherm-creator/helpdesk-mender-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-hermoso-ai-hermoso-marketing-analytics": {
+"file": "data/originals/mcp-io-github-hermoso-ai-hermoso-marketing-analytics.md",
+"kind": "full",
+"label": "readme",
+"license": "Apache-2.0",
+"record": {
+"description": "AI marketing agent for analytics: one report across your ad accounts, web analytics and channels.",
+"name": "io.github.hermoso-ai/hermoso-marketing-analytics",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://app.hermoso.ai/mcp?tools=app-analytics&src=registry"
+}
+],
+"repository": "https://github.com/hermoso-ai/hermoso",
+"title": "Hermoso: Marketing Analytics",
+"version": "1.0.0",
+"website": "https://hermoso.ai/mcp/"
+},
+"truncated": false,
+"url": "https://github.com/hermoso-ai/hermoso/blob/HEAD/README.md"
+},
 "mcp-io-github-holon-sh-excalidraw": {
 "file": "data/originals/mcp-io-github-holon-sh-excalidraw.md",
 "kind": "full",
@@ -15918,6 +15968,30 @@
 },
 "truncated": false,
 "url": "https://github.com/mcp-dir/crisp-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-mcp-dir-mcp-for-tiktok": {
+"file": "data/originals/mcp-io-github-mcp-dir-mcp-for-tiktok.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Your own TikTok account in AI agents via the official API: insights, posts, comments.",
+"name": "io.github.mcp-dir/mcp-for-tiktok",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.mcp.ai/p_tiktok_official"
+}
+],
+"repository": "https://github.com/mcp-dir/mcp-for-tiktok",
+"title": "MCP for TikTok (official API)",
+"version": "0.1.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/mcp-dir/mcp-for-tiktok/blob/HEAD/README.md"
 },
 "mcp-io-github-mehmoodqureshi-figma-codekit-mcp": {
 "file": "data/originals/mcp-io-github-mehmoodqureshi-figma-codekit-mcp.md",
@@ -18443,7 +18517,15 @@
 "record": {
 "description": "Pure-HTTP Shopify products, prices, stock availability & batch drift monitor MCP.",
 "name": "io.github.tuan10208-prog/shopify-products-price-drift-mcp",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "https://github.com/tuan10208-prog/shopify-products-price-drift-mcp/releases/download/v1.1.0/shopify-products-price-drift-mcp.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -18453,7 +18535,7 @@
 ],
 "repository": "https://github.com/tuan10208-prog/shopify-products-price-drift-mcp",
 "title": "Shopify Products, Prices & Drift Monitor (MCP)",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://apify.com/aurelia-labs/shopify-products-price-drift-mcp"
 },
 "truncated": false,
@@ -19514,6 +19596,28 @@
 "website": "https://whitelabelseomarketing.co.uk"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.whitelabelseomarketing/site&version=latest"
+},
+"mcp-xyz-awesome-mcp-hubspot": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Read, search and manage HubSpot CRM contacts, companies, deals, properties and activities",
+"name": "xyz.awesome-mcp/hubspot",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://hubspot.awesome-mcp.xyz/mcp/{connection_id}"
+}
+],
+"repository": "https://github.com/boarlabsxyz/awesome-mcp",
+"title": "Awesome MCP for HubSpot",
+"version": "0.16.2",
+"website": "https://awesome-mcp.xyz/integrations#hubspot"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=xyz.awesome-mcp/hubspot&version=latest"
 },
 "nextlevelbuilder-ui-ux-pro-max-skill-claude-skills-design-system-skill-md": {
 "file": "data/originals/nextlevelbuilder-ui-ux-pro-max-skill-claude-skills-design-system-skill-md.md",

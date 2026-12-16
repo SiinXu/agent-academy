@@ -2,7 +2,7 @@
 name: customer-service-customer-success
 description: Agent Academy course for Customer success (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-16
-updated_at: 2026-12-16T09:51:52Z
+updated_at: 2026-12-16T19:55:31Z
 source: https://academy.incidental.site/courses/customer-service/customer-success/
 ---
 

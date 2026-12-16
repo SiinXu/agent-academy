@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-16
-updated_at: 2026-12-16T09:51:52Z
+updated_at: 2026-12-16T19:55:31Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -198,6 +198,12 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
+- [mcp] Hermoso: Marketing Analytics. AI marketing agent for analytics: one report across your ad accounts, web analytics and channels.
+  source: https://github.com/hermoso-ai/hermoso
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-hermoso-ai-hermoso-marketing-analytics.md
+  license: Apache-2.0
+  install: remote (streamable-http): https://app.hermoso.ai/mcp?tools=app-analytics&src=registry
+  needs_credentials: true, writes_external: false
 - [mcp] TikTok Shop. Read-only TikTok Shop Partner API: orders, finance, products and analytics across shops.
   source: https://github.com/Buer2333/tiktok-shop-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-buer2333-tiktok-shop-mcp.md
@@ -283,12 +289,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://jojapi.com/hub/api/tiktok-download-video
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.jojapi.com/tiktok-download-video
-  needs_credentials: true, writes_external: false
-- [mcp] com.mambabuilt/mcp-tiktok-brand-presence-mapper. Resolve a TikTok handle or company domain to the brand account with follower counts.
-  source: https://github.com/mambalabsdev/mcp-tiktok-brand-presence-mapper
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-brand-presence-mapper.md
-  license: MIT
-  install: npx -y @mambalabsdev/mcp-tiktok-brand-presence-mapper
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

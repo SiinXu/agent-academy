@@ -4,7 +4,7 @@ Connect Claude, ChatGPT, Cursor and other AI assistants to [The Marketing Vault]
 
 This repository holds the public listing details for the hosted server. The server itself runs on The Marketing Vault's infrastructure; there is nothing to install.
 
-- **Server URL:** `https://agsuleyeonapmldynizb.supabase.co/functions/v1/mcp`
+- **Server URL:** `https://mcp.marketerprompts.com`
 - **Transport:** Streamable HTTP
 - **Auth:** OAuth 2.1 with Dynamic Client Registration. You sign in with your Marketing Vault account and approve access; every request runs as you and only sees your own data.
 - **Claude:** listed in [Claude's connector directory](https://claude.ai/directory/connectors/the-marketing-vault)
@@ -43,7 +43,7 @@ The Vault doesn't invent facts, metrics or testimonials. Missing inputs are repo
 
 **Claude Code:**
 ```
-claude mcp add --transport http the-marketing-vault https://agsuleyeonapmldynizb.supabase.co/functions/v1/mcp
+claude mcp add --transport http the-marketing-vault https://mcp.marketerprompts.com
 ```
 
 **Cursor, VS Code, Windsurf (mcp.json):**
@@ -51,7 +51,7 @@ claude mcp add --transport http the-marketing-vault https://agsuleyeonapmldynizb
 {
   "mcpServers": {
     "the-marketing-vault": {
-      "url": "https://agsuleyeonapmldynizb.supabase.co/functions/v1/mcp"
+      "url": "https://mcp.marketerprompts.com"
     }
   }
 }

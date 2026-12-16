@@ -221,7 +221,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [FreeAgent](servers/freeagent/) | billing | 36 | OAuth | [servers/freeagent/](servers/freeagent/) |
 | [Airbrake](servers/airbrake/) | observability | 17 | API token | [servers/airbrake/](servers/airbrake/) |
 | [ChurchSuite](servers/churchsuite/) | crm | 33 | API token | [servers/churchsuite/](servers/churchsuite/) |
-| [Cin7 Core](servers/cin7-core/) | ecommerce | 22 | API token | [servers/cin7-core/](servers/cin7-core/) |
+| [Cin7 Core](servers/cin7-core/) | ecommerce | 25 | API token | [servers/cin7-core/](servers/cin7-core/) |
 | [Connecteam](servers/connecteam/) | shift-scheduling | 32 | API token | [servers/connecteam/](servers/connecteam/) |
 | [Gingr](servers/gingr/) | scheduling | 29 | API token | [servers/gingr/](servers/gingr/) |
 | [Kisi](servers/kisi/) | security | 24 | API token | [servers/kisi/](servers/kisi/) |

@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **632 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **641 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 577개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 586개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -29,13 +29,13 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
 | [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 11 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
-| [Business Search](features/business-search/README.md) | `app.apick/business-search` | 27 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
-| [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 4 | 상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 기업 재무 요약을 조회합니다. |
+| [Business Search](features/business-search/README.md) | `app.apick/business-search` | 26 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
+| [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 7 | 상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트를 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 2 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 7 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
 | [Building Register](features/building-register/README.md) | `app.apick/building-register` | 9 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. |
-| [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 21 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 19 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 23 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 23 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
 | [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 11 | 차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
 | [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 11 | 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. |
@@ -177,13 +177,16 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [이메일 위험도 일괄 검사](features/email-risk-batch/README.md) | `app.apick/email-risk-batch` | 1 | 이메일 주소 목록을 한 번에 100건까지 받아 형식·일회용 메일·무료 메일·공용 주소 여부와 위험 등급(high·medium·low)을 돌려줍니다. 도메인 목록으로 판정하며 메일 서버 조회는 하지 않습니다. |
 | [공휴일 조회](features/holiday-info/README.md) | `app.apick/holiday-info` | 1 | 해당 년월의 대한민국 공휴일 정보를 조회합니다. 영업일 계산, 일정 관리 등에 사용합니다. |
 | [도로명주소 조회](features/search-juso/README.md) | `app.apick/search-juso` | 1 | 지번 또는 도로명 키워드로 도로명 주소를 검색합니다. 페이지당 10건씩 반환되며 total_count 필드로 전체 검색결과 개수를 확인할 수 있습니다. |
-| [계정 정보 조회](features/info/README.md) | `app.apick/info` | 1 | 현재 인증 키에 연결된 APICK 계정의 잔여 포인트와 계정 상태 정보를 조회합니다. 무료입니다. |
+| [계정 정보 조회](features/info/README.md) | `app.apick/info` | 1 | 현재 인증 키에 연결된 APICK 계정의 잔여 포인트와 계정 상태 정보를 조회합니다. 무료입니다. 유료 도구는 에이픽 사이트에서 충전한 포인트로만 실행됩니다. 잔여가 부족하면 https://apick.app/charge 에서 충전하세요. 카드 자동결제를 등록하면 잔여가 기준 포인트 아래로 내려갈 때 자동 충전됩니다. |
 | [입찰 기회 분석](features/bid-notice/README.md) | `app.apick/bid-notice` | 1 | 공공기관 입찰공고를 모아 예산구간·발주기관·업종 분포, 마감 임박 공고, 규모 상위 공고를 분석합니다. 응답은 summary·distribution·deadlines·largest·insights 이며 공고 원문 목록은 제공하지 않습니다. bizType 을 생략하면 용역 공고를 분석합니다. |
 | [낙찰 경쟁 분석](features/bid-award/README.md) | `app.apick/bid-award` | 1 | 공공기관 낙찰 결과를 모아 평균·중위 낙찰률, 낙찰률 분포, 업체별 낙찰 점유와 집중도(HHI), 저가 낙찰 공고를 분석합니다. 응답은 summary·distribution·competitors·low_rate·insights 이며 원문 목록은 제공하지 않습니다. |
 | [부정당제재 업체 조회](features/debarred-company/README.md) | `app.apick/debarred-company` | 1 | 사업자등록번호로 조회 시점에 유효한 부정당제재 여부를 확인합니다. 만료·해제 이력은 제공하지 않으며, 제재가 없으면 no_active_sanctions 로 정상 응답합니다. 응답은 business_no·checked_at·status·count·sanctions(number·name·agency·start_date·end_date·basis) 입니다. |
 | [공시 이벤트 분석](features/dart-disclosure/README.md) | `app.apick/dart-disclosure` | 1 | 기업 공시를 유형별(자본변동·인수합병·소송·실적·정기공시 등)로 분류하고, 기업별 공시 밀도와 위험 공시 타임라인을 분석합니다. 응답은 summary·distribution·timeline·high_risk·insights 이며 원문 목록은 제공하지 않습니다. |
 | [기업 스냅샷](features/dart-company/README.md) | `app.apick/dart-company` | 1 | 기업 개황에 최근 90일 공시 이벤트 요약과 위험 신호를 결합해 상장구분·업력·위험공시를 한 장으로 정리합니다. 응답은 company·recent_events·risk_flags·insights 이며, 최근 공시 조회가 실패하면 recent_events 는 null 입니다. |
 | [재무 건전성 분석](features/dart-financials/README.md) | `app.apick/dart-financials` | 1 | 재무제표 계정에서 영업이익률·순이익률·부채비율·유동비율·ROE·ROA와 전기 대비 성장률을 계산하고 적자·과다부채 신호를 표시합니다. 응답은 summary·metrics·distribution·flags·insights 이며 계정 원문 목록은 제공하지 않습니다. |
+| [재무 추이 분석](features/dart-financial-trend/README.md) | `app.apick/dart-financial-trend` | 1 | 최근 3~5년 재무제표를 읽어 연도별 주요 계정과 비율, 매출 연평균성장률, 연속 적자·매출 감소 신호를 정리합니다. 응답은 corp·summary·years·trend·flags·insights·warnings 이며 계정 원문 목록은 제공하지 않습니다. |
+| [주주·임원·자사주 현황](features/dart-ownership/README.md) | `app.apick/dart-ownership` | 1 | 최대주주·특수관계인 지분, 임원 구성(등기·사외이사 수), 주식 총수와 자사주 취득·처분 현황을 기준 연도 보고서에서 정리합니다. 임원은 성명·직위·등기 구분·상근 여부·임기 만료일만 제공합니다. |
+| [기업 종합 리포트](features/dart-company-report/README.md) | `app.apick/dart-company-report` | 1 | 기업 개황, 최근 90일 공시, 재무 추이, 주주·임원·자사주를 한 번에 조회해 위험 신호·확인 항목·근거 자료로 정리합니다. 재무·지배구조 조회가 실패하면 warnings 와 함께 부분 결과를 돌려주며, 조회 시점 공시 기재 기준 참고 자료입니다. |
 | [기업 재무정보](features/corp-finance/README.md) | `app.apick/corp-finance` | 1 | 요약재무제표·재무상태표·손익계산서를 한 번에 조회하고 부채비율·영업이익률·ROA·ROE·전년 대비 성장률을 계산해 돌려줍니다. |
 | [매매 시장 분석](features/rtms-trade/README.md) | `app.apick/rtms-trade` | 1 | 지역·월별 매매 실거래를 단지·면적대·가격대·층별로 집계해 ㎡당 중위가, 거래량, 직거래·해제 비중, 시세 이탈 거래를 분석합니다. 응답은 summary·distribution·complexes·anomalies·insights 이며 거래 원문 목록은 제공하지 않습니다. |
 | [전월세 시장 분석](features/rtms-rent/README.md) | `app.apick/rtms-rent` | 1 | 지역·월별 전월세 실거래를 집계해 전세 비중, 보증금·월세 분포, 보증금 대비 연월세 비율, 갱신 계약 비중을 분석하고 같은 단지 매매가로 전세가율을 계산합니다. 응답은 summary·distribution·complexes·jeonse_ratio·insights 입니다. |
@@ -272,7 +275,4 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [기본증명서 발급 결과](features/get-family-cert-basic/README.md) | `app.apick/get-family-cert-basic` | 1 | req_family_cert_basic의 transactionId로 승인 상태와 기본증명서 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
 | [가족관계증명서 발급 인증 요청](features/req-family-cert-family/README.md) | `app.apick/req-family-cert-family` | 1 | 가족관계증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_family에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
 | [가족관계증명서 발급 결과](features/get-family-cert-family/README.md) | `app.apick/get-family-cert-family` | 1 | req_family_cert_family의 transactionId로 승인 상태와 가족관계증명서 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
-| [혼인관계증명서 발급 인증 요청](features/req-family-cert-marriage/README.md) | `app.apick/req-family-cert-marriage` | 1 | 혼인관계증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_marriage에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
-| [혼인관계증명서 발급 결과](features/get-family-cert-marriage/README.md) | `app.apick/get-family-cert-marriage` | 1 | req_family_cert_marriage의 transactionId로 승인 상태와 혼인관계증명서 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
-| [기본증명서 상세 발급 인증 요청](features/req-family-cert-basic-detail/README.md) | `app.apick/req-family-cert-basic-detail` | 1 | 기본증명서 상세 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_basic_detail에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
-| [기본증명서 상세 발급 결과](features/ge
+| [혼인관계증명서 발급 인증 요청](features/req-family-cert-marriage/README.md) | `app.apick/req-family-cert-marriage` | 1 | 혼인관계증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_marriage에 transactionId를 

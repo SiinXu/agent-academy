@@ -5,10 +5,11 @@
 
 Official setup guide, configuration templates, and Claude Skill for the **[Sinqlo](https://sinqlo.com)** remote Model Context Protocol (MCP) server (`https://mcp.sinqlo.com/mcp`).
 
-Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to your live, lightweight design systems and brand kits in Sinqlo — logo variations, color roles & tokens (CSS/Tailwind/JSON/Hex/RGB/CMYK/Pantone), font stacks, plain-sentence brand rules, and permanent Brand Links — so AI agents stay on brand without guessing hex codes or using outdated logo files.
+Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to your live, lightweight [design systems for AI agents](https://sinqlo.com/) and brand kits in Sinqlo — logo variations, color roles & tokens (CSS/Tailwind/JSON/Hex/RGB/CMYK/Pantone), font stacks, plain-sentence brand rules, and permanent Brand Links — so AI agents stay on brand without guessing hex codes or using outdated logo files.
 
-- **Website:** https://sinqlo.com
-- **Official Docs:** https://sinqlo.com/claude/
+- **Website:** [Sinqlo, design systems for the AI era](https://sinqlo.com/)
+- **Official Docs:** [Design system MCP setup guide](https://sinqlo.com/mcp/) · [Sinqlo for Claude](https://sinqlo.com/claude/)
+- **Background reading:** [What an AI design system is](https://sinqlo.com/blog/ai-design-system/) · [Best MCP servers for designers](https://sinqlo.com/blog/best-mcp-servers-for-designers/)
 - **MCP Endpoint:** `https://mcp.sinqlo.com/mcp` (Streamable HTTP)
 - **Glama Directory:** https://glama.ai/mcp/connectors/com.sinqlo.mcp/sinqlo
 
@@ -16,7 +17,7 @@ Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to y
 
 ## Quickstart
 
-> **Requirements:** A Sinqlo account on the [Studio or Agency plan](https://sinqlo.com/pricing/) (or membership in a Studio/Agency team) with at least one brand kit.
+> **Requirements:** Any Sinqlo account with at least one brand kit. The MCP is on [every plan, Free included](https://sinqlo.com/pricing/): 150 calls a month on Free, 6,000 on Studio, 16,000 on Agency.
 
 ### Claude.ai / Claude Desktop / Claude Mobile (OAuth 2.1)
 
@@ -32,7 +33,7 @@ claude mcp add --transport http sinqlo https://mcp.sinqlo.com/mcp
 
 ### Cursor, Windsurf & VS Code (`mcp.json`)
 
-Generate a read-only API key in Sinqlo under **Settings → API Keys**, then add Sinqlo to your MCP config:
+Create an API key in Sinqlo under **Profile → API keys** (it starts with `sk_`), then add Sinqlo to your MCP config. VS Code uses `"servers"` with `"type": "http"`, and Windsurf uses `serverUrl` instead of `url`; see [the setup guide](https://sinqlo.com/mcp/#connect).
 
 ```json
 {
@@ -49,35 +50,29 @@ Generate a read-only API key in Sinqlo under **Settings → API Keys**, then add
 
 ---
 
-## Available Tools (13 Read-Only Tools)
+## Available Tools (5 Read-Only Tools)
 
 All tools are **read-only by design**. Connected agents cannot create, edit, overwrite, or delete brands, files, or account settings.
 
 | Tool | Description |
 | :--- | :--- |
-| `get_brand_kit` | Fetch the full brand kit in one call: logos, colors, typography, gradients, patterns, and brand rules. |
-| `get_brand_tokens` | Export design tokens as CSS custom properties, a Tailwind v4 theme, or W3C JSON. |
-| `get_logo_image` | Retrieve a logo or variation as SVG or PNG (download URL valid for 1 hour). |
-| `list_logo_variations` | List every variation of a brand's logo (e.g., white, black, symbol-only, horizontal). |
-| `list_brand_colors` | Retrieve the color palette in Hex, RGB, CMYK, and Pantone. |
-| `list_brand_fonts` | Retrieve brand font families, weights, styles, and source links. |
-| `render_social_asset` | Render an on-brand social image (Instagram, TikTok, YouTube, Open Graph) as PNG. |
-| `list_brands` | List brands in your library with pagination and client filtering. |
-| `search_brands` | Find a brand by title or client name without needing its ID. |
-| `get_brand` | Fetch brand details: title, client, colors, fonts, external links, and notes. |
-| `get_smart_link` | Retrieve the permanent shareable Brand Link for a brand. |
-| `get_brand_stats` | View download counts for a brand and each of its logo variations. |
-| `get_usage_stats` | Check your plan, brand count, and storage usage. |
+| `get_design_system` | The whole design system as one DESIGN.md: brand rules, logos, visual elements, colors, gradients, and typography. Agents start here. |
+| `get_brand_tokens` | Design tokens as CSS custom properties, a Tailwind v4 theme, or W3C JSON. |
+| `get_logo_image` | A logo or any of its variations as SVG markup or PNG (download URL valid for 1 hour). |
+| `get_graphic_image` | A visual element (pattern, frame, background, or reference example) as SVG or PNG, with placement notes. |
+| `list_brands` | Your design systems with client name and Brand Link, with search and paging, so you can name a brand instead of using its ID. |
+
+Full tool docs and setup for every client: [Sinqlo MCP](https://sinqlo.com/mcp/).
 
 ---
 
 ## Example Prompts
 
-- *"Get the Acme brand kit and summarize its colors, fonts, and rules."*
+- *"Get the Acme design system and summarize its colors, fonts, and rules."*
 - *"Give me Acme's Tailwind v4 tokens and build a landing-page hero using their logo."*
 - *"Show me Acme's white logo variation as an SVG."*
-- *"Make an Instagram post for Acme announcing our spring launch."*
-- *"Share the permanent Brand Link for Northwind."*
+- *"Make an Instagram post for Acme announcing our spring launch. Use the white logo on the dark background."*
+- *"Which Northwind logo should go on a yellow banner? Show it as SVG."*
 
 ---
 
