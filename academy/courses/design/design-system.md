@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-15
-updated_at: 2026-12-15T16:03:59Z
+version: 2026-12-16
+updated_at: 2026-12-16T04:45:06Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -46,10 +46,10 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1758 items
+- minimal: 1761 items
 - 3d: 689 items
 - motion: 653 items
-- editorial: 596 items
+- editorial: 597 items
 - playful: 585 items
 - gradient: 301 items
 - retro: 123 items
@@ -192,7 +192,7 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill brand
   needs_credentials: false, writes_external: false
-- [skill] design. Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations
+- [skill] design. Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations
   source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design/SKILL.md
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/nextlevelbuilder-ui-ux-pro-max-skill-claude-skills-design.md
   license: MIT

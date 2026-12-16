@@ -8513,6 +8513,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.anotherseoguru/mcp&version=latest"
 },
+"mcp-com-apikeg-seo-graph": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Domain authority, backlink graph, keyword volume & difficulty, and website traffic metrics.",
+"name": "com.apikeg/seo-graph",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://seo-graph.apikeg.com/mcp"
+}
+],
+"repository": null,
+"title": "API Keg — SEO Web Graph, Backlinks, Keywords & Traffic",
+"version": "1.0.0",
+"website": "https://seo-graph.apikeg.com/llms.txt"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.apikeg/seo-graph&version=latest"
+},
 "mcp-com-ariadnemarketing-therapist-marketing": {
 "file": "data/originals/mcp-com-ariadnemarketing-therapist-marketing.md",
 "kind": "full",
@@ -12302,6 +12324,126 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.cybermax-tools.cybermax/shopify-scraper&version=latest"
 },
+"mcp-dev-workers-pomlabs-pom-data-api-semrush-domain-overview-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain",
+"name": "dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/semrush"
+}
+],
+"repository": null,
+"title": "Semrush Scraper - Website Traffic, Authority & Competitors",
+"version": "1.0.3",
+"website": "https://apify.com/pomlabs/semrush-domain-overview-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper&version=latest"
+},
+"mcp-dev-workers-pomlabs-pom-data-api-similarweb-website-traffic-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Website traffic, global and country ranks, top countries, traffic sources and similar sites",
+"name": "dev.workers.pomlabs.pom-data-api/similarweb-website-traffic-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/similarweb"
+}
+],
+"repository": null,
+"title": "Similarweb Scraper - Website Traffic, Ranks & Similar Sites",
+"version": "1.0.4",
+"website": "https://apify.com/pomlabs/similarweb-website-traffic-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.pomlabs.pom-data-api/similarweb-website-traffic-scraper&version=latest"
+},
+"mcp-dev-workers-pomlabs-pom-data-api-tiktok-ad-library-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok Ad Library: ads by keyword, advertiser or ID, with media, payer, targeting and viewers",
+"name": "dev.workers.pomlabs.pom-data-api/tiktok-ad-library-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/tiktok-ads"
+}
+],
+"repository": null,
+"title": "TikTok Ad Library Scraper: Ads & Targeting · $0.30/1K",
+"version": "1.0.6",
+"website": "https://apify.com/pomlabs/tiktok-ad-library-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.pomlabs.pom-data-api/tiktok-ad-library-scraper&version=latest"
+},
+"mcp-dev-workers-pomlabs-pom-data-api-tiktok-shop-brazil-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok Shop Brazil without login (Trawlyard)",
+"name": "dev.workers.pomlabs.pom-data-api/tiktok-shop-brazil-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/tiktok-shop"
+}
+],
+"repository": null,
+"title": "TikTok Shop Brazil Scraper - Prices, Sold, Cart Saver",
+"version": "1.0.2",
+"website": "https://apify.com/pomlabs/tiktok-shop-brazil-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.pomlabs.pom-data-api/tiktok-shop-brazil-scraper&version=latest"
+},
+"mcp-dev-workers-pomlabs-pom-data-api-trustpilot-reviews-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Trustpilot reviews of any company: rating, text, reviewer, company reply, TrustScore and AI summary",
+"name": "dev.workers.pomlabs.pom-data-api/trustpilot-reviews-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://pom-data-api.pomlabs.workers.dev/mcp/trustpilot-reviews"
+}
+],
+"repository": null,
+"title": "Trustpilot Reviews Scraper - Reviews, Replies & AI Summary",
+"version": "1.0.6",
+"website": "https://apify.com/pomlabs/trustpilot-reviews-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.pomlabs.pom-data-api/trustpilot-reviews-scraper&version=latest"
+},
 "mcp-email-marketing-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -14318,6 +14460,28 @@
 "website": "https://apify.com/dheerajitbhu/shopify-app-store?utm_source=mcp-registry&utm_medium=directory&utm_campaign=shopify-app-store"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dheerajitbhu/shopify-app-store&version=latest"
+},
+"mcp-io-github-digilab-team-smarketing-cloud": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Connect AI assistants to Smarketing Cloud CRM contacts, sales pipelines and marketing campaigns.",
+"name": "io.github.digilab-team/smarketing-cloud",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://pro.smarketingcloud.com/mcp"
+}
+],
+"repository": null,
+"title": "Smarketing Cloud",
+"version": "1.0.0",
+"website": "https://pro.smarketingcloud.com/docs/ai-apps"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.digilab-team/smarketing-cloud&version=latest"
 },
 "mcp-io-github-dingdawg-dingdawg-marketing-agent": {
 "file": "data/originals/mcp-io-github-dingdawg-dingdawg-marketing-agent.md",
@@ -18645,7 +18809,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Live Shopify B2B leads, verified merchant emails, AOV & 46+ SaaS/pixel signatures.",
+"description": "Live Shopify B2B leads, verified emails & 46+ tech tags MCP (USDC & Apify).",
 "name": "io.github.zk16k123-svg/shopify-leads-tech-stack",
 "packages": [],
 "remotes": [
@@ -18659,7 +18823,7 @@
 ],
 "repository": "https://github.com/zk16k123-svg/quant-b2b-intel-hub",
 "title": "Shopify Store Leads, Emails & Tech Stack Enricher MCP",
-"version": "1.2.0",
+"version": "1.3.0",
 "website": "https://zk16k123-svg.github.io/quant-b2b-intel-hub/shopify-leads-tech-stack-api.html"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zk16k123-svg/shopify-leads-tech-stack&version=latest"
@@ -24401,6 +24565,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-oimachi": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-olha-lazarieva": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -26656,6 +26827,14 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-gh-bradfrost-skills": {
+"file": "data/originals/uihub-gh-bradfrost-skills.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/bradfrost/skills/blob/main/README.md"
+},
 "uihub-gh-bvaughn-react-virtualized": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -26893,6 +27072,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-react-react-native-web": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-gh-realchendahuang-tonenote": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

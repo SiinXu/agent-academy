@@ -57,6 +57,7 @@ https://tiktok-shop-us-mcp.studio001.dev/mcp
 - Running a tool starts the Actor on **your** Apify account. Send your own token as `Authorization: Bearer <APIFY_TOKEN>`; the endpoint relays it to `mcp.apify.com` for that call and stores nothing. `fetch-actor-details` also works without a token.
 - Want Apify OAuth sign-in instead of a token? Use the pinned `mcp.apify.com` URL above.
 - The endpoint is the small Cloudflare Worker in [`src/`](./src). `npm test` runs its checks, and `npm run sync-tools` refreshes the tool snapshot from `mcp.apify.com` with your `APIFY_TOKEN`.
+- [`bin/stdio.mjs`](./bin/stdio.mjs) serves the same handler over stdio for clients that launch a local process (`node bin/stdio.mjs`, Node 20+, no dependencies). Glama's build checks use it. Listing tools needs no token; set `APIFY_TOKEN` in its environment to run the Actors.
 
 ---
 
@@ -149,7 +150,7 @@ Live Apify Store pricing comparison (audited continuously at [studio001inc.githu
 
 ## More Studio 001 MCP Tools & Workflows
 
-- **All 55 Studio 001 Actors in one MCP URL:** [`studio001inc/studio001-agent-tools`](https://github.com/studio001inc/studio001-agent-tools)
+- **All Studio 001 Actors in one MCP URL:** [`studio001inc/studio001-agent-tools`](https://github.com/studio001inc/studio001-agent-tools)
 - **Live competitor price audit & interactive MCP builder:** [studio001inc.github.io/studio001-agent-tools](https://studio001inc.github.io/studio001-agent-tools/)
 - **n8n templates (12 workflows), Clay waterfalls & Python pipelines:** [`studio001inc/studio001-apify-clients`](https://github.com/studio001inc/studio001-apify-clients)
 - **Coupang Korea MCP Server (쿠팡 MCP):** [`studio001inc/coupang-korea-mcp`](https://github.com/studio001inc/coupang-korea-mcp)
