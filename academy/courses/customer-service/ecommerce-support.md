@@ -2,7 +2,7 @@
 name: customer-service-ecommerce-support
 description: Agent Academy course for E-commerce support (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-16
-updated_at: 2026-12-16T04:45:06Z
+updated_at: 2026-12-16T09:51:52Z
 source: https://academy.incidental.site/courses/customer-service/ecommerce-support/
 ---
 
@@ -137,6 +137,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Home Internet Outage and Slow Speed Credit Claim (JSON). Deal with broadband outages and slow speeds, as strict JSON: an incident evidence log, a fair speed test plan on cable and Wi-Fi, a troubleshooting order from your own devices to the provider's line, a fault report check
   source: https://prompts.chat/prompts/cmw1s7r9q0004jk08cqt6z8dp_home-internet-outage-and-slow-speed-credit-claim-json
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-home-internet-outage-and-slow-speed-credit-claim-json.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Monthly-to-Annual Plan Upgrade Campaign (JSON). Plan a SaaS campaign that moves monthly customers to annual billing, in JSON: targets, segments and exclusions, offers with the effective discount, proration and refund mechanics, a timeline with a control group, banner 
+  source: https://prompts.chat/prompts/cmxpt58hg000ljn070r398wr0_monthly-to-annual-plan-upgrade-campaign-json
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-monthly-to-annual-plan-upgrade-campaign-json.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] Payments Integration taste. Opinionated payments integration preferences: hosted checkout first, idempotency keys, webhooks as the source of truth, integer money, test clocks, reconciliation and careful refund handling.
