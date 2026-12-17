@@ -2,7 +2,7 @@
  "id": "design/ui-designer",
  "industry": "design",
  "role": "ui-designer",
- "updated_at": "2026-12-17T02:30:26Z",
+ "updated_at": "2026-12-17T16:35:44Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -876,8 +876,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38319,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 38364,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -1972,7 +1972,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 208759,
+      "repo_stars": 208980,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -2017,7 +2017,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 208759,
+      "repo_stars": 208980,
       "repo_pushed_at": "2026-12-04"
      },
      "course_step": "3-learn-rules",
@@ -2062,8 +2062,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164593,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 164874,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2107,8 +2107,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66106,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 66288,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2152,7 +2152,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2197,7 +2197,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2242,7 +2242,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2827,7 +2827,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 148284,
+      "repo_stars": 148350,
       "repo_pushed_at": "2026-12-11"
      },
      "course_step": "4-do-it",
@@ -2900,7 +2900,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 16452,
+      "repo_stars": 16456,
       "repo_pushed_at": "2026-12-08",
       "registry_updated_at": "2026-06-18"
      },
@@ -2964,7 +2964,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2638,
+      "repo_stars": 2641,
       "repo_pushed_at": "2026-12-15",
       "registry_updated_at": "2025-10-16"
      },
@@ -3010,13 +3010,13 @@
          "id": "@keyline-icons/mcp",
          "transport": "stdio",
          "type": "npm",
-         "version": "3.8.0"
+         "version": "3.9.1"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/keyline-icons/keyline-icons",
        "title": "Keyline Icons",
-       "version": "3.8.0",
+       "version": "3.9.1",
        "website": "https://keylineicons.com"
       }
      },
@@ -3029,14 +3029,14 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 445,
-      "repo_pushed_at": "2026-12-16",
-      "registry_updated_at": "2026-12-15"
+      "repo_stars": 447,
+      "repo_pushed_at": "2026-12-17",
+      "registry_updated_at": "2026-12-17"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-10-19T00:13:40Z",
-     "updated_at": "2026-12-15T16:03:59Z",
+     "updated_at": "2026-12-17T16:35:44Z",
      "checked_at": "2026-12-15T07:40:32Z",
      "http_status": {
       "source": 200
@@ -3246,7 +3246,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 61,
+      "repo_stars": 62,
       "repo_pushed_at": "2026-12-12",
       "registry_updated_at": "2026-10-20"
      },
@@ -3259,6 +3259,80 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-zachshallbetter-adobe-mcp-aftereffects/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-ajsmonty-adobe-mcp",
+     "title": "io.github.AJSMonty/adobe-mcp",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "ui-designer"
+     ],
+     "summary": "After Effects, Photoshop, Illustrator, Premiere Pro, Blender & Substance Painter MCP (Mac+Windows)",
+     "summary_lang": "en",
+     "source_url": "https://github.com/AJSMonty/adobe-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-ajsmonty-adobe-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "AJSMonty/adobe-mcp",
+     "author": "io.github.AJSMonty",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/AJSMonty/adobe-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "After Effects, Photoshop, Illustrator, Premiere Pro, Blender & Substance Painter MCP (Mac+Windows)",
+       "name": "io.github.AJSMonty/adobe-mcp",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "Directory for rendered assets, the asset registry, and learned lessons (default: ~/AdobeMCP)",
+           "name": "ADOBE_MCP_WORKSPACE",
+           "required": null,
+           "secret": null
+          }
+         ],
+         "id": "@ajsmonty/adobe-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "1.5.2"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/AJSMonty/adobe-mcp",
+       "title": null,
+       "version": "1.5.2",
+       "website": null
+      }
+     },
+     "install": "npx -y @ajsmonty/adobe-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "ADOBE_MCP_WORKSPACE"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 19,
+      "repo_pushed_at": "2026-12-17",
+      "registry_updated_at": "2026-12-17"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-12-17T16:35:44Z",
+     "checked_at": "2026-12-15T07:40:32Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-ajsmonty-adobe-mcp/",
      "source": "mcp-registry"
     },
     {
@@ -3526,7 +3600,7 @@
      },
      "metrics": {
       "repo_stars": 7,
-      "repo_pushed_at": "2026-12-15",
+      "repo_pushed_at": "2026-12-17",
       "registry_updated_at": "2026-03-10"
      },
      "course_step": "4-do-it",
@@ -3590,7 +3664,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 5,
+      "repo_stars": 4,
       "repo_pushed_at": "2025-11-29",
       "registry_updated_at": "2025-11-29"
      },
@@ -4256,52 +4330,6 @@
      },
      "page": "https://academy.incidental.site/r/uihub-ued-magic-mcp/",
      "source": "ui-hub"
-    },
-    {
-     "id": "uihub-ued-3dicons",
-     "title": "3Dicons",
-     "type": "tool",
-     "industry": "design",
-     "roles": [
-      "ui-designer"
-     ],
-     "summary": "Free 3D icons",
-     "summary_lang": "en",
-     "source_url": "https://3dicons.co",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "@nanayaya093",
-     "license": "see source (listed via UI Hub)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "UI Hub entry",
-      "url": "https://siinxu.github.io/ui-resource-hub/",
-      "record": {}
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-16T14:52:06Z",
-     "checked_at": "2026-12-14T10:00:27Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/uihub-ued-3dicons/",
-     "source": "ui-hub"
     }
    ]
   },
@@ -4467,8 +4495,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164593,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 164874,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4512,8 +4540,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164593,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 164874,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4557,8 +4585,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66106,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 66288,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4602,7 +4630,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -4647,7 +4675,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -4692,7 +4720,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -4737,7 +4765,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43854,
+      "repo_stars": 43877,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -4782,8 +4810,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38319,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 38364,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4827,8 +4855,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38319,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 38364,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4872,8 +4900,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38319,
-      "repo_pushed_at": "2026-12-16"
+      "repo_stars": 38364,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -4917,7 +4945,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27349,
+      "repo_stars": 27374,
       "repo_pushed_at": "2026-12-13"
      },
      "course_step": "3-learn-rules",

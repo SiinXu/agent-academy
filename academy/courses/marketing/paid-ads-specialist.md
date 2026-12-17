@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-17
-updated_at: 2026-12-17T02:30:26Z
+updated_at: 2026-12-17T16:35:44Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -240,6 +240,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y tiktok-live-mcp
   needs_credentials: true, writes_external: false
+- [mcp] io.github.lanternrow/tiktok-organic-mcp. TikTok organic analytics — video performance, engagement metrics, and profile insights.
+  source: https://github.com/lanternrow/tiktok-organic-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lanternrow-tiktok-organic-mcp.md
+  license: MIT
+  install: npx -y tiktok-organic-mcp
+  needs_credentials: true, writes_external: false
 - [mcp] TikTok Transcripts, Comments, Video Breakdown & Shot Analysis. TikTok transcripts, comment sentiment by moment, AI breakdowns and director-level shot analysis.
   source: https://github.com/LMSlay/tubetext-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md
@@ -250,12 +256,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/deapi-ai/tiktok-transcript-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.apify.com?tools=deapi/tiktok-transcript-scraper
-  needs_credentials: true, writes_external: false
-- [mcp] io.github.lanternrow/tiktok-organic-mcp. TikTok organic analytics — video performance, engagement metrics, and profile insights.
-  source: https://github.com/lanternrow/tiktok-organic-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lanternrow-tiktok-organic-mcp.md
-  license: MIT
-  install: npx -y tiktok-organic-mcp
   needs_credentials: true, writes_external: false
 - [mcp] Shopee MCP & TikTok Shop MCP Server by SanasiniAI. Shopee MCP and TikTok Shop MCP server for Claude and ChatGPT: orders, ads, stock and profit.
   source: https://github.com/sanasiniai/shopee-tiktok-shop-mcp

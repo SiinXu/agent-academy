@@ -6918,7 +6918,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "China research, flights and spending. 11 free tools and 11 paid tools at 0.05–0.25 USDC on Base.",
+"description": "China retail, imports, research, travel. 12 free tools and 15 paid tools at 0.05–0.25 USDC on Base.",
 "name": "ai.chinamarketing/intelligence",
 "packages": [],
 "remotes": [
@@ -6930,7 +6930,7 @@
 ],
 "repository": null,
 "title": "China Marketing AI Intelligence MCP",
-"version": "1.3.0",
+"version": "1.4.0",
 "website": "https://www.chinamarketing.ai"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chinamarketing/intelligence&version=latest"
@@ -6956,6 +6956,28 @@
 "website": "https://chipp.ai/docs/guides/mcp/sub-mcps"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chipp/chipp-newsletters&version=latest"
+},
+"mcp-ai-fontsona-fontsona": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Apply your licensed fonts and type presets in AI-made pages and slides, matched across 9 scripts.",
+"name": "ai.fontsona/fontsona",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://fontsona.ai/mcp"
+}
+],
+"repository": null,
+"title": "Fontsona",
+"version": "0.2.0",
+"website": "https://fontsona.ai"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.fontsona/fontsona&version=latest"
 },
 "mcp-ai-inbrix-helpdesk": {
 "kind": "excerpt",
@@ -7953,6 +7975,39 @@
 "website": "https://toptik.app/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toptik/tiktok&version=latest"
+},
+"mcp-app-ugcscale-notafluke-viral-tiktok-formats": {
+"file": "data/originals/mcp-app-ugcscale-notafluke-viral-tiktok-formats.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Viral TikTok formats for apps, validated on 3+ independent accounts from 2+ apps",
+"name": "app.ugcscale/notafluke-viral-tiktok-formats",
+"packages": [
+{
+"env": [
+{
+"description": "Public index URL (default: the latest weekly dump on GitHub)",
+"name": "NOTAFLUKE_INDEX_URL",
+"required": null,
+"secret": null
+}
+],
+"id": "notafluke",
+"transport": "stdio",
+"type": "npm",
+"version": "0.1.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/ugcscale/notafluke",
+"title": "notafluke: viral TikTok formats for apps",
+"version": "0.1.1",
+"website": "https://notafluke.ugcscale.app"
+},
+"truncated": false,
+"url": "https://github.com/ugcscale/notafluke/blob/HEAD/README.md"
 },
 "mcp-app-universalmcp-zendesk": {
 "file": "data/originals/mcp-app-universalmcp-zendesk.md",
@@ -9524,6 +9579,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrailhq/seorail&version=latest"
 },
+"mcp-com-getrocseo-roc-seo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "SEO audits for AI assistants: page audit, AI bot access, robots.txt, schema, redirects, speed.",
+"name": "com.getrocseo/roc-seo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://app.getrocseo.com/mcp"
+}
+],
+"repository": null,
+"title": "ROC SEO",
+"version": "1.0.0",
+"website": "https://getrocseo.com/features/mcp-server/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrocseo/roc-seo&version=latest"
+},
 "mcp-com-getseoheatmap-seo-heatmap": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10278,13 +10355,13 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.8.0"
+"version": "3.9.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "3.8.0",
+"version": "3.9.1",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
@@ -12252,7 +12329,7 @@
 ],
 "repository": "https://github.com/RilaFish/shopify-app-store-leads-mcp",
 "title": "Shopify App Store Scraper - Pricing, Emails & Reviews MCP",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://rilafish.dev/shopify-app-store-leads-mcp/"
 },
 "truncated": false,
@@ -12787,7 +12864,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Drive Adobe CC (AE, Photoshop, Illustrator, Premiere, Character Animator) from any MCP client",
+"description": "After Effects, Photoshop, Illustrator, Premiere Pro, Blender & Substance Painter MCP (Mac+Windows)",
 "name": "io.github.AJSMonty/adobe-mcp",
 "packages": [
 {
@@ -12802,13 +12879,13 @@
 "id": "@ajsmonty/adobe-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "1.1.1"
+"version": "1.5.2"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/AJSMonty/adobe-mcp",
 "title": null,
-"version": "1.1.1",
+"version": "1.5.2",
 "website": null
 },
 "truncated": false,
@@ -13801,7 +13878,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.4.0"
+"version": "4.5.0"
 }
 ],
 "remotes": [
@@ -13813,7 +13890,7 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "4.4.0",
+"version": "4.5.0",
 "website": null
 },
 "truncated": false,
@@ -14818,13 +14895,13 @@
 "id": "@freevectoricons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.3.0-beta.5"
+"version": "0.3.0-beta.6"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/FreeVectorIcons/fvi-mcp",
 "title": "FreeVectorIcons",
-"version": "0.3.0-beta.5",
+"version": "0.3.0-beta.6",
 "website": "https://freevectoricons.com/mcp"
 },
 "truncated": false,
@@ -17845,17 +17922,12 @@
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://radarbg.com/mcp/x402-ecommerce"
-},
-{
-"headers": [],
-"type": "streamable-http",
 "url": "https://radarbg.com/mcp"
 }
 ],
 "repository": "https://github.com/Radarbg/radar-mcp-server",
 "title": "Radar Shopify App Store Scraper & Tracker MCP ($0.002/call)",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://radarbg.com/micropay?ref=mcpregistry-shopify-app-store"
 },
 "truncated": false,
@@ -18937,6 +19009,39 @@
 },
 "truncated": false,
 "url": "https://github.com/xpaysh/mcp-server/blob/HEAD/README.md"
+},
+"mcp-io-github-yy3350008-lgtm-shopify-price-ai-seo-mcp": {
+"file": "data/originals/mcp-io-github-yy3350008-lgtm-shopify-price-ai-seo-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Monitor Shopify prices, discounts & stock, and audit AI SEO/GEO (llms.txt, AI bots & Schema.org).",
+"name": "io.github.yy3350008-lgtm/shopify-price-ai-seo-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "Apify API token (free $5/mo starter tier covers ~1,500+ runs/month, no credit card needed)",
+"name": "APIFY_TOKEN",
+"required": null,
+"secret": true
+}
+],
+"id": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp/releases/download/v0.3.1/shopify-price-ai-seo-mcp.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp",
+"title": "Shopify Price Monitor & AI SEO / GEO Auditor",
+"version": "0.3.1",
+"website": "https://apify.com/ponderable_zeitgeist/ecommerce-shopify-price-stock-monitor"
+},
+"truncated": false,
+"url": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-zachshallbetter-adobe-mcp-aftereffects": {
 "file": "data/originals/mcp-io-github-zachshallbetter-adobe-mcp-aftereffects.md",
@@ -26691,6 +26796,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-who-is-guilty": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-widelab-co": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -27353,6 +27465,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-thordursk-gauge-ui": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-gh-ukrbublik-react-awesome-query-builder": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

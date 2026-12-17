@@ -2,7 +2,7 @@
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-17
-updated_at: 2026-12-17T02:30:26Z
+updated_at: 2026-12-17T16:35:44Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1764 items
+- minimal: 1765 items
 - 3d: 693 items
-- motion: 654 items
-- editorial: 597 items
-- playful: 588 items
+- motion: 655 items
+- editorial: 598 items
+- playful: 589 items
 - gradient: 301 items
 - retro: 124 items
 - dark-tech: 111 items
@@ -271,12 +271,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/icons8/icons8-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.icons8.com/mcp/
-  needs_credentials: true, writes_external: false
-- [mcp] io.github.AJSMonty/adobe-mcp. Drive Adobe CC (AE, Photoshop, Illustrator, Premiere, Character Animator) from any MCP client
-  source: https://github.com/AJSMonty/adobe-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-ajsmonty-adobe-mcp.md
-  license: MIT
-  install: npx -y @ajsmonty/adobe-mcp
   needs_credentials: true, writes_external: false
 - [mcp] Generative Icons. Animated UI icons by LottieFiles. Search by meaning, set color, style and motion, export dotLottie.
   source: https://github.com/LottieFiles/generative-icons

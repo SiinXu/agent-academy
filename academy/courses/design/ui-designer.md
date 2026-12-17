@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-17
-updated_at: 2026-12-17T02:30:26Z
+updated_at: 2026-12-17T16:35:44Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,11 +94,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1764 items
+- minimal: 1765 items
 - 3d: 693 items
-- motion: 654 items
-- editorial: 597 items
-- playful: 588 items
+- motion: 655 items
+- editorial: 598 items
+- playful: 589 items
 - gradient: 301 items
 - retro: 124 items
 - dark-tech: 111 items
@@ -368,6 +368,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y adobe-mcp-aftereffects
   needs_credentials: true, writes_external: false
+- [mcp] io.github.AJSMonty/adobe-mcp. After Effects, Photoshop, Illustrator, Premiere Pro, Blender & Substance Painter MCP (Mac+Windows)
+  source: https://github.com/AJSMonty/adobe-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-ajsmonty-adobe-mcp.md
+  license: MIT
+  install: npx -y @ajsmonty/adobe-mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.neozhehan/figma-edit-mcp. Programmatically read, create, and modify Figma designs via MCP.
   source: https://github.com/neozhehan/figma-edit-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-neozhehan-figma-edit-mcp.md
@@ -454,10 +460,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
 - [tool] 21st-dev/magic-mcp. Use 10k+ React/Tailwind components inside Cursor (21st’s MCP)
   source: https://github.com/21st-dev/magic-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/uihub-ued-magic-mcp.md
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [tool] 3Dicons. Free 3D icons
-  source: https://3dicons.co
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
