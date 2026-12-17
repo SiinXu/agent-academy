@@ -1,8 +1,8 @@
 ---
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-16
-updated_at: 2026-12-16T19:55:31Z
+version: 2026-12-17
+updated_at: 2026-12-17T02:30:26Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -29,6 +29,10 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   needs_credentials: false, writes_external: false
 - [tutorial] 2026 product designer workflow (@dianne_alter). Product context → Mobbin + Paper/Claude Code prototypes → Figma components into Storybook → agent review
   source: https://x.com/i/status/2088261777758851497
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [tutorial] 6 tips from Claude Design designer Nate Parrott (@mylifcc). Chinese summary: most people use Claude Design wrong from the start
+  source: https://x.com/i/status/2104441471948496967
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 - [tutorial] 7 UI Skills every design engineer should know (@neropursue). Adds fixing-accessibility, react-doctor and playwright-cli (screenshot QA)
@@ -83,10 +87,6 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://developers.figma.com/docs/figma-mcp-server/add-custom-rules/
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] Figma: how designers use Claude Code. Designer primer: connect Figma, read components and tokens, push changes back to the canvas
-  source: https://www.figma.com/resource-library/claude-code-for-designers/
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 
 ## Step 2: Pick a direction
 
@@ -94,7 +94,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1763 items
+- minimal: 1764 items
 - 3d: 693 items
 - motion: 654 items
 - editorial: 597 items
@@ -380,12 +380,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-mcp-server
   needs_credentials: true, writes_external: false
-- [mcp] Figma Unlimited (FigJam). Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.
-  source: https://github.com/AlexZai007/figma-unlimited-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alexzai007-figma-unlimited-mcp.md
-  license: MIT
-  install: npx -y figma-unlimited-mcp
-  needs_credentials: false, writes_external: false
 - [mcp] figmanage. Let agents manage your Figma workspace. 102 tools for seats, teams, offboarding, and cleanup.
   source: https://github.com/dannykeane/figmanage
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-dannykeane-figmanage.md
@@ -439,6 +433,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-vault
   needs_credentials: false, writes_external: false
+- [mcp] Hey Fonts. Search 25,000+ free fonts and check what each license allows, from your AI assistant.
+  source: https://github.com/cristiangguasch/heyfonts-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md
+  license: MIT
+  install: remote (streamable-http): https://www.heyfonts.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.compassalessandrolorenz/Figma-Context-MCP-AIR. Figma MCP server for AI agents. 9 tools: design context, variables, screenshots, and FigJam.
   source: https://github.com/compassalessandrolorenz/Figma-Context-MCP-AIR
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-compassalessandrolorenz-figma-context-mcp-air.md

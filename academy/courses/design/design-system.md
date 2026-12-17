@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-16
-updated_at: 2026-12-16T19:55:31Z
+version: 2026-12-17
+updated_at: 2026-12-17T02:30:26Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -31,12 +31,12 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://x.com/i/status/2088261777758851497
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] 7 UI Skills every design engineer should know (@neropursue). Adds fixing-accessibility, react-doctor and playwright-cli (screenshot QA)
-  source: https://x.com/i/status/2101613613949542838
+- [tutorial] 6 tips from Claude Design designer Nate Parrott (@mylifcc). Chinese summary: most people use Claude Design wrong from the start
+  source: https://x.com/i/status/2104441471948496967
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] 8pt Grid（spec.fm）. The classic explanation of the 8-point spacing grid
-  source: https://spec.fm/specifics/8-pt-grid
+- [tutorial] 7 UI Skills every design engineer should know (@neropursue). Adds fixing-accessibility, react-doctor and playwright-cli (screenshot QA)
+  source: https://x.com/i/status/2101613613949542838
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1763 items
+- minimal: 1764 items
 - 3d: 693 items
 - motion: 654 items
 - editorial: 597 items

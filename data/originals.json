@@ -7685,6 +7685,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.chatseo/chatseo&version=latest"
 },
+"mcp-app-dasteh-tiktok-transcript-scraper": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Transcripts of public TikTok videos: TikTok captions when present, AI speech-to-text otherwise.",
+"name": "app.dasteh/tiktok-transcript-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=nimsical/tiktok-transcript-scraper"
+}
+],
+"repository": null,
+"title": "TikTok Transcript Scraper: Video to Text (AI Fallback)",
+"version": "0.1.0",
+"website": "https://dasteh.app/go/registry-tiktok-transcript-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.dasteh/tiktok-transcript-scraper&version=latest"
+},
 "mcp-app-datatoll-shopify-storefront": {
 "file": "data/originals/mcp-app-datatoll-shopify-storefront.md",
 "kind": "full",
@@ -10382,6 +10406,28 @@
 "truncated": false,
 "url": "https://github.com/Magister-Marketing/magister-mcp/blob/HEAD/README.md"
 },
+"mcp-com-mailpricer-email-marketing-prices": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Prices for 35 email marketing tools at 500 to 100,000 contacts, from each vendor's pricing page.",
+"name": "com.mailpricer/email-marketing-prices",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mailpricer.com/mcp"
+}
+],
+"repository": null,
+"title": "MailPricer: email marketing tool prices by list size",
+"version": "1.0.0",
+"website": "https://mailpricer.com/mcp-server"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mailpricer/email-marketing-prices&version=latest"
+},
 "mcp-com-mambabuilt-mcp-hubspot-salesforce-partner-directory": {
 "file": "data/originals/mcp-com-mambabuilt-mcp-hubspot-salesforce-partner-directory.md",
 "kind": "full",
@@ -12865,10 +12911,9 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.alexblogoodf/glyfiq-medical-icons&version=latest"
 },
 "mcp-io-github-alexzai007-figma-unlimited-mcp": {
-"file": "data/originals/mcp-io-github-alexzai007-figma-unlimited-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Read and edit FigJam boards through a local Figma plugin, with no REST or Dev Mode quotas.",
 "name": "io.github.AlexZai007/figma-unlimited-mcp",
@@ -12887,8 +12932,7 @@
 "version": "0.2.0",
 "website": null
 },
-"truncated": false,
-"url": "https://github.com/AlexZai007/figma-unlimited-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.AlexZai007/figma-unlimited-mcp&version=latest"
 },
 "mcp-io-github-alpha-park-genpark-jitter-buffer": {
 "file": "data/originals/mcp-io-github-alpha-park-genpark-jitter-buffer.md",
@@ -14127,6 +14171,30 @@
 },
 "truncated": false,
 "url": "https://github.com/CraftCamp1/apify-mcp-servers/blob/HEAD/README.md"
+},
+"mcp-io-github-cristiangguasch-heyfonts-mcp": {
+"file": "data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search 25,000+ free fonts and check what each license allows, from your AI assistant.",
+"name": "io.github.cristiangguasch/heyfonts-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://www.heyfonts.com/mcp"
+}
+],
+"repository": "https://github.com/cristiangguasch/heyfonts-mcp",
+"title": "Hey Fonts",
+"version": "1.1.0",
+"website": "https://www.heyfonts.com/docs/#mcp"
+},
+"truncated": false,
+"url": "https://github.com/cristiangguasch/heyfonts-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-csoai-org-marketing-analytics-ai-mcp": {
 "file": "data/originals/mcp-io-github-csoai-org-marketing-analytics-ai-mcp.md",
@@ -17764,6 +17832,35 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
 },
+"mcp-io-github-radarbg-shopify-app-store": {
+"file": "data/originals/mcp-io-github-radarbg-shopify-app-store.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Shopify app store tracker & scraper: app listings, reviews, pricing, rankings. $5 Pass.",
+"name": "io.github.Radarbg/shopify-app-store",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://radarbg.com/mcp/x402-ecommerce"
+},
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://radarbg.com/mcp"
+}
+],
+"repository": "https://github.com/Radarbg/radar-mcp-server",
+"title": "Radar Shopify App Store Scraper & Tracker MCP ($0.002/call)",
+"version": "1.0.0",
+"website": "https://radarbg.com/micropay?ref=mcpregistry-shopify-app-store"
+},
+"truncated": false,
+"url": "https://github.com/Radarbg/radar-mcp-server/blob/HEAD/README.md"
+},
 "mcp-io-github-sadri-dridi-agent-marketing-index": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18779,13 +18876,13 @@
 "id": "figma-vector-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.3.3"
+"version": "0.3.4"
 }
 ],
 "remotes": [],
-"repository": "https://github.com/workingmodel/wm-figma-vector-mcp",
+"repository": "https://github.com/workingmodel/figma-vector-mcp",
 "title": "Figma Vector MCP",
-"version": "0.3.3",
+"version": "0.3.4",
 "website": "https://www.workingmodel.co/"
 },
 "truncated": false,
@@ -39163,6 +39260,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-ued-x-cc-frontend-combo": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-ued-x-claude-design-tips": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
