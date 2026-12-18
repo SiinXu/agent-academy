@@ -166,7 +166,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Workiz](servers/workiz/) | field-service | 23 | API token | [servers/workiz/](servers/workiz/) |
 | [Depot](servers/depot/) | devops | 28 | API token | [servers/depot/](servers/depot/) |
 | [Mindbody](servers/mindbody/) | calendar | 24 | API token | [servers/mindbody/](servers/mindbody/) |
-| [Buildium](servers/buildium/) | property-management | 36 | API token | [servers/buildium/](servers/buildium/) |
+| [Buildium](servers/buildium/) | property-management | 39 | API token | [servers/buildium/](servers/buildium/) |
 | [Housecall Pro](servers/housecall-pro/) | field-service | 41 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
 | [Hostaway](servers/hostaway/) | vacation-rental | 32 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
@@ -513,7 +513,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Pin Payments](servers/pin-payments/) | payments | 39 | OAuth | [servers/pin-payments/](servers/pin-payments/) |
 | [Tillhub](servers/tillhub/) | retail | 31 | OAuth | [servers/tillhub/](servers/tillhub/) |
 | [Jackrabbit Class](servers/jackrabbit-class/) | education | 32 | OAuth | [servers/jackrabbit-class/](servers/jackrabbit-class/) |
-| [Bsale](servers/bsale/) | retail | 29 | OAuth | [servers/bsale/](servers/bsale/) |
+| [Bsale](servers/bsale/) | retail | 30 | OAuth | [servers/bsale/](servers/bsale/) |
 | [Glue Up](servers/glue-up/) | crm | 17 | OAuth | [servers/glue-up/](servers/glue-up/) |
 | [Extensiv](servers/extensiv/) | inventory | 20 | OAuth | [servers/extensiv/](servers/extensiv/) |
 | [Zenfulfillment](servers/zenfulfillment/) | shipping | 13 | OAuth | [servers/zenfulfillment/](servers/zenfulfillment/) |
@@ -527,7 +527,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Talenta](servers/talenta/) | hr | 34 | OAuth | [servers/talenta/](servers/talenta/) |
 | [Shoprocket](servers/shoprocket/) | commerce | 30 | OAuth | [servers/shoprocket/](servers/shoprocket/) |
 | [Builder Prime](servers/builder-prime/) | crm | 18 | API token | [servers/builder-prime/](servers/builder-prime/) |
-| [ServiceMonster](servers/servicemonster/) | crm | 33 | API token | [servers/servicemonster/](servers/servicemonster/) |
+| [ServiceMonster](servers/servicemonster/) | crm | 45 | API token | [servers/servicemonster/](servers/servicemonster/) |
 | [EZRentOut](servers/ezrentout/) | rental | 63 | OAuth | [servers/ezrentout/](servers/ezrentout/) |
 | [Mekari Jurnal](servers/jurnal/) | accounting | 42 | OAuth | [servers/jurnal/](servers/jurnal/) |
 | [ExakTime / Arcoro](servers/exaktime/) | hr | 36 | OAuth | [servers/exaktime/](servers/exaktime/) |

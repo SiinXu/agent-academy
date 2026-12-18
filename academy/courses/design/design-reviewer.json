@@ -2,7 +2,7 @@
  "id": "design/design-reviewer",
  "industry": "design",
  "role": "design-reviewer",
- "updated_at": "2026-12-17T16:35:44Z",
+ "updated_at": "2026-12-18T01:31:25Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -651,7 +651,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164874,
+      "repo_stars": 164994,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -696,7 +696,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164874,
+      "repo_stars": 164994,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -741,7 +741,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66288,
+      "repo_stars": 66377,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -786,7 +786,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -831,7 +831,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -876,7 +876,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -921,7 +921,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -966,7 +966,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1011,7 +1011,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1056,7 +1056,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1101,7 +1101,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27374,
+      "repo_stars": 27384,
       "repo_pushed_at": "2026-12-13"
      },
      "course_step": "3-learn-rules",
@@ -1286,7 +1286,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "4-do-it",
@@ -1331,7 +1331,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "4-do-it",
@@ -1376,7 +1376,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "4-do-it",
@@ -1522,6 +1522,73 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-mewc-favicon-app-icons/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-reviews-tailwind-social-publisher",
+     "title": "Tailwind Social",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-reviewer"
+     ],
+     "summary": "List accounts and prepare social posts for review with Tailwind Social.",
+     "summary_lang": "en",
+     "source_url": "https://social.tailwind.reviews/docs/mcp",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "reviews.tailwind.social",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=reviews.tailwind.social/publisher&version=latest",
+      "record": {
+       "description": "List accounts and prepare social posts for review with Tailwind Social.",
+       "name": "reviews.tailwind.social/publisher",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [
+          "Authorization"
+         ],
+         "type": "streamable-http",
+         "url": "https://social.tailwind.reviews/api/mcp"
+        }
+       ],
+       "repository": null,
+       "title": "Tailwind Social",
+       "version": "1.0.0",
+       "website": "https://social.tailwind.reviews/docs/mcp"
+      }
+     },
+     "install": "remote (streamable-http): https://social.tailwind.reviews/api/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": true,
+      "credential_names": [
+       "Authorization"
+      ]
+     },
+     "metrics": {
+      "repo_stars": null,
+      "repo_pushed_at": null,
+      "registry_updated_at": "2026-12-17"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-18T01:31:25Z",
+     "updated_at": "2026-12-18T01:31:25Z",
+     "checked_at": "2026-12-18T01:31:25Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-reviews-tailwind-social-publisher/",
      "source": "mcp-registry"
     }
    ]
@@ -1688,7 +1755,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164874,
+      "repo_stars": 164994,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1733,7 +1800,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164874,
+      "repo_stars": 164994,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1778,7 +1845,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66288,
+      "repo_stars": 66377,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1823,7 +1890,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -1868,7 +1935,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -1913,7 +1980,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -1958,7 +2025,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2003,7 +2070,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -2048,7 +2115,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -2093,7 +2160,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -2138,7 +2205,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27374,
+      "repo_stars": 27384,
       "repo_pushed_at": "2026-12-13"
      },
      "course_step": "3-learn-rules",

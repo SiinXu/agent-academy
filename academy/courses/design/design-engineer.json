@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-17T16:35:44Z",
+ "updated_at": "2026-12-18T01:31:25Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,8 +515,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 208980,
-      "repo_pushed_at": "2026-12-04"
+      "repo_stars": 209090,
+      "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -537,7 +537,7 @@
      "roles": [
       "design-engineer"
      ],
-     "summary": "tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt moments on every page, shader…",
+     "summary": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
      "summary_lang": "en",
      "source_url": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
      "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/leonxlnx-taste-skill-skills-taste-skill.md",
@@ -555,23 +555,68 @@
      "install": "npx skills add Leonxlnx/taste-skill --skill taste-skill",
      "security": {
       "audited": false,
-      "executes_code": false,
+      "executes_code": true,
       "needs_credentials": false,
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 130266,
+      "repo_stars": 130416,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-11-07T16:27:36Z",
+     "updated_at": "2026-12-18T01:31:25Z",
      "checked_at": "2026-12-14T10:00:27Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/leonxlnx-taste-skill-skills-taste-skill/",
+     "source": "github"
+    },
+    {
+     "id": "leonxlnx-taste-skill-skills-taste-copywriting",
+     "title": "taste-copywriting",
+     "type": "skill",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/leonxlnx-taste-skill-skills-taste-copywriting.md",
+     "upstream_raw_url": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-copywriting/SKILL.md",
+     "repo": "Leonxlnx/taste-skill",
+     "author": "Leonxlnx",
+     "license": "MIT",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md"
+     },
+     "install": "npx skills add Leonxlnx/taste-skill --skill taste-copywriting",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "repo_stars": 130416,
+      "repo_pushed_at": "2026-12-17"
+     },
+     "course_step": "3-learn-rules",
+     "status": "active",
+     "first_seen": "2026-12-18T01:31:25Z",
+     "updated_at": "2026-12-18T01:31:25Z",
+     "checked_at": "2026-12-18T01:31:25Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/leonxlnx-taste-skill-skills-taste-copywriting/",
      "source": "github"
     },
     {
@@ -605,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66288,
+      "repo_stars": 66377,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -650,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66288,
+      "repo_stars": 66377,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +965,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27374,
+      "repo_stars": 27384,
       "repo_pushed_at": "2026-12-13"
      },
      "course_step": "3-learn-rules",
@@ -1845,52 +1890,6 @@
      },
      "page": "https://academy.incidental.site/r/uihub-x-emilkowalski-skills/",
      "source": "ui-hub"
-    },
-    {
-     "id": "uihub-www-ui-skills-com-skills-emilkowalski-emil-design-eng",
-     "title": "emil-design-eng（Emil Kowalski）",
-     "type": "skill",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Design engineering details",
-     "summary_lang": "en",
-     "source_url": "https://www.ui-skills.com/skills/emilkowalski/emil-design-eng",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "@kail_designs",
-     "license": "see source (listed via UI Hub)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "UI Hub entry",
-      "url": "https://siinxu.github.io/ui-resource-hub/",
-      "record": {}
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null
-     },
-     "course_step": "3-learn-rules",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-16T14:52:06Z",
-     "checked_at": "2026-12-14T10:00:27Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/uihub-www-ui-skills-com-skills-emilkowalski-emil-design-eng/",
-     "source": "ui-hub"
     }
    ]
   },
@@ -1928,7 +1927,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "4-do-it",
@@ -1991,8 +1990,8 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2641,
-      "repo_pushed_at": "2026-12-15",
+      "repo_stars": 2642,
+      "repo_pushed_at": "2026-12-17",
       "registry_updated_at": "2025-10-16"
      },
      "course_step": "4-do-it",
@@ -2121,7 +2120,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 166,
+      "repo_stars": 165,
       "repo_pushed_at": "2026-08-25",
       "registry_updated_at": "2026-03-07"
      },
@@ -3341,7 +3340,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164874,
+      "repo_stars": 164994,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3386,7 +3385,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 164874,
+      "repo_stars": 164994,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3431,7 +3430,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66288,
+      "repo_stars": 66377,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3476,7 +3475,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -3521,7 +3520,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -3566,7 +3565,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -3611,7 +3610,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43877,
+      "repo_stars": 43891,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -3656,7 +3655,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3701,7 +3700,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3746,7 +3745,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38364,
+      "repo_stars": 38385,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3791,7 +3790,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27374,
+      "repo_stars": 27384,
       "repo_pushed_at": "2026-12-13"
      },
      "course_step": "3-learn-rules",

@@ -1,8 +1,8 @@
 ---
 name: design-design-reviewer
 description: Agent Academy course for Design review and accessibility (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-17
-updated_at: 2026-12-17T16:35:44Z
+version: 2026-12-18
+updated_at: 2026-12-18T01:31:25Z
 source: https://academy.incidental.site/courses/design/design-reviewer/
 ---
 
@@ -219,6 +219,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://favicontools.com/api/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Tailwind Social. List accounts and prepare social posts for review with Tailwind Social.
+  source: https://social.tailwind.reviews/docs/mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://social.tailwind.reviews/api/mcp
+  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

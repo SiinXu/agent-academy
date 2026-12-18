@@ -12395,7 +12395,7 @@
 ],
 "repository": "https://github.com/studio001inc/tiktok-shop-us-mcp",
 "title": "TikTok Shop US MCP (Studio 001)",
-"version": "1.1.2",
+"version": "1.1.3",
 "website": "https://github.com/studio001inc/tiktok-shop-us-mcp"
 },
 "truncated": false,
@@ -13486,6 +13486,32 @@
 "website": "https://apify.com/bepolabs/shopify-products"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.bepolabs/shopify-products&version=latest"
+},
+"mcp-io-github-bergvictor-shopify-storefront-mcp-server": {
+"file": "data/originals/mcp-io-github-bergvictor-shopify-storefront-mcp-server.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Inspect public Shopify storefront products, prices, discounts, stock, collections, and stats.",
+"name": "io.github.bergvictor/shopify-storefront-mcp-server",
+"packages": [
+{
+"env": [],
+"id": "ghcr.io/bergvictor/shopify-storefront-mcp-server:0.1.0",
+"transport": "stdio",
+"type": "oci",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/bergvictor/shopify-storefront-mcp-server",
+"title": "Shopify Storefront MCP Server",
+"version": "0.1.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/bergvictor/shopify-storefront-mcp-server/blob/HEAD/README.md"
 },
 "mcp-io-github-berrkaydev-trustpilot-insights-scraper": {
 "kind": "excerpt",
@@ -15011,13 +15037,13 @@
 "id": "figma-developer-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.13.2"
+"version": "0.13.3"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/GLips/Figma-Context-MCP",
 "title": null,
-"version": "0.13.2",
+"version": "0.13.3",
 "website": null
 },
 "truncated": false,
@@ -15129,7 +15155,7 @@
 "label": "readme",
 "license": "Apache-2.0",
 "record": {
-"description": "AI marketing agent for analytics: one report across your ad accounts, web analytics and channels.",
+"description": "Marketing reports: ad performance, social media analytics and Google Analytics in one answer.",
 "name": "io.github.hermoso-ai/hermoso-marketing-analytics",
 "packages": [],
 "remotes": [
@@ -15141,7 +15167,7 @@
 ],
 "repository": "https://github.com/hermoso-ai/hermoso",
 "title": "Hermoso: Marketing Analytics",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://hermoso.ai/mcp/"
 },
 "truncated": false,
@@ -18186,16 +18212,16 @@
 "secret": null
 }
 ],
-"id": "https://github.com/Servosity/msp-skills/releases/download/hubspot-v0.3.1/hubspot-mcp.mcpb",
+"id": "https://github.com/Servosity/msp-skills/releases/download/hubspot-v0.3.2/hubspot-mcp.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.3.1"
+"version": "0.3.2"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/servosity/msp-skills",
 "title": "HubSpot MCP",
-"version": "0.3.1",
+"version": "0.3.2",
 "website": null
 },
 "truncated": true,
@@ -18960,6 +18986,28 @@
 "truncated": false,
 "url": "https://github.com/workingmodel/figma-vector-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-worktual-mcp-worktual-campaign": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Create, schedule, and send Worktual email campaigns, and manage audiences and contacts.",
+"name": "io.github.worktual-mcp/worktual-campaign",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://campaign-mcp-server.worktual.com/mcp"
+}
+],
+"repository": "https://github.com/worktual-mcp/campaign_mcp_server",
+"title": "Worktual Campaign",
+"version": "1.0.0",
+"website": "https://worktual.com/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.worktual-mcp/worktual-campaign&version=latest"
+},
 "mcp-io-github-wulfcare-shopify-app-reviews": {
 "file": "data/originals/mcp-io-github-wulfcare-shopify-app-reviews.md",
 "kind": "full",
@@ -19393,28 +19441,6 @@
 "truncated": false,
 "url": "https://github.com/scalably-io/shopify-mcp/blob/HEAD/README.md"
 },
-"mcp-io-storeradar-shopify-store-database": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Search, count and inspect 2.6M+ live Shopify stores by apps, tech stack, theme and country.",
-"name": "io.storeradar/shopify-store-database",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://www.storeradar.io/mcp"
-}
-],
-"repository": null,
-"title": "StoreRadar: Shopify store database",
-"version": "1.0.0",
-"website": "https://www.storeradar.io/shopify-mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.storeradar/shopify-store-database&version=latest"
-},
 "mcp-io-usefulapi-zendesk": {
 "file": "data/originals/mcp-io-usefulapi-zendesk.md",
 "kind": "full",
@@ -19664,6 +19690,30 @@
 },
 "truncated": false,
 "url": "https://github.com/valkiria-pro/valkiria-ai-plugins/blob/HEAD/README.md"
+},
+"mcp-reviews-tailwind-social-publisher": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "List accounts and prepare social posts for review with Tailwind Social.",
+"name": "reviews.tailwind.social/publisher",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://social.tailwind.reviews/api/mcp"
+}
+],
+"repository": null,
+"title": "Tailwind Social",
+"version": "1.0.0",
+"website": "https://social.tailwind.reviews/docs/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=reviews.tailwind.social/publisher&version=latest"
 },
 "mcp-sh-fetcher-tiktok-mcp": {
 "kind": "excerpt",
@@ -39193,7 +39243,7 @@
 "kind": "full",
 "label": "readme",
 "license": "MIT",
-"truncated": false,
+"truncated": true,
 "url": "https://github.com/Leonxlnx/taste-skill/blob/main/README.md"
 },
 "uihub-ued-text-effects": {

@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-17
-updated_at: 2026-12-17T16:35:44Z
+version: 2026-12-18
+updated_at: 2026-12-18T01:31:25Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -104,11 +104,17 @@ Read the required skills, prompts and standards in order.
   license: Apache-2.0
   install: npx skills add anthropics/skills --skill web-artifacts-builder
   needs_credentials: false, writes_external: false
-- [skill] design-taste-frontend. tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs
+- [skill] design-taste-frontend. Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, p
   source: https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/leonxlnx-taste-skill-skills-taste-skill.md
   license: MIT
   install: npx skills add Leonxlnx/taste-skill --skill taste-skill
+  needs_credentials: false, writes_external: false
+- [skill] taste-copywriting. Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's languag
+  source: https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/leonxlnx-taste-skill-skills-taste-copywriting.md
+  license: MIT
+  install: npx skills add Leonxlnx/taste-skill --skill taste-copywriting
   needs_credentials: false, writes_external: false
 - [skill] pick-ui-library. Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.
   source: https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md
@@ -243,10 +249,6 @@ Read the required skills, prompts and standards in order.
 - [skill] Emil Kowalski · skills. Emil's agent skills repo: /mobile-native (native touch feel, no hover) and /break-ui (stress-test UI with extreme data like long names) (from X: @emilkowalski, 4601 likes / 5138 bookmarks, 2026-10-04)
   source: https://github.com/emilkowalski/skills
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/uihub-x-emilkowalski-skills.md
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [skill] emil-design-eng（Emil Kowalski）. Design engineering details
-  source: https://www.ui-skills.com/skills/emilkowalski/emil-design-eng
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 

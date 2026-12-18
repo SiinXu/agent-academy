@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-17
-updated_at: 2026-12-17T16:35:44Z
+version: 2026-12-18
+updated_at: 2026-12-18T01:31:25Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -198,7 +198,7 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
-- [mcp] Hermoso: Marketing Analytics. AI marketing agent for analytics: one report across your ad accounts, web analytics and channels.
+- [mcp] Hermoso: Marketing Analytics. Marketing reports: ad performance, social media analytics and Google Analytics in one answer.
   source: https://github.com/hermoso-ai/hermoso
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-hermoso-ai-hermoso-marketing-analytics.md
   license: Apache-2.0

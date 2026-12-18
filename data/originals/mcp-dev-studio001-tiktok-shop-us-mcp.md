@@ -8,12 +8,12 @@
 
 Watch on YouTube: https://youtu.be/anIcvIb5dTM
 
-[![Pricing](https://img.shields.io/badge/Pay--Per--Event-%241.80%E2%80%93%242.40%2F1K%20Gold-blue)](https://studio001inc.github.io/studio001-agent-tools/#compare)
+[![Pricing](https://img.shields.io/badge/Pay--Per--Event-%241.80%E2%80%93%242.40%2F1K%20Gold-blue)](https://studio001.dev/#compare)
 [![Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-sellers-api,studio001/tiktok-shop-best-sellers-scraper,studio001/tiktok-shop-seller-store-scraper)
 [![n8n Workflow](https://img.shields.io/badge/n8n-26--Node%20AI%20UGC%20Pipeline%20(%240.25%2Frun)-ff6d5a)](https://github.com/studio001inc/studio001-apify-clients/blob/main/n8n/tiktok_shop_ai_ugc_product_feed_pipeline.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gray)](./LICENSE)
 
-Connect **Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, or n8n** to **TikTok Shop US** product catalogs, Best Sellers GMV velocity rankings, and Seller Storefront audits over one Streamable HTTP MCP URL — `256 MB` zero-browser SSR HTTP/2, `$0` proxy markup, `$0` on blocked/unavailable targets, and hard `maxTotalChargeUsd` spend caps.
+Connect **Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, or n8n** to **TikTok Shop US** product catalogs, Best Sellers GMV velocity rankings, and Seller Storefront audits over one Streamable HTTP MCP URL: no browser, `$0` proxy markup, `$0` on blocked or unavailable targets, and hard `maxTotalChargeUsd` spend caps.
 
 ---
 
@@ -26,8 +26,8 @@ https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-
 | Actor / MCP Tool | What It Pulls | Free / Gold per 1K | Start Fee |
 |---|---|---:|---:|
 | [`studio001/tiktok-shop-best-sellers-scraper`](https://apify.com/studio001/tiktok-shop-best-sellers-scraper?fpr=fp2m8h) | Rank TikTok Shop US best sellers across 28 categories or keywords with `sold_count`, estimated GMV, discount %, viral velocity tier & clean `primary_image_url`. | $2.50 / **$1.80** | $0.00005 |
-| [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper?fpr=fp2m8h) | Audit any TikTok Shop US seller storefront: `shop_sold_count`, followers, `shop_rating`, `shop_on_sell_product_count`, and full catalog with `primary_image_url`. | $2.50 / **$1.80** | $0.00005 |
-| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api?fpr=fp2m8h) | Search or inspect TikTok Shop US products by category, keyword, store, or product URL with variant SKUs, stock, sold counts, ratings, verified reviews & seller metrics. | $3.00 / **$2.40** | $0.00005 |
+| [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper?fpr=fp2m8h) | Audit TikTok Shop US seller stores: `shop_sold_count`, followers, `shop_rating`, official badge, positive feedback, reply-in-24h and ship-in-48h rates, plus the store's top 50 best sellers with `store_position`. Chain seller IDs from another run and track changes against a previous dataset. | $2.50 / **$1.80** | $0.00005 |
+| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api?fpr=fp2m8h) | Search or inspect TikTok Shop US products by category, keyword, store, or product URL with variant SKUs, stock, star split, delivery days, sold counts, ratings, reviews and seller quality. Chain product IDs from another run and get price, stock and rank changes against a previous dataset. | $3.00 / **$2.40** | $0.00005 |
 
 `fetch-actor-details` is included at `$0` so your agent can inspect live input schemas and charged events before running.
 
@@ -133,15 +133,17 @@ https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-
 
 ## Honest Pricing Comparison (Audited Live)
 
-Live Apify Store pricing comparison (audited continuously at [studio001inc.github.io/studio001-agent-tools/#compare](https://studio001inc.github.io/studio001-agent-tools/#compare)):
+Read from the public Apify API on 2026-12-17 14:57 UTC (the full table is at [studio001.dev/#compare](https://studio001.dev/#compare)):
 
 | Option | Typical Cost | Notes & Honest Trade-offs |
 |---|---|---|
-| **Studio 001 TikTok Shop US (3 Actors)** | **$1.80–$2.40/1K Gold** ($2.50–$3.00 Free) | `256 MB` zero-browser HTTP/2, `$0.00005` start fee, `$0` on blocks, includes `primary_image_url`, GMV velocity & storefront audit. US TikTok Shop only; newer listings. |
-| `trakk/tiktok-shop-search-scraper` | $1.22/1K Gold ($2.00 Free) | Lower raw per-item price on search feeds (`120` 30d users); check if you need dedicated Best Sellers GMV velocity & storefront credibility scoring. |
-| `lergassy/tiktok-shop-top-products-scraper` | $2.10/1K Gold ($3.00 Free) + $0.025/run | Supports 15 international markets (UK, DE, FR, JP, BR); higher per-run start fee. |
-| `unseenuser/TikTok-Shop-Scraper` | $4.50/1K flat | Established (`229` 30d users, 4.6★); ~2× per-1K cost vs Studio 001 Gold. |
-| `pratikdani/tiktok-shop-search-scraper` / `webdatalabs` / `cunning_soil` | $9.00–$15.00/1K | 4×–6× higher per-1K cost; some review/detail add-on scrapers reach **$72/1K** when chaining paid per-item events. |
+| **Studio 001 TikTok Shop US (3 Actors)** | **$1.80–$2.40/1K Gold** ($2.50–$3.00 Free); product pages $4.50/1K Gold | `$0.00005` start fee, `$0` on blocks and errors, platform usage included, `primary_image_url`, GMV velocity, store audit, dataset chaining and change tracking. US TikTok Shop only. |
+| `pro100chok/tiktok-shop-scraper-usage` | $1.22/1K Gold ($2.00 Free) | Cheaper per row; platform usage is paid by the user on top. `404` 30-day users. |
+| `trakk/tiktok-shop-search-scraper` | $1.22/1K Gold ($2.00 Free); full product $1.80 Gold | Cheaper per list row and tracks changes between runs. From 2026-12-20 12:14 UTC platform usage is paid by the user. `119` 30-day users. |
+| `harshmaur/tiktok-shop-scraper` | $1.80/1K Gold ($2.00 Free); full details +$1.50/1K | Products, sales, prices and stores. `214` 30-day users. |
+| `lergassy/tiktok-shop-top-products-scraper` | $2.10/1K Gold ($3.00 Free) + $0.025/run | Top products with revenue and growth; product analytics rows cost $66–$72/1K. `785` 30-day users. |
+| `unseenuser/TikTok-Shop-Scraper` | $4.50/1K flat | `218` 30-day users. |
+| `pratikdani/tiktok-shop-search-scraper` | $9.00/1K Gold ($15.00 Free) + $0.002 start | Search results. `388` 30-day users. |
 | TikTok Shop SaaS Dashboards (Kalodata, FastMoss, EchoTik) | **$50–$100+/mo** subscription | Great visual UIs, but locked into monthly subscriptions without raw MCP/n8n API payloads. |
 
 > **Spend safety:** Pass `maxTotalChargeUsd` on any Actor call to hard-cap every agent prompt or scheduled cron run to the cent.
@@ -151,7 +153,7 @@ Live Apify Store pricing comparison (audited continuously at [studio001inc.githu
 ## More Studio 001 MCP Tools & Workflows
 
 - **All Studio 001 Actors in one MCP URL:** [`studio001inc/studio001-agent-tools`](https://github.com/studio001inc/studio001-agent-tools)
-- **Live competitor price audit & interactive MCP builder:** [studio001inc.github.io/studio001-agent-tools](https://studio001inc.github.io/studio001-agent-tools/)
+- **Live competitor price audit & interactive MCP builder:** [studio001.dev](https://studio001.dev/)
 - **n8n templates (12 workflows), Clay waterfalls & Python pipelines:** [`studio001inc/studio001-apify-clients`](https://github.com/studio001inc/studio001-apify-clients)
 - **Coupang Korea MCP Server (쿠팡 MCP):** [`studio001inc/coupang-korea-mcp`](https://github.com/studio001inc/coupang-korea-mcp)
 
