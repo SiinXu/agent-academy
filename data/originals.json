@@ -15215,7 +15215,7 @@
 "secret": true
 }
 ],
-"id": "docker.io/holonlabs/excalidraw:0.0.1",
+"id": "docker.io/holonlabs/excalidraw:0.0.2",
 "transport": "streamable-http",
 "type": "oci",
 "version": null
@@ -15225,13 +15225,13 @@
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://excalidraw.holonlabs.io/mcp/excalidraw"
+"url": "https://excalidraw.holon.tools/mcp/excalidraw"
 }
 ],
 "repository": "https://github.com/holon-sh/excalidraw",
 "title": "Excalidraw · Holon",
-"version": "0.0.1",
-"website": "https://excalidraw.holonlabs.io"
+"version": "0.0.2",
+"website": "https://excalidraw.holon.tools"
 },
 "truncated": false,
 "url": "https://github.com/holon-sh/excalidraw/blob/HEAD/README.md"
@@ -17190,6 +17190,32 @@
 "truncated": false,
 "url": "https://github.com/ohneben/Hubspot-MCP/blob/HEAD/README.md"
 },
+"mcp-io-github-open-data-benchmarks-tiktok-rate-limit-tester": {
+"file": "data/originals/mcp-io-github-open-data-benchmarks-tiktok-rate-limit-tester.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Decode TikTok Snowflake timestamps, diagnose 429/2483/X-Bogus errors & compare USD API costs.",
+"name": "io.github.open-data-benchmarks/tiktok-rate-limit-tester",
+"packages": [
+{
+"env": [],
+"id": "tiktok-rate-limit-tester",
+"transport": "stdio",
+"type": "npm",
+"version": "0.1.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester",
+"title": "TikTok Rate-Limit Tester MCP",
+"version": "0.1.1",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/blob/HEAD/README.md"
+},
 "mcp-io-github-pecopeko-sec-edgar-shopify-greenhouse-ashby-podcast-substack-mcp": {
 "file": "data/originals/mcp-io-github-pecopeko-sec-edgar-shopify-greenhouse-ashby-podcast-substack-mcp.md",
 "kind": "full",
@@ -17936,10 +17962,9 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
 },
 "mcp-io-github-radarbg-shopify-app-store": {
-"file": "data/originals/mcp-io-github-radarbg-shopify-app-store.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Shopify app store tracker & scraper: app listings, reviews, pricing, rankings. $5 Pass.",
 "name": "io.github.Radarbg/shopify-app-store",
@@ -17956,8 +17981,7 @@
 "version": "1.0.1",
 "website": "https://radarbg.com/micropay?ref=mcpregistry-shopify-app-store"
 },
-"truncated": false,
-"url": "https://github.com/Radarbg/radar-mcp-server/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Radarbg/shopify-app-store&version=latest"
 },
 "mcp-io-github-sadri-dridi-agent-marketing-index": {
 "kind": "excerpt",
@@ -18986,28 +19010,6 @@
 "truncated": false,
 "url": "https://github.com/workingmodel/figma-vector-mcp/blob/HEAD/README.md"
 },
-"mcp-io-github-worktual-mcp-worktual-campaign": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Create, schedule, and send Worktual email campaigns, and manage audiences and contacts.",
-"name": "io.github.worktual-mcp/worktual-campaign",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://campaign-mcp-server.worktual.com/mcp"
-}
-],
-"repository": "https://github.com/worktual-mcp/campaign_mcp_server",
-"title": "Worktual Campaign",
-"version": "1.0.0",
-"website": "https://worktual.com/"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.worktual-mcp/worktual-campaign&version=latest"
-},
 "mcp-io-github-wulfcare-shopify-app-reviews": {
 "file": "data/originals/mcp-io-github-wulfcare-shopify-app-reviews.md",
 "kind": "full",
@@ -19376,70 +19378,6 @@
 },
 "truncated": false,
 "url": "https://github.com/scalably-io/klaviyo-mcp/blob/HEAD/README.md"
-},
-"mcp-io-scalably-shopify-mcp": {
-"file": "data/originals/mcp-io-scalably-shopify-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Read-only Shopify Admin GraphQL MCP: query, introspect, bulk export, ShopifyQL. 6 tools.",
-"name": "io.scalably/shopify-mcp",
-"packages": [
-{
-"env": [
-{
-"description": "JSON object mapping alias to store config for multi-store setups; holds tokens, treat as a secret",
-"name": "SHOPIFY_STORES",
-"required": null,
-"secret": true
-},
-{
-"description": "Single-store admin domain, '<shop>.myshopify.com'; ignored if SHOPIFY_STORES is set",
-"name": "SHOPIFY_SHOP_DOMAIN",
-"required": null,
-"secret": null
-},
-{
-"description": "Dev Dashboard custom-app Client ID; required unless SHOPIFY_ACCESS_TOKEN is set",
-"name": "SHOPIFY_CLIENT_ID",
-"required": null,
-"secret": null
-},
-{
-"description": "Dev Dashboard custom-app Client Secret; required unless SHOPIFY_ACCESS_TOKEN is set",
-"name": "SHOPIFY_CLIENT_SECRET",
-"required": null,
-"secret": true
-},
-{
-"description": "Legacy shpat_ access token; alternative to Client ID/Secret",
-"name": "SHOPIFY_ACCESS_TOKEN",
-"required": null,
-"secret": true
-}
-],
-"id": "scalably-shopify-mcp",
-"transport": "stdio",
-"type": "pypi",
-"version": "1.1.0"
-},
-{
-"env": [],
-"id": "https://github.com/scalably-io/shopify-mcp/releases/download/v1.1.0/shopify-mcp.mcpb",
-"transport": "stdio",
-"type": "mcpb",
-"version": null
-}
-],
-"remotes": [],
-"repository": "https://github.com/scalably-io/shopify-mcp",
-"title": "Shopify MCP",
-"version": "1.1.0",
-"website": "https://scalably.io/mcp/shopify-mcp"
-},
-"truncated": false,
-"url": "https://github.com/scalably-io/shopify-mcp/blob/HEAD/README.md"
 },
 "mcp-io-usefulapi-zendesk": {
 "file": "data/originals/mcp-io-usefulapi-zendesk.md",
@@ -25034,6 +24972,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-awd-otherlife": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-awd-otsea": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
