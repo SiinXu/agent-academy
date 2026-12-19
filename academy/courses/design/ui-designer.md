@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-19
-updated_at: 2026-12-19T01:23:27Z
+updated_at: 2026-12-19T15:28:28Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 

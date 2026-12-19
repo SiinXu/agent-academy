@@ -6,13 +6,13 @@
 [![CI](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 Zero-dependency MCP server & CLI to debug **TikTok API** and **TikTok scraper** throttling: decode 19-digit Snowflake video creation timestamps offline, classify HTTP `429` / `403` / `X-Bogus` / `X-Gnarly` / `msToken` / `2483` CAPTCHA / `statusCode 10202/10216/10221` errors, inspect `x-ratelimit-remaining` & `Retry-After` headers, and compare monthly USD costs.
 
 > **Zero ads on healthy responses**: When a response is clean (`HTTP 200`, `statusCode 0`) and rate-limit headroom is safe, zero remediation or promotional fields are emitted.
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 121 platforms / 871 capabilities.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 121 platforms / 873 capabilities.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/hero-demo.gif" alt="tiktok-rate-limit-tester live CLI & MCP terminal demo" width="820" />
@@ -78,6 +78,27 @@ npx -y tiktok-rate-limit-tester cost --calls 100000 --current 2.0 --pretty
 ```bash
 npx -y tiktok-rate-limit-tester diagnose --status 429 --body '{"statusCode":10000,"msg":"rate limit"}' --pretty
 ```
+
+## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
+
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `$0.05` USD max, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+```bash
+# 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
+SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
+  -H "Content-Type: application/json" \
+  -d '{"ref":"d2-ttlimit-gh-b1","client_name":"tiktok-rate-limit-tester"}' | node -e "console.log(JSON.parse(require('fs').readFileSync(0,'utf8')).token || '')")
+
+# 2. Run a live structured data call immediately ($0 signup, $0 card)
+curl -sS -X POST https://api.everyinfra.com/api/v1/social \
+  -H "Authorization: Bearer $SBX_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"platform":"tiktok","action":"transcript","params":{"url":"https://www.tiktok.com/@tiktok/video/7445123456789012345"}}'
+
+# 3. Inspect live platform/capability counts & USD tiers (no auth)
+curl -sS https://api.everyinfra.com/api/v1/stats.json
+```
+
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/tiktok-api?ref=d2-ttlimit-gh-b1](https://everyinfra.com/en/tiktok-api?ref=d2-ttlimit-gh-b1)
 
 ## Architecture (Zero-Key Local Execution)
 

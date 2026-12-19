@@ -8033,6 +8033,28 @@
 "truncated": false,
 "url": "https://github.com/LancasterAgentic/universalmcp/blob/HEAD/README.md"
 },
+"mcp-app-web-tryseojet-seojet-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Live SEO, keyword research, backlink, crawlability, site health, and AI visibility MCP server.",
+"name": "app.web.tryseojet/seojet-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://tryseojet-backend.vercel.app/api/mcp"
+}
+],
+"repository": null,
+"title": "SEOJet MCP",
+"version": "1.8.0",
+"website": "https://tryseojet.web.app"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.web.tryseojet/seojet-mcp&version=latest"
+},
 "mcp-at-honeyfield-marketing-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -11444,51 +11466,27 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.scraptik/tiktok&version=latest"
 },
-"mcp-com-seattleorganicseo-public-info": {
+"mcp-com-searchviu-seo-geo": {
 "kind": "excerpt",
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Read-only Seattle Organic SEO company facts, services, public contacts and approved website pages.",
-"name": "com.seattleorganicseo/public-info",
+"description": "Google algorithm updates, Bing and AI search updates since 2003, with impact ratings and sources.",
+"name": "com.searchviu/seo-geo",
 "packages": [],
 "remotes": [
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://seattleorganicseo.com/mcp"
+"url": "https://mcp.searchviu.com/mcp"
 }
 ],
 "repository": null,
-"title": "Seattle Organic SEO Public Information",
-"version": "1.0.0",
-"website": "https://seattleorganicseo.com/mcp-server/"
+"title": "searchVIU SEO & GEO MCP",
+"version": "1.0.1",
+"website": "https://www.searchviu.com/en/search-ai-updates/"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.seattleorganicseo/public-info&version=latest"
-},
-"mcp-com-seoaix-seo-audit": {
-"file": "data/originals/mcp-com-seoaix-seo-audit.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Free SEO & AI-search audits, an llms.txt generator, and store tools to review and approve fixes.",
-"name": "com.seoaix/seo-audit",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://seoaix.com/api/mcp"
-}
-],
-"repository": "https://github.com/riverliu8/seoaix-mcp",
-"title": "SeoAiX SEO Audit",
-"version": "1.6.0",
-"website": "https://seoaix.com/mcp"
-},
-"truncated": false,
-"url": "https://github.com/riverliu8/seoaix-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.searchviu/seo-geo&version=latest"
 },
 "mcp-com-shadcndesign-manager-ds-manager": {
 "kind": "excerpt",
@@ -11641,6 +11639,80 @@
 "website": "https://www.skaidigital.com/tools/shopify-speed-test"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.skaidigital/shopify-speed-check&version=latest"
+},
+"mcp-com-socialrows-tiktok-comments-scraper-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Get TikTok comments and replies in Claude or Codex, find questions, feedback and sentiment.",
+"name": "com.socialrows/tiktok-comments-scraper-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "Your key from socialrows.com/dashboard/api-keys. 100 requests are free.",
+"name": "SOCIALROWS_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "socialrows-tiktok-comments-scraper-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.2"
+}
+],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.socialrows.com/tiktok-comments"
+}
+],
+"repository": null,
+"title": "TikTok Comments Scraper MCP by SocialRows",
+"version": "1.0.2",
+"website": "https://socialrows.com/tiktok-comments-mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.socialrows/tiktok-comments-scraper-mcp&version=latest"
+},
+"mcp-com-socialrows-tiktok-scraper-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Get TikTok videos, comments, transcripts, hashtags, trends and shop data in Claude or Codex.",
+"name": "com.socialrows/tiktok-scraper-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "Your key from socialrows.com/dashboard/api-keys. 100 requests are free.",
+"name": "SOCIALROWS_API_KEY",
+"required": true,
+"secret": true
+}
+],
+"id": "socialrows-tiktok-scraper-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.2"
+}
+],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.socialrows.com/tiktok"
+}
+],
+"repository": null,
+"title": "TikTok Scraper MCP Server by SocialRows",
+"version": "1.0.2",
+"website": "https://socialrows.com/tiktok-mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.socialrows/tiktok-scraper-mcp&version=latest"
 },
 "mcp-com-somanyicons-icons": {
 "kind": "excerpt",
@@ -13484,6 +13556,32 @@
 },
 "truncated": false,
 "url": "https://github.com/beknownllc/the-marketing-vault-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper": {
+"file": "data/originals/mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search TikTok posts by keyword in an exact UTC date window: views, likes, author, hashtags.",
+"name": "io.github.benthepythondev00/tiktok-search-date-filter-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=benthepythondev/tiktok-search-date-filter-scraper"
+}
+],
+"repository": "https://github.com/benthepythondev00/apify-web-data-mcp",
+"title": "TikTok Search Scraper: Date Filter & Exact Match",
+"version": "1.0.0",
+"website": "https://apify.com/benthepythondev"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-bepolabs-shopify-products": {
 "kind": "excerpt",
@@ -16469,13 +16567,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.5.0"
+"version": "0.6.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.5.0",
+"version": "0.6.0",
 "website": null
 },
 "truncated": false,
@@ -17983,6 +18081,56 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
 },
+"mcp-io-github-qordjr2037-ctrl-shopify-gmc-feed-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Offline Shopify to Google Merchant Center disapproval audit, Shopping title fix & Meta mapper MCP.",
+"name": "io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp",
+"packages": [
+{
+"env": [],
+"id": "https://github.com/qordjr2037-ctrl/industry-ops-desk/releases/download/shopify-gmc-feed-mcp-v1.0.0/shopify-gmc-feed-mcp-1.0.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/qordjr2037-ctrl/industry-ops-desk",
+"title": "CatalogOne — Shopify GMC Feed Fix & Meta Mapper MCP",
+"version": "1.0.0",
+"website": null
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp&version=latest"
+},
+"mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp": {
+"file": "data/originals/mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Offline Shopify support ticket triage, policy reply drafter & SLA/BPO deflection auditor.",
+"name": "io.github.qordjr2037-ctrl/shopify-support-triage-mcp",
+"packages": [
+{
+"env": [],
+"id": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/releases/download/v1.0.0/shopify-support-triage-mcp-1.0.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp",
+"title": "ReplyRoom — Shopify Support Ticket Triage & SLA Auditor MCP",
+"version": "1.0.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-radarbg-shopify-app-store": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -19082,39 +19230,6 @@
 "truncated": false,
 "url": "https://github.com/xpaysh/mcp-server/blob/HEAD/README.md"
 },
-"mcp-io-github-yy3350008-lgtm-shopify-price-ai-seo-mcp": {
-"file": "data/originals/mcp-io-github-yy3350008-lgtm-shopify-price-ai-seo-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Monitor Shopify prices, discounts & stock, and audit AI SEO/GEO (llms.txt, AI bots & Schema.org).",
-"name": "io.github.yy3350008-lgtm/shopify-price-ai-seo-mcp",
-"packages": [
-{
-"env": [
-{
-"description": "Apify API token (free $5/mo starter tier covers ~1,500+ runs/month, no credit card needed)",
-"name": "APIFY_TOKEN",
-"required": null,
-"secret": true
-}
-],
-"id": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp/releases/download/v0.3.2/shopify-price-ai-seo-mcp.mcpb",
-"transport": "stdio",
-"type": "mcpb",
-"version": null
-}
-],
-"remotes": [],
-"repository": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp",
-"title": "Shopify Price Monitor & AI SEO / GEO Auditor",
-"version": "0.3.2",
-"website": "https://apify.com/ponderable_zeitgeist/ecommerce-shopify-price-stock-monitor"
-},
-"truncated": false,
-"url": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp/blob/HEAD/README.md"
-},
 "mcp-io-github-zachshallbetter-adobe-mcp-aftereffects": {
 "file": "data/originals/mcp-io-github-zachshallbetter-adobe-mcp-aftereffects.md",
 "kind": "full",
@@ -19160,13 +19275,14 @@
 "truncated": false,
 "url": "https://github.com/zachshallbetter/adobe-mcp/blob/HEAD/README.md"
 },
-"mcp-io-github-zk16k123-svg-shopify-leads-tech-stack": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"mcp-io-github-zakriaz-youtube-tiktok-creator-emails": {
+"file": "data/originals/mcp-io-github-zakriaz-youtube-tiktok-creator-emails.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
-"description": "Live Shopify B2B leads, verified emails & 46+ tech tags MCP (USDC & Apify).",
-"name": "io.github.zk16k123-svg/shopify-leads-tech-stack",
+"description": "YouTube, TikTok and Instagram creators: followers, bio, lead score and published emails, MX-checked.",
+"name": "io.github.ZAKRIAZ/youtube-tiktok-creator-emails",
 "packages": [],
 "remotes": [
 {
@@ -19174,15 +19290,16 @@
 "Authorization"
 ],
 "type": "streamable-http",
-"url": "https://mcp.apify.com?tools=conscious_chuckwalla/shopify-leads-tech-stack-intel"
+"url": "https://mcp.apify.com?tools=flash_scraper/creator-leads-scraper"
 }
 ],
-"repository": "https://github.com/zk16k123-svg/quant-b2b-intel-hub",
-"title": "Shopify Store Leads, Emails & Tech Stack Enricher MCP",
-"version": "1.3.0",
-"website": "https://zk16k123-svg.github.io/quant-b2b-intel-hub/shopify-leads-tech-stack-api.html"
+"repository": "https://github.com/ZAKRIAZ/youtube-channel-email-scraper",
+"title": "YouTube & TikTok Creator Email Finder (via Apify MCP)",
+"version": "1.0.0",
+"website": "https://apify.com/flash_scraper/creator-leads-scraper"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zk16k123-svg/shopify-leads-tech-stack&version=latest"
+"truncated": false,
+"url": "https://github.com/ZAKRIAZ/youtube-channel-email-scraper/blob/HEAD/README.md"
 },
 "mcp-io-marketingarena-marketingarena": {
 "kind": "excerpt",
@@ -19605,30 +19722,6 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=photos.crisp/image-tools&version=latest"
 },
-"mcp-pro-valkiria-tiktok-ads": {
-"file": "data/originals/mcp-pro-valkiria-tiktok-ads.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "TikTok Ads: campaign results, wasted spend, creative fatigue; changes wait for owner approval.",
-"name": "pro.valkiria/tiktok-ads",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://valkiria.pro/mcp/tiktok-ads"
-}
-],
-"repository": "https://github.com/valkiria-pro/valkiria-ai-plugins",
-"title": "Valkiria for TikTok Ads",
-"version": "1.0.0",
-"website": "https://valkiria.pro/en/ai/plugins/"
-},
-"truncated": false,
-"url": "https://github.com/valkiria-pro/valkiria-ai-plugins/blob/HEAD/README.md"
-},
 "mcp-reviews-tailwind-social-publisher": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -19652,28 +19745,6 @@
 "website": "https://social.tailwind.reviews/docs/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=reviews.tailwind.social/publisher&version=latest"
-},
-"mcp-sh-fetcher-tiktok-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "13 TikTok endpoints. Pay per call in USDC via x402.",
-"name": "sh.fetcher.tiktok/mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://tiktok.fetcher.sh/mcp"
-}
-],
-"repository": null,
-"title": "TikTok data for agents",
-"version": "1.0.0",
-"website": "https://tiktok.fetcher.sh"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=sh.fetcher.tiktok/mcp&version=latest"
 },
 "mcp-top-myvelora-influencer-marketing": {
 "kind": "excerpt",

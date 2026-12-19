@@ -1,5 +1,7 @@
 # AfterLaunch MCP server: your always on Growth Agent for Claude, ChatGPT, Claude Code, Cursor and Codex
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-afterlaunch-mcp-69703e61/badge.svg)](https://www.tensorblock.co/mcp/servers/github-afterlaunch-mcp-69703e61)
+
 AfterLaunch is the always on Growth Agent and Growth Harness for your product. It connects your codebase, analytics, Google Search Console, Bing, AI visibility (ChatGPT, Perplexity, Gemini, Google AI Overviews), socials, communities, and competitors into one shared memory, prepares ranked Growth Moves your own AI ships over MCP, and verifies real Day 7 and Day 14 lift.
 
 Two things an AI cannot do inside one session, this server does: continuously watch every surface where your product meets the internet (AI answers, Google Search, GitHub releases, PostHog, Stripe, Reddit, Hacker News, and rivals), and remember what was decided, what shipped, and what it earned. Connect Claude, ChatGPT, Claude Code, Codex, or Cursor and your own AI can read live visibility and search data, pull ranked Growth Moves, ship them, and report them live.
@@ -48,6 +50,18 @@ The plugin bundles the server config and two skills: `afterlaunch-growth`, which
 ```
 
 You sign in with your AfterLaunch account, so there is no key to create.
+
+### Install in Cursor
+
+This repository ships a Cursor plugin manifest (`.cursor-plugin/plugin.json`), the remote server config (`mcp.json`), the growth workflow rule (`rules/afterlaunch-growth.mdc`), and the bundled skills (`skills/`). Use the Install in Cursor button above, install from Cursor's plugin directory, or link the repository into `~/.cursor/plugins/local/afterlaunch-growth` and reload Cursor. Export `AFTERLAUNCH_API_KEY` in your shell before opening Cursor.
+
+### Install in Gemini CLI
+
+```sh
+gemini extensions install https://github.com/afterlaunch/mcp
+```
+
+Gemini CLI reads `gemini-extension.json`, asks for your AfterLaunch API key, and stores it in the system keychain as the bearer header for `https://afterlaunch.io/api/mcp`.
 
 For the manual configs below (Cursor and Codex), export the key in your shell before you open the client:
 
@@ -327,7 +341,7 @@ Read it, then paste it into your file yourself. Nothing writes to your files on 
 
 - `.claude-plugin/marketplace.json`: the Claude plugin marketplace manifest.
 - `plugins/afterlaunch-growth/`: the Claude plugin: its manifest, its server config (the URL alone; you sign in with OAuth), its README and two skills, `afterlaunch-growth` and `findable` (not `roughen`, whose script the directory does not accept).
-- `.cursor-plugin/plugin.json` and `mcp.json`: the Cursor plugin manifest and its server config (URL plus bearer header filled from the `AFTERLAUNCH_API_KEY` variable).
+- `.cursor-plugin/plugin.json`, `mcp.json`, and `rules/afterlaunch-growth.mdc`: the Cursor plugin manifest, remote server config (URL plus bearer header filled from the `AFTERLAUNCH_API_KEY` variable), and Cursor workflow rule.
 - `gemini-extension.json`: the Gemini CLI extension manifest (URL plus bearer header filled from the `AFTERLAUNCH_API_KEY` setting).
 - `lhm.plugin.json`: the LobeHub market listing manifest.
 - `skills/afterlaunch-growth/`: the skill and its one-page tool reference.
