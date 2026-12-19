@@ -9105,7 +9105,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "TikTok profiles and videos as JSON for AI agents; profile videos, comments and search coming soon.",
+"description": "TikTok MCP server by datafortok.com: public TikTok profiles and videos as JSON for AI agents.",
 "name": "com.datafortok/tiktok",
 "packages": [],
 "remotes": [
@@ -9118,9 +9118,9 @@
 }
 ],
 "repository": null,
-"title": "DataForTok",
-"version": "1.0.0",
-"website": "https://datafortok.com/docs/mcp-server"
+"title": "DataForTok TikTok MCP server",
+"version": "1.0.1",
+"website": "https://datafortok.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafortok/tiktok&version=latest"
 },
@@ -12167,6 +12167,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.cotlet/zendesk&version=latest"
 },
+"mcp-dev-foundria-shopify-chrome-pain-miner": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Mine 1-3 star Shopify & Chrome reviews into clustered pain themes, churn signals, and quotes.",
+"name": "dev.foundria/shopify-chrome-pain-miner",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com?tools=foundria/shopify-chrome-pain-miner"
+}
+],
+"repository": null,
+"title": "Shopify & Chrome Web Store Reviews Scraper (Pain MCP)",
+"version": "0.1.2",
+"website": "https://apify.com/foundria/shopify-chrome-pain-miner"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.foundria/shopify-chrome-pain-miner&version=latest"
+},
 "mcp-dev-gmv-email-lifecycle-klaviyo-mcp": {
 "file": "data/originals/mcp-dev-gmv-email-lifecycle-klaviyo-mcp.md",
 "kind": "full",
@@ -13904,7 +13926,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.5.0"
+"version": "4.6.0"
 }
 ],
 "remotes": [
@@ -13916,7 +13938,7 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "4.5.0",
+"version": "4.6.0",
 "website": null
 },
 "truncated": false,
@@ -19078,7 +19100,7 @@
 "secret": true
 }
 ],
-"id": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp/releases/download/v0.3.1/shopify-price-ai-seo-mcp.mcpb",
+"id": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp/releases/download/v0.3.2/shopify-price-ai-seo-mcp.mcpb",
 "transport": "stdio",
 "type": "mcpb",
 "version": null
@@ -19087,7 +19109,7 @@
 "remotes": [],
 "repository": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp",
 "title": "Shopify Price Monitor & AI SEO / GEO Auditor",
-"version": "0.3.1",
+"version": "0.3.2",
 "website": "https://apify.com/ponderable_zeitgeist/ecommerce-shopify-price-stock-monitor"
 },
 "truncated": false,
@@ -19161,28 +19183,6 @@
 "website": "https://zk16k123-svg.github.io/quant-b2b-intel-hub/shopify-leads-tech-stack-api.html"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zk16k123-svg/shopify-leads-tech-stack&version=latest"
-},
-"mcp-io-llm-cost-shopify-store-intelligence-radar": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Extract verified Shopify merchant contacts, 40+ SaaS apps, ad pixels & ranked best-sellers.",
-"name": "io.llm-cost/shopify-store-intelligence-radar",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=dataradar-labs/shopify-store-intelligence-radar"
-}
-],
-"repository": null,
-"title": "Shopify Store Leads, Tech Stack & Best-Sellers",
-"version": "1.4.0",
-"website": "https://apify.com/dataradar-labs/shopify-store-intelligence-radar"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.llm-cost/shopify-store-intelligence-radar&version=latest"
 },
 "mcp-io-marketingarena-marketingarena": {
 "kind": "excerpt",
@@ -19764,6 +19764,28 @@
 "website": "https://seocontentmarketing.co.uk"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.seocontentmarketing/site&version=latest"
+},
+"mcp-uk-co-theemailagency-email-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Check SPF, DKIM, DMARC and MX for a domain; UK B2B email marketing info.",
+"name": "uk.co.theemailagency/email-marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://theemailagency.co.uk/mcp"
+}
+],
+"repository": null,
+"title": "The Email Agency",
+"version": "1.0.0",
+"website": "https://theemailagency.co.uk"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.theemailagency/email-marketing&version=latest"
 },
 "mcp-uk-co-whitelabelseomarketing-site": {
 "kind": "excerpt",
@@ -28847,6 +28869,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-0wjvheb-rare-arts-collection": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-0wo3ann-norgram": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -29044,6 +29073,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-1tlhktw-ingamana": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-1u0n947-halden-app-website": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -33565,6 +33601,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-iorn4mr-themed-swipe-buttons": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-ipy20r1-alpha-trading-app": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33650,6 +33693,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-j5731r1-encrypter": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-j5ftgdh-finance-app-onboarding": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -39437,6 +39487,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-ued-x-shao-taste": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-ued-x-skills-security": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

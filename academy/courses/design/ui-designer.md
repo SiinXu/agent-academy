@@ -1,8 +1,8 @@
 ---
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-18
-updated_at: 2026-12-18T16:14:54Z
+version: 2026-12-19
+updated_at: 2026-12-19T01:23:27Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -25,6 +25,10 @@ Read course.md: the job, the permissions it needs, and what good output looks li
 
 - [tutorial] "Design first, then code" prompt (@Voxyz_ai). Audience/goal → 4–6 color tokens → type → ASCII wireframe → one signature element; then check desktop + mobile screenshots against DESIGN.md
   source: https://x.com/i/status/2087178102505926740
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [tutorial] 10 UI Skills tested, plus a safety note (@Ryan95322865). Keep motion under 300ms; about a third of skills have security issues — read SKILL.md before installing
+  source: https://x.com/i/status/2077328569219604814
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 - [tutorial] 2026 product designer workflow (@dianne_alter). Product context → Mobbin + Paper/Claude Code prototypes → Figma components into Storybook → agent review
@@ -83,10 +87,6 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] Figma: adding custom rules to MCP. Ready-made rule template: get_design_context → screenshot → implement with tokens → check against the design
-  source: https://developers.figma.com/docs/figma-mcp-server/add-custom-rules/
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 
 ## Step 2: Pick a direction
 
@@ -94,13 +94,13 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1765 items
-- 3d: 694 items
+- minimal: 1768 items
+- 3d: 695 items
 - motion: 656 items
 - editorial: 598 items
-- playful: 589 items
+- playful: 591 items
 - gradient: 301 items
-- retro: 124 items
+- retro: 125 items
 - dark-tech: 111 items
 - glass: 58 items
 - enterprise: 45 items

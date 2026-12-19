@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-18T16:14:54Z",
-"count": 4833,
+"generated_at": "2026-12-19T01:23:27Z",
+"count": 4836,
 "items": [
 {
 "id": "ashishpatel26-500-ai-agents-projects",
@@ -114,8 +114,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 31357,
-"repo_pushed_at": "2026-12-18"
+"repo_stars": 31360,
+"repo_pushed_at": "2026-12-19"
 },
 "source": "github",
 "security": {
@@ -250,7 +250,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 148472,
+"repo_stars": 148511,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -708,7 +708,7 @@
 "content_hash": "sha256:5ca41a3b92a36084588d8fa5",
 "first_seen": "2026-10-19T00:13:40Z",
 "updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -717,7 +717,7 @@
 "classified_by": "rule",
 "registry_name": "com.a2awire/benchmark-ticket-triage-2026-09-15-64b68b3e",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.a2awire/benchmark-ticket-triage-2026-09-15-64b68b3e&version=latest",
-"_fails": 122
+"_fails": 123
 },
 {
 "id": "mcp-com-b2bprofileapi-b2b-shopify-merchant-company-profile-mcp",
@@ -1051,7 +1051,7 @@
 "content_hash": "sha256:01af3b118e818bdacfdb717d",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-10-22T15:17:20Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -1060,7 +1060,7 @@
 "classified_by": "rule",
 "registry_name": "com.edgethirteen.www/hubspot-dbv",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.edgethirteen.www/hubspot-dbv&version=latest",
-"_fails": 116
+"_fails": 117
 },
 {
 "id": "mcp-com-hasdata-shopify",
@@ -1455,7 +1455,7 @@
 "content_hash": "sha256:487cf836a0a67b2285887070",
 "first_seen": "2026-10-23T00:43:09Z",
 "updated_at": "2026-11-16T20:29:41Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -1464,7 +1464,7 @@
 "classified_by": "rule",
 "registry_name": "com.oskivo/shopify",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.oskivo/shopify&version=latest",
-"_fails": 65
+"_fails": 66
 },
 {
 "id": "mcp-com-plucklive-shopify-b2b-enrichment-x402",
@@ -1898,7 +1898,7 @@
 "content_hash": "sha256:53c0845be7a6a3fb6283d771",
 "first_seen": "2026-10-19T16:59:16Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -1907,7 +1907,7 @@
 "classified_by": "rule",
 "registry_name": "dev.agentdiet/shopify-intel",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.agentdiet/shopify-intel&version=latest",
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "mcp-dev-cotlet-chatwoot",
@@ -2255,7 +2255,7 @@
 "content_hash": "sha256:0336aa279dd0ceac0085f702",
 "first_seen": "2026-11-17T19:11:27Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -2264,7 +2264,56 @@
 "classified_by": "rule",
 "registry_name": "dev.datasetworks/shopify-store-products",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.datasetworks/shopify-store-products&version=latest",
-"_fails": 51
+"_fails": 52
+},
+{
+"id": "mcp-dev-foundria-shopify-chrome-pain-miner",
+"title": "Shopify & Chrome Web Store Reviews Scraper (Pain MCP)",
+"type": "mcp",
+"industry": "customer-service",
+"roles": [
+"support-agent"
+],
+"summary_source": "Mine 1-3 star Shopify & Chrome reviews into clustered pain themes, churn signals, and quotes.",
+"summary_lang": "en",
+"source_url": "https://apify.com/foundria/shopify-chrome-pain-miner",
+"raw_url": null,
+"repo": null,
+"author": "dev.foundria",
+"license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+"redistributable": false,
+"content_policy": "link-and-summary-only",
+"install": "remote (streamable-http): https://mcp.apify.com?tools=foundria/shopify-chrome-pain-miner",
+"languages": [
+"en"
+],
+"metrics": {
+"repo_stars": null,
+"repo_pushed_at": null,
+"registry_updated_at": "2026-12-18"
+},
+"source": "mcp-registry",
+"security": {
+"audited": false,
+"executes_code": false,
+"needs_credentials": true,
+"writes_external": false,
+"credential_names": []
+},
+"course_step": "4-do-it",
+"content_hash": "sha256:3278b9816aaeed291eae6661",
+"first_seen": "2026-12-19T01:23:27Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
+"http_status": {
+"source": 200
+},
+"status": "active",
+"duplicate_of": null,
+"classified_by": "rule",
+"registry_name": "dev.foundria/shopify-chrome-pain-miner",
+"registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.foundria/shopify-chrome-pain-miner&version=latest",
+"_fails": 0
 },
 {
 "id": "mcp-dev-gmv-shopify-ucp-commerce-mcp",
@@ -2949,7 +2998,7 @@
 ],
 "metrics": {
 "repo_stars": 6,
-"repo_pushed_at": "2026-12-18",
+"repo_pushed_at": "2026-12-19",
 "registry_updated_at": "2026-12-02"
 },
 "source": "mcp-registry",
@@ -3576,7 +3625,7 @@
 "content_hash": "sha256:77bb2ec9ca091dab38ae9cb7",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-10-22T15:17:20Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -3585,7 +3634,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.Centrify-Internal/hubspot-integrations-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Centrify-Internal/hubspot-integrations-mcp&version=latest",
-"_fails": 116
+"_fails": 117
 },
 {
 "id": "mcp-io-github-cetus-lab-shopify-store-leads-mcp",
@@ -4215,7 +4264,7 @@
 ],
 "metrics": {
 "repo_stars": 16,
-"repo_pushed_at": "2026-12-17",
+"repo_pushed_at": "2026-12-18",
 "registry_updated_at": "2026-12-06"
 },
 "source": "mcp-registry",
@@ -5514,7 +5563,7 @@
 "content_hash": "sha256:4baa1ed0be5692f4e40cebe4",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-10-22T15:17:20Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -5523,7 +5572,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.mrfentmen/freshdesk-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.mrfentmen/freshdesk-mcp&version=latest",
-"_fails": 116
+"_fails": 117
 },
 {
 "id": "mcp-io-github-muhammadtalhamt-intercom",
@@ -6385,7 +6434,7 @@
 "content_hash": "sha256:8dce0c89e5b78ae85af67986",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -6394,7 +6443,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.saulius876-lgtm/shopify-price-monitor",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.saulius876-lgtm/shopify-price-monitor&version=latest",
-"_fails": 51
+"_fails": 52
 },
 {
 "id": "mcp-io-github-saulius876-lgtm-trustpilot-reviews",
@@ -6434,7 +6483,7 @@
 "content_hash": "sha256:7221a10831af920411dcbae2",
 "first_seen": "2026-10-15T10:34:04Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -6443,7 +6492,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.saulius876-lgtm/trustpilot-reviews",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.saulius876-lgtm/trustpilot-reviews&version=latest",
-"_fails": 51
+"_fails": 52
 },
 {
 "id": "mcp-io-github-servosity-hubspot-mcp",
@@ -6848,7 +6897,7 @@
 "content_hash": "sha256:3196bbe265587fedb8f4db80",
 "first_seen": "2026-11-27T19:28:38Z",
 "updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -6857,7 +6906,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.truonggiang0111/shopify-app-store-churn-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.truonggiang0111/shopify-app-store-churn-mcp&version=latest",
-"_fails": 37
+"_fails": 38
 },
 {
 "id": "mcp-io-github-tuan10208-prog-shopify-products-price-drift-mcp",
@@ -6930,7 +6979,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 7,
+"repo_stars": 8,
 "repo_pushed_at": "2026-12-06",
 "registry_updated_at": "2026-11-26"
 },
@@ -7134,8 +7183,8 @@
 ],
 "metrics": {
 "repo_stars": 0,
-"repo_pushed_at": "2026-12-17",
-"registry_updated_at": "2026-12-17"
+"repo_pushed_at": "2026-12-18",
+"registry_updated_at": "2026-12-18"
 },
 "source": "mcp-registry",
 "security": {
@@ -7148,9 +7197,9 @@
 ]
 },
 "course_step": "4-do-it",
-"content_hash": "sha256:c60c7facec6a0d149579e090",
+"content_hash": "sha256:18dd76f6951688a9c8bfa1db",
 "first_seen": "2026-12-17T16:35:44Z",
-"updated_at": "2026-12-17T16:35:44Z",
+"updated_at": "2026-12-19T01:23:27Z",
 "checked_at": "2026-12-17T16:35:44Z",
 "http_status": {
 "source": 200
@@ -7185,7 +7234,7 @@
 ],
 "metrics": {
 "repo_stars": 0,
-"repo_pushed_at": "2026-12-18",
+"repo_pushed_at": "2026-12-19",
 "registry_updated_at": "2026-12-16"
 },
 "source": "mcp-registry",
@@ -7211,55 +7260,6 @@
 "classified_by": "rule",
 "registry_name": "io.github.zk16k123-svg/shopify-leads-tech-stack",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.zk16k123-svg/shopify-leads-tech-stack&version=latest",
-"_fails": 0
-},
-{
-"id": "mcp-io-llm-cost-shopify-store-intelligence-radar",
-"title": "Shopify Store Leads, Tech Stack & Best-Sellers",
-"type": "mcp",
-"industry": "customer-service",
-"roles": [
-"support-agent"
-],
-"summary_source": "Extract verified Shopify merchant contacts, 40+ SaaS apps, ad pixels & ranked best-sellers.",
-"summary_lang": "en",
-"source_url": "https://apify.com/dataradar-labs/shopify-store-intelligence-radar",
-"raw_url": null,
-"repo": null,
-"author": "io.llm-cost",
-"license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-"redistributable": false,
-"content_policy": "link-and-summary-only",
-"install": "remote (streamable-http): https://mcp.apify.com/?tools=dataradar-labs/shopify-store-intelligence-radar",
-"languages": [
-"en"
-],
-"metrics": {
-"repo_stars": null,
-"repo_pushed_at": null,
-"registry_updated_at": "2026-12-13"
-},
-"source": "mcp-registry",
-"security": {
-"audited": false,
-"executes_code": false,
-"needs_credentials": true,
-"writes_external": false,
-"credential_names": []
-},
-"course_step": "4-do-it",
-"content_hash": "sha256:ea85679c3a4a460fc3e96ab0",
-"first_seen": "2026-12-14T01:55:33Z",
-"updated_at": "2026-12-14T01:55:33Z",
-"checked_at": "2026-12-14T10:00:27Z",
-"http_status": {
-"source": 200
-},
-"status": "active",
-"duplicate_of": null,
-"classified_by": "rule",
-"registry_name": "io.llm-cost/shopify-store-intelligence-radar",
-"registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.llm-cost/shopify-store-intelligence-radar&version=latest",
 "_fails": 0
 },
 {
@@ -7976,7 +7976,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -8562,7 +8562,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 2647,
+"repo_stars": 2648,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -8653,7 +8653,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 2647,
+"repo_stars": 2648,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -8699,7 +8699,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -8745,7 +8745,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -11054,8 +11054,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11100,8 +11100,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11146,8 +11146,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11192,8 +11192,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11238,8 +11238,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11284,8 +11284,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11330,8 +11330,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11376,8 +11376,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11422,8 +11422,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11468,8 +11468,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11514,8 +11514,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11560,8 +11560,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11606,8 +11606,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11652,8 +11652,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11698,8 +11698,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11744,8 +11744,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -11790,7 +11790,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -11836,7 +11836,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -11882,7 +11882,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -11928,7 +11928,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -11974,7 +11974,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12020,7 +12020,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12066,7 +12066,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12112,7 +12112,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12158,7 +12158,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12204,7 +12204,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12250,7 +12250,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12296,7 +12296,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12342,7 +12342,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12388,7 +12388,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12434,7 +12434,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12480,7 +12480,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12526,7 +12526,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -12572,7 +12572,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 148472,
+"repo_stars": 148511,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -12618,7 +12618,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 148472,
+"repo_stars": 148511,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -13431,7 +13431,7 @@
 "content_hash": "sha256:7b2708a736264641f6088ead",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -13448,7 +13448,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "uihub-ued-samsung-one-ui",
@@ -13654,7 +13654,7 @@
 "content_hash": "sha256:2db76a24ddfba6b2a3190253",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -13672,7 +13672,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "uihub-ued-weui",
@@ -14337,7 +14337,7 @@
 "content_hash": "sha256:b19bc50b217578389e27feb4",
 "first_seen": "2026-11-13T02:40:00Z",
 "updated_at": "2026-11-13T17:45:53Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -14346,7 +14346,7 @@
 "classified_by": "rule",
 "registry_name": "com.agentfonts/agentfonts",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.agentfonts/agentfonts&version=latest",
-"_fails": 71
+"_fails": 72
 },
 {
 "id": "mcp-com-allsvgicons-icons",
@@ -14518,7 +14518,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 2643,
+"repo_stars": 2644,
 "repo_pushed_at": "2026-12-17",
 "registry_updated_at": "2025-10-16"
 },
@@ -14883,7 +14883,7 @@
 "content_hash": "sha256:592fcd3a47f0ee3b5cdca038",
 "first_seen": "2026-10-19T00:13:40Z",
 "updated_at": "2026-10-19T16:59:16Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -14892,7 +14892,7 @@
 "classified_by": "rule",
 "registry_name": "com.iconsroom/mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.iconsroom/mcp&version=latest",
-"_fails": 122
+"_fails": 123
 },
 {
 "id": "mcp-com-keylineicons-mcp",
@@ -14916,7 +14916,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 455,
+"repo_stars": 457,
 "repo_pushed_at": "2026-12-17",
 "registry_updated_at": "2026-12-17"
 },
@@ -15473,7 +15473,7 @@
 "content_hash": "sha256:0ba75d2c42cd03f0acb30dbc",
 "first_seen": "2026-10-28T01:26:45Z",
 "updated_at": "2026-11-09T20:44:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 503
 },
@@ -15482,7 +15482,7 @@
 "classified_by": "rule",
 "registry_name": "exchange.shadcn/blocks",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=exchange.shadcn/blocks&version=latest",
-"_fails": 79
+"_fails": 80
 },
 {
 "id": "mcp-free-fonts-mcp",
@@ -16312,7 +16312,7 @@
 "content_hash": "sha256:c10d87881de7f7c0900ff514",
 "first_seen": "2026-10-19T00:13:40Z",
 "updated_at": "2026-10-19T16:59:16Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -16321,7 +16321,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.Elinaseri/digche-icons",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Elinaseri/digche-icons&version=latest",
-"_fails": 122
+"_fails": 123
 },
 {
 "id": "mcp-io-github-felixanhalt-figma-context-mcp",
@@ -16499,7 +16499,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 16458,
+"repo_stars": 16459,
 "repo_pushed_at": "2026-12-17",
 "registry_updated_at": "2026-12-17"
 },
@@ -16723,7 +16723,7 @@
 "content_hash": "sha256:7abe74ff4b19f2f23f5c2154",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -16732,7 +16732,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.jigarkkarangiya/adobe-commerce-docs-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jigarkkarangiya/adobe-commerce-docs-mcp&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-io-github-jirayusueb-figma-mcp-rs",
@@ -16971,7 +16971,7 @@
 "content_hash": "sha256:a8bdffd091dcb6890a60b6c0",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-15T10:34:04Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -16980,7 +16980,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.MananSingh2001/figma-react",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MananSingh2001/figma-react&version=latest",
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "mcp-io-github-mehmoodqureshi-figma-codekit-mcp",
@@ -17155,7 +17155,7 @@
 ],
 "metrics": {
 "repo_stars": 3,
-"repo_pushed_at": "2026-11-30",
+"repo_pushed_at": "2026-12-19",
 "registry_updated_at": "2026-11-30"
 },
 "source": "mcp-registry",
@@ -17354,7 +17354,7 @@
 ],
 "metrics": {
 "repo_stars": 1,
-"repo_pushed_at": "2026-09-28",
+"repo_pushed_at": "2026-12-18",
 "registry_updated_at": "2026-09-28"
 },
 "source": "mcp-registry",
@@ -18116,7 +18116,7 @@
 "content_hash": "sha256:73f50cd7aa56daf984759205",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-15T10:34:04Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 451
 },
@@ -18125,7 +18125,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.vkhanhqui/figma-mcp-go",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.vkhanhqui/figma-mcp-go&version=latest",
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "mcp-io-github-vola-trebla-tailwind-context-resolver-mcp",
@@ -18266,7 +18266,7 @@
 "content_hash": "sha256:7d356cf4ee37c8102affac5a",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-15T10:34:04Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -18275,7 +18275,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.wmarceau/canva-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wmarceau/canva-mcp&version=latest",
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "mcp-io-github-workingmodel-figma-vector-mcp",
@@ -18352,8 +18352,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 63,
-"repo_pushed_at": "2026-12-18",
+"repo_stars": 64,
+"repo_pushed_at": "2026-12-19",
 "registry_updated_at": "2026-10-20"
 },
 "source": "mcp-registry",
@@ -18513,8 +18513,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18559,8 +18559,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18605,8 +18605,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18651,8 +18651,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18697,8 +18697,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18743,8 +18743,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18789,8 +18789,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18835,8 +18835,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -18881,7 +18881,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -18927,7 +18927,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -18973,7 +18973,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19065,7 +19065,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19111,7 +19111,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19157,7 +19157,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19203,7 +19203,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19249,7 +19249,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19295,7 +19295,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19341,7 +19341,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19387,7 +19387,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19479,7 +19479,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19525,7 +19525,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19571,7 +19571,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19617,7 +19617,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19663,7 +19663,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19709,7 +19709,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66563,
+"repo_stars": 66641,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -19769,14 +19769,14 @@
 "content_hash": "sha256:0ab3b9932668d7e018be400a",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-26T16:48:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
 "status": "dead",
 "duplicate_of": null,
 "classified_by": "rule",
-"_fails": 108
+"_fails": 109
 },
 {
 "id": "leonxlnx-taste-skill-skills-redesign-skill-skill-md",
@@ -19814,14 +19814,14 @@
 "content_hash": "sha256:9e64de5d888bdd94dc455cc5",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-26T16:48:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
 "status": "dead",
 "duplicate_of": null,
 "classified_by": "rule",
-"_fails": 108
+"_fails": 109
 },
 {
 "id": "leonxlnx-taste-skill-skills-taste-copywriting",
@@ -19845,8 +19845,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 130864,
-"repo_pushed_at": "2026-12-18"
+"repo_stars": 131028,
+"repo_pushed_at": "2026-12-19"
 },
 "source": "github",
 "security": {
@@ -19891,8 +19891,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 130864,
-"repo_pushed_at": "2026-12-18"
+"repo_stars": 131028,
+"repo_pushed_at": "2026-12-19"
 },
 "source": "github",
 "security": {
@@ -19937,7 +19937,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 165276,
+"repo_stars": 165377,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -19983,7 +19983,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 165276,
+"repo_stars": 165377,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -20029,13 +20029,13 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 165276,
+"repo_stars": 165377,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
 "audited": false,
-"executes_code": true,
+"executes_code": false,
 "needs_credentials": false,
 "writes_external": false
 },
@@ -20121,7 +20121,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 165276,
+"repo_stars": 165377,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -20167,7 +20167,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 165276,
+"repo_stars": 165377,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -20213,7 +20213,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 165276,
+"repo_stars": 165377,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -22804,7 +22804,7 @@
 "content_hash": "sha256:bd7905d948c0f6ab932c3cc5",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-12-08T07:45:01Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -22822,7 +22822,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 23
+"_fails": 24
 },
 {
 "id": "uihub-www-ui-skills-com-skills-leonxlnx-soft-skill",
@@ -23690,7 +23690,7 @@
 "content_hash": "sha256:f21b81871ccaad7d36c54a22",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -23708,7 +23708,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "uihub-www-ui-skills-com-skills-raphaelsalaja-12-principles-of-anim",
@@ -23746,7 +23746,7 @@
 "content_hash": "sha256:709ee17889cc0e52ad34eedd",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-12-08T07:45:01Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -23764,7 +23764,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 23
+"_fails": 24
 },
 {
 "id": "uihub-www-ui-skills-com-skills-raphaelsalaja-morphing-icons",
@@ -23802,7 +23802,7 @@
 "content_hash": "sha256:98c3ff9d14b55ecbb32411c4",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-12-08T07:45:01Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -23820,7 +23820,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 23
+"_fails": 24
 },
 {
 "id": "uihub-www-ui-skills-com-skills-raphaelsalaja-to-spring-or-not-to-s",
@@ -23858,7 +23858,7 @@
 "content_hash": "sha256:14d42a2493c92f434cffcb3c",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-12-08T07:45:01Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -23876,7 +23876,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 23
+"_fails": 24
 },
 {
 "id": "uihub-www-ui-skills-com-skills-shadcn-ui-shadcn",
@@ -24330,7 +24330,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24376,7 +24376,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24422,7 +24422,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24468,7 +24468,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24514,7 +24514,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24560,7 +24560,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24606,7 +24606,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24652,7 +24652,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24698,7 +24698,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24744,7 +24744,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24790,7 +24790,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24836,7 +24836,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24882,7 +24882,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24928,7 +24928,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -24974,7 +24974,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -25020,7 +25020,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -25066,7 +25066,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -28198,7 +28198,7 @@
 "content_hash": "sha256:abf50e52f6e038c769175cb3",
 "first_seen": "2026-11-20T18:36:53Z",
 "updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 521
 },
@@ -28218,7 +28218,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 37
+"_fails": 38
 },
 {
 "id": "uihub-aw-compify-app",
@@ -28550,7 +28550,7 @@
 "content_hash": "sha256:7f10a5e6ad35f8c91e7ff75c",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-11-09T20:44:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 503
 },
@@ -28567,7 +28567,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 79
+"_fails": 80
 },
 {
 "id": "uihub-aw-diarmuradi-com",
@@ -29120,7 +29120,7 @@
 "content_hash": "sha256:5c9b99e31362938b101e2d11",
 "first_seen": "2026-10-18T14:01:50Z",
 "updated_at": "2026-10-20T01:06:48Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -29139,7 +29139,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 121
+"_fails": 122
 },
 {
 "id": "uihub-aw-facadeui-dev",
@@ -35266,7 +35266,7 @@
 "content_hash": "sha256:96730b08eacc0ed4e3e97124",
 "first_seen": "2026-10-21T15:15:15Z",
 "updated_at": "2026-11-09T20:44:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -35283,7 +35283,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 79
+"_fails": 80
 },
 {
 "id": "uihub-aw-medium-zoom-francoischalifour-com-react",
@@ -39438,7 +39438,7 @@
 "content_hash": "sha256:0fcf84c87de3d239fc69a070",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 402
 },
@@ -39457,7 +39457,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-13322566869",
@@ -42018,7 +42018,7 @@
 "content_hash": "sha256:45e6bfc6d70a807c0e91c357",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -42041,7 +42041,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-awd-anai",
@@ -42663,7 +42663,7 @@
 "content_hash": "sha256:bc59d9f3c7efd69517c017ab",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -42683,7 +42683,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-armur",
@@ -45413,7 +45413,7 @@
 "content_hash": "sha256:996b28bede43974c7bd7bcb4",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -45432,7 +45432,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-brunos-portfolio",
@@ -45586,7 +45586,7 @@
 "content_hash": "sha256:3cb9d6642989c59be2db3eae",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -45605,7 +45605,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-buena-suerte",
@@ -45757,7 +45757,7 @@
 "content_hash": "sha256:67a258345e58b8b58cabd5e9",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 502
 },
@@ -45777,7 +45777,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-c-design-by-dylan",
@@ -46342,7 +46342,7 @@
 "content_hash": "sha256:839431719161fbfc1508dc0b",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 401
 },
@@ -46363,7 +46363,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-awd-cartier-watches-wonders-2026",
@@ -46871,7 +46871,7 @@
 "content_hash": "sha256:321def546edc0c61b7f463f6",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -46891,7 +46891,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-charles-leclerc",
@@ -49045,7 +49045,7 @@
 "content_hash": "sha256:0b1bbc1e6157ce67ba57c655",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -49067,7 +49067,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-david-whyte-experience",
@@ -49398,7 +49398,7 @@
 "content_hash": "sha256:fcd1f99589b9e806d29f48bc",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -49420,7 +49420,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-de-malde-canvas-chronicles",
@@ -49515,7 +49515,7 @@
 "content_hash": "sha256:0ed831d335e512dc7171acc7",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -49536,7 +49536,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-decathlon-wlkr-76",
@@ -50342,7 +50342,7 @@
 "content_hash": "sha256:aa536e4379d432ca168988c0",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -50362,7 +50362,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-dg-velvet-collection-experience",
@@ -51571,7 +51571,7 @@
 "content_hash": "sha256:ed0cc4aedcf7ab2b219278c0",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-09T20:44:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 500
 },
@@ -51590,7 +51590,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 79
+"_fails": 80
 },
 {
 "id": "uihub-awd-duck-english",
@@ -52097,7 +52097,7 @@
 "content_hash": "sha256:55de43f59367cc40e00b6975",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 308
 },
@@ -52564,7 +52564,7 @@
 "content_hash": "sha256:ae85c69f3f8cc69f61be7723",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -52585,7 +52585,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-emmpo",
@@ -54025,9 +54025,9 @@
 "content_hash": "sha256:47a1360562a2931ac927bec9",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
-"source": 403
+"source": 0
 },
 "status": "dead",
 "duplicate_of": null,
@@ -54046,7 +54046,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-find-your-love",
@@ -54493,7 +54493,7 @@
 "content_hash": "sha256:dc2500d57aa7a0b4954ce989",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -54514,7 +54514,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-awd-fluid-glass",
@@ -55251,7 +55251,7 @@
 "content_hash": "sha256:0ee82d957113a15571661c92",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -55270,7 +55270,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 51
+"_fails": 52
 },
 {
 "id": "uihub-awd-g-colombel-portfolio-2024",
@@ -55599,7 +55599,7 @@
 "content_hash": "sha256:08bf817dba9887ea25e469b3",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -55620,7 +55620,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-get-hyped",
@@ -61868,7 +61868,7 @@
 "content_hash": "sha256:db73414340024cdf6cf4635f",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -61888,7 +61888,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-leeroy-agency",
@@ -61984,7 +61984,7 @@
 "content_hash": "sha256:c2f21f4d665aa5f2ca7dc588",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -62003,7 +62003,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-letude-creative-studio",
@@ -63740,7 +63740,7 @@
 "content_hash": "sha256:e6b537aa55a3bdf90e793345",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -63761,7 +63761,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-mastering-web-animations",
@@ -64969,9 +64969,9 @@
 "content_hash": "sha256:7163ae284f4698d33b3fe31a",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
-"source": 403
+"source": 0
 },
 "status": "dead",
 "duplicate_of": null,
@@ -64989,7 +64989,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-milk-network",
@@ -65905,7 +65905,7 @@
 "content_hash": "sha256:06a418d75dd2423db2b8b163",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-02T20:22:18Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -65927,7 +65927,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 94
+"_fails": 95
 },
 {
 "id": "uihub-awd-more-nutrition",
@@ -66143,7 +66143,7 @@
 "content_hash": "sha256:e29331b6ec5d039b4dd854f3",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -66165,7 +66165,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-mr-pandas-paper-portfolio",
@@ -66261,7 +66261,7 @@
 "content_hash": "sha256:9fcf0a7363b30507baca33ec",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -66283,7 +66283,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-museums-for-the-21st-century",
@@ -66439,7 +66439,7 @@
 "content_hash": "sha256:d4291771d200f9d36b551905",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -66458,7 +66458,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-native",
@@ -66614,7 +66614,7 @@
 "content_hash": "sha256:ee254424775b81b3257414a3",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 525
 },
@@ -66635,7 +66635,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-neocultural-couture",
@@ -66673,7 +66673,7 @@
 "content_hash": "sha256:8cf506bde354929e531028ba",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -66694,7 +66694,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-neon-rated",
@@ -68140,7 +68140,7 @@
 "content_hash": "sha256:b02970e85eccc0df0e05150c",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -68160,7 +68160,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-obys-2",
@@ -68609,7 +68609,7 @@
 "content_hash": "sha256:bfdbbd238804f4046b12c06e",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -68630,7 +68630,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-off-brand-manifesto",
@@ -68960,7 +68960,7 @@
 "content_hash": "sha256:8503217afa67d1d9f9cd7bf0",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -68980,7 +68980,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-omega-my-little-secret",
@@ -70313,7 +70313,7 @@
 "content_hash": "sha256:b940993f95b4194397891dea",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 406
 },
@@ -70332,7 +70332,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-paisana-house",
@@ -74573,7 +74573,7 @@
 "content_hash": "sha256:055112f56151ac8d47672ac9",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 530
 },
@@ -74594,7 +74594,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-rickman-architecture-design",
@@ -75341,7 +75341,7 @@
 "content_hash": "sha256:025ab6c284d5f7ab7e51724c",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-24T06:07:50Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -75362,7 +75362,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 50
+"_fails": 51
 },
 {
 "id": "uihub-awd-salt-and-pepper",
@@ -75457,7 +75457,7 @@
 "content_hash": "sha256:c5b34216cb426e9785dab3ee",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -75478,7 +75478,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-san-rita",
@@ -76986,7 +76986,7 @@
 "content_hash": "sha256:84538a0f3e30e504759d3e04",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -77005,7 +77005,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-smooothy",
@@ -78044,7 +78044,7 @@
 "content_hash": "sha256:ae3b97ac7dcd2c570d3a1cab",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -78065,7 +78065,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-space-trash-signs",
@@ -78688,7 +78688,7 @@
 "content_hash": "sha256:3b2d3986fe914f01451fb210",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -78708,7 +78708,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-steven-com",
@@ -80208,7 +80208,7 @@
 "content_hash": "sha256:8dd6260620f0e678cd9d14bf",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -80229,7 +80229,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-superlocal-design-festival-25",
@@ -80385,7 +80385,7 @@
 "content_hash": "sha256:eb1fdfa51cda202f7d96fa89",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -80405,7 +80405,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-takamitsu-motoyoshi",
@@ -81203,7 +81203,7 @@
 "content_hash": "sha256:52ea3ab5fcfdf389a6b828ce",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -81225,7 +81225,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-the-art-of-silk",
@@ -81263,7 +81263,7 @@
 "content_hash": "sha256:02cd4ee62653e434c2d10023",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -81285,7 +81285,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-the-best-you-by-klook",
@@ -83139,7 +83139,7 @@
 "content_hash": "sha256:de5db7403fda165e210281b5",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -83160,7 +83160,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-trawelt",
@@ -83257,7 +83257,7 @@
 "content_hash": "sha256:7469dc87cb576305934cf89b",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -83278,7 +83278,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-tribute-to-steamboat-willie",
@@ -85019,7 +85019,7 @@
 "content_hash": "sha256:ff56e876ce3f40d97fcbdc07",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -85041,7 +85041,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-vogue-business-archrival",
@@ -85663,7 +85663,7 @@
 "content_hash": "sha256:01bb6ac4eaf61869eed48991",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-26T16:48:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -85682,7 +85682,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 108
+"_fails": 109
 },
 {
 "id": "uihub-awd-wembi",
@@ -86598,7 +86598,7 @@
 "content_hash": "sha256:0d4f6c5688fa5aceb7fe23d9",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -86617,7 +86617,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-awd-xox",
@@ -87122,7 +87122,7 @@
 "content_hash": "sha256:f8bc11e058caaafe9206727b",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-02T20:22:18Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -87144,7 +87144,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 94
+"_fails": 95
 },
 {
 "id": "uihub-awd-zentry",
@@ -88381,7 +88381,7 @@
 "content_hash": "sha256:e35efb7f1869ea971d5589b9",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -88398,7 +88398,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 128
+"_fails": 129
 },
 {
 "id": "uihub-gh-appllama-appllama-skills",
@@ -89238,7 +89238,7 @@
 "content_hash": "sha256:cf748ae3cd140ab1ea8c1ee7",
 "first_seen": "2026-11-03T17:52:01Z",
 "updated_at": "2026-11-04T02:24:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -89257,7 +89257,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 91
+"_fails": 92
 },
 {
 "id": "uihub-gh-expokit-expokit",
@@ -90153,7 +90153,7 @@
 "content_hash": "sha256:7b2396e174bfa1be08272c2e",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -90172,7 +90172,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-gh-neoruaa-glasmio",
@@ -100540,7 +100540,7 @@
 "content_hash": "sha256:e0cab2be6a44e184e9f69fcb",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-11-02T20:22:18Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -100558,7 +100558,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 94
+"_fails": 95
 },
 {
 "id": "uihub-rd-00aws7d-slot-text-animation-library",
@@ -102685,12 +102685,12 @@
 "course_step": "2-pick-direction",
 "content_hash": "sha256:0ec6a01cb3d082364ad34784",
 "first_seen": "2026-10-16T14:52:06Z",
-"updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
-"source": 404
+"source": 200
 },
-"status": "dead",
+"status": "active",
 "duplicate_of": null,
 "classified_by": "rule",
 "title_en": "Rare Arts Collection",
@@ -102704,7 +102704,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 37
+"_fails": 0
 },
 {
 "id": "uihub-rd-0wo3ann-norgram",
@@ -102857,7 +102857,7 @@
 "content_hash": "sha256:962f1b5a40df9056096a7bbe",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -102877,7 +102877,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-11mncji-ipo-allotment-status-screen",
@@ -104436,12 +104436,12 @@
 "course_step": "2-pick-direction",
 "content_hash": "sha256:ff660ee9f85df497754ce12f",
 "first_seen": "2026-10-28T01:26:45Z",
-"updated_at": "2026-11-24T06:07:50Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
-"source": 404
+"source": 200
 },
-"status": "dead",
+"status": "active",
 "duplicate_of": null,
 "classified_by": "rule",
 "title_en": "Halden App Website",
@@ -104456,7 +104456,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 50
+"_fails": 0
 },
 {
 "id": "uihub-rd-1vdjvsw-codex-icon-animations",
@@ -109944,7 +109944,7 @@
 "content_hash": "sha256:b8447d11256e1e2713d01eaa",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-24T06:07:50Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 402
 },
@@ -109964,7 +109964,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 50
+"_fails": 51
 },
 {
 "id": "uihub-rd-48otgia-astro-black-book",
@@ -117230,7 +117230,7 @@
 "content_hash": "sha256:ceed7c3ceba2d0f0efaf7751",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 500
 },
@@ -117247,7 +117247,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-7blmeso-motion-inspo-008",
@@ -118077,7 +118077,7 @@
 "content_hash": "sha256:8ab1333d90d741e12319640a",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-16T20:29:41Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -118097,7 +118097,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 65
+"_fails": 66
 },
 {
 "id": "uihub-rd-7msp6ij-the-roman-sage",
@@ -127267,7 +127267,7 @@
 "content_hash": "sha256:cc591376ab68a2517ad03891",
 "first_seen": "2026-12-02T17:31:38Z",
 "updated_at": "2026-12-03T12:37:43Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -127284,7 +127284,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 33
+"_fails": 34
 },
 {
 "id": "uihub-rd-c6vkvqy-woven-generative-typeface",
@@ -131258,7 +131258,7 @@
 "content_hash": "sha256:1bfca8c6e74ba8497dcd7259",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -131279,7 +131279,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-e6q54iq-libraries-dev-ui-effects",
@@ -134232,7 +134232,7 @@
 "content_hash": "sha256:e9d19fae5044270d1feca033",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -134249,7 +134249,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-fgweqvk-thumbnail-grid-transition",
@@ -139307,7 +139307,7 @@
 "content_hash": "sha256:03adcbb56a5ab885ba219b0e",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -139328,7 +139328,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 51
+"_fails": 52
 },
 {
 "id": "uihub-rd-htqifu7-gradient-motion-study",
@@ -141196,6 +141196,62 @@
 "_fails": 0
 },
 {
+"id": "uihub-rd-iorn4mr-themed-swipe-buttons",
+"title": "Themed Swipe Buttons",
+"type": "style-library",
+"industry": "design",
+"roles": [
+"ui-designer"
+],
+"summary_source": "Three illustrative swipe-to-confirm controls each themed around their action: a tape roller on cardboard, a brass key on a combination lock, and a fountain pen that writes a signature on completion.",
+"summary_lang": "en",
+"source_url": "https://x.com/RaotoleAditya/status/2133906543951466659",
+"raw_url": null,
+"repo": null,
+"author": "@raotoleaditya",
+"license": "see source (listed via UI Hub)",
+"redistributable": false,
+"content_policy": "link-and-summary-only",
+"install": null,
+"languages": [
+"en"
+],
+"metrics": {
+"repo_stars": null,
+"repo_pushed_at": null
+},
+"source": "ui-hub",
+"security": {
+"audited": false,
+"executes_code": false,
+"needs_credentials": false,
+"writes_external": false
+},
+"course_step": "2-pick-direction",
+"content_hash": "sha256:43274d0b2f2882218226c7a9",
+"first_seen": "2026-12-19T01:23:27Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
+"http_status": {
+"source": 200
+},
+"status": "active",
+"duplicate_of": null,
+"classified_by": "rule",
+"title_en": "Themed Swipe Buttons",
+"summary_en": "Three illustrative swipe-to-confirm controls each themed around their action: a tape roller on cardboard, a brass key on a combination lock, and a fountain pen that writes a signature on completion.",
+"via": "https://siinxu.github.io/ui-resource-hub/",
+"facets": {
+"visual_style": [
+"3d",
+"playful"
+],
+"component_types": [],
+"pricing": "free"
+},
+"_fails": 0
+},
+{
 "id": "uihub-rd-ipy20r1-alpha-trading-app",
 "title": "Alpha Trading App",
 "type": "style-library",
@@ -141959,12 +142015,12 @@
 "course_step": "2-pick-direction",
 "content_hash": "sha256:ecb0f0e37b145f1d8d6ac4ea",
 "first_seen": "2026-10-16T14:52:06Z",
-"updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
-"source": 404
+"source": 200
 },
-"status": "dead",
+"status": "active",
 "duplicate_of": null,
 "classified_by": "rule",
 "title_en": "Finance App Onboarding",
@@ -141977,7 +142033,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 51
+"_fails": 0
 },
 {
 "id": "uihub-rd-j5yd5l1-access-grid-homepage",
@@ -148320,7 +148376,7 @@
 "content_hash": "sha256:3db90de88c4d0289dad06c00",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -148337,7 +148393,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-m46j11e-stamply",
@@ -150358,7 +150414,7 @@
 "content_hash": "sha256:5d8770d21f8e5af5d6b71946",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -150376,7 +150432,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "uihub-rd-n6na4it-docker-rebrand",
@@ -151714,7 +151770,7 @@
 "content_hash": "sha256:897da022f5a13d081483fb7d",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -151731,7 +151787,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-nnkaerr-skewed-adjacent-hover-tabs",
@@ -156500,7 +156556,7 @@
 "content_hash": "sha256:d1747acf51516d2d77f82e95",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-11-17T04:33:55Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -156518,7 +156574,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 64
+"_fails": 65
 },
 {
 "id": "uihub-rd-pmlxfjn-survive-particle-animation",
@@ -161299,7 +161355,7 @@
 "content_hash": "sha256:9f56bd0efd4638cdfea4abbc",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -161316,7 +161372,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-ru0f52c-dot-grid-spiral-loop",
@@ -163879,7 +163935,7 @@
 "content_hash": "sha256:a77cc483e94d37de328054bc",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 402
 },
@@ -163899,7 +163955,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-sxy775a-ownit-symbol-motion-study",
@@ -165682,7 +165738,7 @@
 "content_hash": "sha256:40d96d87c0a5ea695b3fa828",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -165703,7 +165759,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-tvq5zr2-neos-app-icon-variants",
@@ -172150,7 +172206,7 @@
 "content_hash": "sha256:e20283c2f724a368deb2c95b",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -172167,7 +172223,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-xb5b2cn-homemade-birthday-invite",
@@ -173051,7 +173107,7 @@
 "content_hash": "sha256:722c4fbf0d3efd8fb8402fc7",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-17T00:33:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -173069,7 +173125,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 127
+"_fails": 128
 },
 {
 "id": "uihub-rd-xny36la-brain-effort-dial",
@@ -176835,7 +176891,7 @@
 "content_hash": "sha256:38aec931430fe3ef429f00d8",
 "first_seen": "2026-10-16T14:52:06Z",
 "updated_at": "2026-10-19T16:59:16Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -176856,7 +176912,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 122
+"_fails": 123
 },
 {
 "id": "uihub-rd-zgannql-omou-stamp-characters",
@@ -179544,7 +179600,7 @@
 "content_hash": "sha256:6b816991fbd2c7432743865a",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -179562,7 +179618,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "uihub-ued-designeer",
@@ -179600,7 +179656,7 @@
 "content_hash": "sha256:23fd4589639245c07bca40d8",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-19T16:59:16Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -179617,7 +179673,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 122
+"_fails": 123
 },
 {
 "id": "uihub-ued-designmd-ai",
@@ -180099,7 +180155,7 @@
 "content_hash": "sha256:9ff61b63bdbfb353c192fa33",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -180116,7 +180172,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 51
+"_fails": 52
 },
 {
 "id": "uihub-ued-gradient-buttons",
@@ -182272,7 +182328,7 @@
 "content_hash": "sha256:4854e4d707469b6dfa143562",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -182292,7 +182348,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "uihub-ui-inference-sh",
@@ -186032,7 +186088,7 @@
 "content_hash": "sha256:843d6491884347688588ce4b",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-11-23T22:03:10Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -186052,7 +186108,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 51
+"_fails": 52
 },
 {
 "id": "uihub-w16-eladiodieste-com",
@@ -188062,7 +188118,7 @@
 "content_hash": "sha256:de1c98f4cc4609975157349e",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-11-17T04:33:55Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -188082,7 +188138,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 64
+"_fails": 65
 },
 {
 "id": "uihub-w16-isadeburgh-com",
@@ -189686,7 +189742,7 @@
 "content_hash": "sha256:c69e41af296fe9e3d96f4804",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -189706,7 +189762,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 128
+"_fails": 129
 },
 {
 "id": "uihub-w16-marfala-com",
@@ -190787,7 +190843,7 @@
 "content_hash": "sha256:81d99fbeac9f92b816b4c035",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 520
 },
@@ -190807,7 +190863,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 128
+"_fails": 129
 },
 {
 "id": "uihub-w16-opos-buzzworthystudio-com",
@@ -197324,7 +197380,7 @@
 "content_hash": "sha256:5e4c7a5fdf63ae417a5f823a",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -197343,7 +197399,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-www-shadergradient-co",
@@ -199634,7 +199690,7 @@
 "content_hash": "sha256:52a316b2f85f2f4fefb772c4",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -199654,7 +199710,7 @@
 ],
 "pricing": "free"
 },
-"_fails": 37
+"_fails": 38
 },
 {
 "id": "uihub-x16-awwwards-huy-phan-vol-2",
@@ -201540,7 +201596,7 @@
 "content_hash": "sha256:b762512f266763efe237cfcd",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -201557,7 +201613,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 128
+"_fails": 129
 },
 {
 "id": "uihub-x16-onepagelove",
@@ -201706,7 +201762,7 @@
 "content_hash": "sha256:d2d1027f51ffe2f5506cb1cf",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -201724,7 +201780,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 128
+"_fails": 129
 },
 {
 "id": "prompts-chat-apple-level-ui-system-designer-2026-standard",
@@ -203053,7 +203109,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -203099,7 +203155,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -203145,7 +203201,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -203191,7 +203247,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -203237,7 +203293,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -203283,7 +203339,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -203329,7 +203385,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -203375,7 +203431,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -205117,7 +205173,7 @@
 "content_hash": "sha256:614bfd2fec8de67bfcedd1b6",
 "first_seen": "2026-10-16T10:29:38Z",
 "updated_at": "2026-11-16T20:29:41Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -205137,7 +205193,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 65
+"_fails": 66
 },
 {
 "id": "uihub-w16-baristi-framer-website",
@@ -207032,7 +207088,7 @@
 "content_hash": "sha256:298c252c713ead1045f4578b",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207052,7 +207108,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026-pricing-tailgrids",
@@ -207557,7 +207613,7 @@
 "content_hash": "sha256:c034e91f6152af69ac42590c",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207577,7 +207633,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-10",
@@ -207615,7 +207671,7 @@
 "content_hash": "sha256:ed03b7f0b6b1fd439eccc522",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207635,7 +207691,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-11",
@@ -207673,7 +207729,7 @@
 "content_hash": "sha256:f43ac38f26c84cba0adcf550",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207693,7 +207749,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-12",
@@ -207731,7 +207787,7 @@
 "content_hash": "sha256:2cd9d65e12cf08fa08bf6d9c",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207751,7 +207807,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-13",
@@ -207789,7 +207845,7 @@
 "content_hash": "sha256:75e43d9f6917aeca9c945c5a",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207809,7 +207865,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-14",
@@ -207847,7 +207903,7 @@
 "content_hash": "sha256:b464af169ffa09a1e9f8fa53",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207867,7 +207923,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-15",
@@ -207905,7 +207961,7 @@
 "content_hash": "sha256:f9de77b8aaf7024b9e64c160",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207925,7 +207981,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-3",
@@ -207963,7 +208019,7 @@
 "content_hash": "sha256:914d6f3de4e9b4ff4c425646",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -207983,7 +208039,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-4",
@@ -208021,7 +208077,7 @@
 "content_hash": "sha256:7c13aa0bd9a32d99e168bf8f",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -208041,7 +208097,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-5",
@@ -208079,7 +208135,7 @@
 "content_hash": "sha256:63e99faad75cf53c4ed010d9",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -208099,7 +208155,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-6",
@@ -208137,7 +208193,7 @@
 "content_hash": "sha256:ac0b052da16e1e280e76afeb",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -208157,7 +208213,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-7",
@@ -208195,7 +208251,7 @@
 "content_hash": "sha256:082e11f14370815c2d2ceb57",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -208215,7 +208271,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-8",
@@ -208253,7 +208309,7 @@
 "content_hash": "sha256:0468b0bb0be4e9c5a1b90b42",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -208273,7 +208329,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x1026b-pricing-shadcnblocks-9",
@@ -208311,7 +208367,7 @@
 "content_hash": "sha256:8b97d9f471d67e80f55a0bc8",
 "first_seen": "2026-10-26T16:48:06Z",
 "updated_at": "2026-12-14T10:00:27Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -208331,7 +208387,7 @@
 ],
 "pricing": "unknown"
 },
-"_fails": 11
+"_fails": 12
 },
 {
 "id": "uihub-x16-aceternity-blocks-hero-sections",
@@ -209340,7 +209396,7 @@
 "content_hash": "sha256:bbf63195d1599c8edd4a35e2",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-16T14:52:06Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 403
 },
@@ -209357,7 +209413,7 @@
 "component_types": [],
 "pricing": "unknown"
 },
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "uihub-stitch-withgoogle-com",
@@ -213308,12 +213364,12 @@
 "course_step": "1-enrol",
 "content_hash": "sha256:e6b36212e30ca0e86fb3c65c",
 "first_seen": "2026-10-15T10:15:30Z",
-"updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
-"source": 404
+"source": 200
 },
-"status": "dead",
+"status": "active",
 "duplicate_of": null,
 "classified_by": "rule",
 "title_en": "10 UI Skills tested, plus a safety note (@Ryan95322865)",
@@ -213326,7 +213382,7 @@
 "component_types": [],
 "pricing": "free"
 },
-"_fails": 37
+"_fails": 0
 },
 {
 "id": "uihub-ued-x-voxyz-prompt",
@@ -213722,7 +213778,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -213768,7 +213824,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -213814,7 +213870,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -213860,7 +213916,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -213906,7 +213962,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -213952,8 +214008,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -213998,8 +214054,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214044,8 +214100,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214090,8 +214146,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214136,8 +214192,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214182,8 +214238,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214228,8 +214284,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214274,8 +214330,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214320,7 +214376,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -214366,7 +214422,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -214412,7 +214468,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -214458,7 +214514,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -214504,7 +214560,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -214550,7 +214606,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -214596,8 +214652,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214642,8 +214698,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214688,8 +214744,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214734,8 +214790,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214780,8 +214836,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214826,8 +214882,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214872,8 +214928,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214918,8 +214974,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -214964,8 +215020,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215010,8 +215066,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215056,8 +215112,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215102,8 +215158,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215148,8 +215204,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215194,8 +215250,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215240,8 +215296,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215286,8 +215342,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215332,8 +215388,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215378,8 +215434,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -215424,7 +215480,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -215470,7 +215526,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -215607,7 +215663,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 148472,
+"repo_stars": 148511,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -216947,7 +217003,7 @@
 "content_hash": "sha256:6ec3888c1e4e9d47cc521566",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -216956,7 +217012,7 @@
 "classified_by": "rule",
 "registry_name": "ai.trendsapi/seo",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsapi/seo&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-ai-trendsapi-tiktok",
@@ -216998,7 +217054,7 @@
 "content_hash": "sha256:c6f3a2743dbd843a50f7796e",
 "first_seen": "2026-10-23T00:43:09Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -217007,7 +217063,7 @@
 "classified_by": "rule",
 "registry_name": "ai.trendsapi/tiktok",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsapi/tiktok&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-ai-trendsmcp-seo",
@@ -217049,7 +217105,7 @@
 "content_hash": "sha256:ecaf7ea9dc023369d6bce35a",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -217058,7 +217114,7 @@
 "classified_by": "rule",
 "registry_name": "ai.trendsmcp/seo",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsmcp/seo&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-ai-trendsmcp-tiktok",
@@ -217100,7 +217156,7 @@
 "content_hash": "sha256:9489aefd84f3de0428713cc7",
 "first_seen": "2026-10-23T00:43:09Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -217109,7 +217165,7 @@
 "classified_by": "rule",
 "registry_name": "ai.trendsmcp/tiktok",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.trendsmcp/tiktok&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-ai-tsoden-serp-tsoden-seo",
@@ -217432,7 +217488,7 @@
 ],
 "metrics": {
 "repo_stars": 0,
-"repo_pushed_at": "2026-12-07",
+"repo_pushed_at": "2026-12-19",
 "registry_updated_at": "2026-12-07"
 },
 "source": "mcp-registry",
@@ -217596,7 +217652,7 @@
 "content_hash": "sha256:748457fc1e2abb18fa4ddf9d",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -217605,7 +217661,7 @@
 "classified_by": "rule",
 "registry_name": "app.seoaeogeo/seo-aeo-geo",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.seoaeogeo/seo-aeo-geo&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-app-seocontrol-seo-control",
@@ -218287,7 +218343,7 @@
 "content_hash": "sha256:dd2738cc77f8b2ed55e66767",
 "first_seen": "2026-10-21T00:40:03Z",
 "updated_at": "2026-10-21T15:15:15Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -218296,7 +218352,7 @@
 "classified_by": "rule",
 "registry_name": "ca.wiremi/marketing-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ca.wiremi/marketing-mcp&version=latest",
-"_fails": 118
+"_fails": 119
 },
 {
 "id": "mcp-cc-ssave-tiktok-instagram-downloader",
@@ -219222,7 +219278,7 @@
 "content_hash": "sha256:4125c664251ed717a9f9b1ba",
 "first_seen": "2026-11-16T20:29:41Z",
 "updated_at": "2026-11-17T04:33:55Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 429
 },
@@ -219231,7 +219287,7 @@
 "classified_by": "rule",
 "registry_name": "com.bee-directory/newsletter-sponsorship",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.bee-directory/newsletter-sponsorship&version=latest",
-"_fails": 64
+"_fails": 65
 },
 {
 "id": "mcp-com-beehiiv-beehiiv",
@@ -219570,7 +219626,7 @@
 "content_hash": "sha256:50dce0bd1aa70eda9ffa072e",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-10-22T15:17:20Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -219579,7 +219635,7 @@
 "classified_by": "rule",
 "registry_name": "com.calmseo/seo-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.calmseo/seo-mcp&version=latest",
-"_fails": 116
+"_fails": 117
 },
 {
 "id": "mcp-com-clearpostplugin-wordpress-seo",
@@ -219838,15 +219894,15 @@
 },
 {
 "id": "mcp-com-datafortok-tiktok",
-"title": "DataForTok",
+"title": "DataForTok TikTok MCP server",
 "type": "mcp",
 "industry": "marketing",
 "roles": [
-"seo-specialist"
+"paid-ads-specialist"
 ],
-"summary_source": "TikTok profiles and videos as JSON for AI agents; profile videos, comments and search coming soon.",
+"summary_source": "TikTok MCP server by datafortok.com: public TikTok profiles and videos as JSON for AI agents.",
 "summary_lang": "en",
-"source_url": "https://datafortok.com/docs/mcp-server",
+"source_url": "https://datafortok.com",
 "raw_url": null,
 "repo": null,
 "author": "com.datafortok",
@@ -219860,7 +219916,7 @@
 "metrics": {
 "repo_stars": null,
 "repo_pushed_at": null,
-"registry_updated_at": "2026-12-16"
+"registry_updated_at": "2026-12-18"
 },
 "source": "mcp-registry",
 "security": {
@@ -219873,9 +219929,9 @@
 ]
 },
 "course_step": "4-do-it",
-"content_hash": "sha256:5ca5fc469793af99924cfc3d",
+"content_hash": "sha256:3ed4f36181348d7e6f21c4f4",
 "first_seen": "2026-12-16T19:55:31Z",
-"updated_at": "2026-12-16T19:55:31Z",
+"updated_at": "2026-12-19T01:23:27Z",
 "checked_at": "2026-12-16T19:55:31Z",
 "http_status": {
 "source": 200
@@ -220023,7 +220079,7 @@
 "content_hash": "sha256:fc125d3eb5fc67574f7c1829",
 "first_seen": "2026-10-21T00:40:03Z",
 "updated_at": "2026-10-21T15:15:15Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -220032,7 +220088,7 @@
 "classified_by": "rule",
 "registry_name": "com.digitalpublic/marketing-operations",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.digitalpublic/marketing-operations&version=latest",
-"_fails": 118
+"_fails": 119
 },
 {
 "id": "mcp-com-dignite-seo",
@@ -220775,7 +220831,7 @@
 "content_hash": "sha256:cde37647c180a60ee2f523e1",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-10-22T15:17:20Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -220784,7 +220840,7 @@
 "classified_by": "rule",
 "registry_name": "com.gettransformseo/mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.gettransformseo/mcp&version=latest",
-"_fails": 116
+"_fails": 117
 },
 {
 "id": "mcp-com-glowytics-marketing-analytics",
@@ -221110,7 +221166,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 66,
+"repo_stars": 67,
 "repo_pushed_at": "2026-12-16",
 "registry_updated_at": "2026-12-14"
 },
@@ -221718,7 +221774,7 @@
 "content_hash": "sha256:debc8c3267a3a0178df2f38e",
 "first_seen": "2026-12-10T00:54:50Z",
 "updated_at": "2026-12-10T10:29:01Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -221727,7 +221783,7 @@
 "classified_by": "rule",
 "registry_name": "com.lexiconseo/lexicon-seo",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lexiconseo/lexicon-seo&version=latest",
-"_fails": 19
+"_fails": 20
 },
 {
 "id": "mcp-com-lucideseo-mcp",
@@ -222421,7 +222477,7 @@
 "content_hash": "sha256:48c5fccbd3f7ae0f50b4be52",
 "first_seen": "2026-11-27T19:28:38Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 0
 },
@@ -222430,7 +222486,7 @@
 "classified_by": "rule",
 "registry_name": "com.mr-bridge/seo-geo-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mr-bridge/seo-geo-mcp&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-com-narraseo-narraseo",
@@ -222748,8 +222804,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 41630,
-"repo_pushed_at": "2026-12-15",
+"repo_stars": 41628,
+"repo_pushed_at": "2026-12-19",
 "registry_updated_at": "2026-11-22"
 },
 "source": "mcp-registry",
@@ -224200,7 +224256,7 @@
 "content_hash": "sha256:1fe9d0a5d0616a721acc3611",
 "first_seen": "2026-10-21T00:40:03Z",
 "updated_at": "2026-11-09T20:44:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -224209,7 +224265,7 @@
 "classified_by": "rule",
 "registry_name": "fi.northpoint/marketing-compliance",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=fi.northpoint/marketing-compliance&version=latest",
-"_fails": 79
+"_fails": 80
 },
 {
 "id": "mcp-io-afterlaunch-agentic-growth-marketing",
@@ -224596,7 +224652,7 @@
 "content_hash": "sha256:18787898c374602eebd147f9",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-11-09T20:44:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -224605,7 +224661,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.alphaparkinc/genpark-audio-packet-jitter-resilience-buffer-skill",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.alphaparkinc/genpark-audio-packet-jitter-resilience-buffer-skill&version=latest",
-"_fails": 79
+"_fails": 80
 },
 {
 "id": "mcp-io-github-apifymcpfactory-droid-tiktok-comment-question-review",
@@ -225245,7 +225301,7 @@
 "metrics": {
 "repo_stars": 10,
 "repo_pushed_at": "2026-12-18",
-"registry_updated_at": "2026-12-17"
+"registry_updated_at": "2026-12-18"
 },
 "source": "mcp-registry",
 "security": {
@@ -225256,9 +225312,9 @@
 "credential_names": []
 },
 "course_step": "4-do-it",
-"content_hash": "sha256:5943114a09ba9c1b46786bcc",
+"content_hash": "sha256:75e10f7bdd0da22620958df2",
 "first_seen": "2026-10-23T00:43:09Z",
-"updated_at": "2026-12-17T16:35:44Z",
+"updated_at": "2026-12-19T01:23:27Z",
 "checked_at": "2026-12-15T07:40:32Z",
 "http_status": {
 "source": 200
@@ -226052,7 +226108,7 @@
 ],
 "metrics": {
 "repo_stars": 31,
-"repo_pushed_at": "2026-12-17",
+"repo_pushed_at": "2026-12-18",
 "registry_updated_at": "2026-12-17"
 },
 "source": "mcp-registry",
@@ -227986,7 +228042,7 @@
 "content_hash": "sha256:ff259ae51d1a4a084ca388d4",
 "first_seen": "2026-11-24T06:07:50Z",
 "updated_at": "2026-12-07T23:50:13Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -227995,7 +228051,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.Techssss/tiktok-shop-mcp-server",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Techssss/tiktok-shop-mcp-server&version=latest",
-"_fails": 24
+"_fails": 25
 },
 {
 "id": "mcp-io-github-tiktooldev-tiktok-live-mcp",
@@ -228137,7 +228193,7 @@
 "content_hash": "sha256:bd4b805c13a42c1283a66e94",
 "first_seen": "2026-10-23T00:43:09Z",
 "updated_at": "2026-10-23T15:04:39Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -228146,7 +228202,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.tokconnect/tiktok-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.tokconnect/tiktok-mcp&version=latest",
-"_fails": 114
+"_fails": 115
 },
 {
 "id": "mcp-io-github-varvararatta-marketing-mcp",
@@ -228235,7 +228291,7 @@
 "content_hash": "sha256:de24f894361b182c0b550a5c",
 "first_seen": "2026-10-22T00:43:10Z",
 "updated_at": "2026-10-22T15:17:20Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -228244,7 +228300,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.vladkarpman/screen-buffer-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.vladkarpman/screen-buffer-mcp&version=latest",
-"_fails": 116
+"_fails": 117
 },
 {
 "id": "mcp-io-github-willowswt-tiktok-intelligence-mcp",
@@ -228340,7 +228396,7 @@
 "content_hash": "sha256:f8c4fc78867abc46f740a45f",
 "first_seen": "2026-10-23T00:43:09Z",
 "updated_at": "2026-12-06T18:43:45Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -228349,7 +228405,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.wmarceau/tiktok-creator",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wmarceau/tiktok-creator&version=latest",
-"_fails": 114
+"_fails": 115
 },
 {
 "id": "mcp-io-github-worktual-mcp-worktual-campaign",
@@ -228389,7 +228445,7 @@
 "content_hash": "sha256:c718a2faf161ae301705f73b",
 "first_seen": "2026-12-18T01:31:25Z",
 "updated_at": "2026-12-18T16:14:54Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -228398,7 +228454,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.worktual-mcp/worktual-campaign",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.worktual-mcp/worktual-campaign&version=latest",
-"_fails": 2
+"_fails": 3
 },
 {
 "id": "mcp-io-github-xpaysh-marketing",
@@ -228493,7 +228549,7 @@
 "content_hash": "sha256:dd7f2becf708a621f7b5b5fa",
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-15T10:34:04Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -228502,7 +228558,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.ZLeventer/linkedin-campaign-manager-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ZLeventer/linkedin-campaign-manager-mcp&version=latest",
-"_fails": 131
+"_fails": 132
 },
 {
 "id": "mcp-io-github-zleventer-salesforce-marketing-mcp",
@@ -228548,7 +228604,7 @@
 "content_hash": "sha256:ee0b37d7cb1930f83c166555",
 "first_seen": "2026-10-21T00:40:03Z",
 "updated_at": "2026-10-21T15:15:15Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -228557,7 +228613,7 @@
 "classified_by": "rule",
 "registry_name": "io.github.ZLeventer/salesforce-marketing-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ZLeventer/salesforce-marketing-mcp&version=latest",
-"_fails": 118
+"_fails": 119
 },
 {
 "id": "mcp-io-marketingarena-marketingarena",
@@ -228752,7 +228808,7 @@
 "content_hash": "sha256:08046e98878db63137490bc8",
 "first_seen": "2026-11-05T16:16:29Z",
 "updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 410
 },
@@ -228761,7 +228817,7 @@
 "classified_by": "rule",
 "registry_name": "io.tiktokapi/mcp-server",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.tiktokapi/mcp-server&version=latest",
-"_fails": 37
+"_fails": 38
 },
 {
 "id": "mcp-io-tiktokapi-tiktok-scraper-video-downloader-api-mcp",
@@ -228801,7 +228857,7 @@
 "content_hash": "sha256:e99baefb94e20a510c9a17de",
 "first_seen": "2026-11-20T18:36:53Z",
 "updated_at": "2026-11-30T23:24:35Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 410
 },
@@ -228810,7 +228866,7 @@
 "classified_by": "rule",
 "registry_name": "io.tiktokapi/tiktok-scraper-video-downloader-api-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.tiktokapi/tiktok-scraper-video-downloader-api-mcp&version=latest",
-"_fails": 37
+"_fails": 38
 },
 {
 "id": "mcp-jp-washinmura-tklin-tk-lin-entrepreneur-ai-marketing-idaeo-author-verified-profile",
@@ -228997,7 +229053,7 @@
 "content_hash": "sha256:3124b0537d7697e6b506a570",
 "first_seen": "2026-10-23T00:43:09Z",
 "updated_at": "2026-10-23T15:04:39Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -229006,7 +229062,7 @@
 "classified_by": "rule",
 "registry_name": "md.adsagent/tiktok-mcp",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=md.adsagent/tiktok-mcp&version=latest",
-"_fails": 114
+"_fails": 115
 },
 {
 "id": "mcp-net-recmoment-grader-marketing-grader",
@@ -229144,7 +229200,7 @@
 "content_hash": "sha256:d9ec746d98c9f357c3eefd81",
 "first_seen": "2026-10-21T00:40:03Z",
 "updated_at": "2026-10-21T15:15:15Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -229153,7 +229209,7 @@
 "classified_by": "rule",
 "registry_name": "nz.phos/marketing-engine",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=nz.phos/marketing-engine&version=latest",
-"_fails": 118
+"_fails": 119
 },
 {
 "id": "mcp-one-aisa-similarweb",
@@ -229242,7 +229298,7 @@
 "content_hash": "sha256:e3e53c61f0faafab43c8ad60",
 "first_seen": "2026-11-23T22:03:10Z",
 "updated_at": "2026-12-01T10:57:40Z",
-"checked_at": "2026-12-18T16:14:54Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 404
 },
@@ -229251,7 +229307,7 @@
 "classified_by": "rule",
 "registry_name": "org.flow-marketing/flow-marketing",
 "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.flow-marketing/flow-marketing&version=latest",
-"_fails": 36
+"_fails": 37
 },
 {
 "id": "mcp-org-nodexi-tiktok-shop-amazon-poa-compliance",
@@ -229599,6 +229655,55 @@
 "_fails": 0
 },
 {
+"id": "mcp-uk-co-theemailagency-email-marketing",
+"title": "The Email Agency",
+"type": "mcp",
+"industry": "marketing",
+"roles": [
+"email-marketer"
+],
+"summary_source": "Check SPF, DKIM, DMARC and MX for a domain; UK B2B email marketing info.",
+"summary_lang": "en",
+"source_url": "https://theemailagency.co.uk",
+"raw_url": null,
+"repo": null,
+"author": "uk.co.theemailagency",
+"license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+"redistributable": false,
+"content_policy": "link-and-summary-only",
+"install": "remote (streamable-http): https://theemailagency.co.uk/mcp",
+"languages": [
+"en"
+],
+"metrics": {
+"repo_stars": null,
+"repo_pushed_at": null,
+"registry_updated_at": "2026-12-18"
+},
+"source": "mcp-registry",
+"security": {
+"audited": false,
+"executes_code": false,
+"needs_credentials": true,
+"writes_external": false,
+"credential_names": []
+},
+"course_step": "4-do-it",
+"content_hash": "sha256:0a5c6f9125e8e29aab91e6bc",
+"first_seen": "2026-12-19T01:23:27Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
+"http_status": {
+"source": 200
+},
+"status": "active",
+"duplicate_of": null,
+"classified_by": "rule",
+"registry_name": "uk.co.theemailagency/email-marketing",
+"registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.theemailagency/email-marketing&version=latest",
+"_fails": 0
+},
+{
 "id": "mcp-uk-co-whitelabelseomarketing-site",
 "title": "uk.co.whitelabelseomarketing/site",
 "type": "mcp",
@@ -229852,8 +229957,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -229898,8 +230003,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -230079,8 +230184,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -230125,8 +230230,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -230171,8 +230276,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -230217,7 +230322,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230263,7 +230368,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230309,7 +230414,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230490,7 +230595,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230536,7 +230641,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230582,7 +230687,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230674,7 +230779,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230720,7 +230825,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230766,7 +230871,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230857,7 +230962,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230903,7 +231008,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -230995,7 +231100,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231041,7 +231146,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231087,7 +231192,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231133,7 +231238,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231179,7 +231284,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231225,7 +231330,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231271,7 +231376,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231317,7 +231422,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231408,7 +231513,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231454,7 +231559,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231500,7 +231605,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231546,7 +231651,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231592,7 +231697,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231638,7 +231743,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231684,7 +231789,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231730,7 +231835,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231776,7 +231881,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231822,7 +231927,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231868,7 +231973,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231914,7 +232019,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -231960,7 +232065,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232006,7 +232111,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232052,7 +232157,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232098,7 +232203,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232144,7 +232249,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232190,7 +232295,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232236,7 +232341,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232282,7 +232387,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232328,7 +232433,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232419,7 +232524,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232465,7 +232570,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232511,7 +232616,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232557,7 +232662,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232603,7 +232708,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 67019,
+"repo_stars": 67088,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -232649,7 +232754,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -232695,7 +232800,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -232741,7 +232846,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -232787,7 +232892,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -232833,7 +232938,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -234154,6 +234259,51 @@
 "first_seen": "2026-10-15T10:15:30Z",
 "updated_at": "2026-10-15T10:15:30Z",
 "checked_at": "2026-12-14T10:00:27Z",
+"http_status": {
+"source": 200
+},
+"status": "active",
+"duplicate_of": null,
+"classified_by": "rule",
+"_fails": 0
+},
+{
+"id": "prompts-chat-etsy-listing-description-writer-seo-copy-that-sells",
+"title": "Etsy Listing Description Writer — SEO Copy That Sells",
+"type": "system-prompt",
+"industry": "marketing",
+"roles": [
+"seo-specialist"
+],
+"summary_source": "Turns a product, target buyer, and a few keywords into a complete Etsy listing: title, description, and 13 search tags that rank. Paste what you're selling and it writes copy tuned to the buyer's search intent. This is 1 of 10 niche prompt systems in my full pack — the other 9 cover real estate, dentist/medical, coaching, dropshipping, and more: https://awads.ai/prompt-pack/",
+"summary_lang": "en",
+"source_url": "https://prompts.chat/prompts/cmxtpgok20001il08we50gy1d_etsy-listing-description-writer-seo-copy-that-sells",
+"raw_url": null,
+"repo": null,
+"author": "awadsfuture44",
+"license": "CC0-1.0",
+"redistributable": true,
+"content_policy": "mirror-with-attribution",
+"install": null,
+"languages": [
+"en"
+],
+"metrics": {
+"votes": 0,
+"created_at": "2026-12-19"
+},
+"source": "prompts.chat",
+"security": {
+"audited": false,
+"executes_code": false,
+"needs_credentials": false,
+"writes_external": false
+},
+"course_step": "3-learn-rules",
+"content_hash": "sha256:92a6190370dd98511fa331cb",
+"first_seen": "2026-12-19T01:23:27Z",
+"updated_at": "2026-12-19T01:23:27Z",
+"checked_at": "2026-12-19T01:23:27Z",
 "http_status": {
 "source": 200
 },
@@ -237649,7 +237799,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237695,7 +237845,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237741,7 +237891,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237787,7 +237937,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237833,7 +237983,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237879,7 +238029,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237925,7 +238075,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 27394,
+"repo_stars": 27402,
 "repo_pushed_at": "2026-12-13"
 },
 "source": "github",
@@ -237971,7 +238121,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238017,7 +238167,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238063,7 +238213,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238109,7 +238259,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238155,7 +238305,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238201,7 +238351,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238247,7 +238397,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238293,7 +238443,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238339,7 +238489,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238385,7 +238535,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238431,7 +238581,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238477,7 +238627,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238523,7 +238673,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -238569,7 +238719,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -246879,8 +247029,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -246925,8 +247075,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -246971,8 +247121,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247017,8 +247167,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247063,8 +247213,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247109,8 +247259,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247155,8 +247305,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247201,8 +247351,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247247,8 +247397,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247293,8 +247443,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247339,8 +247489,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247385,8 +247535,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247431,8 +247581,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247477,8 +247627,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247523,8 +247673,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247569,8 +247719,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247615,8 +247765,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247661,8 +247811,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247707,8 +247857,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247753,8 +247903,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247799,8 +247949,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247845,8 +247995,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247891,8 +248041,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247937,8 +248087,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -247983,8 +248133,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248029,8 +248179,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248075,8 +248225,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248121,8 +248271,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248167,8 +248317,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248213,8 +248363,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248259,8 +248409,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248305,8 +248455,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248351,8 +248501,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248397,8 +248547,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248443,8 +248593,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248489,8 +248639,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248535,8 +248685,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248581,8 +248731,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248627,8 +248777,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248673,8 +248823,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248719,8 +248869,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248765,8 +248915,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248811,8 +248961,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248857,8 +249007,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248903,8 +249053,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248949,8 +249099,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -248995,8 +249145,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249041,8 +249191,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249087,8 +249237,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249133,8 +249283,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249179,8 +249329,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249225,8 +249375,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249271,8 +249421,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249317,8 +249467,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249363,8 +249513,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249409,8 +249559,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249455,8 +249605,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249501,8 +249651,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249547,8 +249697,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249593,8 +249743,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249639,8 +249789,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249685,8 +249835,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249731,8 +249881,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249777,8 +249927,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249823,8 +249973,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -249869,7 +250019,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -249915,7 +250065,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -249961,7 +250111,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250007,7 +250157,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250053,7 +250203,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250099,7 +250249,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250145,7 +250295,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250191,7 +250341,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250237,7 +250387,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250283,7 +250433,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250329,7 +250479,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250375,7 +250525,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250421,7 +250571,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250467,7 +250617,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250513,7 +250663,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250559,7 +250709,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250605,7 +250755,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250651,7 +250801,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -250697,8 +250847,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -250743,8 +250893,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -250789,8 +250939,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -250835,8 +250985,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -250881,8 +251031,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -250927,8 +251077,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -250973,8 +251123,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251019,8 +251169,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251065,8 +251215,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251111,8 +251261,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251157,8 +251307,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251203,8 +251353,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251249,8 +251399,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251295,8 +251445,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251341,8 +251491,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251387,8 +251537,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251433,8 +251583,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251479,8 +251629,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251525,8 +251675,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251571,8 +251721,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251617,8 +251767,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251663,8 +251813,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251709,8 +251859,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251755,8 +251905,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251801,8 +251951,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251847,8 +251997,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251893,8 +252043,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251939,8 +252089,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -251985,8 +252135,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252031,8 +252181,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252077,8 +252227,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252123,8 +252273,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252169,8 +252319,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252215,8 +252365,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252261,8 +252411,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252307,8 +252457,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252353,8 +252503,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252399,8 +252549,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252445,8 +252595,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252491,8 +252641,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252537,8 +252687,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252583,8 +252733,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252629,8 +252779,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252675,8 +252825,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252721,8 +252871,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252767,8 +252917,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252813,8 +252963,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252859,8 +253009,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252905,8 +253055,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252951,8 +253101,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -252997,8 +253147,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253043,8 +253193,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253089,8 +253239,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253135,8 +253285,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253181,8 +253331,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253227,8 +253377,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253273,8 +253423,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253319,8 +253469,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253365,8 +253515,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253411,8 +253561,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253457,8 +253607,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253503,8 +253653,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253549,8 +253699,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253595,8 +253745,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253641,8 +253791,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253687,8 +253837,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253733,8 +253883,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253779,8 +253929,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253825,8 +253975,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253871,8 +254021,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253917,8 +254067,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -253963,8 +254113,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254009,8 +254159,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254055,8 +254205,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254101,8 +254251,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254147,8 +254297,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254193,8 +254343,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254239,8 +254389,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254285,8 +254435,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254331,8 +254481,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254377,8 +254527,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254423,8 +254573,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254469,8 +254619,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254515,8 +254665,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254561,8 +254711,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254607,8 +254757,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254653,8 +254803,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254699,8 +254849,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254745,8 +254895,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254791,8 +254941,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254837,8 +254987,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254883,8 +255033,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254929,8 +255079,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -254975,8 +255125,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -255021,8 +255171,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -255067,8 +255217,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -255113,8 +255263,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -255159,8 +255309,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -255205,8 +255355,8 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 38419,
-"repo_pushed_at": "2026-12-17"
+"repo_stars": 38440,
+"repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
@@ -255251,7 +255401,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -255297,7 +255447,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -255343,7 +255493,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -255389,7 +255539,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -255435,7 +255585,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 209313,
+"repo_stars": 209529,
 "repo_pushed_at": "2026-12-17"
 },
 "source": "github",
@@ -255481,7 +255631,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255527,7 +255677,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255573,7 +255723,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255619,7 +255769,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255665,7 +255815,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255711,7 +255861,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255757,7 +255907,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255803,7 +255953,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255849,7 +255999,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255895,7 +256045,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255941,7 +256091,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -255987,7 +256137,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256033,7 +256183,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256079,7 +256229,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256125,7 +256275,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256171,7 +256321,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256217,7 +256367,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256263,7 +256413,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256309,13 +256459,13 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
 "security": {
 "audited": false,
-"executes_code": true,
+"executes_code": false,
 "needs_credentials": false,
 "writes_external": false
 },
@@ -256355,7 +256505,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256401,7 +256551,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 10804,
+"repo_stars": 10805,
 "repo_pushed_at": "2026-12-18"
 },
 "source": "github",
@@ -256447,7 +256597,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256493,7 +256643,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256539,7 +256689,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256585,7 +256735,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256631,7 +256781,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256677,7 +256827,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256723,7 +256873,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256769,7 +256919,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256815,7 +256965,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256861,7 +257011,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256907,7 +257057,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256953,7 +257103,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -256999,7 +257149,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257045,7 +257195,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257091,7 +257241,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257137,7 +257287,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257183,7 +257333,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257229,7 +257379,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257275,7 +257425,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257321,7 +257471,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257367,7 +257517,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257413,7 +257563,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257459,7 +257609,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257505,7 +257655,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257551,7 +257701,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257597,7 +257747,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257643,7 +257793,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257689,7 +257839,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257735,7 +257885,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257781,7 +257931,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257827,7 +257977,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257873,7 +258023,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257919,7 +258069,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -257965,7 +258115,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258011,7 +258161,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258057,7 +258207,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258103,7 +258253,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258149,7 +258299,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258195,7 +258345,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258241,7 +258391,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258287,7 +258437,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258333,7 +258483,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258379,7 +258529,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258425,7 +258575,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258471,7 +258621,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258517,7 +258667,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258563,7 +258713,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258609,7 +258759,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258655,7 +258805,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258701,7 +258851,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258747,7 +258897,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258793,7 +258943,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258839,7 +258989,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258885,7 +259035,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258931,7 +259081,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -258977,7 +259127,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259023,7 +259173,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259069,7 +259219,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259115,7 +259265,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259161,7 +259311,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259207,7 +259357,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259253,7 +259403,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259299,7 +259449,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259345,7 +259495,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259391,7 +259541,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259437,7 +259587,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259483,7 +259633,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259529,7 +259679,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259575,7 +259725,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259621,7 +259771,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259667,7 +259817,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259713,7 +259863,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259759,7 +259909,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259805,7 +259955,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259851,7 +260001,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259897,7 +260047,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259943,7 +260093,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -259989,7 +260139,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260035,7 +260185,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260081,7 +260231,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260127,7 +260277,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260173,7 +260323,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260219,7 +260369,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260265,7 +260415,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260311,7 +260461,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260357,7 +260507,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260403,7 +260553,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260449,7 +260599,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260495,7 +260645,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260541,7 +260691,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260587,7 +260737,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260633,7 +260783,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260679,7 +260829,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260725,7 +260875,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260771,7 +260921,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260817,7 +260967,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260863,7 +261013,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260909,7 +261059,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -260955,7 +261105,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261001,7 +261151,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261047,7 +261197,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261093,7 +261243,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261139,7 +261289,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261185,7 +261335,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261231,7 +261381,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261277,7 +261427,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261323,7 +261473,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261369,7 +261519,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261415,7 +261565,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261461,7 +261611,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261507,7 +261657,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261553,7 +261703,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261599,7 +261749,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261645,7 +261795,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261691,7 +261841,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261737,7 +261887,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261783,7 +261933,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261829,7 +261979,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261875,7 +262025,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261921,7 +262071,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",
@@ -261967,7 +262117,7 @@
 "en"
 ],
 "metrics": {
-"repo_stars": 43915,
+"repo_stars": 43925,
 "repo_pushed_at": "2026-12-14"
 },
 "source": "github",

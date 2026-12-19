@@ -2,7 +2,7 @@
  "id": "design/motion-designer",
  "industry": "design",
  "role": "motion-designer",
- "updated_at": "2026-12-18T16:14:54Z",
+ "updated_at": "2026-12-19T01:23:27Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -67,6 +67,52 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/uihub-ued-x-voxyz-prompt/",
+     "source": "ui-hub"
+    },
+    {
+     "id": "uihub-ued-x-skills-security",
+     "title": "10 UI Skills tested, plus a safety note (@Ryan95322865)",
+     "type": "tutorial",
+     "industry": "design",
+     "roles": [
+      "ui-designer"
+     ],
+     "summary": "Keep motion under 300ms; about a third of skills have security issues — read SKILL.md before installing",
+     "summary_lang": "en",
+     "source_url": "https://x.com/i/status/2077328569219604814",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "@Ryan95322865",
+     "license": "see source (listed via UI Hub)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "UI Hub entry",
+      "url": "https://siinxu.github.io/ui-resource-hub/",
+      "record": {}
+     },
+     "install": null,
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "repo_stars": null,
+      "repo_pushed_at": null
+     },
+     "course_step": "1-enrol",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-12-19T01:23:27Z",
+     "checked_at": "2026-12-19T01:23:27Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/uihub-ued-x-skills-security/",
      "source": "ui-hub"
     },
     {
@@ -159,52 +205,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/uihub-ued-x-claude-design-tips/",
-     "source": "ui-hub"
-    },
-    {
-     "id": "uihub-ued-x-7-ui-skills",
-     "title": "7 UI Skills every design engineer should know (@neropursue)",
-     "type": "tutorial",
-     "industry": "design",
-     "roles": [
-      "ui-designer"
-     ],
-     "summary": "Adds fixing-accessibility, react-doctor and playwright-cli (screenshot QA)",
-     "summary_lang": "en",
-     "source_url": "https://x.com/i/status/2101613613949542838",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "@neropursue",
-     "license": "see source (listed via UI Hub)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "UI Hub entry",
-      "url": "https://siinxu.github.io/ui-resource-hub/",
-      "record": {}
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null
-     },
-     "course_step": "1-enrol",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-16T14:52:06Z",
-     "checked_at": "2026-12-14T10:00:27Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/uihub-ued-x-7-ui-skills/",
      "source": "ui-hub"
     }
    ]
@@ -1429,7 +1429,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 209313,
+      "repo_stars": 209529,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1474,7 +1474,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1519,7 +1519,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1564,7 +1564,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1609,7 +1609,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1654,7 +1654,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1699,7 +1699,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1744,7 +1744,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -1789,7 +1789,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -1834,7 +1834,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -1879,7 +1879,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2107,8 +2107,8 @@
       ]
      },
      "metrics": {
-      "repo_stars": 63,
-      "repo_pushed_at": "2026-12-18",
+      "repo_stars": 64,
+      "repo_pushed_at": "2026-12-19",
       "registry_updated_at": "2026-10-20"
      },
      "course_step": "4-do-it",
@@ -2679,7 +2679,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 165276,
+      "repo_stars": 165377,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -2724,7 +2724,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 165276,
+      "repo_stars": 165377,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -2769,7 +2769,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 66563,
+      "repo_stars": 66641,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -2814,7 +2814,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2859,7 +2859,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2904,7 +2904,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2949,7 +2949,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43915,
+      "repo_stars": 43925,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -2994,8 +2994,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38419,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 38440,
+      "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3039,8 +3039,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38419,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 38440,
+      "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3084,8 +3084,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38419,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 38440,
+      "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3129,7 +3129,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27394,
+      "repo_stars": 27402,
       "repo_pushed_at": "2026-12-13"
      },
      "course_step": "3-learn-rules",
