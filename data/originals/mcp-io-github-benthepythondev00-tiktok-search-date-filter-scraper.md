@@ -778,6 +778,16 @@ https://mcp.apify.com/?tools=benthepythondev/ecommerce-price-monitor
 
 - [💰 E-commerce Price Monitor - Amazon, eBay & Shopify](https://apify.com/benthepythondev/ecommerce-price-monitor)
 
+### Instagram Scraper: Profiles, Posts, Reels & Comments
+
+Instagram profiles, posts, reels and comments as JSON: captions, counts, no login.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/instagram-intelligence-scraper
+```
+
+- [Instagram Scraper - Profiles, Posts & Reels](https://apify.com/benthepythondev/instagram-intelligence-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
@@ -832,7 +842,7 @@ https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
 
 ## Hosted servers
 
-Eleven hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 50 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Twelve hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
@@ -914,6 +924,14 @@ Cars.com, IAAI salvage and AutoScout24 car listings as JSON. 3 tools, 50 free/mo
 https://cars-data-intelligence.mcpize.run/mcp
 ```
 
+### [Reddit Buying-Intent & Competitor-Burn Lead Radar](https://mcpize.com/mcp/reddit-buying-intent-radar)
+
+Reddit buying-intent and competitor-burn leads as JSON. 2 tools, $0.01 x402, 25 free/mo.
+
+```
+https://reddit-buying-intent-radar.mcpize.run/mcp
+```
+
 ### [Threads User Posts History](https://mcpize.com/mcp/threads-user-posts-history)
 
 Public Meta Threads posts, replies and reposts by UTC date. No login.
@@ -933,6 +951,16 @@ https://alerts.listingrail.com/mcp
 ```
 
 Registry: `io.github.benthepythondev00/railwatch-change-monitors` · Glama: https://glama.ai/mcp/connectors/io.github.benthepythondev00/railwatch-change-monitors
+
+### [Zyla API Hub Catalogue](https://listingrail.com/zyla/)
+
+Hosted Streamable HTTP MCP wrapper for 38 Zyla API Hub data APIs (43 endpoints): Zillow and Redfin listings, HotPads and Zumper rentals, job boards, TikTok, Facebook, Instagram and Threads data, Best Buy prices, NHTSA recalls and more. One tool per endpoint plus the free `list_zyla_apis` tool; tools/call forwards your own Zyla API Hub key (Authorization: Bearer <key>) to the Zyla gateway and bills your Zyla plan.
+
+```
+https://listingrail.com/zyla/mcp
+```
+
+Registry: `io.github.benthepythondev00/zyla-api-hub` · Catalogue: https://listingrail.com/zyla/
 
 ## Questions
 

@@ -1,18 +1,37 @@
 # Fos Icons
 
-1,990 icons in Regular and Filled, each drawn at five optical sizes (16, 24,
-32, 48, and 64px): **16,180 SVGs**, MIT licensed. Duocolor and Duotone (Pro)
-and Shaded (Advanced) are paid styles maintained in a private repository.
-Releases before December 3, 2026 included Duocolor and Duotone under MIT, and
-those copies stay MIT. The canonical 24 x 24
-grid uses 1.25px strokes; each other size has its own grid and stroke (see
-[Optical sizes](#optical-sizes)). Negative space and modifier clearances are
-transparent.
+Open-source icons for product UI, drawn on one 24px grid with the same
+rules throughout. The library has <!-- fact:icons -->2,018<!-- /fact --> icons
+in <!-- fact:categories -->22<!-- /fact --> categories. Regular and Filled are
+free under the MIT license, each drawn at <!-- fact:sizes -->5<!-- /fact -->
+optical sizes (16, 24, 32, 48 and 64px): <!-- fact:svgs -->20,180<!-- /fact -->
+SVGs in this repository. Components cover React, React Native, Vue, Svelte,
+Solid, Angular, Flutter, SwiftUI and Kotlin Compose, and an MCP server lets coding agents find and
+import icons. Browse, customize and download them at
+[fosicons.com](https://www.fosicons.com).
 
-See [CHANGELOG.md](CHANGELOG.md) for unreleased changes.
-
-The goal of Fos Icons is to help people find the right icon quickly and ship it
+The goal is to help people find the right icon quickly and ship it
 consistently, from design to code. Icon count is not the success metric.
+
+## Styles
+
+| Style | What it is | License |
+| --- | --- | --- |
+| Regular | A 1.25px line at 24px, with round caps and joins | MIT, in this repository |
+| Filled | Its own solid interpretation, with counters and details kept open | MIT, in this repository |
+| Duocolor | Regular with a second color on the meaningful detail | Pro |
+| Duotone | A tinted body under dark details | Pro |
+| Shaded | A sketched line with diagonal hatching | Advanced |
+| Animated | CSS-only motion for <!-- fact:animated -->1,782<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
+
+Duocolor, Duotone and Shaded are paid styles kept in a private repository.
+Releases before December 3, 2026 included Duocolor and Duotone under MIT,
+and those copies stay MIT. Negative space and modifier clearances are
+transparent in every style; see [Optical sizes](#optical-sizes) for each
+size's grid and stroke, and the [docs](https://www.fosicons.com/docs) for
+colors, sizes, modifiers and code.
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 
 ## Packages
 
@@ -24,7 +43,9 @@ consistently, from design to code. Icon count is not the success metric.
 | Svelte | `@fos-icons/svelte` | [packages/svelte](packages/svelte/) |
 | SolidJS | `@fos-icons/solid` | [packages/solid](packages/solid/) |
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
-| Flutter | `fos_icons` (unpublished) | [packages/flutter](packages/flutter/) |
+| Flutter | `fos_icons` | [packages/flutter](packages/flutter/) |
+| SwiftUI | `FosIcons` (Swift Package Manager) | [packages/swift](packages/swift/) |
+| Compose | `com.fosicons:fos-icons-compose` (development) | [packages/kotlin](packages/kotlin/) |
 
 ### Preparing downloadable releases
 
@@ -42,7 +63,7 @@ npm run pack:release -- --tier pro --framework react --preview --pro-source /pat
 ```
 
 Free builds contain Regular and Filled; Pro builds contain Duocolor and
-Duotone; Advanced builds (`--tier advanced`) add Shaded. The packer does not include Animated or Flutter. Omit `--framework`
+Duotone; Advanced builds (`--tier advanced`) add Shaded. The packer does not include Animated, Flutter, SwiftUI or Compose. Omit `--framework`
 to pack every npm framework. Every Pro and Advanced build needs `--pro-source`, a checkout
 of the private `fos-icons/fos-icons-pro` repository: its `pro-manifest.json`
 must list exactly the icons in this repository's `manifest.json`, with a
@@ -56,7 +77,7 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** build and audit the 0.10.0 free archives using the
+**Publishing to npm:** build and audit the <!-- fact:version -->0.10.0<!-- /fact --> free archives using the
 [release workflow](PACKAGING.md). The framework folders are marked private to
 prevent direct publication.
 
@@ -70,7 +91,7 @@ prevent direct publication.
 | Cursor | A rule file for agents without MCP: names, packages, and accessibility | [plugins/cursor](plugins/cursor/fos-icons.mdc) |
 
 Setup for every agent, including one-click MCP installs for Cursor and VS Code,
-is at [fosicons.com/ai-agents](https://www.fosicons.com/ai-agents).
+is at [fosicons.com/docs/ai-agents](https://www.fosicons.com/docs/ai-agents).
 
 The [MCP Registry manifest](server.json) lists the hosted server, not an npm
 package. To publish a listing version, run **Publish to MCP Registry** from

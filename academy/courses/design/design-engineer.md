@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-20
-updated_at: 2026-12-20T01:03:54Z
+updated_at: 2026-12-20T15:41:35Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1769 items
+- minimal: 1770 items
 - 3d: 696 items
 - motion: 656 items
 - editorial: 598 items
@@ -368,6 +368,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.tailwind.ai
   needs_credentials: true, writes_external: true
+- [mcp] Tailwind KOMpass. Find Strava segments with a tailwind near any place, from the live 72h wind forecast.
+  source: https://tailwindkompass.com/developers
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.tailwindkompass.com/functions/v1/mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

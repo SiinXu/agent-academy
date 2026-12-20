@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **641 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **695 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 586개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 640개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -28,37 +28,37 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
-| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 11 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
+| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 14 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
 | [Business Search](features/business-search/README.md) | `app.apick/business-search` | 26 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 7 | 상장·외감 법인의 공시 목록, 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트를 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 2 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
-| [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 7 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
-| [Building Register](features/building-register/README.md) | `app.apick/building-register` | 9 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물·호실이 주거용인지(근린생활시설·오피스텔 여부) 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. |
+| [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 8 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 토지 정보를 조회합니다. |
+| [Building Register](features/building-register/README.md) | `app.apick/building-register` | 16 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본과 토지(임야)대장 등본(PDF)도 이용자 인증 없이 발급합니다. |
 | [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 23 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 23 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 24 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
-| [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 11 | 차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
-| [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 11 | 차량 침수·폐차 이력과 하이패스 미납 내역을 조회합니다. |
+| [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 13 | 차종 제원·카탈로그, 호환 부품·적합성 확인, 차대번호 해석, 정비 소모품 키트, 배출가스 등급, 리콜, 자동차세 계산을 조회합니다. |
+| [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 19 | 차량 침수·폐차 이력과 하이패스 미납 내역, 자동차등록원부 발급, 차량 소유자 일치·말소·검사유효 여부 판정을 제공합니다. |
 | [Customs Code](features/customs-code/README.md) | `app.apick/customs-code` | 2 | 개인통관고유부호 조회를 휴대폰 승인 방식으로 접수하고 결과를 받습니다. |
 | [Parcel Tracking](features/parcel-tracking/README.md) | `app.apick/parcel-tracking` | 2 | 택배사 30여 곳의 배송을 조회하고, 택배사를 모를 때 송장번호로 자동 판별합니다. |
 | [Contact Validation](features/contact-validation/README.md) | `app.apick/contact-validation` | 4 | 이메일 유효성·위험도(일괄 포함), 전화번호 유효성, 스팸 번호 여부를 검사합니다. |
-| [Korea Geo](features/korea-geo/README.md) | `app.apick/korea-geo` | 17 | 주소 검색·좌표 변환·표준화·행정코드·경계·입지 분석을 제공합니다. |
+| [Korea Geo](features/korea-geo/README.md) | `app.apick/korea-geo` | 40 | 주소 검색·좌표 변환·표준화·행정코드·경계·입지 분석을 제공합니다. |
 | [Korea Utilities](features/korea-utilities/README.md) | `app.apick/korea-utilities` | 3 | 공휴일·대체공휴일, iOS 앱 정보와 리뷰, 내 에이픽 계정 잔액 확인. |
 | [Cash Receipt Deduction](features/cash-receipt-deduction/README.md) | `app.apick/cash-receipt-deduction` | 20 | 현금영수증 소득공제 내역을 휴대폰 승인으로 접수하고 결과를 받습니다. |
 | [Income Tax Records](features/income-tax-records/README.md) | `app.apick/income-tax-records` | 26 | 종합소득세 신고 이력, 근로·사업 소득, 고용 정보, 소득 증빙 묶음을 조회합니다. |
-| [Tax Certificates](features/tax-certificates/README.md) | `app.apick/tax-certificates` | 26 | 개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. |
+| [Tax Certificates](features/tax-certificates/README.md) | `app.apick/tax-certificates` | 30 | 개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. |
 | [Pension Records](features/pension-records/README.md) | `app.apick/pension-records` | 30 | 국민연금 가입·경력·납부·수령·공제 증명서와 가입 내역을 접수·조회합니다. |
 | [Driving Records](features/driving-records/README.md) | `app.apick/driving-records` | 44 | 운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다. |
 | [Health Checkup](features/health-checkup/README.md) | `app.apick/health-checkup` | 2 | 건강검진 결과 내역을 휴대폰 승인으로 접수하고 조회합니다. |
 | [ID Card Verify](features/id-card-verify/README.md) | `app.apick/id-card-verify` | 10 | 주민등록증·운전면허증·여권·외국인등록증 진위를 정보 입력 또는 신분증 이미지로 확인합니다. |
 | [ID Masking](features/id-masking/README.md) | `app.apick/id-masking` | 6 | 신분증 이미지의 주민등록번호 뒷자리와 개인정보를 가려 주고 실명 대조(name_rrn_auth)를 제공합니다. |
 | [ID Card OCR](features/id-card-ocr/README.md) | `app.apick/id-card-ocr` | 5 | 주민등록증·운전면허증·여권·외국인등록증 이미지에서 항목을 추출합니다. |
-| [Document OCR](features/document-ocr/README.md) | `app.apick/document-ocr` | 3 | 이미지 문자 인식, 사업자 서류 판독, 결제카드 사진 판독(번호 일부 가림). |
-| [Bank Account](features/bank-account/README.md) | `app.apick/bank-account` | 3 | 계좌 예금주 실명 조회, 1원 인증, 은행 코드 조회. |
+| [Document OCR](features/document-ocr/README.md) | `app.apick/document-ocr` | 6 | 이미지 문자 인식, 사업자 서류 판독, 결제카드 사진 판독(번호 일부 가림). |
+| [Bank Account](features/bank-account/README.md) | `app.apick/bank-account` | 4 | 계좌 예금주 실명 조회, 1원 인증, 은행 코드 조회. |
 | [Market Rates](features/market-rates/README.md) | `app.apick/market-rates` | 4 | 암호화폐 통합 시세·김치프리미엄, 환율, 국내외 대출·기준 금리. |
 | [Domain and IP](features/domain-ip/README.md) | `app.apick/domain-ip` | 6 | 도메인 DNS·WHOIS, IP 위치·평판(Tor·VPN 여부), 역방향 IP·IP 이력. |
-| [Web Page Tools](features/web-page-tools/README.md) | `app.apick/web-page-tools` | 5 | 웹페이지를 HTML·Markdown 으로 가져오고, 스크린샷·텍스트 좌표 추출, URL 유사도를 비교합니다. |
-| [Web Data](features/web-data/README.md) | `app.apick/web-data` | 27 | 한국형 Firecrawl·Jina 대체. 페이지를 Markdown·JSON 으로 정리하고, 사이트맵·여러 URL 일괄 처리·변경 감지·가격 추적을 제공합니다. |
+| [Web Page Tools](features/web-page-tools/README.md) | `app.apick/web-page-tools` | 6 | 웹페이지를 HTML·Markdown 으로 가져오고, 스크린샷·텍스트 좌표 추출, URL 유사도를 비교합니다. |
+| [Web Data](features/web-data/README.md) | `app.apick/web-data` | 28 | 한국형 Firecrawl·Jina 대체. 페이지를 Markdown·JSON 으로 정리하고, 사이트맵·여러 URL 일괄 처리·변경 감지·가격 추적을 제공합니다. |
 | [Google Search](features/google-search/README.md) | `app.apick/google-search` | 7 | 구글 웹·이미지·뉴스·쇼핑·지도 검색, 순위 확인, 이미지 역검색. |
 | [YouTube Data](features/youtube-data/README.md) | `app.apick/youtube-data` | 10 | 유튜브 검색·채널·재생목록·해시태그·댓글·자막·영상 정보·썸네일. |
 | [Social Profiles](features/social-profiles/README.md) | `app.apick/social-profiles` | 6 | 인스타그램·X(트위터) 공개 프로필·게시물, 링크드인 회사·채용공고. |
@@ -194,7 +194,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [토지 종합 분석](features/land-info/README.md) | `app.apick/land-info` | 1 | 필지의 지목·면적·용도지역·공시지가 이력·토지이동이력을 모아 공시지가 변동률·연평균 변동률·추세·규제 저촉을 분석합니다. pnu(19자리) 또는 address 중 하나가 필요하며, 분석 블록에 변동률·추세가 담깁니다. |
 | [건축물대장 조회](features/bldrgst/README.md) | `app.apick/bldrgst` | 1 | Look up a Korean building register by parcel number or lot address. PNU 또는 시군구·법정동·번지로 표제부·총괄표제부·기본개요·층별개요·전유부·전유공용면적·주택가격·오수정화시설·부속지번·지역지구구역을 조회합니다. PNU(19자리) 또는 sigunguCd·bjdongCd 중 하나가 필요합니다. |
 | [법원 경매 사건 조회](features/tool-court-auction/README.md) | `app.apick/tool-court-auction` | 1 | 법원 경매 사건번호와 법원(이름·코드)으로 사건 기본정보·매각기일·감정평가액·최저매각가격·진행상태를 조회합니다. 사건이 없으면 오류가 아니라 result 0·count 0 으로 응답하며, 정상 조회로 과금됩니다. |
-| [법원 경매 신규·변경 피드](features/court-auction-changes/README.md) | `app.apick/court-auction-changes` | 1 | 지정한 시각(since) 이후 새로 올라오거나 매각기일·최저매각가격·매각결과가 바뀐 법원 경매 물건을 변경 기록 순서로 받습니다. 다음 호출은 응답의 next_cursor 를 보내면 중복·누락이 없습니다. 한 번에 최대 500건(limit)이며 변경이 없으면 빈 목록으로 응답하고 정상 조회로 과금됩니다. 매각·유찰 결과는 매각기일 다음날부터 최대 7일 동안만 제공됩니다. 정보 제공: 대한민국법원 법원경매정보. |
+| [법원 경매 신규·변경 피드](features/court-auction-changes/README.md) | `app.apick/court-auction-changes` | 1 | 지정한 시각(since) 이후 새로 올라오거나 매각기일·최저매각가격·매각결과가 바뀐 법원 경매 물건을 변경 기록 순서로 받습니다. 다음 호출은 응답의 next_cursor 를 보내면 중복·누락이 없습니다. 한 번에 최대 500건(limit)이며 변경이 없으면 빈 목록으로 응답하고 정상 조회로 과금됩니다. 매각·유찰 결과는 매각기일 다음날부터 최대 7일 동안만 제공됩니다. |
 | [법원 경매 AI 분석](features/court-auction-ai/README.md) | `app.apick/court-auction-ai` | 1 | 한 경매 물건의 요약·주목할 점·위험 요인·확인할 일을 구조화해 돌려줍니다. 참고 정보이며 투자 권유가 아닙니다. |
 | [등기·증명서 발급확인](features/registry-doc-verify/README.md) | `app.apick/registry-doc-verify` | 1 | 증명서에 인쇄된 발급확인번호(12자리)로 발급 사실과 증명서 종류·발급일·등기소를 확인합니다. kind: realestate 부동산(기본), corporate 법인, movable 동산·채권담보. 증명서 원문은 돌려주지 않습니다. |
 | [주소·필지 입지 분석](features/geocode/README.md) | `app.apick/geocode` | 1 | 주소를 필지로 확정하고 PNU를 행정구역·지번 구조로 분해해 법정동·지역코드·공시지가 단가·좌표·주소 정규화 여부를 함께 돌려줍니다. addrType: parcel 지번, road 도로명, auto 자동(기본). |
@@ -275,4 +275,4 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [기본증명서 발급 결과](features/get-family-cert-basic/README.md) | `app.apick/get-family-cert-basic` | 1 | req_family_cert_basic의 transactionId로 승인 상태와 기본증명서 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
 | [가족관계증명서 발급 인증 요청](features/req-family-cert-family/README.md) | `app.apick/req-family-cert-family` | 1 | 가족관계증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_family에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
 | [가족관계증명서 발급 결과](features/get-family-cert-family/README.md) | `app.apick/get-family-cert-family` | 1 | req_family_cert_family의 transactionId로 승인 상태와 가족관계증명서 발급 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 최초 결과 반환 시 과금되며 유효기간 내 재조회는 무료입니다. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
-| [혼인관계증명서 발급 인증 요청](features/req-family-cert-marriage/README.md) | `app.apick/req-family-cert-marriage` | 1 | 혼인관계증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_marriage에 transactionId를 
+| [혼인관계증명서 발급 인증 요청](features/req-family-cert-marriage/README.md) | `app.apick/req-family-cert-marriage` | 1 | 혼인관계증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert

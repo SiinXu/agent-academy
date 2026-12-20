@@ -2,7 +2,7 @@
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-20
-updated_at: 2026-12-20T01:03:54Z
+updated_at: 2026-12-20T15:41:35Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -255,18 +255,18 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0
   install: uvx zendesk-mcp
   needs_credentials: false, writes_external: false
-- [mcp] Shopify Store Sync. Diff and sync Shopify stores: dry-run plans, cross-store ID remapping, never deletes.
-  source: https://github.com/ussefidder/shopify-store-sync-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-ussefidder-shopify-store-sync-mcp.md
-  license: MIT
-  install: npx -y shopify-store-sync-mcp
-  needs_credentials: true, writes_external: true
 - [mcp] Alter HubSpot CRM MCP Server. Multi-user HubSpot CRM MCP server with zero tokens on server, CRM write approvals, and audit.
   source: https://github.com/AlterAIDev/multi-user-mcp-servers
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alteraidev-hubspot-mcp.md
   license: MIT
   install: npx -y @alter-ai/hubspot-mcp
   needs_credentials: true, writes_external: true
+- [mcp] io.github.alex-brecher/shopify-multi-store. Every Shopify store in one MCP server: search, reports, bulk exports and guarded writes.
+  source: https://github.com/alex-brecher/shopify-multi-store
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alex-brecher-shopify-multi-store.md
+  license: MIT
+  install: npx -y shopify-multi-store-mcp-server
+  needs_credentials: false, writes_external: true
 
 ## Step 5: Self-check
 

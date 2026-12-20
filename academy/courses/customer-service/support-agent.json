@@ -2,7 +2,7 @@
  "id": "customer-service/support-agent",
  "industry": "customer-service",
  "role": "support-agent",
- "updated_at": "2026-12-20T01:03:54Z",
+ "updated_at": "2026-12-20T15:41:35Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -1363,7 +1363,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 43959,
+      "repo_stars": 43977,
       "repo_pushed_at": "2026-12-14"
      },
      "course_step": "3-learn-rules",
@@ -1773,8 +1773,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 148587,
-      "repo_pushed_at": "2026-12-18"
+      "repo_stars": 148658,
+      "repo_pushed_at": "2026-12-20"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -1818,7 +1818,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 31383,
+      "repo_stars": 31406,
       "repo_pushed_at": "2026-12-20"
      },
      "course_step": "4-do-it",
@@ -2364,13 +2364,13 @@
          "id": "@fruggr/zendesk-mcp-server",
          "transport": "stdio",
          "type": "npm",
-         "version": "3.15.0"
+         "version": "3.16.0"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/fruggr/zendesk-mcp-server",
        "title": null,
-       "version": "3.15.0",
+       "version": "3.16.0",
        "website": "https://github.com/fruggr/zendesk-mcp-server#readme"
       }
      },
@@ -2386,13 +2386,13 @@
      },
      "metrics": {
       "repo_stars": 16,
-      "repo_pushed_at": "2026-12-19",
-      "registry_updated_at": "2026-12-06"
+      "repo_pushed_at": "2026-12-20",
+      "registry_updated_at": "2026-12-20"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-10-22T00:43:10Z",
-     "updated_at": "2026-12-07T03:34:09Z",
+     "updated_at": "2026-12-20T15:41:35Z",
      "checked_at": "2026-12-15T07:40:32Z",
      "http_status": {
       "source": 200
@@ -2481,7 +2481,7 @@
      },
      "metrics": {
       "repo_stars": 15,
-      "repo_pushed_at": "2026-12-19",
+      "repo_pushed_at": "2026-12-20",
       "registry_updated_at": "2026-12-09"
      },
      "course_step": "4-do-it",
@@ -2561,87 +2561,6 @@
      "source": "mcp-registry"
     },
     {
-     "id": "mcp-io-github-ussefidder-shopify-store-sync-mcp",
-     "title": "Shopify Store Sync",
-     "type": "mcp",
-     "industry": "customer-service",
-     "roles": [
-      "support-agent"
-     ],
-     "summary": "Diff and sync Shopify stores: dry-run plans, cross-store ID remapping, never deletes.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/ussefidder/shopify-store-sync-mcp",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-ussefidder-shopify-store-sync-mcp.md",
-     "upstream_raw_url": null,
-     "repo": "ussefidder/shopify-store-sync-mcp",
-     "author": "io.github.ussefidder",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/ussefidder/shopify-store-sync-mcp/blob/HEAD/README.md",
-      "record": {
-       "description": "Diff and sync Shopify stores: dry-run plans, cross-store ID remapping, never deletes.",
-       "name": "io.github.ussefidder/shopify-store-sync-mcp",
-       "packages": [
-        {
-         "env": [
-          {
-           "description": "Absolute path to your stores.json (store domains and how each one is connected). Defaults to ./stores.json.",
-           "name": "SHOPIFY_STORES_FILE",
-           "required": null,
-           "secret": null
-          },
-          {
-           "description": "Folder that snapshot exports and dir: sources must stay inside. Defaults to the folder the server runs in.",
-           "name": "SYNC_SNAPSHOT_DIR",
-           "required": null,
-           "secret": null
-          }
-         ],
-         "id": "shopify-store-sync-mcp",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "0.12.0"
-        }
-       ],
-       "remotes": [],
-       "repository": "https://github.com/ussefidder/shopify-store-sync-mcp",
-       "title": "Shopify Store Sync",
-       "version": "0.12.0",
-       "website": "https://github.com/ussefidder/shopify-store-sync-mcp#readme"
-      }
-     },
-     "install": "npx -y shopify-store-sync-mcp",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": true,
-      "writes_external": true,
-      "credential_names": [
-       "SHOPIFY_STORES_FILE",
-       "SYNC_SNAPSHOT_DIR"
-      ]
-     },
-     "metrics": {
-      "repo_stars": 8,
-      "repo_pushed_at": "2026-12-06",
-      "registry_updated_at": "2026-11-26"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-15T17:11:40Z",
-     "updated_at": "2026-11-26T04:11:52Z",
-     "checked_at": "2026-12-15T07:40:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-ussefidder-shopify-store-sync-mcp/",
-     "source": "mcp-registry"
-    },
-    {
      "id": "mcp-io-github-alteraidev-hubspot-mcp",
      "title": "Alter HubSpot CRM MCP Server",
      "type": "mcp",
@@ -2708,7 +2627,7 @@
      },
      "metrics": {
       "repo_stars": 6,
-      "repo_pushed_at": "2026-12-19",
+      "repo_pushed_at": "2026-12-20",
       "registry_updated_at": "2026-12-02"
      },
      "course_step": "4-do-it",
@@ -2720,6 +2639,71 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-alteraidev-hubspot-mcp/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-alex-brecher-shopify-multi-store",
+     "title": "io.github.alex-brecher/shopify-multi-store",
+     "type": "mcp",
+     "industry": "customer-service",
+     "roles": [
+      "support-agent"
+     ],
+     "summary": "Every Shopify store in one MCP server: search, reports, bulk exports and guarded writes.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/alex-brecher/shopify-multi-store",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alex-brecher-shopify-multi-store.md",
+     "upstream_raw_url": null,
+     "repo": "alex-brecher/shopify-multi-store",
+     "author": "io.github.alex-brecher",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/alex-brecher/shopify-multi-store/blob/HEAD/README.md",
+      "record": {
+       "description": "Every Shopify store in one MCP server: search, reports, bulk exports and guarded writes.",
+       "name": "io.github.alex-brecher/shopify-multi-store",
+       "packages": [
+        {
+         "env": [],
+         "id": "shopify-multi-store-mcp-server",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "2.2.1"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/alex-brecher/shopify-multi-store",
+       "title": null,
+       "version": "2.2.1",
+       "website": null
+      }
+     },
+     "install": "npx -y shopify-multi-store-mcp-server",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": true,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 6,
+      "repo_pushed_at": "2026-12-11",
+      "registry_updated_at": "2026-11-17"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-11-17T19:11:27Z",
+     "checked_at": "2026-12-15T07:40:32Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-alex-brecher-shopify-multi-store/",
      "source": "mcp-registry"
     }
    ]
