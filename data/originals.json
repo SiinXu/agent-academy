@@ -8711,6 +8711,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.b2bprofileapi/b2b-shopify-merchant-company-profile-mcp&version=latest"
 },
+"mcp-com-bahatechsoftware-omni-shopify-supplier-catalog-csv-mapper": {
+"file": "data/originals/mcp-com-bahatechsoftware-omni-shopify-supplier-catalog-csv-mapper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "100% Rust Shopify & supplier storefront catalog to import-ready CSV & margin MCP server.",
+"name": "com.bahatechsoftware.omni/shopify-supplier-catalog-csv-mapper",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://bahatech--shopify-supplier-catalog-csv-mapper.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/Bahadirtash/shopify-supplier-catalog-csv-mapper",
+"title": "Shopify Storefront to CSV & Margin Mapper",
+"version": "1.0.0",
+"website": "https://apify.com/bahatech/shopify-supplier-catalog-csv-mapper"
+},
+"truncated": false,
+"url": "https://github.com/Bahadirtash/shopify-supplier-catalog-csv-mapper/blob/HEAD/README.md"
+},
 "mcp-com-beehiiv-beehiiv": {
 "file": "data/originals/mcp-com-beehiiv-beehiiv.md",
 "kind": "full",
@@ -9123,11 +9147,12 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafluxor/seo&version=latest"
 },
 "mcp-com-datafortok-tiktok": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-com-datafortok-tiktok.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
-"description": "TikTok MCP server by datafortok.com: public TikTok profiles and videos as JSON for AI agents.",
+"description": "TikTok profiles, profile videos and videos for AI agents, with a spending cap you can set per key.",
 "name": "com.datafortok/tiktok",
 "packages": [],
 "remotes": [
@@ -9139,12 +9164,13 @@
 "url": "https://api.datafortok.com/mcp"
 }
 ],
-"repository": null,
-"title": "DataForTok TikTok MCP server",
-"version": "1.0.1",
+"repository": "https://github.com/DataForTok/tiktok-mcp",
+"title": "DataForTok TikTok MCP server (datafortok.com)",
+"version": "1.0.3",
 "website": "https://datafortok.com"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafortok/tiktok&version=latest"
+"truncated": false,
+"url": "https://github.com/DataForTok/tiktok-mcp/blob/HEAD/README.md"
 },
 "mcp-com-deepseoanalysis-seo-audit": {
 "kind": "excerpt",
@@ -11467,9 +11493,10 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.scraptik/tiktok&version=latest"
 },
 "mcp-com-searchviu-seo-geo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-com-searchviu-seo-geo.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
 "description": "Google algorithm updates, Bing and AI search updates since 2003, with impact ratings and sources.",
 "name": "com.searchviu/seo-geo",
@@ -11481,12 +11508,13 @@
 "url": "https://mcp.searchviu.com/mcp"
 }
 ],
-"repository": null,
+"repository": "https://github.com/VIU-one/search-ai-updates",
 "title": "searchVIU SEO & GEO MCP",
-"version": "1.0.1",
-"website": "https://www.searchviu.com/en/search-ai-updates/"
+"version": "1.0.2",
+"website": "https://www.searchviu.com/en/seo-geo-mcp/"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.searchviu/seo-geo&version=latest"
+"truncated": false,
+"url": "https://github.com/VIU-one/search-ai-updates/blob/HEAD/README.md"
 },
 "mcp-com-shadcndesign-manager-ds-manager": {
 "kind": "excerpt",
@@ -14024,7 +14052,7 @@
 "id": "@cesteral/tiktok-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.6.0"
+"version": "5.0.0"
 }
 ],
 "remotes": [
@@ -14036,7 +14064,7 @@
 ],
 "repository": "https://github.com/cesteral/mcp-open-advertising",
 "title": "TikTok Ads MCP Server",
-"version": "4.6.0",
+"version": "5.0.0",
 "website": null
 },
 "truncated": false,
@@ -16559,7 +16587,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Read and edit Figma files from any MCP agent through a Figma plugin, a session per file, no relay",
+"description": "Let any AI agent read and edit your Figma designs, through a Figma plugin",
 "name": "io.github.mishafyi/openfigma-mcp",
 "packages": [
 {
@@ -16567,13 +16595,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.6.0"
+"version": "0.6.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.6.0",
+"version": "0.6.1",
 "website": null
 },
 "truncated": false,
@@ -18106,10 +18134,9 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp&version=latest"
 },
 "mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp": {
-"file": "data/originals/mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Offline Shopify support ticket triage, policy reply drafter & SLA/BPO deflection auditor.",
 "name": "io.github.qordjr2037-ctrl/shopify-support-triage-mcp",
@@ -18128,8 +18155,7 @@
 "version": "1.0.0",
 "website": null
 },
-"truncated": false,
-"url": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.qordjr2037-ctrl/shopify-support-triage-mcp&version=latest"
 },
 "mcp-io-github-radarbg-shopify-app-store": {
 "kind": "excerpt",
@@ -19179,32 +19205,6 @@
 },
 "truncated": false,
 "url": "https://github.com/workingmodel/figma-vector-mcp/blob/HEAD/README.md"
-},
-"mcp-io-github-wulfcare-shopify-app-reviews": {
-"file": "data/originals/mcp-io-github-wulfcare-shopify-app-reviews.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Every review of any Shopify App Store app: stars, text, date, merchant store, replies.",
-"name": "io.github.wulfcare/shopify-app-reviews",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=wulfcare/shopify-app-store-reviews-scraper"
-}
-],
-"repository": "https://github.com/wulfcare/scrapers",
-"title": "Shopify App Store Reviews",
-"version": "1.0.0",
-"website": "https://github.com/wulfcare/scrapers"
-},
-"truncated": false,
-"url": "https://github.com/wulfcare/scrapers/blob/HEAD/README.md"
 },
 "mcp-io-github-xpaysh-marketing": {
 "file": "data/originals/mcp-io-github-xpaysh-marketing.md",
@@ -32252,6 +32252,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-dek2hud-glassy-space-sphere": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-dgbcars-eraser-and-broom-clear": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

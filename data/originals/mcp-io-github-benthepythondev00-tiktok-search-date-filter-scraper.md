@@ -768,7 +768,67 @@ https://mcp.apify.com/?tools=benthepythondev/openaire-research-scraper
 
 - [OpenAIRE Research Scraper - Publications and Datasets](https://apify.com/benthepythondev/openaire-research-scraper)
 
+### E-commerce Price Monitor: Amazon, eBay & Shopify
+
+Amazon, eBay and Shopify product prices as JSON: title, price, currency, stock, brand.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/ecommerce-price-monitor
+```
+
+- [💰 E-commerce Price Monitor - Amazon, eBay & Shopify](https://apify.com/benthepythondev/ecommerce-price-monitor)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
+
+### USDA FoodData Scraper: Nutrition & Branded Foods
+
+Search USDA FoodData Central: food IDs, descriptions, brands, ingredients, categories, nutrients.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/usda-fooddata-scraper
+```
+
+- [USDA FoodData Scraper - Nutrition and Branded Foods](https://apify.com/benthepythondev/usda-fooddata-scraper)
+
+### Inmuebles24 Scraper: Mexico Real Estate Listings
+
+Inmuebles24 Mexico property listings: price, area, rooms, coordinates, agency phone.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/inmuebles24-scraper
+```
+
+- [Inmuebles24 Scraper - Mexico Real Estate](https://apify.com/benthepythondev/inmuebles24-scraper)
+
+### Arbeitnow EU Jobs Scraper: Tech & Remote Jobs
+
+Arbeitnow EU jobs as JSON: title, company, location, remote flag, tags, description and apply URL.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/eu-jobs-intelligence
+```
+
+- [🇪🇺 Arbeitnow EU Jobs Scraper - Tech & Remote Jobs](https://apify.com/benthepythondev/eu-jobs-intelligence)
+
+### CISA Cyber Advisories Scraper: Cybersecurity & ICS Advisories
+
+CISA cybersecurity advisories as JSON: title, url, description, published_at, guid and source.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/cisa-cyber-advisories-scraper
+```
+
+- [CISA Cyber Advisories Scraper](https://apify.com/benthepythondev/cisa-cyber-advisories-scraper)
+
+### Lamudi Property Scraper - Philippines Real Estate
+
+Scrape Lamudi Philippines property listings: price, beds, area, coordinates, agency phone.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
+```
+
+- [Lamudi Property Scraper - Philippines Real Estate](https://apify.com/benthepythondev/lamudi-property-scraper)
 
 ## Hosted servers
 
@@ -776,7 +836,7 @@ Eleven hosted servers run on our side behind [MCPize](https://mcpize.com), which
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
-SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok, Instagram and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates across 19 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
+SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok, Instagram and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates across 18 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
 
 ```
 https://socialblade-creator-stats.mcpize.run/mcp
@@ -792,7 +852,7 @@ https://ad-library-intelligence.mcpize.run/mcp
 
 ### [Business Data: Open Data, Crypto & Startups](https://mcpize.com/mcp/business-open-data-crypto)
 
-Crypto prices, Bitcoin stats, FX, gov open data & startups. 19 tools, $0.01 x402 or Free 100/mo.
+Crypto, Bitcoin, FX, open data, startups & SourceForge software. 19 tools, $0.01 x402.
 
 ```
 https://business-open-data-crypto.mcpize.run/mcp

@@ -1,8 +1,8 @@
 ---
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-19
-updated_at: 2026-12-19T15:28:28Z
+version: 2026-12-20
+updated_at: 2026-12-20T01:03:54Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -307,6 +307,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://tools.roasexpert.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] searchVIU SEO & GEO MCP. Google algorithm updates, Bing and AI search updates since 2003, with impact ratings and sources.
+  source: https://github.com/VIU-one/search-ai-updates
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-searchviu-seo-geo.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.searchviu.com/mcp
+  needs_credentials: true, writes_external: true
 - [mcp] SEO Audit. Find what to fix on a public website, for search engines and for AI answers.
   source: https://github.com/openkrill-labs/agent-tools-plugins
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-openkrill-seo-audit.md
@@ -324,12 +330,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getseopen-seopen.md
   license: MIT
   install: remote (streamable-http): https://app.getseopen.com/api/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] TikTok Scraper (Apify) – videos, profiles, comments, transcripts. TikTok videos, profiles, hashtags, search, comments and followers as JSON. No login. $0.35/1k videos
-  source: https://github.com/harshmaur/apify-tiktok-scraper
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-harshmaur-tiktok-scraper.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.apify.com/?tools=harshmaur/tiktok-scraper
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
