@@ -1,8 +1,8 @@
 ---
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-20
-updated_at: 2026-12-20T15:41:35Z
+version: 2026-12-21
+updated_at: 2026-12-21T01:19:43Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -247,6 +247,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mambalabsdev/mcp-newsletter-sponsor-tracker
   needs_credentials: true, writes_external: false
+- [mcp] Email Campaign Preflight Studio. Compare email campaign variants and produce reproducible preflight reports.
+  source: https://github.com/gptenv/email-campaign-preflight-studio
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-gptenv-email-campaign-preflight-studio.md
+  license: MIT
+  install: remote (streamable-http): https://email-campaign-preflight-studio.pages.dev/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Email Marketing. Send personalized email campaigns from your Gmail: templates, contacts, Sheets, follow-ups, stats
   source: https://marketing.email/ai-agents
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -267,12 +273,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/teamsincetoday/newsletter-commerce-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y newsletter-commerce-mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Klaviyo (Unofficial). Unofficial Klaviyo MCP Pack — wraps the Klaviyo API for email marketing
-  source: https://github.com/pipeworx-io/mcp-klaviyo
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-klaviyo.md
-  license: MIT
-  install: npx -y @pipeworx/mcp-klaviyo
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

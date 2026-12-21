@@ -171,7 +171,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Hostaway](servers/hostaway/) | vacation-rental | 32 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 25 | API token | [servers/atera/](servers/atera/) |
-| [Beds24](servers/beds24/) | vacation-rental | 23 | API token | [servers/beds24/](servers/beds24/) |
+| [Beds24](servers/beds24/) | vacation-rental | 26 | API token | [servers/beds24/](servers/beds24/) |
 | [Booqable](servers/booqable/) | ecommerce | 31 | API token | [servers/booqable/](servers/booqable/) |
 | [Boulevard](servers/boulevard/) | scheduling | 25 | API token | [servers/boulevard/](servers/boulevard/) |
 | [bunny.net](servers/bunny-net/) | devtools | 35 | API token | [servers/bunny-net/](servers/bunny-net/) |

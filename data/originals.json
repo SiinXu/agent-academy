@@ -10473,13 +10473,13 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.9.1"
+"version": "3.9.2"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "3.9.1",
+"version": "3.9.2",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
@@ -14132,12 +14132,12 @@
 "Authorization"
 ],
 "type": "streamable-http",
-"url": "https://cetus--shopify-store-leads-scraper.apify.actor/mcp"
+"url": "https://mcp.cetuslab.workers.dev/shopify-store-leads-mcp/mcp"
 }
 ],
 "repository": "https://github.com/Cetus-Lab/mcp-servers",
 "title": "Shopify Store Leads, Apps, Ad Pixels & Products MCP",
-"version": "1.0.1",
+"version": "1.0.2",
 "website": "https://apify.com/cetus/shopify-store-leads-scraper"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Cetus-Lab/shopify-store-leads-mcp&version=latest"
@@ -15244,6 +15244,30 @@
 },
 "truncated": false,
 "url": "https://github.com/GLips/Figma-Context-MCP/blob/HEAD/README.md"
+},
+"mcp-io-github-gptenv-email-campaign-preflight-studio": {
+"file": "data/originals/mcp-io-github-gptenv-email-campaign-preflight-studio.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Compare email campaign variants and produce reproducible preflight reports.",
+"name": "io.github.gptenv/email-campaign-preflight-studio",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://email-campaign-preflight-studio.pages.dev/mcp"
+}
+],
+"repository": "https://github.com/gptenv/email-campaign-preflight-studio",
+"title": "Email Campaign Preflight Studio",
+"version": "1.0.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/gptenv/email-campaign-preflight-studio/blob/HEAD/README.md"
 },
 "mcp-io-github-h-ibaldo-ibaldo-icons": {
 "file": "data/originals/mcp-io-github-h-ibaldo-ibaldo-icons.md",
@@ -17222,13 +17246,13 @@
 "id": "@neschadin/sendgrid-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.0.3"
+"version": "3.1.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/Neschadin/sendgrid-mcp",
 "title": "SendGrid Transactional",
-"version": "3.0.3",
+"version": "3.1.0",
 "website": null
 },
 "truncated": false,
@@ -19542,6 +19566,28 @@
 },
 "truncated": false,
 "url": "https://github.com/tehprof/support-mcp/blob/HEAD/README.md"
+},
+"mcp-marketing-jens-ki-newsletter": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Volltextsuche im deutschsprachigen KI-Newsletter: über 200 Ausgaben zu KI im Marketing und Alltag.",
+"name": "marketing.jens/ki-newsletter",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://jens.marketing/mcp"
+}
+],
+"repository": null,
+"title": "KI-Newsletter von Jens Polomski",
+"version": "1.0.0",
+"website": "https://jens.marketing/ki-newsletter/mcp/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=marketing.jens/ki-newsletter&version=latest"
 },
 "mcp-marketing-levered-levered": {
 "kind": "excerpt",
@@ -30394,6 +30440,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-6k2s8wq-hairline-isometric-icon-library": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-6k8jkg4-spider-man-crt-loaders": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
