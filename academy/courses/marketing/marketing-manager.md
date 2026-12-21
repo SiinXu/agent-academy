@@ -2,7 +2,7 @@
 name: marketing-marketing-manager
 description: Agent Academy course for Marketing manager (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-21
-updated_at: 2026-12-21T01:19:43Z
+updated_at: 2026-12-21T19:49:32Z
 source: https://academy.incidental.site/courses/marketing/marketing-manager/
 ---
 

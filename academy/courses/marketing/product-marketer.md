@@ -2,7 +2,7 @@
 name: marketing-product-marketer
 description: Agent Academy course for Product marketing (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-21
-updated_at: 2026-12-21T01:19:43Z
+updated_at: 2026-12-21T19:49:32Z
 source: https://academy.incidental.site/courses/marketing/product-marketer/
 ---
 
@@ -149,11 +149,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://pom-data-api.pomlabs.workers.dev/mcp/semrush
   needs_credentials: true, writes_external: false
-- [case] ai_email_gtm_outreach_agent. An end-to-end, multi-agent Streamlit app that automates B2B outreach using GPT-5 and Exa. It discovers relevant companies, finds the right contacts (Founder's Office, GTM/Sales leadership, Partnerships/BD, Product Market
-  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-ai-email-gtm-outreach-ag.md
-  license: Apache-2.0
-  needs_credentials: false, writes_external: false
+- [mcp] The UGC Boy: UGC Marketing Tools. Estimate creator quotes and script runtime, model campaigns, format briefs, and review UGC offers.
+  source: https://theugcboy.com/ugc-marketing-mcp/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://theugcboy.com/api/ugc-mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

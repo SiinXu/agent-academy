@@ -2,7 +2,7 @@
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-21
-updated_at: 2026-12-21T01:19:43Z
+updated_at: 2026-12-21T19:49:32Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -121,11 +121,6 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add coreyhaines31/marketingskills --skill video
   needs_credentials: false, writes_external: false
-- [system-prompt] content-quality-editor. Use this agent before publishing any AI-generated content — blog posts, READMEs, release notes, commit messages, PR descriptions, documentation, or social posts. Strips AI writing patterns using unslop, then performs a f
-  source: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/content-quality-editor.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/voltagent-awesome-claude-code-subagents-categories-08-business-product-content-quality-edi.md
-  license: MIT
-  needs_credentials: false, writes_external: false
 - [system-prompt] Comprehensive Digital Marketing Strategy for Fashion Brand. Develop a digital marketing strategy for a fashion brand targeting young women, incorporating content creation, short videos, live streaming, and AI-model integration.
   source: https://prompts.chat/prompts/cmjpusher000elj04qoply1t3_comprehensive-digital-marketing-strategy-for-fashion-brand
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-comprehensive-digital-marketing-strategy-for-fashion-brand.md
@@ -225,6 +220,11 @@ Read the required skills, prompts and standards in order.
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-generation.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
+- [system-prompt] Video scenario. TASK: Creative Concept & Full Script for a Corporate Christmas Gift Campaign
+  source: https://prompts.chat/prompts/cmwkw1lv20001jw08dyl9es80_video-scenario
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-scenario.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
 
 ## Step 4: Do it
 
@@ -255,11 +255,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://groundedkit.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] Velora Influencer Marketing. Manage Velora influencer campaigns and creator data from AI agents.
-  source: https://myvelora.top/mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://myvelora.top/api/v1/mcp
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

@@ -2,7 +2,7 @@
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-21
-updated_at: 2026-12-21T01:19:43Z
+updated_at: 2026-12-21T19:49:32Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -204,69 +204,64 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-voice-ai-agents-customer-support-voice-agent.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
-- [case] Customer Service. from __future__ import annotations as _annotations
-  source: https://github.com/openai/openai-agents-python/tree/main/examples/customer_service
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/openai-openai-agents-python-examples-customer-service-main-py.md
+- [mcp] Jitbit Helpdesk. MCP server for Jitbit Helpdesk: search, list, read, and reply to support tickets from AI assistants.
+  source: https://github.com/jitbit/jitbit-helpdesk-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-jitbit-jitbit-helpdesk.md
   license: MIT
-  needs_credentials: false, writes_external: false
-- [mcp] io.github.codespar/mcp-shopify. MCP server for Shopify — Admin REST API (orders, products, customers, inventory, fulfillments)
-  source: https://github.com/codespar/mcp-dev-latam
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-codespar-mcp-shopify.md
-  license: MIT
-  install: npx -y @codespar/mcp-shopify
-  needs_credentials: true, writes_external: false
-- [mcp] HubSpot MCP. Every HubSpot Sales Hub feature, plus offline cross-object queries, property-change-history
-  source: https://github.com/Servosity/msp-skills
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-servosity-hubspot-mcp.md
-  license: Apache-2.0
-  needs_credentials: true, writes_external: false
-- [mcp] com.mcparmory/shopify-admin. Manage products, orders, customers, inventory, and store configuration
-  source: https://github.com/mcparmory/registry
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mcparmory-shopify-admin.md
-  license: MIT
-  install: uvx mcparmory-shopify-admin
-  needs_credentials: false, writes_external: true
-- [mcp] io.github.MuhammadTalhaMT/intercom. Relays messages between two Claude Code sessions on different machines using the Channels API
-  source: https://github.com/MuhammadTalhaMT/claude-intercom
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-muhammadtalhamt-intercom.md
-  license: MIT
-  install: npx -y claude-intercom
-  needs_credentials: true, writes_external: false
-- [mcp] cob-shopify-mcp. Run a Shopify store from any MCP client: products, orders, customers, stock and analytics.
-  source: https://github.com/callobuzz/cob-shopify-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-callobuzz-cob-shopify-mcp.md
-  license: MIT
-  install: npx -y cob-shopify-mcp
-  needs_credentials: true, writes_external: false
-- [mcp] io.github.fruggr/zendesk-mcp-server. Draft, translate and update Help Center articles and manage Zendesk tickets from your AI assistant.
-  source: https://github.com/fruggr/zendesk-mcp-server
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-fruggr-zendesk-mcp-server.md
-  license: MIT
-  install: npx -y @fruggr/zendesk-mcp-server
+  install: npx -y jitbit-helpdesk-mcp
   needs_credentials: true, writes_external: true
-- [mcp] Zendesk. Zendesk MCP server for Model Context Protocol hosts
-  source: https://github.com/mindstone/mcp-servers
-  license: NOASSERTION
-  install: npx -y @mindstone/mcp-server-zendesk
+- [mcp] AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP. Walmart, Shopee, TikTok Shop, Shopify & WooCommerce live product & pricing MCP (x402 USDC or key).
+  source: https://agentapigate.ai
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.agentapigate.ai/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.michaelrice/zendesk-mcp. Zendesk MCP server for Claude Code and other MCP clients
-  source: https://github.com/michaelrice/zendesk-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-michaelrice-zendesk-mcp.md
-  license: Apache-2.0
-  install: uvx zendesk-mcp
-  needs_credentials: false, writes_external: false
-- [mcp] Alter HubSpot CRM MCP Server. Multi-user HubSpot CRM MCP server with zero tokens on server, CRM write approvals, and audit.
-  source: https://github.com/AlterAIDev/multi-user-mcp-servers
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alteraidev-hubspot-mcp.md
+- [mcp] ALFA Live Shopify Store Analyzer & Contact Enricher. Zero-browser Shopify & Plus analyzer: 70+ apps & pixels, live catalog stats & verified emails.
+  source: https://github.com/ivmalinov/alfa-mcp-data-actors
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-ivmalinov-live-shopify-store-analyzer-enricher.md
   license: MIT
-  install: npx -y @alter-ai/hubspot-mcp
+  install: remote (streamable-http): https://alfa-project--live-shopify-store-analyzer-enricher.apify.actor/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] BestAppify — Shopify App Store Intelligence. Shopify App Store data for app developers: competitors, reviews, category ranks, GA4, revenue.
+  source: https://bestappify.com/mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://bestappify.app/api/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Cartlark: Shopify & WooCommerce Scraper. Cartlark: products, prices, sale prices and stock from Shopify or WooCommerce stores, with alerts.
+  source: https://cybermaxtools.com/store/cartlark-shopify-scraper/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.apify.com/?tools=cybermax/shopify-scraper&via=mcp-registry
+  needs_credentials: true, writes_external: false
+- [mcp] Chatwoot MCP Server and API by Cotlet. Chatwoot customer support inbox MCP server: list conversations, reply to conversation.
+  source: https://cotlet.dev/integrations/chatwoot-api-mcp-server
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://cotlet.dev/mcp/v1/chatwoot/connect
   needs_credentials: true, writes_external: true
-- [mcp] io.github.alex-brecher/shopify-multi-store. Every Shopify store in one MCP server: search, reports, bulk exports and guarded writes.
-  source: https://github.com/alex-brecher/shopify-multi-store
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alex-brecher-shopify-multi-store.md
+- [mcp] com.b2bprofileapi/b2b-shopify-merchant-company-profile-mcp. B2B e-commerce & SaaS company profile, headcount, tech stack & leadership enrichment API.
+  source: https://b2bprofileapi.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.b2bprofileapi.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] com.mambabuilt/mcp-shopify-app-store-chrome-web-store-listings. Shopify apps and Chrome extensions with their developer website and domain.
+  source: https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-shopify-app-store-chrome-web-store-listings.md
   license: MIT
-  install: npx -y shopify-multi-store-mcp-server
-  needs_credentials: false, writes_external: true
+  install: npx -y @mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings
+  needs_credentials: true, writes_external: false
+- [mcp] com.shopdataapi/amazon-product-walmart-shopify-mcp. E-commerce product catalog, pricing, reviews & search API across major retail marketplaces.
+  source: https://shopdataapi.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.shopdataapi.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] crisp.photos. Before/after comparison GIFs from two image URLs, by crisp.photos, the free browser photo upscaler
+  source: https://crisp.photos
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://crisp.photos/api/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Dixa Migration (ClonePartner Express). Move tickets into Dixa from Zendesk, Freshdesk, Intercom and 13 more. Free sample first.
+  source: https://dixa.clonepartner.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://dixa.clonepartner.com/mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

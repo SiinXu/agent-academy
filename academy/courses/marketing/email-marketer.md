@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-21
-updated_at: 2026-12-21T01:19:43Z
+updated_at: 2026-12-21T19:49:32Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -197,24 +197,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0
   install: see README; needs Mailchimp API key; can SEND campaigns (write access)
   needs_credentials: true, writes_external: true
-- [mcp] SendGrid MCP Server. MCP server for SendGrid's v3 API: email marketing, transactional mail, templates, and analytics.
-  source: https://github.com/deyikong/sendgrid-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-deyikong-sendgrid-mcp.md
-  license: ISC
-  install: npx -y sendgrid-mcp
-  needs_credentials: true, writes_external: true
-- [mcp] beehiiv. Manage beehiiv newsletters, posts, podcasts, community, subscribers, and analytics.
-  source: https://github.com/beehiiv/agents
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-beehiiv-beehiiv.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.beehiiv.com/mcp
-  needs_credentials: true, writes_external: true
-- [mcp] SendGrid Transactional. SendGrid transactional email: preflight send, templates, and delivery diagnostics.
-  source: https://github.com/Neschadin/sendgrid-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-neschadin-sendgrid-mcp.md
-  license: MIT
-  install: npx -y @neschadin/sendgrid-mcp
-  needs_credentials: true, writes_external: true
 - [mcp] Brevo API Gateway. Brevo email API gateway: read plans, pricing and capabilities. Read-only, no sign-up.
   source: https://brevo-api.eliteaiempire.com/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -273,6 +255,23 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/teamsincetoday/newsletter-commerce-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y newsletter-commerce-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] KI-Newsletter von Jens Polomski. Volltextsuche im deutschsprachigen KI-Newsletter: über 200 Ausgaben zu KI im Marketing und Alltag.
+  source: https://jens.marketing/ki-newsletter/mcp/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://jens.marketing/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Klaviyo (Unofficial). Unofficial Klaviyo MCP Pack — wraps the Klaviyo API for email marketing
+  source: https://github.com/pipeworx-io/mcp-klaviyo
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-klaviyo.md
+  license: MIT
+  install: npx -y @pipeworx/mcp-klaviyo
+  needs_credentials: true, writes_external: false
+- [mcp] Klaviyo MCP. Klaviyo MCP: campaigns, flows, segments, metrics, reports, profiles across many accounts. 24 tools.
+  source: https://github.com/scalably-io/klaviyo-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-scalably-klaviyo-mcp.md
+  license: MIT
+  install: npx -y @scalably-io/klaviyo-mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

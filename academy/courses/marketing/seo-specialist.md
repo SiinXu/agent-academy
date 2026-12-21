@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-21
-updated_at: 2026-12-21T01:19:43Z
+updated_at: 2026-12-21T19:49:32Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -229,10 +229,10 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add wshobson/agents --skill social-evidence-research
   needs_credentials: false, writes_external: false
-- [system-prompt] content-marketer. Use this agent when you need to develop comprehensive content strategies, create SEO-optimized marketing content, or execute multi-channel content campaigns to drive engagement and conversions. Invoke this agent for cont
-  source: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/content-marketer.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/voltagent-awesome-claude-code-subagents-categories-08-business-product-content-marketer.md
-  license: MIT
+- [system-prompt] The Elite SEO Blog Architect & Ghostwriter. A professional framework for writing high-ranking, deeply engaging blog posts. It moves beyond generic AI fluff by structuring the article for maximum readability, natural SEO integration, and unique expert insights that
+  source: https://prompts.chat/prompts/cmlu85d1v0004l804qy5fnq3f_the-elite-seo-blog-architect-ghostwriter
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-the-elite-seo-blog-architect-ghostwriter.md
+  license: CC0-1.0
   needs_credentials: false, writes_external: false
 
 ## Step 4: Do it
@@ -254,82 +254,76 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-email-gtm-reachout-a.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
-- [mcp] HeatmapSEO. Google Maps rank heatmaps, GBP audits, citations, reviews and AI visibility for local SEO agencies.
-  source: https://github.com/BennettBlackCode/heatmapseo
-  license: AGPL-3.0
-  install: remote (streamable-http): https://app.heatmapseo.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] HasData TikTok. Public TikTok profiles, videos, comments, transcripts and search as JSON. No developer account.
-  source: https://github.com/HasData/tiktok-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-hasdata-tiktok.md
-  license: MIT
-  install: npx -y @hasdata/tiktok-mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Local SEO by WorkPods. Audit Google Business Profiles, reviews and Maps rankings, and check a site's NAP and schema.
-  source: https://github.com/WorkPodsAgents/local-seo
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-workpods-local-seo.md
+- [mcp] TikTok Content Research MCP. International TikTok video search and comment samples for content and trend research
+  source: https://github.com/siopenany/just-mcps
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-siopenany-tiktok-content-research-mcp.md
   license: Apache-2.0
-  install: npx -y @workpods/local-seo
-  needs_credentials: false, writes_external: false
-- [mcp] Agency Autopilot. Run client marketing from your AI assistant, or let Autopilot: Google Ads, GA4, SEO, Meta, CRM
-  source: https://github.com/agency-autopilot/agency-mcp-plugin
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.jiyumarketing.com/mcp?src=registry
+  install: npx -y @openanysi/tiktok-content-research-mcp
   needs_credentials: true, writes_external: false
-- [mcp] SEOcrawl AI. SEO MCP server: Search Console, GA4, Crawler and AI visibility across 6 AI engines
-  source: https://github.com/SEOcrawl/seocrawl-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-seocrawl-mcp.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.seocrawl.ai
+- [mcp] AdsLibraryAPI — Meta, Google & TikTok Ad Library JSON MCP. Search live Meta, Facebook, Instagram, Google, and TikTok Ad Library creatives and spend in JSON.
+  source: https://adslibraryapi.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.adslibraryapi.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] AfterLaunch: the growth agent for your product. See what AI search says about your product, keep the record of what shipped, get the next move.
-  source: https://github.com/afterlaunch/mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-afterlaunch-agentic-growth-marketing.md
+- [mcp] AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP. 1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.
+  source: https://github.com/agentapigate-dev/agentapigate-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-agentapigate-global-backlinks-subdomains-seo-intel-mcp.md
   license: MIT
-  install: remote (streamable-http): https://afterlaunch.io/api/mcp
+  install: remote (streamable-http): https://mcp.agentapigate.ai/mcp
   needs_credentials: true, writes_external: false
-- [mcp] CallAI SEO. Live SEO data: Google/Bing SERP, AI Overview sources, keyword difficulty, backlinks, page audits.
-  source: https://github.com/hanshengcc/callai-seo-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-callaiapi-seo.md
-  license: MIT
-  install: remote (streamable-http): https://api.callaiapi.com/mcp
+- [mcp] Ahrefs. Official Ahrefs MCP server. Access SEO data, including backlinks, keywords, and competitor research.
+  source: https://ahrefs.com/mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.ahrefs.com/mcp/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.dingdawg/dingdawg-marketing-agent. AI content generation, SEO audits, campaign planning & social scheduling.
-  source: https://github.com/dingdawg/dingdawg-agent-1
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-dingdawg-dingdawg-marketing-agent.md
-  license: MIT
-  install: npx -y dingdawg-marketing-agent
+- [mcp] AI SEO Crew. AI agents that research, write and publish SEO articles on your website, from your AI assistant.
+  source: https://www.aiseocrew.com/claude
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://www.aiseocrew.com/mcp
+  needs_credentials: true, writes_external: true
+- [mcp] AI SEO Lab Notes: AI crawler check. Check whether ChatGPT, Claude and Perplexity can read a web page, and look up our notes. No sign-in.
+  source: https://aiseolabnotes.com/check/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://aiseolabnotes.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] ROAS Expert free AI SEO audit. Free AI SEO audit, product page check, agent readiness check and site comparison. No key.
-  source: https://github.com/ROAS-Expert/ai-seo-tools
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-roasexpert-tools-seo-audit.md
+- [mcp] AI SEO Tracker. Track brand visibility, citations, prompts & missing sources across ChatGPT, Perplexity, Gemini.
+  source: https://github.com/Illyism/aiseotracker-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-aiseotracker-mcp.md
   license: MIT
-  install: remote (streamable-http): https://tools.roasexpert.com/mcp
+  install: remote (streamable-http): https://aiseotracker.com/api/agent/mcp
   needs_credentials: true, writes_external: false
-- [mcp] SEO Audit. Find what to fix on a public website, for search engines and for AI answers.
-  source: https://github.com/openkrill-labs/agent-tools-plugins
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-openkrill-seo-audit.md
-  license: MIT
-  install: remote (streamable-http): https://seoaudit.openkrill.app/mcp
+- [mcp] AI-SEO Content Brief Generator. Auto-generated SEO content briefs (from our internal SEO engine)
+  source: https://data-seo-brief.eliteaiempire.com/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://data-seo-brief.eliteaiempire.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] SEOmatic. SEO agent: GSC, keywords, local rank tracking, Business Profile, AI visibility, approval-gated fixes
-  source: https://github.com/Minh42/seomatic-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-seomatic-seomatic.md
-  license: MIT
-  install: remote (streamable-http): https://app.seomatic.ai/api/mcp
+- [mcp] ai.openhelm/seo-growth. Autonomous SEO + GEO growth: keyword research, audits, content, AI answer-engine visibility.
+  source: https://openhelm.ai
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.openhelm.ai/seo/mcp
   needs_credentials: true, writes_external: false
-- [mcp] SEOpen. SEO data for agents: Search Console, rankings, site audits, AI visibility, backlinks and fixes.
-  source: https://github.com/SEOpen/seopen-agent
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getseopen-seopen.md
+- [mcp] ai.smithery/lukaskostka99-marketing-miner-mcp. Discover high-impact keyword ideas across Central and Eastern European and English markets. Analyz…
+  source: https://github.com/lukaskostka99/marketing-miner-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-smithery-lukaskostka99-marketing-miner-mcp.md
   license: MIT
-  install: remote (streamable-http): https://app.getseopen.com/api/mcp
+  install: remote (streamable-http): https://server.smithery.ai/@lukaskostka99/marketing-miner-mcp/mcp
   needs_credentials: true, writes_external: false
-- [mcp] TikTok Scraper (Apify) – videos, profiles, comments, transcripts. TikTok videos, profiles, hashtags, search, comments and followers as JSON. No login. $0.35/1k videos
-  source: https://github.com/harshmaur/apify-tiktok-scraper
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-harshmaur-tiktok-scraper.md
+- [mcp] AnotherSEOGuru App. Search Console data, SEO fixes, site audit, ranks, tasks and AI visibility from AnotherSEOGuru App.
+  source: https://anotherseoguru.com/en/platform/mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://app.anotherseoguru.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] API Keg — SEO Web Graph, Backlinks, Keywords & Traffic. Domain authority, backlink graph, keyword volume & difficulty, and website traffic metrics.
+  source: https://github.com/doco-studios/apikeg-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-apikeg-seo-graph.md
   license: MIT
-  install: remote (streamable-http): https://mcp.apify.com/?tools=harshmaur/tiktok-scraper
+  install: remote (streamable-http): https://seo-graph.apikeg.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] APICK 마케팅 채널 사업자 검색. Search Korean businesses that have at least one marketing contact channel (mobile, email,...
+  source: https://github.com/lead788/apick-mcp-servers
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-apick-biz-search-marketing.md
+  license: MIT
+  install: remote (streamable-http): https://apick.app/mcp/biz-search-marketing
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

@@ -198,6 +198,15 @@ omp plugin marketplace add miqdadbadjuber/anti-slop
 omp plugin install antislop@anti-slop
 ```
 
+### Hermes - Plugin
+
+```bash
+hermes plugins install miqdadbadjuber/anti-slop
+hermes plugins enable antislop
+```
+
+Hermes reads the root `plugin.json`, an Agent Plugins manifest, and updates the plugin on its own unless you turn that off.
+
 ### Pi - Package
 
 ```bash
@@ -270,10 +279,10 @@ A folder that goes deeper into one concern, holding a `SKILL.md` with its rules.
 
 ## Roadmap
 
-**v4.1.2** closes two code comment slop gaps in `antislop-code`:
+**v4.1.4** adds the Hermes plugin door:
 
-- **Changelog Comments.** Flags edit-history narration left in source files (`// Added...`, `// Fixed...`, `// NEW:`) that belongs in commit messages rather than code (R-31).
-- **Excuse Comments.** Flags conversational shortcut comments (`// In a real production app...`, `// Simplified for brevity`) and replaces them with a specific `// TODO:` or removes them while keeping executable code untouched (R-31).
+- **The plugin.** The root `plugin.json` is now an Agent Plugins 1.0.0 manifest, so `hermes plugins install miqdadbadjuber/anti-slop` loads all seven skills from this repository, and Hermes keeps them updated on its own. The installer also names an installed Hermes plugin copy when `--update` runs.
+- **Antigravity unchanged.** Its manifest moves to `.antigravity-plugin/plugin.json`, the location Antigravity reads first in a repository that serves several agents, so it keeps loading `skills/` and `rules/` as before.
 
 Every earlier release, and what comes next, is in [ROADMAP.md](ROADMAP.md).
 
