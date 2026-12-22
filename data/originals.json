@@ -8666,7 +8666,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Domain authority, backlink graph, keyword volume & difficulty, and website traffic metrics.",
+"description": "Modelled estimates of domain authority, traffic and keywords, plus links from Wikimedia sites.",
 "name": "com.apikeg/seo-graph",
 "packages": [],
 "remotes": [
@@ -8677,8 +8677,8 @@
 }
 ],
 "repository": "https://github.com/doco-studios/apikeg-mcp",
-"title": "API Keg — SEO Web Graph, Backlinks, Keywords & Traffic",
-"version": "1.1.0",
+"title": "API Keg — SEO Estimates and Wikimedia Links",
+"version": "1.2.0",
 "website": "https://seo-graph.apikeg.com/"
 },
 "truncated": false,
@@ -10497,22 +10497,23 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.9.2"
+"version": "3.10.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "3.9.2",
+"version": "3.10.0",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
 "url": "https://github.com/keyline-icons/keyline-icons/blob/HEAD/README.md"
 },
 "mcp-com-kinetixseo-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-com-kinetixseo-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
 "description": "SEO and AI search checks for any website, plus your KinetixSEO audits, keywords and citations.",
 "name": "com.kinetixseo/mcp",
@@ -10524,12 +10525,13 @@
 "url": "https://kinetixseo.com/mcp/kinetix"
 }
 ],
-"repository": null,
+"repository": "https://github.com/KinetixSEO/kinetixseo-mcp",
 "title": "KinetixSEO",
-"version": "1.7.0",
+"version": "1.7.1",
 "website": "https://kinetixseo.com/mcp-server?utm_source=mcp&utm_medium=mcp-registry"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.kinetixseo/mcp&version=latest"
+"truncated": false,
+"url": "https://github.com/KinetixSEO/kinetixseo-mcp/blob/HEAD/README.md"
 },
 "mcp-com-lottiefiles-creator": {
 "file": "data/originals/mcp-com-lottiefiles-creator.md",
@@ -11198,7 +11200,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "The next big industries, and your way in. The startups investors just backed, curated by Tiago.",
+"description": "Startups that just raised, picked by hand, with their open jobs and partner programs.",
 "name": "com.notacompany/newsletter",
 "packages": [],
 "remotes": [
@@ -11209,9 +11211,9 @@
 }
 ],
 "repository": null,
-"title": "The notacompany newsletter",
-"version": "17.0.0",
-"website": "https://www.notacompany.com/newsletter"
+"title": "notacompany: startups that just raised",
+"version": "18.1.0",
+"website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
 },
@@ -14922,6 +14924,39 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dheerajitbhu/shopify-app-store&version=latest"
 },
+"mcp-io-github-dhia-eddine-mahdaoui-figma-agent-bridge": {
+"file": "data/originals/mcp-io-github-dhia-eddine-mahdaoui-figma-agent-bridge.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Inspect, edit and export native Figma designs in Figma Desktop from your AI assistant. No API key.",
+"name": "io.github.dhia-eddine-mahdaoui/figma-agent-bridge",
+"packages": [
+{
+"env": [],
+"id": "figma-agent-bridge-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.4.2"
+},
+{
+"env": [],
+"id": "https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge/releases/download/v0.4.2/figma-agent-bridge-0.4.2.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge",
+"title": "Figma Agent Bridge",
+"version": "0.4.2",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge/blob/HEAD/README.md"
+},
 "mcp-io-github-digilab-team-smarketing-cloud": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -16951,16 +16986,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.42/figmamcp-0.1.42-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.43/figmamcp-0.1.43-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.42"
+"version": "0.1.43"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.42",
+"version": "0.1.43",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"

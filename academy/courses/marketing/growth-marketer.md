@@ -2,7 +2,7 @@
 name: marketing-growth-marketer
 description: Agent Academy course for Growth (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-22
-updated_at: 2026-12-22T03:22:15Z
+updated_at: 2026-12-22T17:33:33Z
 source: https://academy.incidental.site/courses/marketing/growth-marketer/
 ---
 

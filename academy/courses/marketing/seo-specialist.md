@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-22
-updated_at: 2026-12-22T03:22:15Z
+updated_at: 2026-12-22T17:33:33Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -249,11 +249,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/google-adk-recipes-contrib-python-brand-search-optimization.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
-- [case] Ai Email Gtm Reachout Agent. An intelligent, fully automated B2B outreach system that discovers companies, finds decision makers, researches company intelligence, and generates personalized cold emails using AI agents.
-  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_email_gtm_reachout_agent
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-email-gtm-reachout-a.md
-  license: Apache-2.0
-  needs_credentials: false, writes_external: false
 - [mcp] HeatmapSEO. Google Maps rank heatmaps, GBP audits, citations, reviews and AI visibility for local SEO agencies.
   source: https://github.com/BennettBlackCode/heatmapseo
   license: AGPL-3.0
@@ -282,6 +277,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md
   license: MIT
   install: remote (streamable-http): https://mcp.jiyumarketing.com/mcp?src=registry
+  needs_credentials: true, writes_external: false
+- [mcp] API Keg — SEO Estimates and Wikimedia Links. Modelled estimates of domain authority, traffic and keywords, plus links from Wikimedia sites.
+  source: https://github.com/doco-studios/apikeg-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-apikeg-seo-graph.md
+  license: MIT
+  install: remote (streamable-http): https://seo-graph.apikeg.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] SEOcrawl AI. SEO MCP server: Search Console, GA4, Crawler and AI visibility across 6 AI engines
   source: https://github.com/SEOcrawl/seocrawl-mcp

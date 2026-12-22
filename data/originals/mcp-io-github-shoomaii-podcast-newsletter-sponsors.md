@@ -1,6 +1,6 @@
 # Shoomaii Real-Time Data MCP Servers
 
-Eleven hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers running on Apify Standby infrastructure. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
+Eleven **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers on Apify. Four run as always-on Apify Standby servers; the other seven run through [Apify's MCP server](https://docs.apify.com/mcp) as batch runs. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
 
 > This repository hosts the official documentation, client setup snippets, and [Official MCP Registry](https://registry.modelcontextprotocol.io) manifests (`server.json`) for Shoomaii's live remote MCP servers on Apify.
 
@@ -8,16 +8,18 @@ Eleven hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelco
 
 ## Live Remote MCP Servers
 
+Seven servers have their direct Standby endpoint paused. They connect through Apify's MCP server instead, where each one is a single tool named `shoomaii--<actor-name>` that runs the Actor as a batch run with its normal input. You can also run any of them as a regular Actor run from its Apify Store page or the Apify API.
+
 | Server | MCP Endpoint (Streamable HTTP) | MCP Tool(s) | Apify Store | Registry Manifest |
 |---|---|---|---|---|
 | **Company Jobs & Salaries (6 ATS Platforms)** | `https://shoomaii--ats-jobs-actor.apify.actor/mcp` | `search_company_jobs` | [Apify Store](https://apify.com/shoomaii/ats-jobs-actor) | [`servers/ats-jobs`](./servers/ats-jobs/) |
-| **Prediction Markets: Polymarket & Kalshi Odds** | `https://shoomaii--prediction-markets-odds.apify.actor/mcp` | `get_prediction_market_odds` | [Apify Store](https://apify.com/shoomaii/prediction-markets-odds) | [`servers/prediction-markets-odds`](./servers/prediction-markets-odds/) |
-| **Prediction Markets Arbitrage & L2 Slippage** | `https://shoomaii--prediction-markets-arb.apify.actor/mcp` | `find_prediction_market_arbitrage`, `get_orderbook_depth_slippage` | [Apify Store](https://apify.com/shoomaii/prediction-markets-arb) | [`servers/prediction-markets-arb`](./servers/prediction-markets-arb/) |
-| **Company Hiring Intelligence & Tech Stack** | `https://shoomaii--company-hiring-intelligence.apify.actor/mcp` | `enrich_company_hiring` | [Apify Store](https://apify.com/shoomaii/company-hiring-intelligence) | [`servers/company-hiring-intelligence`](./servers/company-hiring-intelligence/) |
-| **Podcast & Newsletter Sponsor Intelligence** | `https://shoomaii--podcast-newsletter-sponsor-intel.apify.actor/mcp` | `extract_podcast_newsletter_sponsors` | [Apify Store](https://apify.com/shoomaii/podcast-newsletter-sponsor-intel) | [`servers/podcast-newsletter-sponsors`](./servers/podcast-newsletter-sponsors/) |
-| **US WARN Act Layoff Tracker** | `https://shoomaii--us-warn-act-layoffs.apify.actor/mcp` | `search_warn_layoffs` | [Apify Store](https://apify.com/shoomaii/us-warn-act-layoffs) | [`servers/us-warn-act-layoffs`](./servers/us-warn-act-layoffs/) |
-| **Company Dossier & Signals API** | `https://shoomaii--company-dossier.apify.actor/mcp` | `get_company_dossier` | [Apify Store](https://apify.com/shoomaii/company-dossier) | [`servers/company-dossier`](./servers/company-dossier/) |
-| **B2B SaaS Pricing Extractor & Change Monitor** | `https://shoomaii--saas-pricing-monitor.apify.actor/mcp` | `extract_saas_pricing` | [Apify Store](https://apify.com/shoomaii/saas-pricing-monitor) | [`servers/saas-pricing-monitor`](./servers/saas-pricing-monitor/) |
+| **Prediction Markets: Polymarket & Kalshi Odds** | `https://mcp.apify.com/?tools=shoomaii/prediction-markets-odds` | `shoomaii--prediction-markets-odds` (batch run) | [Apify Store](https://apify.com/shoomaii/prediction-markets-odds) | [`servers/prediction-markets-odds`](./servers/prediction-markets-odds/) |
+| **Prediction Markets Arbitrage & L2 Slippage** | `https://mcp.apify.com/?tools=shoomaii/prediction-markets-arb` | `shoomaii--prediction-markets-arb` (batch run) | [Apify Store](https://apify.com/shoomaii/prediction-markets-arb) | [`servers/prediction-markets-arb`](./servers/prediction-markets-arb/) |
+| **Company Hiring Intelligence & Tech Stack** | `https://mcp.apify.com/?tools=shoomaii/company-hiring-intelligence` | `shoomaii--company-hiring-intelligence` (batch run) | [Apify Store](https://apify.com/shoomaii/company-hiring-intelligence) | [`servers/company-hiring-intelligence`](./servers/company-hiring-intelligence/) |
+| **Podcast & Newsletter Sponsor Intelligence** | `https://mcp.apify.com/?tools=shoomaii/podcast-newsletter-sponsor-intel` | `shoomaii--podcast-newsletter-sponsor-intel` (batch run) | [Apify Store](https://apify.com/shoomaii/podcast-newsletter-sponsor-intel) | [`servers/podcast-newsletter-sponsors`](./servers/podcast-newsletter-sponsors/) |
+| **US WARN Act Layoff Tracker** | `https://mcp.apify.com/?tools=shoomaii/us-warn-act-layoffs` | `shoomaii--us-warn-act-layoffs` (batch run) | [Apify Store](https://apify.com/shoomaii/us-warn-act-layoffs) | [`servers/us-warn-act-layoffs`](./servers/us-warn-act-layoffs/) |
+| **Company Dossier & Signals API** | `https://mcp.apify.com/?tools=shoomaii/company-dossier` | `shoomaii--company-dossier` (batch run) | [Apify Store](https://apify.com/shoomaii/company-dossier) | [`servers/company-dossier`](./servers/company-dossier/) |
+| **B2B SaaS Pricing Extractor & Change Monitor** | `https://mcp.apify.com/?tools=shoomaii/saas-pricing-monitor` | `shoomaii--saas-pricing-monitor` (batch run) | [Apify Store](https://apify.com/shoomaii/saas-pricing-monitor) | [`servers/saas-pricing-monitor`](./servers/saas-pricing-monitor/) |
 | **Perspective API Alternative: Toxicity & Moderation API** | `https://shoomaii--perspective-api-alternative.apify.actor/mcp` | `analyze_comments_toxicity` | [Apify Store](https://apify.com/shoomaii/perspective-api-alternative) | [`servers/perspective-api-alternative`](./servers/perspective-api-alternative/) |
 | **Website Contact Details, Email & Company Dossier Extractor** | `https://shoomaii--contact-info-dossier.apify.actor/mcp` | `extract_website_contacts_and_dossier` | [Apify Store](https://apify.com/shoomaii/contact-info-dossier) | [`servers/contact-info-dossier`](./servers/contact-info-dossier/) |
 | **Store Return & Shipping Policy Extractor** | `https://shoomaii--store-return-shipping-policy-extractor.apify.actor/mcp` | `get_store_policies` | [Apify Store](https://apify.com/shoomaii/store-return-shipping-policy-extractor) | [`servers/store-return-shipping-policy-extractor`](./servers/store-return-shipping-policy-extractor/) |
@@ -38,7 +40,7 @@ Create or sign in to an Apify account and copy your Personal API Token from **Se
 
 Keep any existing entries and select just the servers you need. See the [VS Code configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration). Keep credentials out of version control.
 
-To check Company Dossier, verify that `https://shoomaii--company-dossier.apify.actor/mcp` lists `get_company_dossier`. Calling the tool for a company can incur Apify usage charges.
+To check Company Dossier, verify that `https://mcp.apify.com/?tools=shoomaii/company-dossier` lists `shoomaii--company-dossier`. Calling the tool for a company can incur Apify usage charges.
 
 #### Clients accepting the streamable-http transport alias
 
@@ -74,6 +76,34 @@ https://mcp.apify.com/?actors=shoomaii/ats-jobs-actor,shoomaii/prediction-market
 
 ---
 
+## For AI Agents: Pay Per Use Without an Apify Account (Experimental)
+
+An AI agent can run all eleven Actors without signing up for Apify or having a person set up billing. It pays once through [Apify AGI](https://agi.apify.com) and gets a prepaid, spend-capped Apify API token that works like a regular one. All eleven Actors use limited permissions, which prepaid tokens require.
+
+1. **Read the current terms** at [agi.apify.com](https://agi.apify.com), then list the payment methods: `GET https://agi.apify.com/protocols`. Apify currently accepts x402 (USDC on Base or Solana), MPP (stablecoins on Tempo or Solana), a US-issued card sent over MPP, and Skyfire.
+2. **Buy a token** for $1 or more, for example `GET https://agi.apify.com/protocols/x402/prepaid-tokens?amount=1&currency=usd`. AGI answers with a payment challenge; pay it and repeat the request with the signed credential to receive the token. Agents with a Coinbase Agentic Wallet can follow Apify's [x402 skill](https://raw.githubusercontent.com/apify/awesome-skills/refs/heads/main/skills/apify-x402-agentic-wallet/SKILL.md).
+3. **Connect through Apify's MCP server** with the token as a Bearer header. Each Actor becomes its own tool, named like `shoomaii--company-dossier`:
+
+   ```json
+   {
+     "mcpServers": {
+       "shoomaii-data": {
+         "url": "https://mcp.apify.com/?tools=shoomaii/ats-jobs-actor,shoomaii/prediction-markets-odds,shoomaii/prediction-markets-arb,shoomaii/company-hiring-intelligence,shoomaii/podcast-newsletter-sponsor-intel,shoomaii/us-warn-act-layoffs,shoomaii/company-dossier,shoomaii/saas-pricing-monitor,shoomaii/perspective-api-alternative,shoomaii/contact-info-dossier,shoomaii/store-return-shipping-policy-extractor",
+         "headers": {
+           "Authorization": "Bearer YOUR_PREPAID_TOKEN"
+         }
+       }
+     }
+   }
+   ```
+
+   Or call the REST API with the same header, for example `POST https://api.apify.com/v2/actors/shoomaii~contact-info-dossier/run-sync-get-dataset-items` with the Actor input as the JSON body. Each Actor's input is described at `https://apify.com/shoomaii/<actor-name>.md`.
+4. **Check the balance** any time: `GET https://agi.apify.com/prepaid-tokens/balance` with the same header.
+
+Each run is charged at the Actor's normal pay-per-event price, taken from the token's balance. Per [Apify's agentic payments docs](https://docs.apify.com/agents/payments) (checked December 2026): the balance is a hard spending cap, the token expires 14 days after purchase, unused balance is non-refundable, and a prepaid account is also capped at 1,000 compute units. Apify labels the feature experimental and may change it, so check those docs and AGI's own terms before paying. Treat the token like a password.
+
+---
+
 ## What Each Server Does
 
 ### 1. Company Jobs & Salaries (`io.github.Shoomaii/ats-jobs`)
@@ -83,37 +113,37 @@ Query live open roles across **Greenhouse, Lever, Ashby, SmartRecruiters, Recrui
 
 ### 2. Prediction Markets Odds (`io.github.Shoomaii/prediction-markets-odds`)
 Fetch live normalized probabilities, bid/ask spreads, 24h USD volume, and close dates across **Polymarket and Kalshi** with sub-second cached responses and keyword/category/volume filters.
-- **Tool:** `get_prediction_market_odds`
+- **Tool:** `shoomaii--prediction-markets-odds` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/prediction-markets-odds
 
 ### 3. Prediction Markets Arbitrage & L2 Slippage (`io.github.Shoomaii/prediction-markets-arb`)
 Match equivalent binary markets across **Polymarket and Kalshi**, walk live L2 orderbooks, calculate fee-adjusted net arbitrage percentage and executable VWAP slippage at $100 / $1,000 / $10,000, and flag UMA vs. CFTC resolution rule risk.
-- **Tools:** `find_prediction_market_arbitrage`, `get_orderbook_depth_slippage`
+- **Tool:** `shoomaii--prediction-markets-arb` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/prediction-markets-arb
 
 ### 4. Company Hiring Intelligence & Tech Stack (`io.github.Shoomaii/company-hiring-intelligence`)
 Turn company domains into Clay/RevOps-ready hiring intelligence: auto-discovers ATS boards and returns open role counts, Engineering / GTM / AI headcount mix, seniority distribution, USD salary medians, and 80+ internal tech stack tools mined from live job descriptions.
-- **Tool:** `enrich_company_hiring`
+- **Tool:** `shoomaii--company-hiring-intelligence` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/company-hiring-intelligence
 
 ### 5. Podcast & Newsletter Sponsor Intelligence (`io.github.Shoomaii/podcast-newsletter-sponsors`)
 Pass podcast show names, Apple Podcasts URLs, RSS feeds, or Substack/Beehiiv newsletters to extract active brand sponsors, promo codes, vanity/UTM links, placement dates, and repeat-sponsor counts.
-- **Tool:** `extract_podcast_newsletter_sponsors`
+- **Tool:** `shoomaii--podcast-newsletter-sponsor-intel` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/podcast-newsletter-sponsor-intel
 
 ### 6. US WARN Act Layoff Tracker (`io.github.Shoomaii/us-warn-act-layoffs`)
 Query official US state WARN Act mass-layoff and facility closure filings across **CA, NY, WA, MD, OR, WI, and IN** in one normalized schema with public stock ticker and domain mapping.
-- **Tool:** `search_warn_layoffs`
+- **Tool:** `shoomaii--us-warn-act-layoffs` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/us-warn-act-layoffs
 
 ### 7. Company Dossier & Signals API (`io.github.Shoomaii/company-dossier`)
 Assemble a complete company intelligence dossier in `<3s` per domain: site summary & key links, Cloudflare DoH MX/SPF/DMARC security grade, tech stack, Trust Center vendor, `llms.txt`, live ATS headcount, and GitHub pulse.
-- **Tool:** `get_company_dossier`
+- **Tool:** `shoomaii--company-dossier` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/company-dossier
 
 ### 8. B2B SaaS Pricing Extractor & Change Monitor (`io.github.Shoomaii/saas-pricing-monitor`)
 Auto-discover SaaS `/pricing` pages and deterministically extract structured plan tiers (monthly/annual price, seat vs. usage, free tier, trial, Contact Sales, and Enterprise SSO paywall).
-- **Tool:** `extract_saas_pricing`
+- **Tool:** `shoomaii--saas-pricing-monitor` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/saas-pricing-monitor
 
 ### 9. Perspective API Alternative: Toxicity & Moderation API (`io.github.Shoomaii/perspective-api-alternative`)
@@ -154,7 +184,7 @@ Every build includes:
 
 ## Authentication & Billing
 
-All servers run remotely on Apify Standby. Calls authenticate with the caller's own Apify account (Bearer token or Apify MCP OAuth) and use transparent **Pay-Per-Event** pricing directly on the [Apify Store](https://apify.com/shoomaii).
+All servers run remotely on Apify, four on Standby and seven through Apify's MCP server. Calls authenticate with the caller's own Apify account (Bearer token or Apify MCP OAuth) and use transparent **Pay-Per-Event** pricing directly on the [Apify Store](https://apify.com/shoomaii). AI agents without an Apify account can pay with a prepaid token instead; see [For AI Agents](#for-ai-agents-pay-per-use-without-an-apify-account-experimental).
 
 ## License
 

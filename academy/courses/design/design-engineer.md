@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-22
-updated_at: 2026-12-22T03:22:15Z
+updated_at: 2026-12-22T17:33:33Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -352,6 +352,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://draw.404040.net/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Figma Agent Bridge. Inspect, edit and export native Figma designs in Figma Desktop from your AI assistant. No API key.
+  source: https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-dhia-eddine-mahdaoui-figma-agent-bridge.md
+  license: MIT
+  install: npx -y figma-agent-bridge-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] HubToolify Icons. Search 4,811 original SVG icons and get ready-to-paste React, Svelte, Angular, CDN or SVG code.
   source: https://hubtoolify.com/icons/ai-agents
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)

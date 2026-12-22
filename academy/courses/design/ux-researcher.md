@@ -2,7 +2,7 @@
 name: design-ux-researcher
 description: Agent Academy course for UX research and writing (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-22
-updated_at: 2026-12-22T03:22:15Z
+updated_at: 2026-12-22T17:33:33Z
 source: https://academy.incidental.site/courses/design/ux-researcher/
 ---
 

@@ -37,6 +37,19 @@ url = "https://seoaeogeo.app/mcp"
 npx skills add aalhadc/seo-aeo-geo-mcp
 ```
 
+**Claude Code plugin** (MCP server and skill in one install)
+
+```
+/plugin marketplace add aalhadc/seo-aeo-geo-mcp
+/plugin install seo-aeo-geo@seo-aeo-geo
+```
+
+**Gemini CLI extension**
+
+```bash
+gemini extensions install https://github.com/aalhadc/seo-aeo-geo-mcp
+```
+
 Or clone this repo: `.mcp.json` at the root connects any MCP client that reads it.
 
 Then ask:

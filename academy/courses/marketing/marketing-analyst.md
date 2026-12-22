@@ -2,7 +2,7 @@
 name: marketing-marketing-analyst
 description: Agent Academy course for Marketing analytics (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-22
-updated_at: 2026-12-22T03:22:15Z
+updated_at: 2026-12-22T17:33:33Z
 source: https://academy.incidental.site/courses/marketing/marketing-analyst/
 ---
 
@@ -104,6 +104,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Apple Store ASO Expert Guide. Guide to optimizing app visibility and performance on the Apple Store using ASO techniques and mathematical evaluation guidelines.
   source: https://prompts.chat/prompts/cmqi627oo0001jo04t2bbd0ls_apple-store-aso-expert-guide
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-apple-store-aso-expert-guide.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Customer Case Study Interview and Story Plan (JSON). Plan a customer case study as JSON: choose a story angle for the audience, prepare and run a timed customer interview with open questions and probes, collect and confirm evidence and metrics, outline the case study secti
+  source: https://prompts.chat/prompts/cmxydii3w000dl808kwd2f228_customer-case-study-interview-and-story-plan-json
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-customer-case-study-interview-and-story-plan-json.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] NOOMS Brand Story & Portfolio Background – Storytelling Format. Rewrite NOOMS’ brand story in an emotionally engaging, professional storytelling format. Highlight craftsmanship, consistency, customer focus, and long-term vision. Suitable for portfolio, website, interviews, and public
