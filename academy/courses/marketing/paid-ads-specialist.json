@@ -2,7 +2,7 @@
  "id": "marketing/paid-ads-specialist",
  "industry": "marketing",
  "role": "paid-ads-specialist",
- "updated_at": "2026-12-21T19:49:32Z",
+ "updated_at": "2026-12-22T03:22:15Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -985,8 +985,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67598,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 67654,
+      "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1030,8 +1030,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67598,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 67654,
+      "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1075,8 +1075,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67598,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 67654,
+      "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1120,7 +1120,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44006,
+      "repo_stars": 44014,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -1132,6 +1132,51 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/wshobson-agents-plugins-social-publishing-skills-social-publishing/",
+     "source": "github"
+    },
+    {
+     "id": "voltagent-awesome-claude-code-subagents-categories-08-business-product-telegram-ads-analys",
+     "title": "telegram-ads-analyst",
+     "type": "system-prompt",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Use when the user wants to advertise in Telegram channels, vet a channel before buying a post, check whether a channel's audience is real, or price a Telegram ad. Triggers on: 'Telegram ads', 'Telegram channel advertising', 'buy a post in a Telegram channel', 'Telegram CPM', '1/24 post', 'fake Telegram subscribers', 'is this Telegram channel worth it'.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/telegram-ads-analyst.md",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/voltagent-awesome-claude-code-subagents-categories-08-business-product-telegram-ads-analys.md",
+     "upstream_raw_url": "https://raw.githubusercontent.com/VoltAgent/awesome-claude-code-subagents/main/categories/08-business-product/telegram-ads-analyst.md",
+     "repo": "VoltAgent/awesome-claude-code-subagents",
+     "author": "VoltAgent",
+     "license": "MIT",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/telegram-ads-analyst.md"
+     },
+     "install": null,
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "repo_stars": 27454,
+      "repo_pushed_at": "2026-12-21"
+     },
+     "course_step": "3-learn-rules",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/voltagent-awesome-claude-code-subagents-categories-08-business-product-telegram-ads-analys/",
      "source": "github"
     },
     {
@@ -1680,6 +1725,288 @@
    "step": "4-do-it",
    "read": [
     {
+     "id": "mcp-io-github-hermoso-ai-hermoso-marketing-analytics",
+     "title": "Hermoso: Marketing Analytics",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Marketing reports: ad performance, social media analytics and Google Analytics in one answer.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/hermoso-ai/hermoso",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-hermoso-ai-hermoso-marketing-analytics.md",
+     "upstream_raw_url": null,
+     "repo": "hermoso-ai/hermoso",
+     "author": "io.github.hermoso-ai",
+     "license": "Apache-2.0",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "Apache-2.0",
+      "url": "https://github.com/hermoso-ai/hermoso/blob/HEAD/README.md",
+      "record": {
+       "description": "Marketing reports: ad performance, social media analytics and Google Analytics in one answer.",
+       "name": "io.github.hermoso-ai/hermoso-marketing-analytics",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://app.hermoso.ai/mcp?tools=app-analytics&src=registry"
+        }
+       ],
+       "repository": "https://github.com/hermoso-ai/hermoso",
+       "title": "Hermoso: Marketing Analytics",
+       "version": "1.0.1",
+       "website": "https://hermoso.ai/mcp/"
+      }
+     },
+     "install": "remote (streamable-http): https://app.hermoso.ai/mcp?tools=app-analytics&src=registry",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 35,
+      "repo_pushed_at": "2026-12-20",
+      "registry_updated_at": "2026-12-17"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-16T19:55:31Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-hermoso-ai-hermoso-marketing-analytics/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-buer2333-tiktok-shop-mcp",
+     "title": "TikTok Shop",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Read-only TikTok Shop Partner API: orders, finance, products and analytics across shops.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/Buer2333/tiktok-shop-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-buer2333-tiktok-shop-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "Buer2333/tiktok-shop-mcp",
+     "author": "io.github.Buer2333",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/Buer2333/tiktok-shop-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "Read-only TikTok Shop Partner API: orders, finance, products and analytics across shops.",
+       "name": "io.github.Buer2333/tiktok-shop-mcp",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "Path to shops.json (default ~/.config/tiktok-mcp/shops.json)",
+           "name": "TIKTOK_SHOP_CONFIG",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "Shop used by the bestselling tools when seller_name is omitted",
+           "name": "TIKTOK_SHOP_BESTSELLERS_SHOP",
+           "required": null,
+           "secret": null
+          }
+         ],
+         "id": "tiktok-shop-mcp",
+         "transport": "stdio",
+         "type": "pypi",
+         "version": "0.3.0"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/Buer2333/tiktok-shop-mcp",
+       "title": "TikTok Shop",
+       "version": "0.3.0",
+       "website": null
+      }
+     },
+     "install": "uvx tiktok-shop-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "TIKTOK_SHOP_CONFIG",
+       "TIKTOK_SHOP_BESTSELLERS_SHOP"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 16,
+      "repo_pushed_at": "2026-12-14",
+      "registry_updated_at": "2026-10-19"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-buer2333-tiktok-shop-mcp/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-ai-livecore-ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast",
+     "title": "Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/brajendrak00068/agentic-ai-video-production",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-livecore-ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast.md",
+     "upstream_raw_url": null,
+     "repo": "brajendrak00068/agentic-ai-video-production",
+     "author": "ai.livecore",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/brajendrak00068/agentic-ai-video-production/blob/HEAD/README.md",
+      "record": {
+       "description": "Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.",
+       "name": "ai.livecore/ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [
+          "Authorization"
+         ],
+         "type": "streamable-http",
+         "url": "https://api.livecore.ai/api/v1/misc/mcp"
+        }
+       ],
+       "repository": "https://github.com/brajendrak00068/agentic-ai-video-production",
+       "title": "Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)",
+       "version": "0.7.0",
+       "website": "https://livecore.ai"
+      }
+     },
+     "install": "remote (streamable-http): https://api.livecore.ai/api/v1/misc/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "Authorization"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 15,
+      "repo_pushed_at": "2026-12-21",
+      "registry_updated_at": "2026-11-18"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-11-18T18:51:53Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-ai-livecore-ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-cesteral-tiktok-mcp",
+     "title": "TikTok Ads MCP Server",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "TikTok Ads management — CRUD, async reports, targeting, and media uploads",
+     "summary_lang": "en",
+     "source_url": "https://github.com/cesteral/mcp-open-advertising",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-cesteral-tiktok-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "cesteral/mcp-open-advertising",
+     "author": "io.github.cesteral",
+     "license": "Apache-2.0",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "Apache-2.0",
+      "url": "https://github.com/cesteral/mcp-open-advertising/blob/HEAD/README.md",
+      "record": {
+       "description": "TikTok Ads management — CRUD, async reports, targeting, and media uploads",
+       "name": "io.github.cesteral/tiktok-mcp",
+       "packages": [
+        {
+         "env": [],
+         "id": "@cesteral/tiktok-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "5.0.0"
+        }
+       ],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://{host}/tiktok-mcp/mcp"
+        }
+       ],
+       "repository": "https://github.com/cesteral/mcp-open-advertising",
+       "title": "TikTok Ads MCP Server",
+       "version": "5.0.0",
+       "website": null
+      }
+     },
+     "install": "npx -y @cesteral/tiktok-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": true,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 11,
+      "repo_pushed_at": "2026-12-20",
+      "registry_updated_at": "2026-12-19"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-cesteral-tiktok-mcp/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-com-superagnt-tiktok-data",
      "title": "com.superagnt/tiktok-data",
      "type": "mcp",
@@ -1743,6 +2070,390 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-davidmosiah-tiktok-agent-publisher",
+     "title": "TikTok Agent Publisher",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Local-first TikTok Content Posting API for AI agents: OAuth checks, dry-run and live uploads.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/davidmosiah/tiktok-agent-publisher",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-davidmosiah-tiktok-agent-publisher.md",
+     "upstream_raw_url": null,
+     "repo": "davidmosiah/tiktok-agent-publisher",
+     "author": "io.github.davidmosiah",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/davidmosiah/tiktok-agent-publisher/blob/HEAD/README.md",
+      "record": {
+       "description": "Local-first TikTok Content Posting API for AI agents: OAuth checks, dry-run and live uploads.",
+       "name": "io.github.davidmosiah/tiktok-agent-publisher",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "Set to false only when the agent should perform live TikTok upload operations. Defaults to dry-run behavior.",
+           "name": "TIKTOK_DRY_RUN",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "TikTok developer app client key. Optional until OAuth or live upload flows are used.",
+           "name": "TIKTOK_CLIENT_KEY",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "TikTok developer app client secret. Keep local and do not expose it to agents.",
+           "name": "TIKTOK_CLIENT_SECRET",
+           "required": null,
+           "secret": true
+          }
+         ],
+         "id": "tiktok-agent-publisher",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "0.1.5"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/davidmosiah/tiktok-agent-publisher",
+       "title": "TikTok Agent Publisher",
+       "version": "0.1.5",
+       "website": "https://github.com/davidmosiah/tiktok-agent-publisher"
+      }
+     },
+     "install": "npx -y tiktok-agent-publisher",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": true,
+      "credential_names": [
+       "TIKTOK_DRY_RUN",
+       "TIKTOK_CLIENT_KEY",
+       "TIKTOK_CLIENT_SECRET"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 5,
+      "repo_pushed_at": "2026-12-10",
+      "registry_updated_at": "2026-05-29"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-davidmosiah-tiktok-agent-publisher/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-tiktooldev-tiktok-live-mcp",
+     "title": "TikTok LIVE",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/tiktooldev/tiktok-live-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "tiktooldev/tiktok-live-mcp",
+     "author": "io.github.tiktooldev",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/tiktooldev/tiktok-live-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.",
+       "name": "io.github.tiktooldev/tiktok-live-mcp",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "tik.tools API key from https://tik.tools/pricing (Sandbox: 7-day evaluation, no credit card)",
+           "name": "TIKTOOLS_API_KEY",
+           "required": true,
+           "secret": true
+          }
+         ],
+         "id": "tiktok-live-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "0.2.5"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/tiktooldev/tiktok-live-mcp",
+       "title": "TikTok LIVE",
+       "version": "0.2.5",
+       "website": "https://tik.tools/mcp"
+      }
+     },
+     "install": "npx -y tiktok-live-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "TIKTOOLS_API_KEY"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 3,
+      "repo_pushed_at": "2026-12-15",
+      "registry_updated_at": "2026-12-15"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-15T07:40:32Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-tiktooldev-tiktok-live-mcp/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-lanternrow-tiktok-organic-mcp",
+     "title": "io.github.lanternrow/tiktok-organic-mcp",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "TikTok organic analytics — video performance, engagement metrics, and profile insights.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/lanternrow/tiktok-organic-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lanternrow-tiktok-organic-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "lanternrow/tiktok-organic-mcp",
+     "author": "io.github.lanternrow",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/lanternrow/tiktok-organic-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "TikTok organic analytics — video performance, engagement metrics, and profile insights.",
+       "name": "io.github.lanternrow/tiktok-organic-mcp",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "TikTok OAuth Access Token from Login Kit flow",
+           "name": "TIKTOK_ACCESS_TOKEN",
+           "required": true,
+           "secret": true
+          },
+          {
+           "description": "TikTok App Client Key (for token refresh)",
+           "name": "TIKTOK_CLIENT_KEY",
+           "required": null,
+           "secret": true
+          },
+          {
+           "description": "TikTok Refresh Token (for token renewal)",
+           "name": "TIKTOK_REFRESH_TOKEN",
+           "required": null,
+           "secret": true
+          }
+         ],
+         "id": "tiktok-organic-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "1.1.1"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/lanternrow/tiktok-organic-mcp",
+       "title": null,
+       "version": "1.1.1",
+       "website": null
+      }
+     },
+     "install": "npx -y tiktok-organic-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "TIKTOK_ACCESS_TOKEN",
+       "TIKTOK_CLIENT_KEY",
+       "TIKTOK_REFRESH_TOKEN"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 2,
+      "repo_pushed_at": "2026-06-29",
+      "registry_updated_at": "2026-06-29"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-lanternrow-tiktok-organic-mcp/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-lmslay-tubetext-tiktok-transcripts",
+     "title": "TikTok Transcripts, Comments, Video Breakdown & Shot Analysis",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "TikTok transcripts, comment sentiment by moment, AI breakdowns and director-level shot analysis.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/LMSlay/tubetext-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md",
+     "upstream_raw_url": null,
+     "repo": "LMSlay/tubetext-mcp",
+     "author": "io.github.LMSlay",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/LMSlay/tubetext-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "TikTok transcripts, comment sentiment by moment, AI breakdowns and director-level shot analysis.",
+       "name": "io.github.LMSlay/tubetext-tiktok-transcripts",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [
+          "Authorization"
+         ],
+         "type": "streamable-http",
+         "url": "https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/youtube-tiktok-comments-api,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis"
+        }
+       ],
+       "repository": "https://github.com/LMSlay/tubetext-mcp",
+       "title": "TikTok Transcripts, Comments, Video Breakdown & Shot Analysis",
+       "version": "1.3.1",
+       "website": "https://apify.com/tubetext/tiktok-transcript"
+      }
+     },
+     "install": "remote (streamable-http): https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/youtube-tiktok-comments-api,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "Authorization"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 2,
+      "repo_pushed_at": "2026-11-29",
+      "registry_updated_at": "2026-10-19"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-lmslay-tubetext-tiktok-transcripts/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-io-github-deapi-ai-tiktok-transcript-scraper",
+     "title": "io.github.deapi-ai/tiktok-transcript-scraper",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "AI speech-to-text for public TikTok videos: SRT, VTT, word timings, speaker labels, 90+ languages.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/deapi-ai/tiktok-transcript-mcp",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": "deapi-ai/tiktok-transcript-mcp",
+     "author": "io.github.deapi-ai",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.deapi-ai/tiktok-transcript-scraper&version=latest",
+      "record": {
+       "description": "AI speech-to-text for public TikTok videos: SRT, VTT, word timings, speaker labels, 90+ languages.",
+       "name": "io.github.deapi-ai/tiktok-transcript-scraper",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [
+          "Authorization"
+         ],
+         "type": "streamable-http",
+         "url": "https://mcp.apify.com?tools=deapi/tiktok-transcript-scraper"
+        }
+       ],
+       "repository": "https://github.com/deapi-ai/tiktok-transcript-mcp",
+       "title": null,
+       "version": "0.1.1",
+       "website": "https://apify.com/deapi/tiktok-transcript-scraper"
+      }
+     },
+     "install": "remote (streamable-http): https://mcp.apify.com?tools=deapi/tiktok-transcript-scraper",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "Authorization"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-08-27",
+      "registry_updated_at": "2026-08-27"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-deapi-ai-tiktok-transcript-scraper/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-sanasiniai-shopee-tiktok-shop-mcp",
      "title": "Shopee MCP & TikTok Shop MCP Server by SanasiniAI",
      "type": "mcp",
@@ -1803,6 +2514,206 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-sanasiniai-shopee-tiktok-shop-mcp/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-com-getmcpads-tiktok-ads",
+     "title": "TikTok Ads",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/get-mcp-ads/tiktok-ads-mcp-server",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getmcpads-tiktok-ads.md",
+     "upstream_raw_url": null,
+     "repo": "get-mcp-ads/tiktok-ads-mcp-server",
+     "author": "com.getmcpads",
+     "license": "Apache-2.0",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "Apache-2.0",
+      "url": "https://github.com/get-mcp-ads/tiktok-ads-mcp-server/blob/HEAD/README.md",
+      "record": {
+       "description": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes.",
+       "name": "com.getmcpads/tiktok-ads",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "TikTok Business API access token.",
+           "name": "TIKTOK_ACCESS_TOKEN",
+           "required": true,
+           "secret": true
+          },
+          {
+           "description": "App ID the token belongs to.",
+           "name": "TIKTOK_APP_ID",
+           "required": true,
+           "secret": null
+          },
+          {
+           "description": "Comma-separated advertiser IDs this server may access. Recommended; required from 3.0.0.",
+           "name": "TIKTOK_ADVERTISER_IDS",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "App secret, for endpoints needing app authentication.",
+           "name": "TIKTOK_APP_SECRET",
+           "required": null,
+           "secret": true
+          },
+          {
+           "description": "Default advertiser ID. When TIKTOK_ADVERTISER_IDS is set, must be one of them.",
+           "name": "TIKTOK_ADVERTISER_ID",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "Default Business Center ID, for Business Center scoped reads.",
+           "name": "TIKTOK_BC_ID",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "Alias of TIKTOK_BC_ID, read when TIKTOK_BC_ID is unset.",
+           "name": "TIKTOK_BUSINESS_CENTER_ID",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "true exposes 43 write tools. Defaults to false. Calls preview unless confirm is true.",
+           "name": "TIKTOK_ENABLE_WRITES",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "production (default) or sandbox. Sandbox binds every call to one advertiser ID.",
+           "name": "TIKTOK_ENVIRONMENT",
+           "required": null,
+           "secret": null
+          },
+          {
+           "description": "debug, info (default), warn or error. Logs go to stderr.",
+           "name": "LOG_LEVEL",
+           "required": null,
+           "secret": null
+          }
+         ],
+         "id": "@getmcpads/tiktok-ads-mcp-server",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "2.2.0"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/get-mcp-ads/tiktok-ads-mcp-server",
+       "title": "TikTok Ads",
+       "version": "2.2.0",
+       "website": "https://www.getmcpads.com/tools/tiktok-ads"
+      }
+     },
+     "install": "npx -y @getmcpads/tiktok-ads-mcp-server",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": true,
+      "credential_names": [
+       "TIKTOK_ACCESS_TOKEN",
+       "TIKTOK_APP_ID",
+       "TIKTOK_ADVERTISER_IDS",
+       "TIKTOK_APP_SECRET",
+       "TIKTOK_ADVERTISER_ID",
+       "TIKTOK_BC_ID",
+       "TIKTOK_BUSINESS_CENTER_ID",
+       "TIKTOK_ENABLE_WRITES",
+       "TIKTOK_ENVIRONMENT",
+       "LOG_LEVEL"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-12-21",
+      "registry_updated_at": "2026-12-10"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-23T00:43:09Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-getmcpads-tiktok-ads/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-dev-1social-tiktok",
+     "title": "TikTok by 1Social",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Publish and schedule TikTok videos and photo posts from your AI assistant.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/sultanlive/1social-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-dev-1social-tiktok.md",
+     "upstream_raw_url": null,
+     "repo": "sultanlive/1social-mcp",
+     "author": "dev.1social",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/sultanlive/1social-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "Publish and schedule TikTok videos and photo posts from your AI assistant.",
+       "name": "dev.1social/tiktok",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://mcp.1social.dev/mcp/tiktok"
+        }
+       ],
+       "repository": "https://github.com/sultanlive/1social-mcp",
+       "title": "TikTok by 1Social",
+       "version": "1.0.5",
+       "website": "https://1social.dev/post-to/tiktok"
+      }
+     },
+     "install": "remote (streamable-http): https://mcp.1social.dev/mcp/tiktok",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": true,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-11-26",
+      "registry_updated_at": "2026-11-26"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-28T01:26:45Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-dev-1social-tiktok/",
      "source": "mcp-registry"
     },
     {
@@ -1993,742 +2904,6 @@
      },
      "page": "https://academy.incidental.site/r/mcp-com-jojapi-tiktok-download-video/",
      "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-mambabuilt-mcp-tiktok-brand-presence-mapper",
-     "title": "com.mambabuilt/mcp-tiktok-brand-presence-mapper",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "Resolve a TikTok handle or company domain to the brand account with follower counts.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/mambalabsdev/mcp-tiktok-brand-presence-mapper",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-brand-presence-mapper.md",
-     "upstream_raw_url": null,
-     "repo": "mambalabsdev/mcp-tiktok-brand-presence-mapper",
-     "author": "com.mambabuilt",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/mambalabsdev/mcp-tiktok-brand-presence-mapper/blob/HEAD/README.md",
-      "record": {
-       "description": "Resolve a TikTok handle or company domain to the brand account with follower counts.",
-       "name": "com.mambabuilt/mcp-tiktok-brand-presence-mapper",
-       "packages": [
-        {
-         "env": [
-          {
-           "description": "Apify API token from https://console.apify.com/account/integrations",
-           "name": "APIFY_TOKEN",
-           "required": true,
-           "secret": true
-          }
-         ],
-         "id": "@mambalabsdev/mcp-tiktok-brand-presence-mapper",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "1.2.4"
-        }
-       ],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.mambabuilt.com/tiktok-brand-presence-mapper/mcp"
-        }
-       ],
-       "repository": "https://github.com/mambalabsdev/mcp-tiktok-brand-presence-mapper",
-       "title": null,
-       "version": "1.2.4",
-       "website": null
-      }
-     },
-     "install": "npx -y @mambalabsdev/mcp-tiktok-brand-presence-mapper",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": [
-       "APIFY_TOKEN"
-      ]
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-15",
-      "registry_updated_at": "2026-12-12"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-23T00:43:09Z",
-     "updated_at": "2026-12-13T02:00:22Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-mambabuilt-mcp-tiktok-brand-presence-mapper/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-mambabuilt-mcp-tiktok-video-stats",
-     "title": "com.mambabuilt/mcp-tiktok-video-stats",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "TikTok video stats by post URL: plays, likes, comments, shares, saves",
-     "summary_lang": "en",
-     "source_url": "https://github.com/mambalabsdev/mcp-tiktok-video-stats",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-video-stats.md",
-     "upstream_raw_url": null,
-     "repo": "mambalabsdev/mcp-tiktok-video-stats",
-     "author": "com.mambabuilt",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/mambalabsdev/mcp-tiktok-video-stats/blob/HEAD/README.md",
-      "record": {
-       "description": "TikTok video stats by post URL: plays, likes, comments, shares, saves",
-       "name": "com.mambabuilt/mcp-tiktok-video-stats",
-       "packages": [
-        {
-         "env": [
-          {
-           "description": "Apify API token from https://console.apify.com/account/integrations",
-           "name": "APIFY_TOKEN",
-           "required": true,
-           "secret": true
-          }
-         ],
-         "id": "@mambalabsdev/mcp-tiktok-video-stats",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "1.0.5"
-        }
-       ],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.mambabuilt.com/tiktok-video-stats/mcp"
-        }
-       ],
-       "repository": "https://github.com/mambalabsdev/mcp-tiktok-video-stats",
-       "title": null,
-       "version": "1.0.5",
-       "website": null
-      }
-     },
-     "install": "npx -y @mambalabsdev/mcp-tiktok-video-stats",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": true,
-      "writes_external": true,
-      "credential_names": [
-       "APIFY_TOKEN"
-      ]
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-21",
-      "registry_updated_at": "2026-12-12"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-13T17:45:53Z",
-     "updated_at": "2026-12-13T02:00:22Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-mambabuilt-mcp-tiktok-video-stats/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-shortvidapi-tiktok-instagram-videos-mcp",
-     "title": "com.shortvidapi/tiktok-instagram-videos-mcp",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.",
-     "summary_lang": "en",
-     "source_url": "https://shortvidapi.com",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "com.shortvidapi",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shortvidapi/tiktok-instagram-videos-mcp&version=latest",
-      "record": {
-       "description": "Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.",
-       "name": "com.shortvidapi/tiktok-instagram-videos-mcp",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.shortvidapi.com/mcp"
-        },
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.shortvidapi.com/v1/mcp"
-        }
-       ],
-       "repository": null,
-       "title": null,
-       "version": "1.2.0",
-       "website": "https://shortvidapi.com"
-      }
-     },
-     "install": "remote (streamable-http): https://api.shortvidapi.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-11-20"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-20T18:36:53Z",
-     "updated_at": "2026-11-20T18:36:53Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-shortvidapi-tiktok-instagram-videos-mcp/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-datafortok-tiktok",
-     "title": "DataForTok TikTok MCP server (datafortok.com)",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "TikTok profiles, profile videos and videos for AI agents, with a spending cap you can set per key.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/DataForTok/tiktok-mcp",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-datafortok-tiktok.md",
-     "upstream_raw_url": null,
-     "repo": "DataForTok/tiktok-mcp",
-     "author": "com.datafortok",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/DataForTok/tiktok-mcp/blob/HEAD/README.md",
-      "record": {
-       "description": "TikTok profiles, profile videos and videos for AI agents, with a spending cap you can set per key.",
-       "name": "com.datafortok/tiktok",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [
-          "Authorization"
-         ],
-         "type": "streamable-http",
-         "url": "https://api.datafortok.com/mcp"
-        }
-       ],
-       "repository": "https://github.com/DataForTok/tiktok-mcp",
-       "title": "DataForTok TikTok MCP server (datafortok.com)",
-       "version": "1.0.3",
-       "website": "https://datafortok.com"
-      }
-     },
-     "install": "remote (streamable-http): https://api.datafortok.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": [
-       "Authorization"
-      ]
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-21",
-      "registry_updated_at": "2026-12-19"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-16T19:55:31Z",
-     "updated_at": "2026-12-20T01:03:54Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-datafortok-tiktok/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-shajan-factor42-deep-thought-marketing",
-     "title": "Deep Thought Marketing",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "AI-driven ads management for small businesses: plan, launch and manage ads across 22 channels.",
-     "summary_lang": "en",
-     "source_url": "https://deepthought.marketing/claude-connector.html",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "io.github.shajan-Factor42",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shajan-Factor42/deep-thought-marketing&version=latest",
-      "record": {
-       "description": "AI-driven ads management for small businesses: plan, launch and manage ads across 22 channels.",
-       "name": "io.github.shajan-Factor42/deep-thought-marketing",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.deepthought.marketing/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "Deep Thought Marketing",
-       "version": "1.0.2",
-       "website": "https://deepthought.marketing/claude-connector.html"
-      }
-     },
-     "install": "remote (streamable-http): https://mcp.deepthought.marketing/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": true,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-07"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-04T02:24:06Z",
-     "updated_at": "2026-12-07T23:50:13Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-shajan-factor42-deep-thought-marketing/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-app-elsinore-tiktok-shop-alerts",
-     "title": "Elsinore: US TikTok Shop Competitor Price & New-Product Alerts",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "Live US TikTok Shop competitor price drops, promo swaps, and new SKU alerts with TikTok links.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-elsinore-tiktok-shop-alerts.md",
-     "upstream_raw_url": null,
-     "repo": "yeongjunyoo/elsinore-tiktok-shop-alerts",
-     "author": "app.elsinore",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts/blob/HEAD/README.md",
-      "record": {
-       "description": "Live US TikTok Shop competitor price drops, promo swaps, and new SKU alerts with TikTok links.",
-       "name": "app.elsinore/tiktok-shop-alerts",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.elsinore.app/mcp"
-        }
-       ],
-       "repository": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts",
-       "title": "Elsinore: US TikTok Shop Competitor Price & New-Product Alerts",
-       "version": "1.0.1",
-       "website": "https://elsinore.app"
-      }
-     },
-     "install": "remote (streamable-http): https://api.elsinore.app/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-19",
-      "registry_updated_at": "2026-12-07"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-06T18:43:45Z",
-     "updated_at": "2026-12-07T23:50:13Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-app-elsinore-tiktok-shop-alerts/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-glowytics-marketing-analytics",
-     "title": "Glowytics",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "Ask about ad spend, ROAS, sales, GA4 traffic and top products across Google, Meta and your store.",
-     "summary_lang": "en",
-     "source_url": "https://glowytics.com/mcp",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "com.glowytics",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.glowytics/marketing-analytics&version=latest",
-      "record": {
-       "description": "Ask about ad spend, ROAS, sales, GA4 traffic and top products across Google, Meta and your store.",
-       "name": "com.glowytics/marketing-analytics",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.glowytics.com/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "Glowytics",
-       "version": "1.0.0",
-       "website": "https://glowytics.com/mcp"
-      }
-     },
-     "install": "remote (streamable-http): https://api.glowytics.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-11-19"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-19T18:59:06Z",
-     "updated_at": "2026-11-19T18:59:06Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-glowytics-marketing-analytics/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-aihlp-allahub-marketing",
-     "title": "io.github.aihlp/allahub-marketing",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "marketing on allahub.com: AMC Advertising & Marketing Consultants, Digital Experts, Flow Media…",
-     "summary_lang": "en",
-     "source_url": "https://allahub.com/marketing",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "io.github.aihlp",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.aihlp/allahub-marketing&version=latest",
-      "record": {
-       "description": "marketing on allahub.com: AMC Advertising & Marketing Consultants, Digital Experts, Flow Media…",
-       "name": "io.github.aihlp/allahub-marketing",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.allahub.com/marketing/mcp"
-        }
-       ],
-       "repository": null,
-       "title": null,
-       "version": "1.0.0",
-       "website": "https://allahub.com/marketing"
-      }
-     },
-     "install": "remote (streamable-http): https://api.allahub.com/marketing/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-10"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-10T10:29:01Z",
-     "updated_at": "2026-12-10T10:29:01Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-aihlp-allahub-marketing/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-mrocker-tiktok-profile-stats",
-     "title": "io.github.mrocker/tiktok-profile-stats",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "TikTok profiles, video stats and transcripts by handle or URL. No login. Pay per result.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/mrocker/social-data-mcp",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mrocker-tiktok-profile-stats.md",
-     "upstream_raw_url": null,
-     "repo": "mrocker/social-data-mcp",
-     "author": "io.github.mrocker",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/mrocker/social-data-mcp/blob/HEAD/README.md",
-      "record": {
-       "description": "TikTok profiles, video stats and transcripts by handle or URL. No login. Pay per result.",
-       "name": "io.github.mrocker/tiktok-profile-stats",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.apify.com/?tools=nick.cheng/tiktok-profile-stats-scraper"
-        }
-       ],
-       "repository": "https://github.com/mrocker/social-data-mcp",
-       "title": null,
-       "version": "1.0.1",
-       "website": "https://apify.com/nick.cheng/tiktok-profile-stats-scraper"
-      }
-     },
-     "install": "remote (streamable-http): https://mcp.apify.com/?tools=nick.cheng/tiktok-profile-stats-scraper",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-10-18",
-      "registry_updated_at": "2026-10-17"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-23T00:43:09Z",
-     "updated_at": "2026-11-17T04:33:55Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-mrocker-tiktok-profile-stats/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-keryxmarketing-keryx",
-     "title": "Keryx Marketing: AI ads and social posts",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "AI ad generator: image, carousel and video ads and social posts from a link or description. OAuth.",
-     "summary_lang": "en",
-     "source_url": "https://keryxmarketing.com/mcp?utm_source=mcp_registry&utm_medium=directory&utm_campaign=remote_mcp_2026&utm_content=official_listing",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "com.keryxmarketing",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.keryxmarketing/keryx&version=latest",
-      "record": {
-       "description": "AI ad generator: image, carousel and video ads and social posts from a link or description. OAuth.",
-       "name": "com.keryxmarketing/keryx",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://app.keryxmarketing.com/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "Keryx Marketing: AI ads and social posts",
-       "version": "1.1.0",
-       "website": "https://keryxmarketing.com/mcp?utm_source=mcp_registry&utm_medium=directory&utm_campaign=remote_mcp_2026&utm_content=official_listing"
-      }
-     },
-     "install": "remote (streamable-http): https://app.keryxmarketing.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": true,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-11"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-12T03:23:03Z",
-     "updated_at": "2026-12-12T03:23:03Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-keryxmarketing-keryx/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-hammonty-marketing-audit",
-     "title": "Marketing Tracking & Landing Page Audit",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "Audit GA4, GTM, ad pixels and Consent Mode v2 on any site; find broken ad landing pages.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/hammonty/marketing-audit-mcp",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-hammonty-marketing-audit.md",
-     "upstream_raw_url": null,
-     "repo": "hammonty/marketing-audit-mcp",
-     "author": "io.github.hammonty",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/hammonty/marketing-audit-mcp/blob/HEAD/README.md",
-      "record": {
-       "description": "Audit GA4, GTM, ad pixels and Consent Mode v2 on any site; find broken ad landing pages.",
-       "name": "io.github.hammonty/marketing-audit",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector"
-        }
-       ],
-       "repository": "https://github.com/hammonty/marketing-audit-mcp",
-       "title": "Marketing Tracking & Landing Page Audit",
-       "version": "1.0.3",
-       "website": "https://github.com/hammonty/marketing-audit-mcp"
-      }
-     },
-     "install": "remote (streamable-http): https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-16",
-      "registry_updated_at": "2026-12-09"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-10T00:54:50Z",
-     "updated_at": "2026-12-10T00:54:50Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-hammonty-marketing-audit/",
-     "source": "mcp-registry"
     }
    ]
   },
@@ -2856,8 +3031,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67598,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 67654,
+      "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2901,8 +3076,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67598,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 67654,
+      "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2946,8 +3121,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67598,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 67654,
+      "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -2991,7 +3166,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44006,
+      "repo_stars": 44014,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -3036,7 +3211,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44006,
+      "repo_stars": 44014,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -3081,7 +3256,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44006,
+      "repo_stars": 44014,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",

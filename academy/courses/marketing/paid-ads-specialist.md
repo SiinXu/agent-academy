@@ -1,8 +1,8 @@
 ---
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-21
-updated_at: 2026-12-21T19:49:32Z
+version: 2026-12-22
+updated_at: 2026-12-22T03:22:15Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -128,6 +128,11 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add wshobson/agents --skill social-publishing
   needs_credentials: false, writes_external: false
+- [system-prompt] telegram-ads-analyst. Use when the user wants to advertise in Telegram channels, vet a channel before buying a post, check whether a channel's audience is real, or price a Telegram ad. Triggers on: 'Telegram ads', 'Telegram channel advertisin
+  source: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/telegram-ads-analyst.md
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/voltagent-awesome-claude-code-subagents-categories-08-business-product-telegram-ads-analys.md
+  license: MIT
+  needs_credentials: false, writes_external: false
 - [system-prompt] Google Ads Title Copywriter. Generate compelling and effective title copy for Google Ads campaigns, tailored to your target audience and objectives.
   source: https://prompts.chat/prompts/cmjsya0yc0004ib04c7059hdn_google-ads-title-copywriter
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-google-ads-title-copywriter.md
@@ -193,17 +198,82 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
+- [mcp] Hermoso: Marketing Analytics. Marketing reports: ad performance, social media analytics and Google Analytics in one answer.
+  source: https://github.com/hermoso-ai/hermoso
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-hermoso-ai-hermoso-marketing-analytics.md
+  license: Apache-2.0
+  install: remote (streamable-http): https://app.hermoso.ai/mcp?tools=app-analytics&src=registry
+  needs_credentials: true, writes_external: false
+- [mcp] TikTok Shop. Read-only TikTok Shop Partner API: orders, finance, products and analytics across shops.
+  source: https://github.com/Buer2333/tiktok-shop-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-buer2333-tiktok-shop-mcp.md
+  license: MIT
+  install: uvx tiktok-shop-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1). Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+  source: https://github.com/brajendrak00068/agentic-ai-video-production
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-livecore-ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast.md
+  license: MIT
+  install: remote (streamable-http): https://api.livecore.ai/api/v1/misc/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] TikTok Ads MCP Server. TikTok Ads management — CRUD, async reports, targeting, and media uploads
+  source: https://github.com/cesteral/mcp-open-advertising
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-cesteral-tiktok-mcp.md
+  license: Apache-2.0
+  install: npx -y @cesteral/tiktok-mcp
+  needs_credentials: true, writes_external: true
 - [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
   source: https://github.com/superagnt/plugins
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
   license: MIT
   install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
   needs_credentials: true, writes_external: false
+- [mcp] TikTok Agent Publisher. Local-first TikTok Content Posting API for AI agents: OAuth checks, dry-run and live uploads.
+  source: https://github.com/davidmosiah/tiktok-agent-publisher
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-davidmosiah-tiktok-agent-publisher.md
+  license: MIT
+  install: npx -y tiktok-agent-publisher
+  needs_credentials: true, writes_external: true
+- [mcp] TikTok LIVE. TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.
+  source: https://github.com/tiktooldev/tiktok-live-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md
+  license: MIT
+  install: npx -y tiktok-live-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] io.github.lanternrow/tiktok-organic-mcp. TikTok organic analytics — video performance, engagement metrics, and profile insights.
+  source: https://github.com/lanternrow/tiktok-organic-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lanternrow-tiktok-organic-mcp.md
+  license: MIT
+  install: npx -y tiktok-organic-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] TikTok Transcripts, Comments, Video Breakdown & Shot Analysis. TikTok transcripts, comment sentiment by moment, AI breakdowns and director-level shot analysis.
+  source: https://github.com/LMSlay/tubetext-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lmslay-tubetext-tiktok-transcripts.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.apify.com/?tools=fetch-actor-details,tubetext/tiktok-transcript,tubetext/youtube-tiktok-comments-api,tubetext/video-breakdown-ai,tubetext/shot-by-shot-video-analysis
+  needs_credentials: true, writes_external: false
+- [mcp] io.github.deapi-ai/tiktok-transcript-scraper. AI speech-to-text for public TikTok videos: SRT, VTT, word timings, speaker labels, 90+ languages.
+  source: https://github.com/deapi-ai/tiktok-transcript-mcp
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://mcp.apify.com?tools=deapi/tiktok-transcript-scraper
+  needs_credentials: true, writes_external: false
 - [mcp] Shopee MCP & TikTok Shop MCP Server by SanasiniAI. Shopee MCP and TikTok Shop MCP server for Claude and ChatGPT: orders, ads, stock and profit.
   source: https://github.com/sanasiniai/shopee-tiktok-shop-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://sanasiniai.com/api/ai-mcp
   needs_credentials: true, writes_external: false
+- [mcp] TikTok Ads. TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes.
+  source: https://github.com/get-mcp-ads/tiktok-ads-mcp-server
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-getmcpads-tiktok-ads.md
+  license: Apache-2.0
+  install: npx -y @getmcpads/tiktok-ads-mcp-server
+  needs_credentials: true, writes_external: true
+- [mcp] TikTok by 1Social. Publish and schedule TikTok videos and photo posts from your AI assistant.
+  source: https://github.com/sultanlive/1social-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-dev-1social-tiktok.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.1social.dev/mcp/tiktok
+  needs_credentials: true, writes_external: true
 - [mcp] AdsMCP TikTok Ads. TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.
   source: https://adsmcp.com
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -219,67 +289,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://jojapi.com/hub/api/tiktok-download-video
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.jojapi.com/tiktok-download-video
-  needs_credentials: true, writes_external: false
-- [mcp] com.mambabuilt/mcp-tiktok-brand-presence-mapper. Resolve a TikTok handle or company domain to the brand account with follower counts.
-  source: https://github.com/mambalabsdev/mcp-tiktok-brand-presence-mapper
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-brand-presence-mapper.md
-  license: MIT
-  install: npx -y @mambalabsdev/mcp-tiktok-brand-presence-mapper
-  needs_credentials: true, writes_external: false
-- [mcp] com.mambabuilt/mcp-tiktok-video-stats. TikTok video stats by post URL: plays, likes, comments, shares, saves
-  source: https://github.com/mambalabsdev/mcp-tiktok-video-stats
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-mambabuilt-mcp-tiktok-video-stats.md
-  license: MIT
-  install: npx -y @mambalabsdev/mcp-tiktok-video-stats
-  needs_credentials: true, writes_external: true
-- [mcp] com.shortvidapi/tiktok-instagram-videos-mcp. Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.
-  source: https://shortvidapi.com
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.shortvidapi.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] DataForTok TikTok MCP server (datafortok.com). TikTok profiles, profile videos and videos for AI agents, with a spending cap you can set per key.
-  source: https://github.com/DataForTok/tiktok-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-datafortok-tiktok.md
-  license: MIT
-  install: remote (streamable-http): https://api.datafortok.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Deep Thought Marketing. AI-driven ads management for small businesses: plan, launch and manage ads across 22 channels.
-  source: https://deepthought.marketing/claude-connector.html
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://mcp.deepthought.marketing/mcp
-  needs_credentials: true, writes_external: true
-- [mcp] Elsinore: US TikTok Shop Competitor Price & New-Product Alerts. Live US TikTok Shop competitor price drops, promo swaps, and new SKU alerts with TikTok links.
-  source: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-elsinore-tiktok-shop-alerts.md
-  license: MIT
-  install: remote (streamable-http): https://api.elsinore.app/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Glowytics. Ask about ad spend, ROAS, sales, GA4 traffic and top products across Google, Meta and your store.
-  source: https://glowytics.com/mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.glowytics.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] io.github.aihlp/allahub-marketing. marketing on allahub.com: AMC Advertising & Marketing Consultants, Digital Experts, Flow Media…
-  source: https://allahub.com/marketing
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.allahub.com/marketing/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] io.github.mrocker/tiktok-profile-stats. TikTok profiles, video stats and transcripts by handle or URL. No login. Pay per result.
-  source: https://github.com/mrocker/social-data-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mrocker-tiktok-profile-stats.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.apify.com/?tools=nick.cheng/tiktok-profile-stats-scraper
-  needs_credentials: true, writes_external: false
-- [mcp] Keryx Marketing: AI ads and social posts. AI ad generator: image, carousel and video ads and social posts from a link or description. OAuth.
-  source: https://keryxmarketing.com/mcp?utm_source=mcp_registry&utm_medium=directory&utm_campaign=remote_mcp_2026&utm_content=official_listing
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://app.keryxmarketing.com/mcp
-  needs_credentials: true, writes_external: true
-- [mcp] Marketing Tracking & Landing Page Audit. Audit GA4, GTM, ad pixels and Consent Mode v2 on any site; find broken ad landing pages.
-  source: https://github.com/hammonty/marketing-audit-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-hammonty-marketing-audit.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.apify.com/?tools=hammond_digital/marketing-tracking-auditor,hammond_digital/revenue-journey-inspector
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

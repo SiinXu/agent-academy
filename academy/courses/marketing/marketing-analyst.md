@@ -1,8 +1,8 @@
 ---
 name: marketing-marketing-analyst
 description: Agent Academy course for Marketing analytics (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-21
-updated_at: 2026-12-21T19:49:32Z
+version: 2026-12-22
+updated_at: 2026-12-22T03:22:15Z
 source: https://academy.incidental.site/courses/marketing/marketing-analyst/
 ---
 
@@ -130,6 +130,24 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/M-Pineapple/hubspot-auditor
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/m-pineapple-hubspot-auditor.md
   license: MIT
+  needs_credentials: true, writes_external: false
+- [mcp] PostHog. Query analytics, manage feature flags and experiments, and investigate errors in PostHog.
+  source: https://github.com/PostHog/posthog
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-posthog-mcp.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.posthog.com/mcp
+  needs_credentials: true, writes_external: true
+- [mcp] Marketing Intelligence & Optimization. Analyze Product performance on Platforms like youtube, instagram etc. To optimize Marketing.
+  source: https://github.com/Saify-Technologies/saifs-ai-mcps-docs
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-saifs-marketing-intelligence.md
+  license: MIT
+  install: remote (streamable-http): https://marketing-analysis-mcp.saifs.ai/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] io.github.matjmat/eulerian-marketing-platform-mcp. Provides access to the Eulerian Marketing Platform: analytics, attribution & data activation.
+  source: https://github.com/EulerianTechnologies/eulerian-marketing-platform-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-matjmat-eulerian-marketing-platform-mcp.md
+  license: MIT
+  install: uvx eulerian-marketing-platform
   needs_credentials: true, writes_external: false
 - [mcp] com.jojapi/similarweb. Similarweb: Similarweb API allows you to access powerful insights into web analytics and online.
   source: https://jojapi.com/hub/api/similarweb

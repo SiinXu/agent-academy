@@ -1,8 +1,8 @@
 ---
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-21
-updated_at: 2026-12-21T19:49:32Z
+version: 2026-12-22
+updated_at: 2026-12-22T03:22:15Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -121,6 +121,11 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add coreyhaines31/marketingskills --skill video
   needs_credentials: false, writes_external: false
+- [system-prompt] content-quality-editor. Use this agent before publishing any AI-generated content — blog posts, READMEs, release notes, commit messages, PR descriptions, documentation, or social posts. Strips AI writing patterns using unslop, then performs a f
+  source: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/content-quality-editor.md
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/voltagent-awesome-claude-code-subagents-categories-08-business-product-content-quality-edi.md
+  license: MIT
+  needs_credentials: false, writes_external: false
 - [system-prompt] Comprehensive Digital Marketing Strategy for Fashion Brand. Develop a digital marketing strategy for a fashion brand targeting young women, incorporating content creation, short videos, live streaming, and AI-model integration.
   source: https://prompts.chat/prompts/cmjpusher000elj04qoply1t3_comprehensive-digital-marketing-strategy-for-fashion-brand
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-comprehensive-digital-marketing-strategy-for-fashion-brand.md
@@ -218,11 +223,6 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] video generation. I would like you to create a flawless, highly effective prompt for Gemini—one designed to generate clear, comprehensive, video-supported content regarding my company’s services for individuals looking to buy, sell, or re
   source: https://prompts.chat/prompts/cmx7x8j6f0001jl08b1q75tyu_video-generation
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-generation.md
-  license: CC0-1.0
-  needs_credentials: false, writes_external: false
-- [system-prompt] Video scenario. TASK: Creative Concept & Full Script for a Corporate Christmas Gift Campaign
-  source: https://prompts.chat/prompts/cmwkw1lv20001jw08dyl9es80_video-scenario
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-video-scenario.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 

@@ -1,8 +1,8 @@
 ---
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-21
-updated_at: 2026-12-21T19:49:32Z
+version: 2026-12-22
+updated_at: 2026-12-22T03:22:15Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -245,6 +245,12 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
+- [mcp] Monetize Marketing. The Monetize Marketing App as MCP tools: Brain, mission, training, skills, Library, software. OAuth.
+  source: https://github.com/monetizemarketing/mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-monetizemarketing-app.md
+  license: MIT
+  install: remote (streamable-http): https://app.monetizemarketing.com/api/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] 24haowan · interactive marketing templates and case library. Search the 24haowan H5 interactive-marketing platform: campaign template library, customer case library and help knowledge base. Anonymous read-only, no API key needed.
   source: https://mcp.24haowan.com/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -320,12 +326,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/varvararatta/botfactory-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://marketing-mcp.mcpize.run/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Mixpanel (Unofficial). Unofficial Mixpanel MCP — wraps Mixpanel Data Export API (mixpanel.com/api)
-  source: https://github.com/pipeworx-io/mcp-mixpanel
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pipeworx-io-mixpanel.md
-  license: MIT
-  install: npx -y @pipeworx/mcp-mixpanel
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

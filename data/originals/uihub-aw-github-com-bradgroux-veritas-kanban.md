@@ -47,13 +47,18 @@ Choose one installation method for VERITAS 7 on each Mac. Both Intel and Apple s
 - **GitHub** — Open [Releases](https://github.com/BradGroux/veritas-kanban/releases), select **v7.0.0** and download `VERITAS-7.0.0-mac.zip` from Assets. Expand the ZIP, drag `VERITAS.app` into Applications and open it from Finder.
 - **Mac App Store** — Search for **VERITAS by Digital Meld**, confirm the publisher and version, then install and open the app. Use the App Store for updates.
 
+### Docker Compose
+
+For a local server with persistent storage, follow the [container installation and recovery guide](docs/v7/CONTAINERS.md). Existing 6.4 installations need a separate volume and a reviewed export.
+
 ## Quick start
 
 With Git, Node.js 24 or newer and npm installed, run these commands in a terminal.
 
 ```sh
 git clone https://github.com/BradGroux/veritas-kanban.git
-cd veritas-kanban/standalone
+cd veritas-kanban
+cd standalone
 npm ci
 npm start
 ```
@@ -65,7 +70,7 @@ npm start
 
 ![Creating and completing a task from the keyboard](docs/v7/demos/first-task.gif)
 
-**Keep your board safe.** Browser data belongs to this profile and address. Changing the port or switching to localhost can make the board look empty. Clearing site data can erase it. [Troubleshoot a missing board](docs/TROUBLESHOOTING.md).
+**Keep your board safe.** [Download and rehearse a personal backup](standalone/README.md#recover-a-personal-board) before changing devices. Browser data belongs to this profile and address. Changing the port or switching to localhost can make the board look empty. Clearing site data can erase it. [Troubleshoot a missing board](docs/TROUBLESHOOTING.md).
 
 ### Run on Mac
 
@@ -157,6 +162,7 @@ Select **Read skill → Download SKILL.md**. Share linked references separately.
 | Find a task, recover a draft or use the keyboard | [Everyday workflows](standalone/GUIDE.md) · [Shortcuts](standalone/README.md#keyboard-controls) |
 | Investigate a shared change | [Audit log](standalone/README.md#workspace-audit-log) · [History](standalone/README.md#task-history) |
 | Protect a server | [Backup and restore](standalone/README.md#back-up-and-recover-a-used-workspace) · [Capacity](standalone/CAPACITY.md) |
+| Automate a shared workspace | [HTTP API](docs/API-REFERENCE.md) · [vk CLI](docs/CLI-GUIDE.md) · [Port 6.4 scripts](docs/API-WORKFLOWS.md) |
 | Build and test a change | [Contributor instructions](AGENTS.md) · [Architecture and standards](docs/v7/STANDARDS.md) |
 
 **Upgrading from 6.4?** [Follow the migration guide](docs/MIGRATION.md) to preview tasks, check what stays in the archive and rehearse rollback. Keep the earlier installation and a verified backup. Version 7 uses separate storage and cannot open a 6.4 database. Use the [6.4 documentation](https://github.com/BradGroux/veritas-kanban/tree/v6.4.0/docs) for existing installations.
