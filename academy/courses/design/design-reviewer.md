@@ -1,8 +1,8 @@
 ---
 name: design-design-reviewer
 description: Agent Academy course for Design review and accessibility (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-22
-updated_at: 2026-12-22T17:33:33Z
+version: 2026-12-23
+updated_at: 2026-12-23T02:31:36Z
 source: https://academy.incidental.site/courses/design/design-reviewer/
 ---
 

@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-22T17:33:33Z",
+ "updated_at": "2026-12-23T02:31:36Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 210836,
+      "repo_stars": 210962,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -560,8 +560,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 132372,
-      "repo_pushed_at": "2026-12-22"
+      "repo_stars": 132497,
+      "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -605,8 +605,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 132372,
-      "repo_pushed_at": "2026-12-22"
+      "repo_stars": 132497,
+      "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67398,
+      "repo_stars": 67465,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67398,
+      "repo_stars": 67465,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38542,
+      "repo_stars": 38549,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -965,7 +965,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27464,
+      "repo_stars": 27473,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -1927,7 +1927,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "4-do-it",
@@ -2528,7 +2528,7 @@
      },
      "metrics": {
       "repo_stars": 2,
-      "repo_pushed_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-23",
       "registry_updated_at": "2026-11-10"
      },
      "course_step": "4-do-it",
@@ -3247,69 +3247,6 @@
      },
      "page": "https://academy.incidental.site/r/mcp-ai-tailwind-tailwind-mcp/",
      "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-thomhartog-tailwind-kompass",
-     "title": "Tailwind KOMpass",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Find Strava segments with a tailwind near any place, from the live 72h wind forecast.",
-     "summary_lang": "en",
-     "source_url": "https://tailwindkompass.com/developers",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "io.github.thomhartog",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.thomhartog/tailwind-kompass&version=latest",
-      "record": {
-       "description": "Find Strava segments with a tailwind near any place, from the live 72h wind forecast.",
-       "name": "io.github.thomhartog/tailwind-kompass",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.tailwindkompass.com/functions/v1/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "Tailwind KOMpass",
-       "version": "1.0.0",
-       "website": "https://tailwindkompass.com/developers"
-      }
-     },
-     "install": "remote (streamable-http): https://api.tailwindkompass.com/functions/v1/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-20"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-20T15:41:35Z",
-     "updated_at": "2026-12-20T15:41:35Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-thomhartog-tailwind-kompass/",
-     "source": "mcp-registry"
     }
    ]
   },
@@ -3475,8 +3412,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 167016,
-      "repo_pushed_at": "2026-12-22"
+      "repo_stars": 167421,
+      "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3520,8 +3457,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 167016,
-      "repo_pushed_at": "2026-12-22"
+      "repo_stars": 167421,
+      "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3565,7 +3502,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67398,
+      "repo_stars": 67465,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3610,7 +3547,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -3655,7 +3592,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -3700,7 +3637,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -3745,7 +3682,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44031,
+      "repo_stars": 44046,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -3790,7 +3727,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38542,
+      "repo_stars": 38549,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3835,7 +3772,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38542,
+      "repo_stars": 38549,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3880,7 +3817,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38542,
+      "repo_stars": 38549,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3925,7 +3862,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27464,
+      "repo_stars": 27473,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",

@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-22
-updated_at: 2026-12-22T17:33:33Z
+version: 2026-12-23
+updated_at: 2026-12-23T02:31:36Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -374,11 +374,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.tailwind.ai
   needs_credentials: true, writes_external: true
-- [mcp] Tailwind KOMpass. Find Strava segments with a tailwind near any place, from the live 72h wind forecast.
-  source: https://tailwindkompass.com/developers
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.tailwindkompass.com/functions/v1/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-22
-updated_at: 2026-12-22T17:33:33Z
+version: 2026-12-23
+updated_at: 2026-12-23T02:31:36Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -204,12 +204,6 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill slides
   needs_credentials: false, writes_external: false
-- [skill] brand-landingpage. Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via Stitch with deployment-ready HTML. Use when the user as
-  source: https://github.com/wshobson/agents/blob/main/plugins/brand-landingpage/skills/brand-landingpage/SKILL.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/wshobson-agents-plugins-brand-landingpage-skills-brand-landingpage.md
-  license: MIT
-  install: npx skills add wshobson/agents --skill brand-landingpage
-  needs_credentials: false, writes_external: false
 - [system-prompt] design-system-architect. Expert design system architect specializing in design tokens, component libraries, theming infrastructure, and scalable design operations. Masters token architecture, multi-brand systems, and design-development collabora
   source: https://github.com/wshobson/agents/blob/main/plugins/ui-design/agents/design-system-architect.md
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/wshobson-agents-plugins-ui-design-agents-design-system-architect.md
@@ -332,6 +326,10 @@ Read the required skills, prompts and standards in order.
   source: https://prompts.chat/prompts/cmobfhjz3000el1043ccbflbw_high-end-technology-inspired-website-ui-redesign
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-high-end-technology-inspired-website-ui-redesign.md
   license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [standard] Material 3 color roles. The reference for semantic color roles such as primary, on-primary and container
+  source: https://m3.material.io/styles/color/roles
+  license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 
 ## Step 4: Do it

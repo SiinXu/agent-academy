@@ -10497,13 +10497,13 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "3.10.0"
+"version": "4.0.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "3.10.0",
+"version": "4.0.1",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
@@ -11212,7 +11212,7 @@
 ],
 "repository": null,
 "title": "notacompany: startups that just raised",
-"version": "18.1.0",
+"version": "18.2.0",
 "website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -18332,6 +18332,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
 },
+"mcp-io-github-rcarloc-shopify-price-stock-delta-monitor": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Track Shopify /products.json catalogs, price drops, restocks & out-of-stock deltas via Apify MCP.",
+"name": "io.github.rcarloc/shopify-price-stock-delta-monitor",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=accommodating_fuel/shopify-price-stock-delta-monitor"
+}
+],
+"repository": "https://github.com/rcarloc/shopify-price-stock-delta-monitor",
+"title": "Shopify Price Drop & Restock Monitor (Apify MCP)",
+"version": "0.1.0",
+"website": null
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.rcarloc/shopify-price-stock-delta-monitor&version=latest"
+},
 "mcp-io-github-sadri-dridi-agent-marketing-index": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18870,28 +18892,6 @@
 "website": null
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.teamsincetoday/newsletter-commerce-mcp&version=latest"
-},
-"mcp-io-github-thomhartog-tailwind-kompass": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Find Strava segments with a tailwind near any place, from the live 72h wind forecast.",
-"name": "io.github.thomhartog/tailwind-kompass",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://api.tailwindkompass.com/functions/v1/mcp"
-}
-],
-"repository": null,
-"title": "Tailwind KOMpass",
-"version": "1.0.0",
-"website": "https://tailwindkompass.com/developers"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.thomhartog/tailwind-kompass&version=latest"
 },
 "mcp-io-github-tiktooldev-tiktok-live-mcp": {
 "file": "data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md",
@@ -19447,7 +19447,7 @@
 ],
 "repository": "https://github.com/m190/usefulapi-mcp",
 "title": "Zendesk MCP by usefulapi",
-"version": "1.41.1",
+"version": "1.42.0",
 "website": "https://usefulapi.io/zendesk/"
 },
 "truncated": true,
@@ -19822,10 +19822,10 @@
 "openai-openai-cookbook-examples-using-tool-required-for-customer-service-ipynb": {
 "file": "data/originals/openai-openai-cookbook-examples-using-tool-required-for-customer-service-ipynb.md",
 "kind": "full",
-"label": "raw",
+"label": "readme",
 "license": "MIT",
 "truncated": false,
-"url": "https://github.com/openai/openai-cookbook/blob/main/examples/Using_tool_required_for_customer_service.ipynb"
+"url": "https://github.com/openai/openai-cookbook/blob/HEAD/README.md"
 },
 "openai-openai-cs-agents-demo": {
 "file": "data/originals/openai-openai-cs-agents-demo.md",
