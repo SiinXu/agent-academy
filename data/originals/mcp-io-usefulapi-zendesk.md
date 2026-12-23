@@ -230,7 +230,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Ordoro](servers/ordoro/) | shipping | 22 | API token | [servers/ordoro/](servers/ordoro/) |
 | [Photon Health](servers/photon-health/) | healthcare | 25 | API token | [servers/photon-health/](servers/photon-health/) |
 | [RotaCloud](servers/rotacloud/) | shift-scheduling | 38 | API token | [servers/rotacloud/](servers/rotacloud/) |
-| [Shiftbase](servers/shiftbase/) | shift-scheduling | 26 | API token | [servers/shiftbase/](servers/shiftbase/) |
+| [Shiftbase](servers/shiftbase/) | shift-scheduling | 27 | API token | [servers/shiftbase/](servers/shiftbase/) |
 | [Shipday](servers/shipday/) | shipping | 18 | API token | [servers/shipday/](servers/shipday/) |
 | [SlickText](servers/slicktext/) | communications | 28 | API token | [servers/slicktext/](servers/slicktext/) |
 | [Spruce Health](servers/spruce-health/) | healthcare | 28 | API token | [servers/spruce-health/](servers/spruce-health/) |
@@ -341,7 +341,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Abstract API](servers/abstract-api/) | analytics | 18 | API token | [servers/abstract-api/](servers/abstract-api/) |
 | [Oblio](servers/oblio/) | billing | 22 | API token | [servers/oblio/](servers/oblio/) |
 | [SmartAccounts](servers/smartaccounts/) | billing | 22 | API token | [servers/smartaccounts/](servers/smartaccounts/) |
-| [Propstack](servers/propstack/) | crm | 22 | API token | [servers/propstack/](servers/propstack/) |
+| [Propstack](servers/propstack/) | crm | 23 | API token | [servers/propstack/](servers/propstack/) |
 | [Trumpia](servers/trumpia/) | communications | 26 | API token | [servers/trumpia/](servers/trumpia/) |
 | [Order Desk](servers/order-desk/) | ecommerce | 19 | API token | [servers/order-desk/](servers/order-desk/) |
 | [SimplyRETS](servers/simplyrets/) | real-estate | 14 | API token | [servers/simplyrets/](servers/simplyrets/) |

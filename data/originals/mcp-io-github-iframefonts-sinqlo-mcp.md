@@ -1,17 +1,29 @@
-# Sinqlo MCP — Design Systems for the AI Era
+# Sinqlo MCP: your AI-ready brand kit
 
 [![Sinqlo MCP connector](https://glama.ai/mcp/connectors/com.sinqlo.mcp/sinqlo/badges/score.svg)](https://glama.ai/mcp/connectors/com.sinqlo.mcp/sinqlo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](./LICENSE)
 
-Official setup guide, configuration templates, and Claude Skill for the **[Sinqlo](https://sinqlo.com)** remote Model Context Protocol (MCP) server (`https://mcp.sinqlo.com/mcp`).
+**[Sinqlo](https://sinqlo.com/) keeps your logos, colors, fonts and brand rules in one live brand kit. This MCP server lets Claude, Cursor and other AI agents read it, so they use your real logo and exact hex codes instead of guessing.**
 
-Connect Claude, Claude Code, Cursor, Windsurf, or any MCP-compatible client to your live, lightweight [design systems for AI agents](https://sinqlo.com/) and brand kits in Sinqlo — logo variations, color roles & tokens (CSS/Tailwind/JSON/Hex/RGB/CMYK/Pantone), font stacks, plain-sentence brand rules, and permanent Brand Links — so AI agents stay on brand without guessing hex codes or using outdated logo files.
+Update the kit once and every connected agent gets the current version. Access is read-only, and the MCP is included on every plan, Free too.
 
-- **Website:** [Sinqlo, design systems for the AI era](https://sinqlo.com/)
-- **Official Docs:** [Design system MCP setup guide](https://sinqlo.com/mcp/) · [Sinqlo for Claude](https://sinqlo.com/claude/)
-- **Background reading:** [What an AI design system is](https://sinqlo.com/blog/ai-design-system/) · [Best MCP servers for designers](https://sinqlo.com/blog/best-mcp-servers-for-designers/)
-- **MCP Endpoint:** `https://mcp.sinqlo.com/mcp` (Streamable HTTP)
-- **Glama Directory:** https://glama.ai/mcp/connectors/com.sinqlo.mcp/sinqlo
+This repository holds the setup guide, config templates and a Claude Skill for the remote server at `https://mcp.sinqlo.com/mcp`.
+
+**What an agent can read**
+
+- Logos and their variations, as SVG or PNG
+- Color roles and design tokens (CSS, Tailwind, JSON)
+- Fonts and typography
+- Brand rules, written in plain sentences
+- Patterns, backgrounds and other visual elements
+
+**Links**
+
+- **Website:** [AI-ready brand kit for your whole team](https://sinqlo.com/)
+- **Docs:** [Sinqlo MCP setup guide](https://sinqlo.com/mcp/) · [Sinqlo for Claude](https://sinqlo.com/claude/)
+- **Background reading:** [Brand kits for AI agents](https://sinqlo.com/blog/brand-kit-for-ai-agents/) · [Best MCP servers for designers](https://sinqlo.com/blog/best-mcp-servers-for-designers/)
+- **MCP endpoint:** `https://mcp.sinqlo.com/mcp` (Streamable HTTP)
+- **Glama directory:** https://glama.ai/mcp/connectors/com.sinqlo.mcp/sinqlo
 
 ---
 

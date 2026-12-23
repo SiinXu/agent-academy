@@ -2,7 +2,7 @@
 name: design-design-reviewer
 description: Agent Academy course for Design review and accessibility (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-23
-updated_at: 2026-12-23T02:31:36Z
+updated_at: 2026-12-23T17:17:38Z
 source: https://academy.incidental.site/courses/design/design-reviewer/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1764 items
-- 3d: 697 items
-- motion: 654 items
+- minimal: 1766 items
+- 3d: 698 items
+- motion: 655 items
 - editorial: 597 items
-- playful: 591 items
+- playful: 592 items
 - gradient: 301 items
 - retro: 127 items
 - dark-tech: 111 items
@@ -218,6 +218,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/mewc/favicontools-plugin
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://favicontools.com/api/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] it's called typeface MCP. Choose typefaces, what most people call fonts: pairings, licences, previews, fonts to install.
+  source: https://github.com/x0rk/its-called-typeface-plugin
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-itscalledtypeface-fonts.md
+  license: MIT
+  install: remote (streamable-http): https://itscalledtypeface.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] Tailwind Social. List accounts and prepare social posts for review with Tailwind Social.
   source: https://social.tailwind.reviews/docs/mcp

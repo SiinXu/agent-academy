@@ -27,7 +27,7 @@ https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-
 |---|---|---:|---:|
 | [`studio001/tiktok-shop-best-sellers-scraper`](https://apify.com/studio001/tiktok-shop-best-sellers-scraper?fpr=fp2m8h) | Rank TikTok Shop US best sellers across 28 categories or keywords with `sold_count`, estimated GMV, discount %, viral velocity tier & clean `primary_image_url`. | $2.50 / **$1.80** | $0.00005 |
 | [`studio001/tiktok-shop-seller-store-scraper`](https://apify.com/studio001/tiktok-shop-seller-store-scraper?fpr=fp2m8h) | Audit TikTok Shop US seller stores: `shop_sold_count`, followers, `shop_rating`, official badge, positive feedback, reply-in-24h and ship-in-48h rates, plus the store's top 50 best sellers with `store_position`. Chain seller IDs from another run and track changes against a previous dataset. | $2.50 / **$1.80** | $0.00005 |
-| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api?fpr=fp2m8h) | Search or inspect TikTok Shop US products by category, keyword, store, or product URL with variant SKUs, stock, star split, delivery days, sold counts, ratings, reviews and seller quality. Chain product IDs from another run and get price, stock and rank changes against a previous dataset. | $3.00 / **$2.40** | $0.00005 |
+| [`studio001/tiktok-shop-products-sellers-api`](https://apify.com/studio001/tiktok-shop-products-sellers-api?fpr=fp2m8h) | Search TikTok Shop US products by category, keyword, or store with price range, sold counts, ratings, review counts and seller quality. Chain seller IDs from another run and get price, sales and rank changes against a previous dataset. Product pages (SKU stock, star split, delivery days) are not available right now: TikTok answers them with a bot check. | $3.00 / **$2.40** | $0.00005 |
 
 `fetch-actor-details` is included at `$0` so your agent can inspect live input schemas and charged events before running.
 
@@ -137,7 +137,7 @@ Read from the public Apify API on 2026-12-17 14:57 UTC (the full table is at [st
 
 | Option | Typical Cost | Notes & Honest Trade-offs |
 |---|---|---|
-| **Studio 001 TikTok Shop US (3 Actors)** | **$1.80–$2.40/1K Gold** ($2.50–$3.00 Free); product pages $4.50/1K Gold | `$0.00005` start fee, `$0` on blocks and errors, platform usage included, `primary_image_url`, GMV velocity, store audit, dataset chaining and change tracking. US TikTok Shop only. |
+| **Studio 001 TikTok Shop US (3 Actors)** | **$1.80–$2.40/1K Gold** ($2.50–$3.00 Free) | `$0.00005` start fee, `$0` on blocks and errors, platform usage included, `primary_image_url`, GMV velocity, store audit, dataset chaining and change tracking. US TikTok Shop only. |
 | `pro100chok/tiktok-shop-scraper-usage` | $1.22/1K Gold ($2.00 Free) | Cheaper per row; platform usage is paid by the user on top. `404` 30-day users. |
 | `trakk/tiktok-shop-search-scraper` | $1.22/1K Gold ($2.00 Free); full product $1.80 Gold | Cheaper per list row and tracks changes between runs. From 2026-12-20 12:14 UTC platform usage is paid by the user. `119` 30-day users. |
 | `harshmaur/tiktok-shop-scraper` | $1.80/1K Gold ($2.00 Free); full details +$1.50/1K | Products, sales, prices and stores. `214` 30-day users. |

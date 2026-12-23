@@ -6957,6 +6957,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chipp/chipp-newsletters&version=latest"
 },
+"mcp-ai-doad-tiktok-ads": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok Ads and Google Ads for AI agents: brief, media plan, campaign launch and metrics.",
+"name": "ai.doad/tiktok-ads",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"X-API-Key"
+],
+"type": "streamable-http",
+"url": "https://doad.ai/mcp"
+}
+],
+"repository": null,
+"title": "doad: TikTok Ads & Google Ads",
+"version": "0.1.0",
+"website": "https://doad.ai/agents"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.doad/tiktok-ads&version=latest"
+},
 "mcp-ai-fontsona-fontsona": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10371,6 +10395,30 @@
 "truncated": false,
 "url": "https://github.com/Insightful-Pipe/tiktok-pages-mcp-server/blob/HEAD/README.md"
 },
+"mcp-com-itscalledtypeface-fonts": {
+"file": "data/originals/mcp-com-itscalledtypeface-fonts.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Choose typefaces, what most people call fonts: pairings, licences, previews, fonts to install.",
+"name": "com.itscalledtypeface/fonts",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://itscalledtypeface.com/mcp"
+}
+],
+"repository": "https://github.com/x0rk/its-called-typeface-plugin",
+"title": "it's called typeface MCP",
+"version": "1.0.0",
+"website": "https://itscalledtypeface.com/connect"
+},
+"truncated": false,
+"url": "https://github.com/x0rk/its-called-typeface-plugin/blob/HEAD/README.md"
+},
 "mcp-com-jiyumarketing-mcp-agency-mcp": {
 "file": "data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md",
 "kind": "full",
@@ -11200,7 +11248,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Startups that just raised, picked by hand, with their open jobs and partner programs.",
+"description": "The startups changing the real world, picked by hand, with their open jobs and partner programs.",
 "name": "com.notacompany/newsletter",
 "packages": [],
 "remotes": [
@@ -11211,8 +11259,8 @@
 }
 ],
 "repository": null,
-"title": "notacompany: startups that just raised",
-"version": "18.2.0",
+"title": "The coming soon MCP",
+"version": "18.3.0",
 "website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -11813,6 +11861,28 @@
 "website": "https://www.somanyicons.com/docs"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.somanyicons/icons&version=latest"
+},
+"mcp-com-soundhere-campaign-guide": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Plan street team, brand ambassador and yard sign campaigns in 70+ U.S. markets with Sound Here.",
+"name": "com.soundhere/campaign-guide",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://soundhere.com/.well-known/mcp/campaign-guide"
+}
+],
+"repository": null,
+"title": "Sound Here Campaign Guide",
+"version": "1.2.0",
+"website": "https://soundhere.com/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.soundhere/campaign-guide&version=latest"
 },
 "mcp-com-standardicon-icons": {
 "file": "data/originals/mcp-com-standardicon-icons.md",
@@ -15604,7 +15674,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Design systems for the AI era: live logos, color tokens, fonts, brand rules, and Brand Links.",
+"description": "AI-ready brand kits for Claude and other AI agents: live logos, color tokens, fonts, brand rules.",
 "name": "io.github.iframefonts/sinqlo-mcp",
 "packages": [],
 "remotes": [
@@ -15616,7 +15686,7 @@
 ],
 "repository": "https://github.com/iframefonts/sinqlo-mcp",
 "title": "Sinqlo",
-"version": "1.0.1",
+"version": "1.0.2",
 "website": "https://sinqlo.com/claude/"
 },
 "truncated": false,
@@ -17560,6 +17630,30 @@
 },
 "truncated": false,
 "url": "https://github.com/ohneben/Hubspot-MCP/blob/HEAD/README.md"
+},
+"mcp-io-github-omeir831-shopify-woocommerce-store-leads": {
+"file": "data/originals/mcp-io-github-omeir831-shopify-woocommerce-store-leads.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Live-verify Shopify/WooCommerce stores, apps (Klaviyo) & public contacts ($4.50/1K).",
+"name": "io.github.omeir831/shopify-woocommerce-store-leads",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=daftipul_studio/shopify-woocommerce-store-leads-live"
+}
+],
+"repository": "https://github.com/omeir831/appify-gtm",
+"title": "Shopify & WooCommerce Store Leads (Apify MCP)",
+"version": "1.0.0",
+"website": "https://apify.com/daftipul_studio/shopify-woocommerce-store-leads-live"
+},
+"truncated": false,
+"url": "https://github.com/omeir831/appify-gtm/blob/HEAD/README.md"
 },
 "mcp-io-github-open-data-benchmarks-tiktok-rate-limit-tester": {
 "file": "data/originals/mcp-io-github-open-data-benchmarks-tiktok-rate-limit-tester.md",
@@ -24574,6 +24668,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-motto-xx": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-mr-pandas-paper-portfolio": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -29697,6 +29798,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-46zv2lt-blue-horse": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-476ip78-portfolio-boarding-pass-intro": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

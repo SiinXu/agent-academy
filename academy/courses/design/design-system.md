@@ -2,7 +2,7 @@
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-23
-updated_at: 2026-12-23T02:31:36Z
+updated_at: 2026-12-23T17:17:38Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1764 items
-- 3d: 697 items
-- motion: 654 items
+- minimal: 1766 items
+- 3d: 698 items
+- motion: 655 items
 - editorial: 597 items
-- playful: 591 items
+- playful: 592 items
 - gradient: 301 items
 - retro: 127 items
 - dark-tech: 111 items
@@ -377,7 +377,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: GPL-3.0
   install: npx -y figma-lupa
   needs_credentials: false, writes_external: false
-- [mcp] Sinqlo. Design systems for the AI era: live logos, color tokens, fonts, brand rules, and Brand Links.
+- [mcp] Sinqlo. AI-ready brand kits for Claude and other AI agents: live logos, color tokens, fonts, brand rules.
   source: https://github.com/iframefonts/sinqlo-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-iframefonts-sinqlo-mcp.md
   license: MIT
