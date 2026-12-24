@@ -21,7 +21,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Filled | Its own solid interpretation, with counters and details kept open | MIT, in this repository |
 | Duocolor | Regular with a second color on the meaningful detail | Pro |
 | Duotone | A tinted body under dark details | Pro |
-| Shaded | A sketched line with diagonal hatching | Advanced |
+| Shaded | A sketched line with diagonal shading | Advanced |
 | Animated | CSS-only motion for <!-- fact:animated -->2,607<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
 
 Duocolor, Duotone and Shaded are paid styles kept in a private repository.
@@ -46,10 +46,10 @@ changed in each version, or [CHANGELOG.md](CHANGELOG.md) for the full history.
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
 | Flutter | [`fos_icons`](https://pub.dev/packages/fos_icons) | [packages/flutter](packages/flutter/) |
 | SwiftUI | [`FosIcons` 1.0.0](https://github.com/fos-icons/fos-icons/releases/tag/v1.0.0) (Swift Package Manager) | [packages/swift](packages/swift/) |
-| Kotlin Compose | `com.fosicons:fos-icons-compose` (local Maven build) | [packages/kotlin](packages/kotlin/) |
+| Kotlin Compose | [`com.fosicons:fos-icons-compose`](https://central.sonatype.com/artifact/com.fosicons/fos-icons-compose) (Maven Central) | [packages/kotlin](packages/kotlin/) |
 
 Flutter is available on pub.dev, SwiftUI through Swift Package Manager, and Kotlin
-Compose as a local Gradle/Maven build. Each native package includes Regular and
+Compose on Maven Central. Each native package includes Regular and
 Filled artwork. See the package READMEs or the [SwiftUI setup guide](https://www.fosicons.com/docs/swift).
 
 ### Preparing downloadable releases

@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-23T17:17:38Z",
+ "updated_at": "2026-12-24T02:42:37Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 211221,
+      "repo_stars": 211333,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -560,8 +560,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 132804,
-      "repo_pushed_at": "2026-12-23"
+      "repo_stars": 132941,
+      "repo_pushed_at": "2026-12-24"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -605,8 +605,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 132804,
-      "repo_pushed_at": "2026-12-23"
+      "repo_stars": 132941,
+      "repo_pushed_at": "2026-12-24"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67618,
+      "repo_stars": 67738,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67618,
+      "repo_stars": 67738,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38564,
+      "repo_stars": 38571,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -965,7 +965,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27482,
+      "repo_stars": 27486,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -1927,7 +1927,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "4-do-it",
@@ -1990,7 +1990,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2654,
+      "repo_stars": 2655,
       "repo_pushed_at": "2026-12-17",
       "registry_updated_at": "2025-10-16"
      },
@@ -2732,69 +2732,6 @@
      "source": "mcp-registry"
     },
     {
-     "id": "mcp-com-blendicons-mcp-icons",
-     "title": "BlendIcons",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/blendicons/blendicons-mcp",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-blendicons-mcp-icons.md",
-     "upstream_raw_url": null,
-     "repo": "blendicons/blendicons-mcp",
-     "author": "com.blendicons.mcp",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/blendicons/blendicons-mcp/blob/HEAD/README.md",
-      "record": {
-       "description": "Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.",
-       "name": "com.blendicons.mcp/icons",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.blendicons.com/mcp"
-        }
-       ],
-       "repository": "https://github.com/blendicons/blendicons-mcp",
-       "title": "BlendIcons",
-       "version": "0.1.3",
-       "website": "https://blendicons.com/mcp"
-      }
-     },
-     "install": "remote (streamable-http): https://mcp.blendicons.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-12-20",
-      "registry_updated_at": "2026-12-15"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-14T10:00:27Z",
-     "updated_at": "2026-12-15T16:03:59Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-blendicons-mcp-icons/",
-     "source": "mcp-registry"
-    },
-    {
      "id": "mcp-com-nodoicons-nodo-icons",
      "title": "com.nodoicons/nodo-icons",
      "type": "mcp",
@@ -3412,7 +3349,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 168241,
+      "repo_stars": 168641,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -3457,7 +3394,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 168241,
+      "repo_stars": 168641,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -3502,7 +3439,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 67618,
+      "repo_stars": 67738,
       "repo_pushed_at": "2026-12-17"
      },
      "course_step": "3-learn-rules",
@@ -3547,7 +3484,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -3592,7 +3529,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -3637,7 +3574,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -3682,7 +3619,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44061,
+      "repo_stars": 44074,
       "repo_pushed_at": "2026-12-23"
      },
      "course_step": "3-learn-rules",
@@ -3727,7 +3664,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38564,
+      "repo_stars": 38571,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3772,7 +3709,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38564,
+      "repo_stars": 38571,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3817,7 +3754,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38564,
+      "repo_stars": 38571,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3862,7 +3799,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27482,
+      "repo_stars": 27486,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",

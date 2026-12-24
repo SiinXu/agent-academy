@@ -192,7 +192,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Kickserv](servers/kickserv/) | field-service | 24 | API token | [servers/kickserv/](servers/kickserv/) |
 | [LearnWorlds](servers/learnworlds/) | membership | 24 | API token | [servers/learnworlds/](servers/learnworlds/) |
 | [Little Green Light](servers/little-green-light/) | fundraising | 24 | API token | [servers/little-green-light/](servers/little-green-light/) |
-| [Loyverse](servers/loyverse/) | ecommerce | 34 | API token | [servers/loyverse/](servers/loyverse/) |
+| [Loyverse](servers/loyverse/) | ecommerce | 35 | API token | [servers/loyverse/](servers/loyverse/) |
 | [Momence](servers/momence/) | calendar | 27 | API token | [servers/momence/](servers/momence/) |
 | [Moosend](servers/moosend/) | email | 24 | API token | [servers/moosend/](servers/moosend/) |
 | [OfficeRnD](servers/officernd/) | business-operations | 28 | API token | [servers/officernd/](servers/officernd/) |
