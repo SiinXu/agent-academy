@@ -8,7 +8,7 @@ licence, and shows a preview before you commit.
 It is a thin wrapper around one remote MCP server. Nothing runs on your machine.
 The first time Claude uses it, you sign in with an it's called typeface account
 (free to make). Each tool call uses one AI credit. A free account comes with
-100 one-time AI credits, Patron has 750 AI credits a month, and Studio has
+25 one-time AI credits, Patron has 750 AI credits a month, and Studio has
 unlimited AI credits: https://itscalledtypeface.com/pricing
 
 ## What it adds

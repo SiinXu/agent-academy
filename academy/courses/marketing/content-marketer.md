@@ -2,7 +2,7 @@
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-24
-updated_at: 2026-12-24T02:42:37Z
+updated_at: 2026-12-24T17:16:01Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -282,6 +282,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://nova.civai.co/mcp/agents/mcp-brevo
   needs_credentials: true, writes_external: false
+- [mcp] Campaign Lift Check. Did a coupon or CRM campaign add buyers and profit? Holdout comparison, intervals, sample size. Free
+  source: https://tsukaeru-check.vercel.app/ai?utm_source=mcpregistry&utm_content=lift
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://tsukaeru-check.vercel.app/mcp/lift
+  needs_credentials: true, writes_external: false
 - [mcp] genpark-jitter-buffer. Packet ordering simulation and inter-arrival jitter telemetry.
   source: https://github.com/Alpha-Park/genpark-audio-packet-jitter-resilience-buffer-skill
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-alpha-park-genpark-jitter-buffer.md
@@ -322,11 +327,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://marketingarena.io/mcp
   needs_credentials: true, writes_external: true
-- [mcp] Marketing Mcp. MCP server for Marketing
-  source: https://github.com/varvararatta/botfactory-mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://marketing-mcp.mcpize.run/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

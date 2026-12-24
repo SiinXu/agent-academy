@@ -790,6 +790,29 @@ https://mcp.apify.com/?tools=benthepythondev/instagram-intelligence-scraper
 
 - [Instagram Scraper - Profiles, Posts & Reels](https://apify.com/benthepythondev/instagram-intelligence-scraper)
 
+### iNaturalist Places Search Scraper: Place IDs & Bounding Boxes
+
+Search iNaturalist places by name: place IDs, slugs, coordinates and bounding boxes as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/inaturalist-places-search-scraper
+```
+
+- [Inaturalist Places Search Scraper](https://apify.com/benthepythondev/inaturalist-places-search-scraper)
+
+
+### Idealista API: Spain, Italy & Portugal Property Listings
+
+Idealista Spain, Italy and Portugal rent and sale listings as JSON: price, beds, photos, GPS.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/idealista-api
+```
+
+- [Idealista API: Listings as JSON](https://apify.com/benthepythondev/idealista-api)
+
+Live searches need a provider API key in the `apiKey` input (250 free listings a month). Without a key the Actor returns its bundled 10-listing Madrid rent sample snapshot. Spain, Italy and Portugal only; Italy and Portugal use the `milano, it` / `lisboa, pt` suffix.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
@@ -844,11 +867,11 @@ https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
 
 ## Hosted servers
 
-Fourteen hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Fifteen hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
-SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok, Instagram and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates across 18 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
+SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates; Instagram current numbers without daily history; spike flags are not fake-follower scores; 18 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
 
 ```
 https://socialblade-creator-stats.mcpize.run/mcp
@@ -956,6 +979,14 @@ Instagram post and reel details by URL, MP4 links and 19 more public data tools.
 
 ```
 https://instagram-video-downloader-mcp.mcpize.run/mcp
+```
+
+### [More Tools 6: Meta Ad Shot Lists, Lead Radars, Traffic & Local Data](https://mcpize.com/mcp/more-tools-6)
+
+12 growth tools: Meta ad shot lists, lead radars, traffic, permits and local data. Free 50/mo.
+
+```
+https://more-tools-6.mcpize.run/mcp
 ```
 
 ## Other hosted servers

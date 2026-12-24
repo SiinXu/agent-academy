@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-24
-updated_at: 2026-12-24T02:42:37Z
+updated_at: 2026-12-24T17:16:01Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1767 items
-- 3d: 699 items
+- minimal: 1770 items
+- 3d: 701 items
 - motion: 655 items
 - editorial: 597 items
-- playful: 593 items
+- playful: 594 items
 - gradient: 302 items
 - retro: 127 items
 - dark-tech: 111 items
@@ -312,7 +312,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y @mrfentmen/adobe-font-metrics-mcp
   needs_credentials: false, writes_external: false
-- [mcp] Omakase Icons. Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.
+- [mcp] Omakase Icons. 297 free MIT SVG icons as React, Vue, Svelte or SVG code, plus 3D coin pictures.
   source: https://github.com/neueworld/omakase-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
   license: MIT
@@ -356,6 +356,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://hubtoolify.com/icons/ai-agents
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://hubtoolify.com/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Iconoro. Search free icons in 50 styles, recolor them and get SVG code. No key or sign-up needed.
+  source: https://iconoro.com/developers/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://iconoro.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] io.github.nguyendinhphongdx/figma-bridge-mcp. Bidirectional Figma MCP — AI draws UI on Figma canvas, reads designs back
   source: https://github.com/nguyendinhphongdx/figma-bridge-mcp

@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-24
-updated_at: 2026-12-24T02:42:37Z
+updated_at: 2026-12-24T17:16:01Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -210,11 +210,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: uvx tiktok-shop-mcp
   needs_credentials: true, writes_external: false
-- [mcp] Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1). Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- [mcp] Levea — AI Video Editor for agents (hosted, OAuth). The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews.
   source: https://github.com/brajendrak00068/agentic-ai-video-production
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-livecore-ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast.md
   license: MIT
   install: remote (streamable-http): https://api.livecore.ai/api/v1/misc/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
+  source: https://github.com/superagnt/plugins
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
   needs_credentials: true, writes_external: false
 - [mcp] TikTok Ads MCP Server. TikTok Ads management — CRUD, async reports, targeting, and media uploads
   source: https://github.com/cesteral/mcp-open-advertising
@@ -222,18 +228,18 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0
   install: npx -y @cesteral/tiktok-mcp
   needs_credentials: true, writes_external: true
-- [mcp] com.superagnt/tiktok-data. superagnt: marketing plugin for Claude and ChatGPT. Know your market: TikTok videos and creators.
-  source: https://github.com/superagnt/plugins
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-superagnt-tiktok-data.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.superagnt.com/mcp/tiktok
-  needs_credentials: true, writes_external: false
 - [mcp] TikTok Agent Publisher. Local-first TikTok Content Posting API for AI agents: OAuth checks, dry-run and live uploads.
   source: https://github.com/davidmosiah/tiktok-agent-publisher
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-davidmosiah-tiktok-agent-publisher.md
   license: MIT
   install: npx -y tiktok-agent-publisher
   needs_credentials: true, writes_external: true
+- [mcp] io.github.proxy-intell/tiktok-ads-library. TikTok Ad Library MCP (EU): any advertiser's ads, landing pages, targeting and video hook analysis
+  source: https://github.com/proxy-intell/tiktok-ads-library-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-proxy-intell-tiktok-ads-library.md
+  license: MIT
+  install: npx -y @proxy-intell/tiktok-ads-library-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] TikTok LIVE. TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.
   source: https://github.com/tiktooldev/tiktok-live-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md
@@ -284,11 +290,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md
   license: MIT
   install: remote (streamable-http): https://tools.campaignpack.ai/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] com.jojapi/tiktok-download-video. TikTok Download Video: TikTok API 🔥 300/month is free The most powerful Tiktok Api available The.
-  source: https://jojapi.com/hub/api/tiktok-download-video
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://mcp.jojapi.com/tiktok-download-video
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

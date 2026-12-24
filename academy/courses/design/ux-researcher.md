@@ -2,7 +2,7 @@
 name: design-ux-researcher
 description: Agent Academy course for UX research and writing (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-24
-updated_at: 2026-12-24T02:42:37Z
+updated_at: 2026-12-24T17:16:01Z
 source: https://academy.incidental.site/courses/design/ux-researcher/
 ---
 
@@ -46,11 +46,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1767 items
-- 3d: 699 items
+- minimal: 1770 items
+- 3d: 701 items
 - motion: 655 items
 - editorial: 597 items
-- playful: 593 items
+- playful: 594 items
 - gradient: 302 items
 - retro: 127 items
 - dark-tech: 111 items

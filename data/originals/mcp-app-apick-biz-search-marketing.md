@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **790 focused MCP servers** (52 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **805 focused MCP servers** (53 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 735개 도구를 **기능별 52개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 744개 도구를 **기능별 53개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -24,10 +24,23 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 /plugin install apick-business-lookup@apick
 ```
 
+## Developer kits / 개발 업무별 필수 도구
+
+ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도구만 담은 묶음 하나를 연결하세요. MCP 서버 + 에이전트 지시문 + 스킬 + Node·Python 연동 코드가 한 세트입니다.
+
+| 만들 것 | MCP 서버 | 도구 수 | 안내·코드 |
+| --- | --- | --- | --- |
+| **ERP** — ERP·ERP개발·거래처관리 | `https://apick.app/mcp/erp-toolkit` | 27 | [solutions/erp-toolkit](solutions/erp-toolkit/README.md) |
+| **Intranet** — 인트라넷·그룹웨어·전자결재 | `https://apick.app/mcp/intranet-toolkit` | 33 | [solutions/intranet-toolkit](solutions/intranet-toolkit/README.md) |
+| **CRM** — CRM·영업관리·리드 | `https://apick.app/mcp/crm-toolkit` | 18 | [solutions/crm-toolkit](solutions/crm-toolkit/README.md) |
+| **HR** — HR·인사관리·입사서류 | `https://apick.app/mcp/hr-toolkit` | 16 | [solutions/hr-toolkit](solutions/hr-toolkit/README.md) |
+| **Commerce** — 쇼핑몰·커머스·주문관리 | `https://apick.app/mcp/commerce-toolkit` | 13 | [solutions/commerce-toolkit](solutions/commerce-toolkit/README.md) |
+
 ## Features / 기능 목록
 
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
+| [Bundle Lookup](features/bundle-lookup/README.md) | `app.apick/bundle-lookup` | 8 | 사업자·입찰·차량·주소·실거래가·증빙 진위·공시를 묶음 한 번 호출로 확인합니다. 구성원마다 성공·실패가 나뉘어 돌아옵니다. |
 | [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 15 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
 | [Business Search](features/business-search/README.md) | `app.apick/business-search` | 26 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 8 | 상장·외감 법인의 공시 목록, 공시 대상 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트, 법인 개황을 조회합니다. |
@@ -35,7 +48,7 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [Real Estate Price](features/real-estate-price/README.md) | `app.apick/real-estate-price` | 11 | 아파트·주택 실거래가와 전월세, 공시지가·공시가격 추이, 상가 기준시가, 건축물 지방세 시가표준액, 토지 정보를 조회합니다. |
 | [Building Register](features/building-register/README.md) | `app.apick/building-register` | 21 | 주소·지번으로 건축물대장(표제부·층별·전유부 등)을 조회하고, 건물 용도·노후·전유면적·지역지구·내진설계·소유자 일치를 예/아니오로 판정합니다. 건축물대장 등본·초본, 토지(임야)대장 등본, 지적도·임야도 등본(PDF)도 이용자 인증 없이 발급합니다. |
 | [Court Auction](features/court-auction/README.md) | `app.apick/court-auction` | 23 | 법원 경매 물건 상세·목록 검색, 주소 역조회, 예상 낙찰가·통계·시세·권리관계 요약, AI 분석·입찰가 계산·대량 분석·고객 브리핑·맞춤 추천·물건 비교·수익형 투자 분석·시장 리포트와 신규·변경 피드를 조회합니다. |
-| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 24 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
+| [Property Registry](features/property-registry/README.md) | `app.apick/property-registry` | 25 | 부동산·법인 등기부등본을 검색·열람·발급하고 발급 문서의 진위를 확인합니다. |
 | [Real Estate Report](features/real-estate-report/README.md) | `app.apick/real-estate-report` | 3 | 필지 단위 부동산종합보고서를 작업으로 접수하고 상태 확인·PDF 로 받습니다. |
 | [Vehicle Data](features/vehicle-data/README.md) | `app.apick/vehicle-data` | 16 | 차종 제원·카탈로그, 부품 적합성, 차대번호 해석, 배출가스·리콜, 통행료·충전소·유가를 조회합니다. |
 | [Vehicle History](features/vehicle-history/README.md) | `app.apick/vehicle-history` | 30 | 차량 침수·폐차 이력과 하이패스 미납 내역, 자동차등록원부 발급, 차량 소유자 일치·말소·검사유효 여부 판정을 제공합니다. |
@@ -270,7 +283,4 @@ npx skills add lead788/apick-mcp-servers --skill apick-business-lookup
 | [건축물대장 등본 발급 접수](features/req-building-register/README.md) | `app.apick/req-building-register` | 1 | 건축물대장 등본 발급을 접수합니다. 건물 소유자·면적·용도·사용승인일과 위반건축물 표기 여부를 등본 원문으로 확인할 때 씁니다. 이용자 본인인증 없이 발급 대상 주소로만 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 주소와 대장 구분을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고, 문서가 준비되는 1~2분 뒤 get_building_register에 전달하세요. 같은 건물을 반복 접수하지 마세요. |
 | [건축물대장 등본 발급 결과](features/get-building-register/README.md) | `app.apick/get-building-register` | 1 | req_building_register의 transactionId 로 건축물대장 등본 발급 결과를 조회합니다. COLLECTING 이면 문서를 준비 중이니 잠시 뒤 같은 ID 로 다시 조회하세요(5초→10초→20초→30초 간격). 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable 과 status, errorCode 를 확인하세요. 결과는 result.buildingRegisterDoc 에 있으며 문서확인번호·발급일자·소유자정보와 발급문서(PDF base64)가 담깁니다. resultExpiresAt 이후에는 RESULT_EXPIRED 가 반환되어 새로 접수해야 합니다. |
 | [운전면허 벌점 조회 인증 요청](features/req-license-fine-penalty-points/README.md) | `app.apick/req-license-fine-penalty-points` | 1 | 운전면허 벌점 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_penalty_points에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
-| [운전면허 벌점 조회 결과](features/get-license-fine-penalty-points/README.md) | `app.apick/get-license-fine-penalty-points` | 1 | req_efine_penalty_points의 transactionId로 승인 상태와 운전면허 벌점 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
-| [무인단속내역 조회 인증 요청](features/req-license-fine-muin-list/README.md) | `app.apick/req-license-fine-muin-list` | 1 | 무인단속내역 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_muin_list에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
-| [무인단속내역 조회 결과](features/get-license-fine-muin-list/README.md) | `app.apick/get-license-fine-muin-list` | 1 | req_efine_muin_list의 transactionId로 승인 상태와 무인단속내역 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt 이후에는 RESULT_EXPIRED가 반환되어 새로 접수해야 합니다. |
-| [기본증명서 발급 인증 요청](features/req-family-cert-basic/README.md) | `app.apick/req-family-cert-basic` | 1 | 기본증명서 발급을 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_family_cert_basic에 tr
+| [운전면허 벌점 조회 결과](features/get-license-fine-penalty-points/README.md) | `app.apick/get-license-fine-penalty-points` | 1 | req_efine_penalty_points의 transactionId로 승인 상태와 운전면허 벌점 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt

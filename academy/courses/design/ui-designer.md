@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-24
-updated_at: 2026-12-24T02:42:37Z
+updated_at: 2026-12-24T17:16:01Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,11 +94,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1767 items
-- 3d: 699 items
+- minimal: 1770 items
+- 3d: 701 items
 - motion: 655 items
 - editorial: 597 items
-- playful: 593 items
+- playful: 594 items
 - gradient: 302 items
 - retro: 127 items
 - dark-tech: 111 items
@@ -405,18 +405,18 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y excalidraw-mcp-server
   needs_credentials: false, writes_external: false
-- [mcp] IconSaga. Icons that match, in your colors. Your AI finds them for your website or slides, in 10 languages.
-  source: https://github.com/iconsaga/iconsaga
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-iconsaga-icons.md
-  license: MIT
-  install: remote (streamable-http): https://iconsaga.com/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] OpenFigma MCP. Let any AI agent read and edit your Figma designs, through a Figma plugin
   source: https://github.com/mishafyi/OpenFigma-MCP
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md
   license: MIT
   install: npx -y @mishafyi/openfigma-mcp
   needs_credentials: false, writes_external: false
+- [mcp] IconSaga. Icons that match, in your colors. Your AI finds them for your website or slides, in 10 languages.
+  source: https://github.com/iconsaga/iconsaga
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-iconsaga-icons.md
+  license: MIT
+  install: remote (streamable-http): https://iconsaga.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
   source: https://github.com/mrfentmen/awesome-servers
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -434,6 +434,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-vault
   needs_credentials: false, writes_external: false
+- [mcp] Fos Icons. Search Fos Icons, get SVGs and framework imports, and verify icon names. No API key required.
+  source: https://github.com/fos-icons/fos-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-fos-icons-fos-icons.md
+  license: MIT
+  install: remote (streamable-http): https://www.fosicons.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Hey Fonts. Search 25,000+ free fonts and check what each license allows, from your AI assistant.
   source: https://github.com/cristiangguasch/heyfonts-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md
@@ -455,10 +461,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
 - [tool] 21st-dev/magic-mcp. Use 10k+ React/Tailwind components inside Cursor (21st’s MCP)
   source: https://github.com/21st-dev/magic-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/uihub-ued-magic-mcp.md
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [tool] 3Dicons. Free 3D icons
-  source: https://3dicons.co
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 

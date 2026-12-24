@@ -38,6 +38,7 @@ Every package takes the same options:
 | `size` | any number of pixels | `24` |
 | `strokeWidth` | 1 to 2.25 | fits the size: 2.25 at 16px, 1.8 at 20px, 1.5 at 24px |
 | `color` | any CSS colour | `currentColor` |
+| `rtl` | `true` mirrors arrows, chevrons and other directional icons | `false` |
 | `title` | accessible label | none (the icon is hidden from screen readers) |
 
 At 16px and 20px the icons use a drawing snapped to that size's pixel grid, so thin lines stay sharp.
@@ -76,9 +77,23 @@ Tools:
 
 - `search_icons`: find icons by meaning, such as "delete", "payment" or "dirham", and get exact names.
 - `get_icon`: ready-to-paste React, Vue, Svelte or SVG code, in any style, corner, size and stroke weight.
+- `get_3d_icon`: an icon as a 3D coin picture. The 512px picture is free and needs no key.
 - `list_icons`: every icon name in the set.
 
 Plain-text guide for AI tools: [icons.oma-kase.com/llms.txt](https://icons.oma-kase.com/llms.txt).
+
+## Figma and Framer
+
+Free plugins that search the set and place icons on the canvas in any style:
+
+- [Omakase Icons for Figma](https://www.figma.com/community/plugin/1703049662627549196/omakase-icons)
+- [Omakase Icons for Framer](https://www.framer.com/marketplace/plugins/omakase-icons/)
+
+## 3D icons
+
+[![Omakase icons as 3D coins](https://icons.oma-kase.com/changelog/1.0.0/3d-icons.png)](https://icons.oma-kase.com/3d-icons)
+
+[Turn any icon into a 3D picture](https://icons.oma-kase.com/3d-icons) in your browser. A 512px picture of every icon is free, for commercial use too, but not for resale as an icon pack. Full-size pictures in every material, colour and angle need a one-time licence. The 3D pictures are not covered by the MIT licence of this repository; the flat icons are, and stay free.
 
 ## Plain SVG files
 
@@ -97,4 +112,4 @@ This repository holds the published icons: the SVG files, the icon list, the lic
 
 [MIT](LICENSE). Free for personal and commercial use, with no attribution required in your product.
 
-Version 0.10.0. Made by [Omakase](https://oma-kase.com).
+Version 1.0.0. Made by [Omakase](https://oma-kase.com).

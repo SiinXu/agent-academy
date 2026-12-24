@@ -6958,9 +6958,10 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chipp/chipp-newsletters&version=latest"
 },
 "mcp-ai-doad-tiktok-ads": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-ai-doad-tiktok-ads.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
 "description": "TikTok Ads and Google Ads for AI agents: brief, media plan, campaign launch and metrics.",
 "name": "ai.doad/tiktok-ads",
@@ -6974,12 +6975,13 @@
 "url": "https://doad.ai/mcp"
 }
 ],
-"repository": null,
+"repository": "https://github.com/vibexsoft/doad-mcp",
 "title": "doad: TikTok Ads & Google Ads",
-"version": "0.1.0",
+"version": "0.1.1",
 "website": "https://doad.ai/agents"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.doad/tiktok-ads&version=latest"
+"truncated": false,
+"url": "https://github.com/vibexsoft/doad-mcp/blob/HEAD/README.md"
 },
 "mcp-ai-fontsona-fontsona": {
 "kind": "excerpt",
@@ -7031,7 +7033,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.",
+"description": "The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews.",
 "name": "ai.livecore/ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast",
 "packages": [],
 "remotes": [
@@ -7044,9 +7046,9 @@
 }
 ],
 "repository": "https://github.com/brajendrak00068/agentic-ai-video-production",
-"title": "Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)",
-"version": "0.7.0",
-"website": "https://livecore.ai"
+"title": "Levea — AI Video Editor for agents (hosted, OAuth)",
+"version": "0.8.16",
+"website": "https://livecore.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp"
 },
 "truncated": false,
 "url": "https://github.com/brajendrak00068/agentic-ai-video-production/blob/HEAD/README.md"
@@ -8081,6 +8083,28 @@
 "truncated": false,
 "url": "https://github.com/LancasterAgentic/universalmcp/blob/HEAD/README.md"
 },
+"mcp-app-vercel-tsukaeru-check-campaign-lift": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Did a coupon or CRM campaign add buyers and profit? Holdout comparison, intervals, sample size. Free",
+"name": "app.vercel.tsukaeru-check/campaign-lift",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://tsukaeru-check.vercel.app/mcp/lift"
+}
+],
+"repository": null,
+"title": "Campaign Lift Check",
+"version": "1.0.0",
+"website": "https://tsukaeru-check.vercel.app/ai?utm_source=mcpregistry&utm_content=lift"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.vercel.tsukaeru-check/campaign-lift&version=latest"
+},
 "mcp-app-web-tryseojet-seojet-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -8165,10 +8189,10 @@
 ],
 "repository": "https://github.com/itsbenraymond/gbp-local-seo-mcp",
 "title": "Google Business Profile & Local SEO Checker",
-"version": "1.0.2",
+"version": "1.1.0",
 "website": "https://kangaroogrowth.com.au/free-tools/mcp"
 },
-"truncated": false,
+"truncated": true,
 "url": "https://github.com/itsbenraymond/gbp-local-seo-mcp/blob/HEAD/README.md"
 },
 "mcp-au-com-policyworks-seo-schema-api": {
@@ -8616,6 +8640,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aiseolabnotes/check&version=latest"
 },
+"mcp-com-aiseopricing-pricing-calculator": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Estimate monthly AI SEO and GEO costs for DIY tools, hybrid editorial or a managed agency.",
+"name": "com.aiseopricing/pricing-calculator",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://aiseopricing.com/api/v1/mcp"
+}
+],
+"repository": null,
+"title": "AI SEO Pricing Calculator",
+"version": "1.0.0",
+"website": "https://aiseopricing.com/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aiseopricing/pricing-calculator&version=latest"
+},
 "mcp-com-aiseotracker-mcp": {
 "file": "data/originals/mcp-com-aiseotracker-mcp.md",
 "kind": "full",
@@ -8985,6 +9031,30 @@
 },
 "truncated": false,
 "url": "https://github.com/hanshengcc/callai-seo-mcp/blob/HEAD/README.md"
+},
+"mcp-com-calmseo-seo-mcp": {
+"file": "data/originals/mcp-com-calmseo-seo-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "Apache-2.0",
+"record": {
+"description": "SEO MCP server: keyword volume, live Google rankings, backlinks, audits, and free Search Console.",
+"name": "com.calmseo/seo-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.calmseo.com/mcp"
+}
+],
+"repository": "https://github.com/calm-seo/calmseo-mcp",
+"title": "CalmSEO",
+"version": "0.2.0",
+"website": "https://calmseo.com"
+},
+"truncated": false,
+"url": "https://github.com/calm-seo/calmseo-mcp/blob/HEAD/README.md"
 },
 "mcp-com-cheapaiapi-mcp-shopify-store-intelligence": {
 "file": "data/originals/mcp-com-cheapaiapi-mcp-shopify-store-intelligence.md",
@@ -10167,6 +10237,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.hubtoolify/icons&version=latest"
 },
+"mcp-com-iconoro-icons": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search free icons in 50 styles, recolor them and get SVG code. No key or sign-up needed.",
+"name": "com.iconoro/icons",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://iconoro.com/mcp"
+}
+],
+"repository": null,
+"title": "Iconoro",
+"version": "1.0.0",
+"website": "https://iconoro.com/developers/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.iconoro/icons&version=latest"
+},
 "mcp-com-icons8-icons8": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10524,9 +10616,9 @@
 "url": "https://app.keryxmarketing.com/mcp"
 }
 ],
-"repository": null,
+"repository": "https://github.com/keryxmarketing/keryx-mcp",
 "title": "Keryx Marketing: AI ads and social posts",
-"version": "1.1.0",
+"version": "1.1.1",
 "website": "https://keryxmarketing.com/mcp?utm_source=mcp_registry&utm_medium=directory&utm_campaign=remote_mcp_2026&utm_content=official_listing"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.keryxmarketing/keryx&version=latest"
@@ -11293,7 +11385,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Search 297 free MIT SVG icons and paste React, Vue, Svelte or SVG code. No auth.",
+"description": "297 free MIT SVG icons as React, Vue, Svelte or SVG code, plus 3D coin pictures.",
 "name": "com.oma-kase/icons",
 "packages": [],
 "remotes": [
@@ -11305,7 +11397,7 @@
 ],
 "repository": "https://github.com/neueworld/omakase-icons",
 "title": "Omakase Icons",
-"version": "0.10.0",
+"version": "1.0.0",
 "website": "https://icons.oma-kase.com/mcp-server"
 },
 "truncated": false,
@@ -16121,6 +16213,32 @@
 "truncated": false,
 "url": "https://github.com/jvondev/shopify-scraper-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-kennycornellius-collab-sketchpad-mcp": {
+"file": "data/originals/mcp-io-github-kennycornellius-collab-sketchpad-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Sketch or mark up a screenshot in your browser and send the image to your AI agent",
+"name": "io.github.kennycornellius-collab/sketchpad-mcp",
+"packages": [
+{
+"env": [],
+"id": "sketchpad-mcp",
+"transport": "stdio",
+"type": "pypi",
+"version": "1.1.0"
+}
+],
+"remotes": [],
+"repository": "https://github.com/kennycornellius-collab/sketchpad-mcp",
+"title": "Sketchpad",
+"version": "1.1.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/kennycornellius-collab/sketchpad-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-kisasa-shopify-mcp": {
 "file": "data/originals/mcp-io-github-kisasa-shopify-mcp.md",
 "kind": "full",
@@ -18426,6 +18544,32 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.PrometheusAgency/shopify-app-store-scraper&version=latest"
 },
+"mcp-io-github-proxy-intell-tiktok-ads-library": {
+"file": "data/originals/mcp-io-github-proxy-intell-tiktok-ads-library.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Ad Library MCP (EU): any advertiser's ads, landing pages, targeting and video hook analysis",
+"name": "io.github.proxy-intell/tiktok-ads-library",
+"packages": [
+{
+"env": [],
+"id": "@proxy-intell/tiktok-ads-library-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.2.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/proxy-intell/tiktok-ads-library-mcp",
+"title": null,
+"version": "1.2.1",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/proxy-intell/tiktok-ads-library-mcp/blob/HEAD/readme.md"
+},
 "mcp-io-github-rcarloc-shopify-price-stock-delta-monitor": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -18701,16 +18845,16 @@
 "secret": null
 }
 ],
-"id": "https://github.com/Servosity/msp-skills/releases/download/hubspot-v0.3.2/hubspot-mcp.mcpb",
+"id": "https://github.com/Servosity/msp-skills/releases/download/hubspot-v0.3.3/hubspot-mcp.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.3.2"
+"version": "0.3.3"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/servosity/msp-skills",
 "title": "HubSpot MCP",
-"version": "0.3.2",
+"version": "0.3.3",
 "website": null
 },
 "truncated": true,
@@ -19856,7 +20000,7 @@
 ],
 "repository": null,
 "title": "The Email Agency",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://theemailagency.co.uk"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.theemailagency/email-marketing&version=latest"
@@ -27673,6 +27817,14 @@
 "truncated": false,
 "url": "https://github.com/heygen-com/hyperframes/blob/main/README.md"
 },
+"uihub-hn-51017713": {
+"file": "data/originals/uihub-hn-51017713.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/plattegruber/kitbash-ui/blob/main/README.md"
+},
 "uihub-inspora-design": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -30351,6 +30503,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-6cz6i4i-airbrush-typography": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-6dp2tic-investor-strategy-cards": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -35062,6 +35221,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-o0itf4o-train-sun-seat-picker": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-o0xdpho-patch": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -37295,6 +37461,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-wheo4qa-maps-ai-booking-ui": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-why09ef-corgi-times": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -37954,6 +38127,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-z31k7m0-vsco": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-z3duoyy-balloon-art-tool-onboarding": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
