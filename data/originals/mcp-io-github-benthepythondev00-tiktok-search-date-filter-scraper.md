@@ -813,6 +813,42 @@ https://mcp.apify.com/?tools=benthepythondev/idealista-api
 
 Live searches need a provider API key in the `apiKey` input (250 free listings a month). Without a key the Actor returns its bundled 10-listing Madrid rent sample snapshot. Spain, Italy and Portugal only; Italy and Portugal use the `milano, it` / `lisboa, pt` suffix.
 
+### Docker Hub Library Scraper: Images & Pull Counts
+
+Official Docker Hub library images as JSON: pulls, stars, media types, storage size and dates.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/dockerhub-library-list2-scraper
+```
+
+- [Docker Hub Library Scraper - Images & Pull Counts](https://apify.com/benthepythondev/dockerhub-library-list2-scraper)
+
+Official Docker Hub library images from the public hub.docker.com API with 16 fields: name, description, namespace, pull count, star count, media types, storage size and dates. No Docker Hub login or API key. `maxResults` is 1 to 1000 and Docker Hub caps one page at 100 rows, so a run returns at most 100 images. From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 run start.
+
+### Hex.pm Packages Scraper: Elixir Package Metadata & Downloads
+
+Search Hex.pm Elixir packages: versions, downloads, licenses and links as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hex-pm-packages-list2-scraper
+```
+
+- [Hex Pm Packages List2 Scraper](https://apify.com/benthepythondev/hex-pm-packages-list2-scraper)
+
+Keyword search over the public Hex.pm package API (`/api/packages?search=<query>&sort=downloads`), first 100 matches: 16 fields per package including name, description, latest and latest stable version, all-time and daily downloads, licenses, releases URL, docs URL and repository. No API key or login. From $2.00 per 1,000 results; `query` defaults to `phoenix` and `maxResults` to 3.
+
+### CIRCL CVE Last API Scraper: Latest Vulnerability Records
+
+Latest CIRCL CVE records as JSON: id, CVSS vector, aliases, versions, references and dates.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/circl-cve-last-api-scraper
+```
+
+- [Circl Cve Last API Scraper](https://apify.com/benthepythondev/circl-cve-last-api-scraper)
+
+Collects the public CIRCL CVE last API feed into 12 fields per row: id, url, type, references type, CVSS vector, aliases, details, modified, published, affected versions, source and scraped_at. No source login or API key. `maxResults` is 1 to 1000 and the feed serves the 30 most recent records, so a run returns at most 30 rows (default 3). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 run start.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
@@ -911,11 +947,23 @@ https://jobs-data-intelligence.mcpize.run/mcp
 
 ### [Real Estate Listings](https://mcpize.com/mcp/real-estate-listings)
 
-17 real estate tools: Zillow, Realtor, Zumper, Airbnb, EU portals. 50 free/mo.
+20 real estate tools: Zillow, Realtor.com, Redfin, rentals, EU portals. 50 free/mo.
 
 ```
 https://real-estate-listings.mcpize.run/mcp
 ```
+
+20 tools: Zillow homes and property records, Realtor.com, Redfin, RentCafe, Zumper, PadMapper, HotPads, Apartments.com, Craigslist, Kijiji, Airbnb and 8 portals in Europe, the UAE and Argentina. Free 50 calls/month, pay-as-you-go $0.013/call, Pro $9/1,063 calls, Business $29/3,427 calls. No login.
+
+Config:
+
+```json
+{"mcpServers":{"real-estate-listings":{"type":"http","url":"https://real-estate-listings.mcpize.run/mcp","headers":{"Authorization":"Bearer YOUR_MCPIZE_KEY"}}}}
+```
+
+Example prompts: (1) Find 2-bedroom apartments for rent in Austin, TX from Zillow, HotPads and Apartments.com. (2) Get full Zillow property details and rent Zestimate for 7706 Cloudberry Cir, Austin, TX 78745. (3) Show homes for sale on Realtor.com and Zillow in 78704, Austin, TX with at least 3 bedrooms.
+
+Real sample result (2026-12-24, search_hotpads_rentals, first row, trimmed): `{"source":"hotpads.com","listing_id":"skdua3","name":"Parmer Place","address":"12101 Dessau Rd, Austin, TX 78754","price_min":1307,"price_max":6670,"beds_min":1,"beds_max":3,"baths_min":1,"baths_max":2,"property_type":"large","units_available":5,"lead_score":60}`
 
 ### [Reddit Archive: Historical Posts & Comments](https://mcpize.com/mcp/reddit-archive-history)
 

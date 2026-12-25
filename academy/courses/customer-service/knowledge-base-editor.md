@@ -1,8 +1,8 @@
 ---
 name: customer-service-knowledge-base-editor
 description: Agent Academy course for Knowledge base editor (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-24
-updated_at: 2026-12-24T17:16:01Z
+version: 2026-12-25
+updated_at: 2026-12-25T02:37:50Z
 source: https://academy.incidental.site/courses/customer-service/knowledge-base-editor/
 ---
 

@@ -8430,6 +8430,28 @@
 "truncated": false,
 "url": "https://github.com/Designify101/deframer-claude-plugin/blob/HEAD/README.md"
 },
+"mcp-co-genseo-genseo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "See if ChatGPT and other AI assistants recommend your brand, plus SEO audits, keywords and drafts.",
+"name": "co.genseo/genseo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.genseo.co/mcp"
+}
+],
+"repository": null,
+"title": "Genseo",
+"version": "1.2.9",
+"website": "https://www.genseo.co"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.genseo/genseo&version=latest"
+},
 "mcp-com-24haowan-marketing": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -9569,6 +9591,30 @@
 "website": "https://errandkit.com/tools/seo-ai-audit/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.errandkit/seo-ai-audit&version=latest"
+},
+"mcp-com-evernth-seo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Audit websites for SEO, AEO, GEO and SXO with ready-made fixes, history and Search Console data.",
+"name": "com.evernth/seo",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://seo.evernth.com/mcp"
+}
+],
+"repository": null,
+"title": "Evernth SEO",
+"version": "1.0.0",
+"website": "https://seo.evernth.com/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.evernth/seo&version=latest"
 },
 "mcp-com-everythingfonts-everythingfonts": {
 "kind": "excerpt",
@@ -13891,6 +13937,32 @@
 "truncated": false,
 "url": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-benthepythondev00-tiktok-trending-videos-scraper": {
+"file": "data/originals/mcp-io-github-benthepythondev00-tiktok-trending-videos-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Trending TikTok Explore videos by country & category, no login: views, likes, sounds, hashtags.",
+"name": "io.github.benthepythondev00/tiktok-trending-videos-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?actors=benthepythondev/tiktok-trending-videos-scraper"
+}
+],
+"repository": "https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp",
+"title": "TikTok Trending Videos Scraper - Explore by Country, No Login",
+"version": "1.0.0",
+"website": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-bepolabs-shopify-products": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -15748,13 +15820,13 @@
 "id": "agent-intercom",
 "transport": "stdio",
 "type": "npm",
-"version": "0.2.6"
+"version": "0.4.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/iambashar/agent-intercom",
 "title": "agent-intercom",
-"version": "0.2.6",
+"version": "0.4.1",
 "website": "https://github.com/iambashar/agent-intercom"
 },
 "truncated": false,
@@ -18569,6 +18641,56 @@
 },
 "truncated": false,
 "url": "https://github.com/proxy-intell/tiktok-ads-library-mcp/blob/HEAD/readme.md"
+},
+"mcp-io-github-qordjr2037-ctrl-shopify-gmc-feed-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Offline Shopify to Google Merchant Center disapproval audit, Shopping title fix & Meta mapper MCP.",
+"name": "io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp",
+"packages": [
+{
+"env": [],
+"id": "https://github.com/qordjr2037-ctrl/industry-ops-desk/releases/download/shopify-gmc-feed-mcp-v1.0.0/shopify-gmc-feed-mcp-1.0.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/qordjr2037-ctrl/industry-ops-desk",
+"title": "CatalogOne — Shopify GMC Feed Fix & Meta Mapper MCP",
+"version": "1.0.0",
+"website": null
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp&version=latest"
+},
+"mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp": {
+"file": "data/originals/mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Offline Shopify support ticket triage, policy reply drafter & SLA/BPO deflection auditor.",
+"name": "io.github.qordjr2037-ctrl/shopify-support-triage-mcp",
+"packages": [
+{
+"env": [],
+"id": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/releases/download/v1.0.0/shopify-support-triage-mcp-1.0.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": null
+}
+],
+"remotes": [],
+"repository": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp",
+"title": "ReplyRoom — Shopify Support Ticket Triage & SLA Auditor MCP",
+"version": "1.0.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-rcarloc-shopify-price-stock-delta-monitor": {
 "kind": "excerpt",
