@@ -77,7 +77,7 @@ Tools:
 
 - `search_icons`: find icons by meaning, such as "delete", "payment" or "dirham", and get exact names.
 - `get_icon`: ready-to-paste React, Vue, Svelte or SVG code, in any style, corner, size and stroke weight.
-- `get_3d_icon`: an icon as a 3D coin picture. The 512px picture is free and needs no key.
+- `get_3d_icon`: an icon as a 3D coin picture. The 512px picture is free and needs no key. With a 3D licence key it returns 2048px files in six materials.
 - `list_icons`: every icon name in the set.
 
 Plain-text guide for AI tools: [icons.oma-kase.com/llms.txt](https://icons.oma-kase.com/llms.txt).

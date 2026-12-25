@@ -6977,7 +6977,7 @@
 ],
 "repository": "https://github.com/vibexsoft/doad-mcp",
 "title": "doad: TikTok Ads & Google Ads",
-"version": "0.1.1",
+"version": "0.1.2",
 "website": "https://doad.ai/agents"
 },
 "truncated": false,
@@ -7837,6 +7837,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.lookoutseo/lookout&version=latest"
 },
+"mcp-app-netlify-rowlark-shopify-products": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Get products, prices and stock from any Shopify or WooCommerce store, or only what changed.",
+"name": "app.netlify.rowlark/shopify-products",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=rowlark/shopify-woocommerce-products-scraper"
+}
+],
+"repository": null,
+"title": "Shopify & WooCommerce Products",
+"version": "1.0.0",
+"website": "https://rowlark.netlify.app/shopify-products-scraper.html"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.netlify.rowlark/shopify-products&version=latest"
+},
 "mcp-app-openkrill-seo-audit": {
 "file": "data/originals/mcp-app-openkrill-seo-audit.md",
 "kind": "full",
@@ -8451,6 +8475,28 @@
 "website": "https://www.genseo.co"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.genseo/genseo&version=latest"
+},
+"mcp-com-12fonts-fonts": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search free Arabic and global fonts, get font details, weights and CSS embedding code.",
+"name": "com.12fonts/fonts",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://12fonts.com/mcp"
+}
+],
+"repository": null,
+"title": "12fonts - Arabic & Global Fonts",
+"version": "0.1.0",
+"website": "https://12fonts.com/en/mcp/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.12fonts/fonts&version=latest"
 },
 "mcp-com-24haowan-marketing": {
 "kind": "excerpt",
@@ -9929,6 +9975,28 @@
 "truncated": false,
 "url": "https://github.com/SEOpen/seopen-agent/blob/HEAD/README.md"
 },
+"mcp-com-getseoscaler-seo-scaler": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Site audits, project notes and SEO reports from your AI assistant. Search data is off until launch.",
+"name": "com.getseoscaler/seo-scaler",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://getseoscaler.com/mcp"
+}
+],
+"repository": null,
+"title": "SEO Scaler",
+"version": "1.0.0",
+"website": "https://getseoscaler.com/docs/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getseoscaler/seo-scaler&version=latest"
+},
 "mcp-com-glowytics-marketing-analytics": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10306,9 +10374,10 @@
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.iconoro/icons&version=latest"
 },
 "mcp-com-icons8-icons8": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-com-icons8-icons8.md",
+"kind": "full",
+"label": "readme",
+"license": "Apache-2.0",
 "record": {
 "description": "Search and fetch genuine Icons8 icons and Ouch illustrations as SVG, PNG or animation.",
 "name": "com.icons8/icons8",
@@ -10325,7 +10394,8 @@
 "version": "1.0.1",
 "website": "https://icons8.com/mcp"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.icons8/icons8&version=latest"
+"truncated": false,
+"url": "https://github.com/icons8/icons8-mcp/blob/HEAD/README.md"
 },
 "mcp-com-iconsaga-icons": {
 "file": "data/originals/mcp-com-iconsaga-icons.md",
@@ -10647,6 +10717,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.jojapi/tiktok-download-video&version=latest"
 },
+"mcp-com-kafkai-seo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "SEO and competitor data for your AI: keywords, rankings, backlinks and your own Search Console.",
+"name": "com.kafkai/seo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://kafkai.com/mcp"
+}
+],
+"repository": null,
+"title": "Kafkai SEO MCP",
+"version": "1.0.0",
+"website": "https://kafkai.com/en/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.kafkai/seo&version=latest"
+},
 "mcp-com-keryxmarketing-keryx": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10718,6 +10810,28 @@
 },
 "truncated": false,
 "url": "https://github.com/KinetixSEO/kinetixseo-mcp/blob/HEAD/README.md"
+},
+"mcp-com-lazerseo-seo-tools": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Free SEO audits and Google Ads tools for small local businesses. No sign-in and no API key.",
+"name": "com.lazerseo/seo-tools",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://lazerseo.com/mcp"
+}
+],
+"repository": null,
+"title": "LazerSEO",
+"version": "1.0.0",
+"website": "https://lazerseo.com/tools/seo-mcp-server"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lazerseo/seo-tools&version=latest"
 },
 "mcp-com-lottiefiles-creator": {
 "file": "data/originals/mcp-com-lottiefiles-creator.md",
@@ -11398,7 +11512,7 @@
 ],
 "repository": null,
 "title": "Real World Raises MCP",
-"version": "18.4.1",
+"version": "19.0.0",
 "website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -11606,32 +11720,6 @@
 "website": "https://mcp.pronovahq.com/docs"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.pronovahq/pronova-sales-hubspot&version=latest"
-},
-"mcp-com-publicrows-seo-data": {
-"file": "data/originals/mcp-com-publicrows-seo-data.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Google keyword volume, keyword ideas, SERP ranks, backlinks, traffic and AI Overviews, pay per row.",
-"name": "com.publicrows/seo-data",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=publicrows/keyword-search-volume,publicrows/keyword-expansion,publicrows/serp-rank-checker,publicrows/ai-overview-checker,publicrows/backlinks-summary,publicrows/domain-ranked-keywords,publicrows/website-traffic-estimates,publicrows/amazon-keyword-research"
-}
-],
-"repository": "https://github.com/publicrows/mcp",
-"title": "PublicRows SEO Data",
-"version": "1.0.0",
-"website": "https://publicrows.com"
-},
-"truncated": false,
-"url": "https://github.com/publicrows/mcp/blob/HEAD/README.md"
 },
 "mcp-com-quiroads-clinic-marketing": {
 "kind": "excerpt",
@@ -12091,6 +12179,30 @@
 "website": "https://stillprice.com/methodology"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.stillprice/shopify-app-pricing&version=latest"
+},
+"mcp-com-sundaybysunday-newsletter": {
+"file": "data/originals/mcp-com-sundaybysunday-newsletter.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search and read practical articles for small business owners. Read only, no sign-in.",
+"name": "com.sundaybysunday/newsletter",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.sundaybysunday.com/mcp"
+}
+],
+"repository": "https://github.com/skratberry/sunday-by-sunday-mcp",
+"title": "Sunday by Sunday",
+"version": "1.0.0",
+"website": "https://mcp.sundaybysunday.com"
+},
+"truncated": false,
+"url": "https://github.com/skratberry/sunday-by-sunday-mcp/blob/HEAD/README.md"
 },
 "mcp-com-superagnt-tiktok-data": {
 "file": "data/originals/mcp-com-superagnt-tiktok-data.md",
@@ -14060,6 +14172,38 @@
 "website": "https://apify.com/berkaydev/trustpilot-review-monitor"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Berrkaydev/trustpilot-review-monitor&version=latest"
+},
+"mcp-io-github-binbin7418-dotcom-shopify-intel-mcp": {
+"file": "data/originals/mcp-io-github-binbin7418-dotcom-shopify-intel-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Inspect Shopify stores: products, prices, theme and apps. MCP server, free remote, no key.",
+"name": "io.github.binbin7418-dotcom/shopify-intel-mcp",
+"packages": [
+{
+"env": [],
+"id": "shopify-intel-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.0"
+}
+],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://newkwlab.com/shopify-intel/mcp"
+}
+],
+"repository": "https://github.com/binbin7418-dotcom/shopify-intel-mcp",
+"title": "Shopify Intel",
+"version": "1.0.0",
+"website": "https://newkwlab.com/shopify-intel/mcp"
+},
+"truncated": false,
+"url": "https://github.com/binbin7418-dotcom/shopify-intel-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-bourhaouta-tailwindshades": {
 "file": "data/originals/mcp-io-github-bourhaouta-tailwindshades.md",
@@ -16284,6 +16428,30 @@
 },
 "truncated": false,
 "url": "https://github.com/jvondev/shopify-scraper-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-kangyou04-shopify-app-store-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Extract Shopify App Store pricing plans, ratings, Built for Shopify badges, and filtered reviews.",
+"name": "io.github.kangyou04/shopify-app-store-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://kangyou04--apify-shopify-apps-mcp.apify.actor/mcp"
+}
+],
+"repository": "https://github.com/kangyou04/apify-zero-proxy-mcp-kit",
+"title": "Shopify App Store Intelligence & Reviews MCP",
+"version": "1.0.0",
+"website": "https://apify.com/kangyou04/apify-shopify-apps-mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.kangyou04/shopify-app-store-mcp&version=latest"
 },
 "mcp-io-github-kennycornellius-collab-sketchpad-mcp": {
 "file": "data/originals/mcp-io-github-kennycornellius-collab-sketchpad-mcp.md",
@@ -18642,78 +18810,6 @@
 "truncated": false,
 "url": "https://github.com/proxy-intell/tiktok-ads-library-mcp/blob/HEAD/readme.md"
 },
-"mcp-io-github-qordjr2037-ctrl-shopify-gmc-feed-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Offline Shopify to Google Merchant Center disapproval audit, Shopping title fix & Meta mapper MCP.",
-"name": "io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp",
-"packages": [
-{
-"env": [],
-"id": "https://github.com/qordjr2037-ctrl/industry-ops-desk/releases/download/shopify-gmc-feed-mcp-v1.0.0/shopify-gmc-feed-mcp-1.0.0.mcpb",
-"transport": "stdio",
-"type": "mcpb",
-"version": null
-}
-],
-"remotes": [],
-"repository": "https://github.com/qordjr2037-ctrl/industry-ops-desk",
-"title": "CatalogOne — Shopify GMC Feed Fix & Meta Mapper MCP",
-"version": "1.0.0",
-"website": null
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp&version=latest"
-},
-"mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp": {
-"file": "data/originals/mcp-io-github-qordjr2037-ctrl-shopify-support-triage-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Offline Shopify support ticket triage, policy reply drafter & SLA/BPO deflection auditor.",
-"name": "io.github.qordjr2037-ctrl/shopify-support-triage-mcp",
-"packages": [
-{
-"env": [],
-"id": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/releases/download/v1.0.0/shopify-support-triage-mcp-1.0.0.mcpb",
-"transport": "stdio",
-"type": "mcpb",
-"version": null
-}
-],
-"remotes": [],
-"repository": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp",
-"title": "ReplyRoom — Shopify Support Ticket Triage & SLA Auditor MCP",
-"version": "1.0.0",
-"website": null
-},
-"truncated": false,
-"url": "https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp/blob/HEAD/README.md"
-},
-"mcp-io-github-rcarloc-shopify-price-stock-delta-monitor": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Track Shopify /products.json catalogs, price drops, restocks & out-of-stock deltas via Apify MCP.",
-"name": "io.github.rcarloc/shopify-price-stock-delta-monitor",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=accommodating_fuel/shopify-price-stock-delta-monitor"
-}
-],
-"repository": "https://github.com/rcarloc/shopify-price-stock-delta-monitor",
-"title": "Shopify Price Drop & Restock Monitor (Apify MCP)",
-"version": "0.1.0",
-"website": null
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.rcarloc/shopify-price-stock-delta-monitor&version=latest"
-},
 "mcp-io-github-sadri-dridi-agent-marketing-index": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -20015,6 +20111,74 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=photos.crisp/image-tools&version=latest"
 },
+"mcp-pl-tomarketing-services": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Services, training, prices and answers from tomarketing.pl, a Polish AI and marketing advisor",
+"name": "pl.tomarketing/services",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://tomarketing.pl/mcp"
+}
+],
+"repository": null,
+"title": "ToMarketing: AI training, automation and audits",
+"version": "1.0.0",
+"website": "https://tomarketing.pl"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=pl.tomarketing/services&version=latest"
+},
+"mcp-pro-marketingupgrade-marketing-tools": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Affiliate program terms, a website audit, a store deal check and Dutch marketing costs. Read-only.",
+"name": "pro.marketingupgrade/marketing-tools",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://www.marketingupgrade.pro/mcp"
+}
+],
+"repository": null,
+"title": "MarketingUpgrade",
+"version": "1.3.2",
+"website": "https://www.marketingupgrade.pro/marketplace/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=pro.marketingupgrade/marketing-tools&version=latest"
+},
+"mcp-pro-staspirogov-marketing-calculators": {
+"file": "data/originals/mcp-pro-staspirogov-marketing-calculators.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Google Ads budget, CAC, LTV, break-even ROAS, CPM/CPC/CTR, Shopify profit and A/B test calculators.",
+"name": "pro.staspirogov/marketing-calculators",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.staspirogov.pro/mcp"
+}
+],
+"repository": "https://github.com/stanislav-2026/marketing-calculators",
+"title": "Marketing Calculators",
+"version": "1.0.0",
+"website": "https://staspirogov.pro/tools/"
+},
+"truncated": false,
+"url": "https://github.com/stanislav-2026/marketing-calculators/blob/HEAD/README.md"
+},
 "mcp-reviews-tailwind-social-publisher": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -20104,50 +20268,6 @@
 "website": "https://seocontentmarketing.co.uk"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.seocontentmarketing/site&version=latest"
-},
-"mcp-uk-co-theemailagency-email-marketing": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Check SPF, DKIM, DMARC and MX for a domain; UK B2B email marketing info.",
-"name": "uk.co.theemailagency/email-marketing",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://theemailagency.co.uk/mcp"
-}
-],
-"repository": null,
-"title": "The Email Agency",
-"version": "1.1.0",
-"website": "https://theemailagency.co.uk"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.theemailagency/email-marketing&version=latest"
-},
-"mcp-uk-co-whitelabelseomarketing-site": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "White label SEO marketing: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
-"name": "uk.co.whitelabelseomarketing/site",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://whitelabelseomarketing.co.uk/mcp"
-}
-],
-"repository": null,
-"title": null,
-"version": "1.0.1",
-"website": "https://whitelabelseomarketing.co.uk"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.whitelabelseomarketing/site&version=latest"
 },
 "mcp-xyz-awesome-mcp-hubspot": {
 "kind": "excerpt",
@@ -27434,6 +27554,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-gh-andreabuttarelli-feega": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-gh-ant-design-ant-design-charts": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -29134,6 +29261,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-0oipq9e-blue-note-jazz-festival-posters": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-0ovn7v3-thermal-gradient-hands": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

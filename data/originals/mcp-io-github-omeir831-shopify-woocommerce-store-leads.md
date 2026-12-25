@@ -7,7 +7,7 @@ Runnable curl, Python, Node.js, n8n, and MCP examples for five pay-per-event Api
 
 Maintained by the developer of these Actors (`daftipul_studio`). Running an Actor requires an Apify account. Billing is pay-per-event: there is no start fee, and dead, unreachable, or filtered rows are not charged.
 
-Showcase: [daftipul-actors.pages.dev](https://daftipul-actors.pages.dev/) · [workflows](https://daftipul-actors.pages.dev/#workflows)
+Showcase: [daftipul-actors.pages.dev](https://daftipul-actors.pages.dev/) · [workflows](https://daftipul-actors.pages.dev/#workflows) · [free 25-store sample CSV](https://daftipul-actors.pages.dev/samples/pickleball-us-klaviyo-25-stores.csv)
 
 ## Architecture
 
@@ -65,7 +65,7 @@ Prices below are Free-plan rates verified on 23 Dec 2026. Paid-plan rates are in
 | [PDF to Markdown, Text & RAG Chunks Extractor](https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor?utm_source=github&utm_medium=actor) | `sqamrMQasgm2WmXwm` | `$0.003` / PDF, any page count (`$3.00 / 1,000`) | Digital PDFs to Markdown and overlapping RAG chunks |
 | [Website to Markdown, RAG & AI-Readiness Crawler](https://apify.com/daftipul_studio/fast-website-markdown-rag-crawler?utm_source=github&utm_medium=actor) | `sfU3gQj3tctvtVeeq` | `$0.002` / page (`$2.00 / 1,000`) | HTTP crawl to Markdown, RAG chunks, `llms.txt` and `robots.txt` checks |
 
-Store leads Actor build used in the 23 Dec 2026 enrichment run: `0.0.8`.
+Store leads Actor build used in the 23 Dec 2026 enrichment run: `0.0.8`. Latest published build (checked 25 Dec 2026): `0.0.10`.
 
 ## Pricing comparison
 
@@ -358,11 +358,12 @@ Full notes: [docs/limitations-and-edge-cases.md](docs/limitations-and-edge-cases
 
 ## Guides
 
-- [Checking and enriching Shopify and WooCommerce stores](https://dev.to/daftipul_studio/checking-and-enriching-a-list-of-shopify-and-woocommerce-stores-with-curl-jq-python-and-n8n-2hkh)
-- [Collecting Greenhouse, Lever, and Ashby job boards](https://dev.to/daftipul_studio/collecting-and-normalizing-public-job-boards-from-greenhouse-lever-and-ashby-with-python-jq-and-o95)
-- [Turning PDFs and docs sites into clean Markdown chunks for RAG over MCP](https://dev.to/daftipul_studio/turning-pdfs-and-docs-sites-into-clean-markdown-chunks-for-rag-over-mcp-without-overpaying-for-ocr-c62)
-- [We audited 50 dev, SaaS and AI sites for llms.txt and AI crawler rules](https://dev.to/daftipul_studio/we-audited-50-dev-saas-ai-sites-for-llmstxt-and-ai-crawler-rules-dec-23-2026-5dh3)
-- [Why mixed digital and scanned PDFs silently break RAG pipelines](https://dev.to/daftipul_studio/why-mixed-digital-and-scanned-pdfs-silently-break-rag-pipelines-and-the-per-page-fix-we-shipped-in-4cpj)
+- [Verify a Shopify and WooCommerce store list before outreach](https://daftipul-studio.hashnode.dev/verify-a-shopify-and-woocommerce-store-list-before-outreach-live-status-platform-apps-and-public-contacts)
+- [Track hiring intent across Greenhouse, Lever and Ashby without headless browsers](https://daftipul-studio.hashnode.dev/track-hiring-intent-across-greenhouse-lever-and-ashby-without-headless-browsers)
+- [Route PDF pages before you pay for OCR: blank vs scanned vs dense tables](https://daftipul-studio.hashnode.dev/route-pdf-pages-before-you-pay-for-ocr-blank-vs-scanned-vs-dense-tables-per-page)
+- [We audited 50 dev, SaaS and AI sites for llms.txt and AI crawler rules](https://daftipul-studio.hashnode.dev/we-audited-50-dev-saas-ai-sites-for-llms-txt-and-ai-crawler-rules-dec-23-2026)
+- [Why mixed digital and scanned PDFs silently break RAG pipelines](https://daftipul-studio.hashnode.dev/why-mixed-digital-and-scanned-pdfs-silently-break-rag-pipelines-and-the-per-page-fix-we-shipped-in-v0-0-4)
+- [What a 25-store niche sample list looks like, counted column by column](https://daftipul-studio.hashnode.dev/what-a-25-store-niche-sample-list-looks-like-pickleball-klaviyo)
 
 ## License
 

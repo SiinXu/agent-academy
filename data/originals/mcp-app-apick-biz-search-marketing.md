@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **805 focused MCP servers** (53 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **904 focused MCP servers** (58 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 744개 도구를 **기능별 53개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 838개 도구를 **기능별 58개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -93,6 +93,11 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [LLM Text](features/llm-text/README.md) | `app.apick/llm-text` | 10 | LLM 대화, 텍스트 요약, 문장 다듬기와 사용 가능한 모델 목록. |
 | [Image Generation](features/image-generation/README.md) | `app.apick/image-generation` | 6 | AI 이미지 생성·편집과 대량 이미지 작업. |
 | [Video Generation](features/video-generation/README.md) | `app.apick/video-generation` | 22 | AI 영상 생성 작업(접수·상태 조회)을 여러 영상 모델로 제공합니다. |
+| [KB Kookmin Bank Accounts](features/bank-kb/README.md) | `app.apick/bank-kb` | 24 | 국민은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
+| [IBK Accounts](features/bank-ibk/README.md) | `app.apick/bank-ibk` | 24 | 기업은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
+| [Hana Bank Accounts](features/bank-hana/README.md) | `app.apick/bank-hana` | 24 | 하나은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
+| [NH Nonghyup Bank Accounts](features/bank-nh/README.md) | `app.apick/bank-nh` | 12 | 농협은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
+| [Shinhan Bank Accounts](features/bank-shinhan/README.md) | `app.apick/bank-shinhan` | 10 | 신한은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
 | [부동산 등기 열람·발급](features/registry-realestate/README.md) | `app.apick/registry-realestate` | 1 | 검색 결과의 대상을 지정하면 결제와 PDF 확보를 같은 호출에서 끝내고 PDF 를 돌려줍니다. 주소(query)로 접수하면 입력 주소와 정확히 맞는 등기부 중 맨 위 대상을 발급하므로(같은 주소에 건물이 여러 개여도 맨 위), 특정 건물·호실은 pin(부동산고유번호) 접수를 권장합니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P,... |
 | [오디오 텍스트 변환(STT)](features/stt/README.md) | `app.apick/stt` | 1 | 음성 파일을 텍스트로 변환합니다. MP3, WAV, WMV 파일을 지원하며, 변환된 텍스트를 JSON으로 반환합니다. |
 | [계좌 예금주 실명 조회](features/account-realname/README.md) | `app.apick/account-realname` | 1 | 대한민국 은행 계좌의 예금주명을 조회합니다. 송금 전 예금주 확인 등에 사용합니다. bank_code 또는 bank_name 중 하나는 입력해야 합니다. |
@@ -151,8 +156,8 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [eKYC 본인확인](features/kyc-verify/README.md) | `app.apick/kyc-verify` | 1 | 신분증 사진과 좌우로 고개를 돌린 짧은 촬영 영상(또는 사진)으로 신분증 위조·화면 캡처, 실제 사람의 움직임, 신분증 얼굴과의 일치를 한 번에 판정합니다. 촬영 세션(/rest/kyc_session) 서명이 필요합니다. |
 | [유튜브 썸네일 다운로드](features/youtube-thumbnail/README.md) | `app.apick/youtube-thumbnail` | 1 | 유튜브 공개 영상의 가장 큰 썸네일 이미지를 JPG 파일로 내려받습니다. |
 | [유튜브 검색](features/youtube-search/README.md) | `app.apick/youtube-search` | 1 | 키워드로 유튜브 영상·쇼츠·채널·재생목록을 검색합니다. |
-| [차량 적용부품 조회](features/vehicle-parts/README.md) | `app.apick/vehicle-parts` | 1 | 제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이면... |
-| [부품 품번 조회](features/vehicle-part/README.md) | `app.apick/vehicle-part` | 1 | 품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못하면 과금되지 않습니다. |
+| [차량 적용부품 조회](features/vehicle-parts/README.md) | `app.apick/vehicle-parts` | 1 | 제조사·차명·연식(선택)으로 그 차량에 적용되는 부품 목록을 조회합니다. 부품 분류(휠·전조등·후미등·브레이크·필터·엔진·구동·현가·조향·차체·외장)로 좁힐 수 있고, 응답에 품번·부품명·제조사와 기준 시점 참고가(최소·최대·판매처 수)가 담깁니다. 품번을 vehicle_part 에 넣으면 같은 부품의 적용 차량을 확인할 수 있습니다. 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금). |
+| [부품 품번 조회](features/vehicle-part/README.md) | `app.apick/vehicle-part` | 1 | 품번으로 부품정보(분류·부품명·제조사·참고가·판매처)와 그 부품이 맞는 적용 차량 목록(최대 200건)을 조회합니다. 하이픈·공백 표기는 자동으로 정리하고, 정확히 같은 품번이 없으면 비슷한 품번 후보를 안내합니다. 찾지 못해도 정상 검색으로 과금됩니다(입력 오류만 무과금). |
 | [전자세금계산서 발급사실 확인](features/tax-invoice-third-party-check/README.md) | `app.apick/tax-invoice-third-party-check` | 1 | 제3자 발급사실 조회). 공급자 사업자등록번호·공급받는자 등록번호·승인번호·작성일자·공급가액으로 전자세금계산서·전자계산서 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 원문은 돌려주지 않습니다. |
 | [은행코드 조회](features/bank-code/README.md) | `app.apick/bank-code` | 1 | 대한민국 은행 코드·은행명 전체 목록을 반환합니다. transfer_1won, account_realname Tool의 bank_code 입력값을 찾을 때 사용합니다. 무료입니다. |
 | [암호화폐 통합 시세·김치프리미엄](features/crypto-market/README.md) | `app.apick/crypto-market` | 1 | 국내외 주요 거래소의 실시간 시세를 모아 원화 환산 기준가와 한국 시장 프리미엄을 함께 계산합니다. 일부 거래소가 응답하지 않으면 partial=true 로 나머지 시세만 돌려줍니다. |
@@ -177,9 +182,9 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [차량 침수차 여부 조회](features/get-car-flooding/README.md) | `app.apick/get-car-flooding` | 1 | 차대번호(VIN) 또는 차량번호로 자동차의 침수 이력 여부를 조회합니다. 중고차 구매 전 확인 등에 사용합니다. |
 | [차량 폐차사고처리 여부 조회](features/get-car-scrap/README.md) | `app.apick/get-car-scrap` | 1 | 차대번호(VIN) 또는 차량번호로 폐차사고처리 여부를 조회합니다. 중고차 구매 전 확인 등에 사용합니다. |
 | [차량목록 조회](features/vehicle-catalog/README.md) | `app.apick/vehicle-catalog` | 1 | 차량을 제조사·차명·연식·등급 목록으로 조회합니다. 타이어 규격이 있으면 전륜·후륜 타이어와 휠 크기를 함께 돌려줍니다. 모든 조건을 비우면 전체 차량 목록을, maker만 넣으면 그 브랜드의 모든 차량을 돌려줍니다. 한 번에 최대 10,000건이며 다음오프셋으로 이어 조회합니다. 무료 상품이라 포인트가 차감되지 않습니다. |
-| [차대번호(VIN) 해석](features/vehicle-vin/README.md) | `app.apick/vehicle-vin` | 1 | Decode a 17-character VIN into manufacturer, country, model year and candidate Korean-market vehicles. 17자리 차대번호(VIN)의 제조사·제조국·연식과 제원의 후보 차량을 로컬 규칙으로 해석합니다. 후보 차량의 model·maker·modelYear 를 vehicle_parts 나 vehicle_maintenance_kit 에 그대로 넣어 이어서 조회할 수 있습니다. 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다. |
-| [정비 소모품 키트 조회](features/vehicle-maintenance-kit/README.md) | `app.apick/vehicle-maintenance-kit` | 1 | 제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이거나 입력이 잘못되면 과금되지 않습니다. |
-| [차량 부품 적용성 확인](features/vehicle-part-fit/README.md) | `app.apick/vehicle-part-fit` | 1 | 품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 적합·부적합 판정만 과금하며 적용성 정보가 없거나 판정할 수 없으면 과금되지 않습니다. |
+| [차대번호(VIN) 해석](features/vehicle-vin/README.md) | `app.apick/vehicle-vin` | 1 | Decode a 17-character VIN into manufacturer, country, model year and candidate Korean-market vehicles. 17자리 차대번호(VIN)의 제조사·제조국·연식과 제원의 후보 차량을 로컬 규칙으로 해석합니다. 후보 차량의 model·maker·modelYear 를 vehicle_parts 나 vehicle_maintenance_kit 에 그대로 넣어 이어서 조회할 수 있습니다. 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금). |
+| [정비 소모품 키트 조회](features/vehicle-maintenance-kit/README.md) | `app.apick/vehicle-maintenance-kit` | 1 | 제조사·차명·연식(또는 차대번호)으로 오일·에어·에어컨·연료 필터, 점화, 브레이크 패드·디스크, 와이퍼, 벨트를 묶어 조회합니다. 세부분류마다 최대 5개, 전체는 limit 범위에서 돌려주며 결과가 0건이어도 정상 검색으로 과금됩니다(입력 오류만 무과금). |
+| [차량 부품 적용성 확인](features/vehicle-part-fit/README.md) | `app.apick/vehicle-part-fit` | 1 | 품번과 차량(차명·연식, 선택 제조사·엔진·바디·트림)을 넣으면 적합·부적합·확인불가로 판정하고 근거가 된 적용성 원문(연식 범위·엔진·바디·트림)을 돌려줍니다. 판정 결과가 나오면(적합·부적합·확인불가) 정상 검색으로 과금됩니다(입력 오류만 무과금). |
 | [배출가스 인증정보 조회](features/vehicle-emission/README.md) | `app.apick/vehicle-emission` | 1 | 배출가스인증번호로 인증일·차명·제조사·제작국가·연료·배출가스차종·배기량·엔진출력·변속기·공차중량·총중량과 인증 이력을 조회합니다. 입력은 차량번호가 아니라 배출가스인증번호이며, 배출가스 등급은 제공하지 않습니다. |
 | [자동차 리콜 대상 조회](features/vehicle-recall/README.md) | `app.apick/vehicle-recall` | 1 | 차량번호 또는 차대번호(VIN) 중 하나로 리콜·무상점검수리 대상 여부와 건수, 리콜별 내용·시정 기간을 조회합니다. 리콜 대상이 아니어도(recall_target=false) 정상 조회로 과금됩니다. car_no 와 vin 은 둘 중 하나만 보냅니다. |
 | [하이패스 미납 여부 조회](features/hipass-unpaid/README.md) | `app.apick/hipass-unpaid` | 1 | 차량번호로 고속도로 통행료 미납 대상 여부와 미납 건수를 조회합니다. 미납이 없어도(unpaid_target=false) 정상 조회로 과금됩니다. 미납 금액·통행 내역은 제공하지 않습니다. |
@@ -212,7 +217,7 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [등기·증명서 발급확인](features/registry-doc-verify/README.md) | `app.apick/registry-doc-verify` | 1 | 증명서에 인쇄된 발급확인번호(12자리)로 발급 사실과 증명서 종류·발급일·등기소를 확인합니다. kind: realestate 부동산(기본), corporate 법인, movable 동산·채권담보. 증명서 원문은 돌려주지 않습니다. |
 | [주소·필지 입지 분석](features/geocode/README.md) | `app.apick/geocode` | 1 | 주소를 필지로 확정하고 PNU를 행정구역·지번 구조로 분해해 법정동·지역코드·공시지가 단가·좌표·주소 정규화 여부를 함께 돌려줍니다. addrType: parcel 지번, road 도로명, auto 자동(기본). |
 | [국세 증명서 원본 확인](features/tax-cert-verify/README.md) | `app.apick/tax-cert-verify` | 1 | 증명서에 인쇄된 발급번호(14자리)와 등록번호(주민 앞 6자리·사업자 10자리)로 납세증명서·소득금액증명·사업자등록증명 등 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 증명서 원문은 돌려주지 않습니다. |
-| [건축물 시가표준액 조회](features/building-std-value/README.md) | `app.apick/building-std-value` | 1 | 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다. land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다. |
+| [건축물 시가표준액 조회](features/building-std-value/README.md) | `app.apick/building-std-value` | 1 | 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다. |
 | [주택 시가인정액 조회](features/house-market-value/README.md) | `app.apick/house-market-value` | 1 | 주소 또는 PNU(19자리)와 기준일자(취득일자)로 시가인정액을 조회합니다. 취득물건(소재지·전용면적·공동주택가격·고시일자)과 평가기간 내 당해·유사물건, 평가기간 외 내역을 구분해 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다. |
 | [앱 리뷰 조회](features/app-reviews/README.md) | `app.apick/app-reviews` | 1 | Get iOS app metadata and customer reviews by numeric app id. iOS 앱 정보(평점·가격·장르)와 고객 리뷰를 함께 돌려줍니다. country 기본 kr, page 로 리뷰 페이지를 넘깁니다(최대 10). |
 | [주소 표준화·코드 변환](features/geo-standardize/README.md) | `app.apick/geo-standardize` | 1 | 지번·도로명 주소를 표준 표기, 법정동·행정동·지역 코드, 좌표, 우편번호로 한 번에 분해합니다. 주소 대신 19자리 필지번호를 주면 좌표 조회 없이 코드만 만듭니다. |
@@ -282,5 +287,4 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [교통민원 통합조회 결과](features/get-license-fine-bundle/README.md) | `app.apick/get-license-fine-bundle` | 1 | req_efine_bundle의 transactionId로 승인 상태와 교통민원 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는... |
 | [건축물대장 등본 발급 접수](features/req-building-register/README.md) | `app.apick/req-building-register` | 1 | 건축물대장 등본 발급을 접수합니다. 건물 소유자·면적·용도·사용승인일과 위반건축물 표기 여부를 등본 원문으로 확인할 때 씁니다. 이용자 본인인증 없이 발급 대상 주소로만 접수하므로 이름·생년월일·휴대전화번호는 받지 않습니다. 접수 과금이 발생하므로 주소와 대장 구분을 사용자에게 확인한 뒤 호출하세요. 응답의 transactionId 를 저장하고, 문서가 준비되는 1~2분 뒤 get_building_register에 전달하세요. 같은 건물을 반복 접수하지 마세요. |
 | [건축물대장 등본 발급 결과](features/get-building-register/README.md) | `app.apick/get-building-register` | 1 | req_building_register의 transactionId 로 건축물대장 등본 발급 결과를 조회합니다. COLLECTING 이면 문서를 준비 중이니 잠시 뒤 같은 ID 로 다시 조회하세요(5초→10초→20초→30초 간격). 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable 과 status, errorCode 를 확인하세요. 결과는 result.buildingRegisterDoc 에 있으며 문서확인번호·발급일자·소유자정보와 발급문서(PDF base64)가 담깁니다. resultExpiresAt 이후에는 RESULT_EXPIRED 가 반환되어 새로 접수해야 합니다. |
-| [운전면허 벌점 조회 인증 요청](features/req-license-fine-penalty-points/README.md) | `app.apick/req-license-fine-penalty-points` | 1 | 운전면허 벌점 조회를 위한 본인 간편인증을 요청합니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_efine_penalty_points에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
-| [운전면허 벌점 조회 결과](features/get-license-fine-penalty-points/README.md) | `app.apick/get-license-fine-penalty-points` | 1 | req_efine_penalty_points의 transactionId로 승인 상태와 운전면허 벌점 조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후(5초→10초→20초→30초) 같은 ID로 다시 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 20P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 result 아래 상품별 섹션에 있습니다. resultExpiresAt
+|

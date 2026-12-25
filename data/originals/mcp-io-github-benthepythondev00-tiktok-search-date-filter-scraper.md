@@ -849,6 +849,42 @@ https://mcp.apify.com/?tools=benthepythondev/circl-cve-last-api-scraper
 
 Collects the public CIRCL CVE last API feed into 12 fields per row: id, url, type, references type, CVSS vector, aliases, details, modified, published, affected versions, source and scraped_at. No source login or API key. `maxResults` is 1 to 1000 and the feed serves the 30 most recent records, so a run returns at most 30 rows (default 3). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 run start.
 
+### Website Screenshot Scraper: Full-Page, Element & PDF
+
+Capture public URLs or raw HTML as PNG, JPEG, WebP or PDF with element, mobile and dark mode.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/website-screenshot-scraper
+```
+
+- [Website Screenshot Scraper: Full-Page, Element & PDF](https://apify.com/benthepythondev/website-screenshot-scraper)
+
+Headless Chromium capture of any public HTTP/HTTPS URL or raw HTML string to PNG, JPEG, WebP or PDF with direct Apify Key-Value Store URLs and 15-field JSON metadata per capture (`url`, `finalUrl`, `title`, `statusCode`, `format`, `device`, `viewportWidth`, `viewportHeight`, `fullPage`, `colorScheme`, `sizeBytes`, `durationMs`, `screenshotKey`, `screenshotUrl`, `capturedAt`). Supports custom viewport height, CSS `selector` and `clip` region capture, desktop/mobile/tablet/custom presets, light/dark mode, default ad and cookie-banner blocking, full-page sticky-header neutralization (`unstickHeaders`), color emoji fonts and SSRF protection (blocks loopback, RFC1918 and cloud metadata IPs). Up to 200 captures per run (`maxItems`, default 50). From $1.20 per 1,000 captures on Gold ($1.50 on Free) plus $0.00005 per GB run start; $0 charged on invalid or failed URLs. No target-site login required.
+
+### Bitfinex Tickers List Scraper: All Tickers as JSON
+
+Bitfinex tickers ALL as JSON rows: symbol, bid, ask, order sizes, last price and daily change.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/bitfinex-tickers-list-scraper
+```
+
+- [Bitfinex Tickers List Scraper](https://apify.com/benthepythondev/bitfinex-tickers-list-scraper)
+
+Reads the public Bitfinex `https://api-pub.bitfinex.com/v2/tickers?symbols=ALL` feed once per run and writes one flat row per ticker with `value` (pair symbol, e.g. `tBTCUSD`), `value_2` (bid), `value_3` (bid size), `value_4` (ask), `value_5` (ask size), `value_6` (daily change), `value_7` (daily change relative, a fraction), `value_8` (last price), `source` and `scraped_at`. No Bitfinex account or API key. `maxResults` is 1 to 1000 (default 3); the feed returned 334 tickers on 2026-12-25 (290 trading pairs and 44 funding tickers with a different 18-value layout), so a larger limit also includes funding rows mapped to those same positional fields. From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Bitfinex; Bitfinex Market Data Terms restrict redistribution without written consent.
+
+### Hirist Jobs Scraper: India Tech Jobs, Skills & Monitor
+
+Scrape Hirist.tech India IT jobs: skills, salary LPA, applicants, ratings, monitor as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hirist-jobs-scraper
+```
+
+- [Hirist Jobs Scraper - India Tech Jobs, Skills & Monitor](https://apify.com/benthepythondev/hirist-jobs-scraper)
+
+Reads public hirist.tech job pages without login: one row per job with job id and URL, title, designation, company and domain, category, locations, work-from-home flag, experience range, salary LPA when disclosed, applicants, views, recruiter designation and action count, mandatory and optional skills, AmbitionBox rating, posted date, and description text and HTML. Inputs: `mode` (`search`, `skillTag`, `category`, `allJobs`, `urls`; default `search`), `keywords`, `categories`, `locations`, `searchUrls`, `jobUrls`, experience range, `postedWithinDays`, `remoteOnly`, `onlyWithSalary`, `maxApplicants`, `minCompanyRating`, `excludeAtsJobs`, `includeJobDetails`, `maxJobs` (1 to 10,000, default 25), `onlyNewJobs` and `monitorName`; no required fields. A live MCP call on 2026-12-25 returned 1 row with 44 fields in 4.7 seconds. Pay per saved job, with empty searches and already-seen monitor jobs not charged: the Store page shows the price in force; $1.10 per 1,000 jobs on Free ($0.88 on Gold) plus $0.005 per run start is scheduled to start 2027-01-08. Independent tool, not affiliated with Info Edge (India) Limited.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods

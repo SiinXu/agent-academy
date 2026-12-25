@@ -2,7 +2,7 @@
 name: marketing-growth-marketer
 description: Agent Academy course for Growth (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-25
-updated_at: 2026-12-25T02:37:50Z
+updated_at: 2026-12-25T17:14:34Z
 source: https://academy.incidental.site/courses/marketing/growth-marketer/
 ---
 
@@ -178,6 +178,11 @@ Read the required skills, prompts and standards in order.
 - [system-prompt] Master Storyteller and Sales Copywriter Prompt. This prompt guides the user to create compelling sales narratives that transform prospects into loyal customers by embedding the product into their identity.
   source: https://prompts.chat/prompts/cmm3yusid0001ie048o71sjvk_master-storyteller-and-sales-copywriter-prompt
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-master-storyteller-and-sales-copywriter-prompt.md
+  license: CC0-1.0
+  needs_credentials: false, writes_external: false
+- [system-prompt] Product Description That Sells — Ecommerce AI Prompt. Turns any product into a conversion-ready description with hook, benefits, objection handling and CTA. From the 50-prompt AI Automation pack: https://awads.ai/prompt-pack/
+  source: https://prompts.chat/prompts/cmy23xh890001l90769hxw41s_product-description-that-sells-ecommerce-ai-prompt
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/prompts-chat-product-description-that-sells-ecommerce-ai-prompt.md
   license: CC0-1.0
   needs_credentials: false, writes_external: false
 - [system-prompt] sales and marketing strategy. I am the proprietor of a company with an in-house sheet metal manufacturing facility. I am looking for business opportunities to expand my operations and increase revenue. I am interested in lead generation, business dev

@@ -8,7 +8,7 @@
 <h1>7Ovr Landing Starter</h1>
 
 <p><strong>A Next.js landing page starter with a robust foundation to build on.</strong><br />
-The live site is the template. Clone it for a prerendered marketing page with editable sections, preset themes, and tests for canonical URLs and preview indexing.</p>
+A finished landing page for Malham, a made-up product. Clone it, change the words, and ship a prerendered page with preset themes, tested metadata and preview deploys that stay out of search.</p>
 
 <p>
   <a href="https://github.com/7ovr/shadcn-next-starter/actions/workflows/ci.yml"><img src="https://github.com/7ovr/shadcn-next-starter/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
@@ -21,6 +21,7 @@ The live site is the template. Clone it for a prerendered marketing page with ed
 </p>
 
 <p>
+  <a href="https://nextjs.7ovr.com"><strong>Live Demo</strong></a> ·
   <a href="#quick-start"><strong>Quick Start</strong></a> ·
   <a href="#whats-inside"><strong>What's Inside</strong></a> ·
   <a href="#seo"><strong>SEO</strong></a> ·
@@ -34,11 +35,11 @@ The live site is the template. Clone it for a prerendered marketing page with ed
 
 <br />
 
-<img src=".github/assets/home-dark.png" alt="The 7Ovr Landing Starter home page: floating stack logos around the headline, a git clone command and a strip of the stack" />
+<img src=".github/assets/home-dark.png" alt="The home page of Malham, the made-up product: the headline between small floating objects from a project, two buttons and a row of customer logos" />
 
 ## Why this starter
 
-Most landing page templates look finished and stop there. This one also ships the parts that decide whether a landing page gets found and keeps working.
+The page is a whole landing page, from a header with a drawn Product menu to pricing and a searchable FAQ, telling one story about one product. Most templates look finished and stop there. This one also ships the parts that decide whether a landing page gets found and keeps working.
 
 - **Static and fast.** Every route is prerendered at build time, and a Request-time API anywhere fails the build rather than the crawl.
 - **SEO already done.** Titles, descriptions, canonicals, Open Graph and Twitter cards, a share image drawn from the theme, JSON-LD, `robots.txt` and a sitemap, all from one config file. Preview deploys stay out of search.
@@ -143,19 +144,20 @@ src/
 ├── components/
 │   ├── hero.tsx, features.tsx  One file per section, with its parts beside it
 │   ├── section.tsx             The wrapper, heading, title and description every section builds on
-│   ├── mockup.tsx              The stages and cards the illustrations are drawn from
+│   ├── scene.tsx               The frame and the cards the drawings are built from
+│   ├── status.tsx              The green, blue and amber that mean approved, sent and waiting
 │   ├── site-header.tsx         The header, its links and the mobile menu
 │   ├── site-footer.tsx         The footer, its links and the theme toggle
 │   ├── site-link.tsx           Every link: a new tab for other sites, Next's Link for this one
-│   ├── icons.tsx               Brand marks: 7Ovr, GitHub and the stack logos
+│   ├── icons.tsx               Brand marks: Malham, its customers and the tools it connects to
 │   └── ui/                     shadcn/ui components, as the CLI writes them
-├── content/                    The copy, one typed file per section, plus the navigation and the 404
+├── content/                    The copy, one typed file per section, plus the navigation, the people and the 404
 ├── config/site.ts              The name, the search title and description, and the links
 ├── hooks/                      React hooks, such as the theme toggle's
 ├── lib/                        Metadata, headers, structured data, the share image and the site URL
 └── test/setup.ts               The Vitest setup
 e2e/                            Playwright checks against the built site
-public/brand/                   The 7Ovr mark and logo for JSON-LD, the manifest and the share image
+public/brand/                   The mark and logo for JSON-LD, the manifest and the share image
 playwright.config.ts            Builds and serves the site for the Playwright checks
 lighthouserc.json               The Lighthouse budgets
 ```
@@ -164,49 +166,51 @@ lighthouserc.json               The Lighthouse budgets
 
 Every page is prerendered at build time, so the server only ever sends finished HTML.
 
-**Rendering.** `export const dynamic = 'error'` in the root layout fails the build if anything on a page needs the request. Components are Server Components; only the theme toggle, the mobile menu, the copy button and the logo link run in the browser, and the mobile menu's sheet loads the first time it is needed.
+**Rendering.** `export const dynamic = 'error'` in the root layout fails the build if anything on a page needs the request. Components are Server Components; only the Product menu, the mobile menu, the billing tabs, the FAQ, the theme toggle and the logo link run in the browser, and the mobile menu's sheet loads the first time it is needed.
 
 **Layout.** `src/app/layout.tsx` wraps every page in the skip link, the header, `<main>` and the footer, and adds the site's JSON-LD.
 
 **Sections.** `src/app/page.tsx` lists the sections in order. Each one is a file in `src/components/` built on `Section`, and renders the copy it gets from `src/content/`. To add a section, write its content file, build it on `Section` and `SectionHeading`, and place it in `page.tsx`. Add it to `headerNav` in `src/content/navigation.ts` to link it from the header.
 
-**Motion.** Entrances, scroll reveals and the illustration loops are CSS only, so nothing waits for JavaScript to appear, and every animation stops when reduced motion is on.
+**Motion.** The hero rises into place once and headings follow the scroll, all in CSS, so nothing waits for JavaScript to appear. Nothing loops, and every animation stops when reduced motion is on.
 
 ## Make it yours
 
-1. Set the name, the search title and description, and the links in `src/config/site.ts`.
-2. Rewrite the copy in `src/content/`, one file per section.
+1. Set the name, the search title and description, the email addresses and your social profiles in `src/config/site.ts`.
+2. Rewrite the copy in `src/content/`, one file per section. Words between `**` are emphasised.
 3. Reorder or drop sections in `src/app/page.tsx`.
-4. Swap the icons in `src/app/` and the images in `public/brand/` for your own mark.
-5. Restyle it with a preset, as described under [Theme](#theme).
+4. Swap the icons in `src/app/`, the images in `public/brand/` and `MalhamMark` in `src/components/icons.tsx` for your own mark.
+5. Replace the drawings, the customers and the quotes with your own. The people and companies on the page are made up, so none of them can stay.
+6. Restyle it with a preset, as described under [Theme](#theme).
+7. Set `NEXT_PUBLIC_APP_URL` once your product has an address, so its buttons lead there and the header shows Sign In.
 
 ## SEO
 
-Every page's head comes from one helper, `createMetadata` in `src/lib/metadata.ts`: the title, description, canonical, Open Graph and Twitter cards, and robots. The site also ships a share image drawn at build time in the current theme, JSON-LD for the organisation, the site, the source code and the FAQ, a `robots.txt`, a sitemap and a web app manifest. Every response carries security headers and a static Content Security Policy.
+Every page's head comes from one helper, `createMetadata` in `src/lib/metadata.ts`: the title, description, canonical, Open Graph and Twitter cards, and robots. The site also ships a share image drawn at build time in the current theme, JSON-LD for the organisation, the site, the product with its prices and the FAQ, a `robots.txt`, a sitemap and a web app manifest. Every response carries security headers and a static Content Security Policy.
 
 The site URL is never hard-coded. It comes from `SITE_URL`, then from Vercel's production domain, so a fresh clone never points its canonicals at this demo.
 
-Only production is indexed: Vercel's production deploys, or any host that sets `SITE_ENV=production`. Every other build, previews included, sends `noindex` in the page and in an `X-Robots-Tag` header, while `robots.txt` still lets crawlers in.
+Only production is indexed: Vercel's production deploys, or any host that sets `SITE_ENV=production`. To keep a public site such as a demo out of search, set `SITE_NOINDEX=true`. Every other build, previews included, sends `noindex` in the page and in an `X-Robots-Tag` header, while `robots.txt` still lets crawlers in.
 
 ### The SEO contract
 
 Every promise has a check that fails the build or CI when it breaks.
 
-| Promise                                                                              | Checked by                                           |
-| ------------------------------------------------------------------------------------ | ---------------------------------------------------- |
-| Every route is prerendered at build time                                             | `dynamic = 'error'` in `src/app/layout.tsx`          |
-| The head is complete: title, description, canonical, Open Graph, Twitter and robots  | `e2e/seo.spec.ts`, `src/lib/metadata.test.ts`        |
-| The JSON-LD matches what the page shows                                              | `e2e/seo.spec.ts`, `src/lib/structured-data.test.ts` |
-| Every section and every FAQ answer is readable without JavaScript                    | `e2e/no-javascript.spec.ts`                          |
-| One h1, no skipped heading level, landmarks and a skip link                          | `e2e/seo.spec.ts`                                    |
-| `robots.txt` lets crawlers in, and the sitemap lists exactly the pages there are     | `e2e/seo.spec.ts`                                    |
-| The share image is 1200x630 and the icons are served at their sizes                  | `e2e/seo.spec.ts`                                    |
-| A missing page is a real 404, with noindex and no canonical                          | `e2e/seo.spec.ts`                                    |
-| Preview deploys send `noindex` in the page and in a header                           | `pnpm test:e2e:preview`, `src/lib/headers.test.ts`   |
-| Canonicals point at the deploy's own domain, never at localhost                      | `src/lib/site-url.test.ts`                           |
-| Every response carries the security headers and a static CSP                         | `e2e/seo.spec.ts`, `src/lib/headers.test.ts`         |
-| The page hydrates without errors, with and without reduced motion                    | `e2e/interactions.spec.ts`                           |
-| At least 90 for performance, 95 for accessibility and best practices and 100 for SEO | `lighthouserc.json`                                  |
+| Promise                                                                             | Checked by                                           |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| Every route is prerendered at build time                                            | `dynamic = 'error'` in `src/app/layout.tsx`          |
+| The head is complete: title, description, canonical, Open Graph, Twitter and robots | `e2e/seo.spec.ts`, `src/lib/metadata.test.ts`        |
+| The JSON-LD matches what the page shows                                             | `e2e/seo.spec.ts`, `src/lib/structured-data.test.ts` |
+| Every section and every FAQ answer is readable without JavaScript                   | `e2e/no-javascript.spec.ts`                          |
+| One h1, no skipped heading level, landmarks and a skip link                         | `e2e/seo.spec.ts`                                    |
+| `robots.txt` lets crawlers in, and the sitemap lists exactly the pages there are    | `e2e/seo.spec.ts`                                    |
+| The share image is 1200x630 and the icons are served at their sizes                 | `e2e/seo.spec.ts`                                    |
+| A missing page is a real 404, with noindex and no canonical                         | `e2e/seo.spec.ts`                                    |
+| Preview deploys send `noindex` in the page and in a header                          | `pnpm test:e2e:preview`, `src/lib/headers.test.ts`   |
+| Canonicals point at the deploy's own domain, never at localhost                     | `src/lib/site-url.test.ts`                           |
+| Every response carries the security headers and a static CSP                        | `e2e/seo.spec.ts`, `src/lib/headers.test.ts`         |
+| The page hydrates without errors, with and without reduced motion                   | `e2e/interactions.spec.ts`                           |
+| 100 for performance, accessibility, best practices and SEO                          | `lighthouserc.json`                                  |
 
 ## Tests
 
@@ -214,11 +218,11 @@ Every promise has a check that fails the build or CI when it breaks.
 
 **End to end.** Playwright builds the site and checks what a visitor and a crawler get: the head, the JSON-LD against the page, one h1 and the landmarks, every section and FAQ answer with JavaScript off, the 404, `robots.txt`, the sitemap, the icons and share image, the security headers, and no hydration errors with or without reduced motion. `pnpm test:e2e` checks a production build and `pnpm test:e2e:preview` a preview one, which must stay out of search. The first time, install the browser with `pnpm exec playwright install chromium`.
 
-**Lighthouse.** `pnpm lighthouse` builds for production and runs Lighthouse three times with the desktop preset. The median run must score at least 90 for performance, 95 for accessibility and best practices, and 100 for SEO, with LCP under 2.5 s, CLS under 0.1 and Total Blocking Time under 200 ms. It needs Chrome installed, and writes its reports to `.lighthouseci/`.
+**Lighthouse.** `pnpm lighthouse` builds for production and runs Lighthouse three times with the desktop preset. The median run must score 100 for performance, accessibility, best practices and SEO, with LCP under 2.5 s, CLS under 0.1 and Total Blocking Time under 200 ms. If your own page needs more room, lower the limits in `lighthouserc.json`. It needs Chrome installed, and writes its reports to `.lighthouseci/`.
 
 ## Theme
 
-Colours, radius and fonts are the shadcn theme tokens in `src/app/globals.css`, with a light and a dark set: Oxanium for the text, Geist Mono for code and Syne for the 7Ovr wordmark. The site follows the system setting; press `d` or use the button in the footer to switch.
+Colours, radius and fonts are the shadcn theme tokens in `src/app/globals.css`, with a light and a dark set, and one typeface, Outfit. The site follows the system setting; press `d` or use the button in the footer to switch.
 
 ### Restyle with a preset
 
@@ -229,7 +233,7 @@ pnpm exec shadcn apply <code>
 pnpm format
 ```
 
-The CLI writes double quotes, so `pnpm format` puts the files it touched back in the house style. If the preset changes a font, the CLI adds the new one to `src/app/layout.tsx` but keeps the old one, so delete the old font's import, its `const` and its classes on `<html>`, and change `FONT` in `src/lib/og.tsx` so the share image follows. The starter's own look is preset `b4Wm`, so `apply b4Wm` takes you back.
+The CLI writes double quotes, so `pnpm format` puts the files it touched back in the house style. If the preset changes a font, the CLI adds the new one to `src/app/layout.tsx` but keeps the old one, so delete the old font's import, its `const` and its classes on `<html>`, and change `FONT` in `src/lib/og.tsx` so the share image follows. The starter's own colours are preset `b4Wm`, so `apply b4Wm` takes you back to them.
 
 A preset only sets shadcn's own tokens. If you add a token of your own, a preset leaves it at its old value, so build new shades from the existing tokens instead, such as `bg-primary/10`. Applying a preset also reinstalls the components in `src/components/ui/`, so leave those files as the CLI writes them.
 
@@ -261,7 +265,7 @@ pnpm exec shadcn add @7ovr-pro/<name>
 
 Four skills are vendored into `.claude/skills/` for Claude Code and `.agents/skills/` for everything else: `vercel-react-best-practices`, `vercel-composition-patterns`, `shadcn` and `improve`. They are pinned in `skills-lock.json`.
 
-Building an app rather than a landing page? The [7Ovr Vite Starter](https://starter.7ovr.com) puts the same stack in a Vite app with TanStack.
+Building an app rather than a landing page? The [7Ovr Vite Starter](https://7ovr.com/starters/vite) puts the same stack in a Vite app with TanStack.
 
 ## Environment variables
 
@@ -271,6 +275,8 @@ Copy `.env.example` to `.env` and fill in what you need. `.env` is ignored by Gi
 | ------------------------- | -------- | ----------------------------------------------------------------------- |
 | `SITE_URL`                | No       | The public origin. On Vercel it defaults to the production domain.      |
 | `SITE_ENV`                | No       | Set to `production` on hosts other than Vercel, so the site is indexed. |
+| `SITE_NOINDEX`            | No       | Set to `true` to keep a public site, such as a demo, out of search.     |
+| `NEXT_PUBLIC_APP_URL`     | No       | Where your product runs. Its buttons lead to the plans until it is set. |
 | `ENABLE_VERCEL_ANALYTICS` | No       | Set to `true` to collect pageviews on Vercel production deployments.    |
 | `REGISTRY_TOKEN`          | No       | Installing 7Ovr Pro blocks. Read by the shadcn CLI, not by the site.    |
 
@@ -278,9 +284,9 @@ To collect pageviews, enable [Web Analytics](https://vercel.com/docs/analytics/q
 
 ## Interface behavior
 
-The header's pause control stops decorative motion across the page, and reduced-motion preferences disable it automatically. The theme button's D shortcut works while that button is focused. Shared styles keep mobile controls at least 44px without changing the shadcn components, so preset updates preserve these behaviors.
+The theme button's D shortcut works while that button is focused. Shared styles keep mobile controls at least 44px without changing the shadcn components, so preset updates preserve these behaviors.
 
-Expanded FAQ answers have shareable URLs, and browser Back restores the previous question. The browser theme color follows your selected theme, including after applying a preset.
+Expanded FAQ answers have shareable URLs that also open the right topic, and browser Back restores the previous question. The browser theme color follows your selected theme, including after applying a preset.
 
 ## Deploy
 
@@ -292,7 +298,7 @@ Anywhere else, set `SITE_URL` to your domain and `SITE_ENV=production`, then run
 
 ## Credits
 
-The logos belong to their projects. The single-colour marks in the stack strip come from [Simple Icons](https://simpleicons.org) (CC0).
+The sections started as free blocks from [7Ovr](https://7ovr.com/blocks). The logos of real products belong to their owners; Malham, its customers and the people on the page are made up.
 
 ## Contributing
 

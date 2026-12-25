@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-25
-updated_at: 2026-12-25T02:37:50Z
+updated_at: 2026-12-25T17:14:34Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,12 +46,12 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1770 items
-- 3d: 701 items
+- minimal: 1771 items
+- 3d: 702 items
 - motion: 655 items
 - editorial: 597 items
 - playful: 594 items
-- gradient: 302 items
+- gradient: 303 items
 - retro: 127 items
 - dark-tech: 111 items
 - glass: 58 items
@@ -329,6 +329,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-h-ibaldo-ibaldo-icons.md
   license: MIT
   install: remote (streamable-http): https://icons.ibald.ooo/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] 12fonts - Arabic & Global Fonts. Search free Arabic and global fonts, get font details, weights and CSS embedding code.
+  source: https://12fonts.com/en/mcp/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://12fonts.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] com.nodoicons/nodo-icons. Search 5,000 Nodo icons, get SVG, React or Vue code. Free Linear style, Pro styles with a license.
   source: https://nodoicons.com/docs/
