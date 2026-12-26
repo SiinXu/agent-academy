@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-25T17:14:34Z",
+ "updated_at": "2026-12-26T02:23:13Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 212178,
+      "repo_stars": 212265,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -560,8 +560,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 133506,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 133611,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -605,8 +605,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 133506,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 133611,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -650,8 +650,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68116,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 68197,
+      "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -695,8 +695,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68116,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 68197,
+      "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38617,
+      "repo_stars": 38629,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -965,7 +965,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27520,
+      "repo_stars": 27526,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -1927,7 +1927,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "4-do-it",
@@ -1990,7 +1990,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2662,
+      "repo_stars": 2663,
       "repo_pushed_at": "2026-12-17",
       "registry_updated_at": "2025-10-16"
      },
@@ -2412,6 +2412,69 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-com-gentleface-icons",
+     "title": "Gentleface icons",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/andaja/gentleface-icons",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md",
+     "upstream_raw_url": null,
+     "repo": "andaja/gentleface-icons",
+     "author": "com.gentleface",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/andaja/gentleface-icons/blob/HEAD/README.md",
+      "record": {
+       "description": "Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.",
+       "name": "com.gentleface/icons",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://gentleface.com/mcp"
+        }
+       ],
+       "repository": "https://github.com/andaja/gentleface-icons",
+       "title": "Gentleface icons",
+       "version": "0.7.0",
+       "website": "https://gentleface.com/agents"
+      }
+     },
+     "install": "remote (streamable-http): https://gentleface.com/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 2,
+      "repo_pushed_at": "2026-11-19",
+      "registry_updated_at": "2026-11-20"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-11-20T18:36:53Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-22T03:22:15Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-gentleface-icons/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-jmshinhwa-tailwind-v4-upgrade-blocker-lint",
      "title": "io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint",
      "type": "mcp",
@@ -2603,69 +2666,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-com-oma-kase-icons/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-gentleface-icons",
-     "title": "Gentleface icons",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/andaja/gentleface-icons",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md",
-     "upstream_raw_url": null,
-     "repo": "andaja/gentleface-icons",
-     "author": "com.gentleface",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/andaja/gentleface-icons/blob/HEAD/README.md",
-      "record": {
-       "description": "Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.",
-       "name": "com.gentleface/icons",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://gentleface.com/mcp"
-        }
-       ],
-       "repository": "https://github.com/andaja/gentleface-icons",
-       "title": "Gentleface icons",
-       "version": "0.7.0",
-       "website": "https://gentleface.com/agents"
-      }
-     },
-     "install": "remote (streamable-http): https://gentleface.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 1,
-      "repo_pushed_at": "2026-11-19",
-      "registry_updated_at": "2026-11-20"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-20T18:36:53Z",
-     "updated_at": "2026-12-22T03:22:15Z",
-     "checked_at": "2026-12-22T03:22:15Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-gentleface-icons/",
      "source": "mcp-registry"
     },
     {
@@ -3475,8 +3475,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 171399,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 171851,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3520,8 +3520,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 171399,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 171851,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3565,8 +3565,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68116,
-      "repo_pushed_at": "2026-12-17"
+      "repo_stars": 68197,
+      "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -3610,7 +3610,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3655,7 +3655,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3700,7 +3700,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3745,7 +3745,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44109,
+      "repo_stars": 44118,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3790,7 +3790,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38617,
+      "repo_stars": 38629,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3835,7 +3835,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38617,
+      "repo_stars": 38629,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3880,7 +3880,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38617,
+      "repo_stars": 38629,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3925,7 +3925,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27520,
+      "repo_stars": 27526,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",

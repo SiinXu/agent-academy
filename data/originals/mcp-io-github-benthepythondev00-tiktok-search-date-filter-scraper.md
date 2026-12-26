@@ -885,6 +885,115 @@ https://mcp.apify.com/?tools=benthepythondev/hirist-jobs-scraper
 
 Reads public hirist.tech job pages without login: one row per job with job id and URL, title, designation, company and domain, category, locations, work-from-home flag, experience range, salary LPA when disclosed, applicants, views, recruiter designation and action count, mandatory and optional skills, AmbitionBox rating, posted date, and description text and HTML. Inputs: `mode` (`search`, `skillTag`, `category`, `allJobs`, `urls`; default `search`), `keywords`, `categories`, `locations`, `searchUrls`, `jobUrls`, experience range, `postedWithinDays`, `remoteOnly`, `onlyWithSalary`, `maxApplicants`, `minCompanyRating`, `excludeAtsJobs`, `includeJobDetails`, `maxJobs` (1 to 10,000, default 25), `onlyNewJobs` and `monitorName`; no required fields. A live MCP call on 2026-12-25 returned 1 row with 44 fields in 4.7 seconds. Pay per saved job, with empty searches and already-seen monitor jobs not charged: the Store page shows the price in force; $1.10 per 1,000 jobs on Free ($0.88 on Gold) plus $0.005 per run start is scheduled to start 2027-01-08. Independent tool, not affiliated with Info Edge (India) Limited.
 
+### Instahyre Jobs Scraper: India Tech Jobs & Posted Dates
+
+India tech jobs from Instahyre as JSON: posting dates, descriptions, skills, experience, ratings.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/instahyre-jobs-scraper
+```
+
+- [Instahyre Jobs Scraper - India Tech Jobs & Posted Dates](https://apify.com/benthepythondev/instahyre-jobs-scraper)
+
+Reads Instahyre's public job search API and public job and company pages with no login, cookies, proxy or browser. Each row carries 53 fields including `jobId`, `title`, `companyName`, `jobUrl`, `postedDate` and `daysSincePosted` from the job page's JSON-LD `datePosted`, `locations`, `skills`, `experienceMinYears`, `experienceMaxYears`, `experienceText`, `recruiterName`, `recruiterTitle`, `description`, `companyRating`, `companyRatings` (overall, culture, work-life balance, compensation, career, diversity, recommend), `companyEmployees`, `companyFounded`, `companyWebsite`, `companyLinkedin`, `internshipStipend`, `isActive` and `isClosed`. No input is required: when no search filter is given, `skills` and `locations` (including "Work From Home") default to python and Bangalore, `postedWithin` filters from past24Hours to past3Months, `minCompanyRating` filters by Glassdoor overall rating, `onlyNew` stores seen job IDs under `monitorStateName` and skips billed repeats, and `maxJobs` is 1 to 25000 (default 20). From $0.60 per 1,000 job postings on Gold ($0.75 on Free) plus a $0.005 Actor start; duplicate, empty and invalid runs are not charged. Independent tool, not affiliated with Instahyre; Instahyre Terms of Use restrict automated collection and commercial use without written permission.
+
+### Frankfurter Latest List2 Scraper: EUR FX Rates JSON
+
+Frankfurter latest FX row as JSON: EUR base, 11 currency rates, date, source and scraped_at.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/frankfurter-latest-list2-scraper
+```
+
+- [Frankfurter Latest List2 Scraper](https://apify.com/benthepythondev/frankfurter-latest-list2-scraper)
+
+Reads the public Frankfurter latest endpoint (`https://api.frankfurter.app/latest`, which redirects to `https://api.frankfurter.dev/v1/latest`) once per run and saves one flat row with `date`, `base` (EUR), `amount` (1), 11 currency rates (`aud`, `brl`, `cad`, `chf`, `cny`, `czk`, `dkk`, `gbp`, `hkd`, `huf`, `idr`), `source` and `scraped_at`. No Frankfurter login or API key. `maxResults` is 1 to 1000 (default 3), but the latest endpoint returns one snapshot, so a run saves one row; the upstream snapshot carried 30 currencies on 2026-12-25 and the Actor keeps these 11. A live MCP call on 2026-12-25 returned 1 row with 16 fields in 2.7 seconds (run `1OJBbxCjZIKfF1a8a`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Frankfurter; the Frankfurter FAQ answers "Is the API free for commercial use?" with "Yes, including in paid products and the reports and exports they produce."
+
+
+### Hacker News Newstories Scraper: New Story IDs JSON
+
+Hacker News newest story IDs in feed order as JSON: value, source, scraped_at.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hacker-news-newstories-scraper
+```
+
+- [Hacker News Newstories Scraper](https://apify.com/benthepythondev/hacker-news-newstories-scraper)
+
+Reads the official Hacker News Firebase API newstories feed (`https://hacker-news.firebaseio.com/v0/newstories.json`) once per run and writes one flat row per story ID: `value` (the numeric HN story ID), `source` (`HN newstories`) and `scraped_at` (UTC ISO timestamp). No Hacker News login or API key. `maxResults` is 1 to 1000 (default 3); the feed returned 500 IDs on 2026-12-25 in newest-first order, so one run saves at most 500 rows. This Actor returns IDs only, not titles, scores or URLs: fetch details for an ID from `https://hacker-news.firebaseio.com/v0/item/<id>.json`. From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start; a default 3-row run costs about $0.00905 at Free list prices. A live MCP call on 2026-12-25 returned 3 rows in 3.7 s (run `D9yCIsJ0b3mGvuOvR`). Independent tool, not affiliated with Y Combinator or Hacker News; Hacker News' public API documentation is at https://github.com/HackerNews/API.
+
+### Hacker News Topstories Scraper: Front Page Story IDs
+
+Hacker News topstory IDs in front-page order as JSON: value, source, scraped_at. No API key.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hacker-news-topstories-scraper
+```
+
+- [Hacker News Topstories Scraper](https://apify.com/benthepythondev/hacker-news-topstories-scraper)
+
+Reads the official public Hacker News API endpoint `https://hacker-news.firebaseio.com/v0/topstories.json` once per run with no login, cookies or API key and saves one flat row per topstory ID in front-page rank order: `value` (the integer item ID), `source` (`HN topstories`) and `scraped_at` (ISO 8601 UTC). The feed held 500 IDs on 2026-12-25, so one run saves at most 500; `maxResults` is 1 to 1000 (default 3). Rows carry IDs only, not titles, URLs or scores; resolve each ID with `https://hacker-news.firebaseio.com/v0/item/<id>.json` or open `https://news.ycombinator.com/item?id=<id>`. A live MCP call on 2026-12-25 returned 3 rows in 2.8 seconds (run `dqaoknAnWmR6LeijY`). From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Y Combinator, Hacker News or Firebase; Hacker News content belongs to Y Combinator and the Hacker News community, and Y Combinator's Terms of Use restrict scraping and commercial use of Site Content without express authorization.
+
+### Open Food Facts Product Intelligence: Nutrition & Health Scores
+
+Open Food Facts nutrition, ingredients, allergens, Nutri-Score, NOVA and health score as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/open-food-facts-product-intelligence
+```
+
+- [🥫 Open Food Facts Intelligence - Nutrition + AI](https://apify.com/benthepythondev/open-food-facts-product-intelligence)
+
+Reads the public Open Food Facts product API by barcode (`barcodes`) or keyword (`searchQuery`) with no Open Food Facts login or API key. Each row carries 22 fields including `barcode`, `product_name`, `brands`, `categories`, `countries`, `ingredients_text`, `allergens`, `nutrition_grade` (A to E), `nova_group` (1 to 4), `ecoscore_grade`, `additives_count`, eight per-100 g nutrients (`energy_kcal_100g`, `fat_100g`, `saturated_fat_100g`, `carbohydrates_100g`, `sugars_100g`, `proteins_100g`, `salt_100g`, `fiber_100g`), `image_url`, `image_nutrition_url` and `health_score` (0 to 100 from Nutri-Score, NOVA, Eco-Score, allergens and additives). Filters: `minNutritionGrade`, `maxNovaGroup`, `excludeAllergens`; `maxResults` 1 to 1000 (default 100); `includeHealthScore` default true. A live MCP barcode lookup on 2026-12-25 returned 1 row (Nutella, EAN 3017620422003) with 22 fields in 3.8 s (run `mzbBRXQyQWkp8C5ue`). From $16.00 per 1,000 results on Gold ($20.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 per run on Free). Open Food Facts data is ODbL 1.0, contents DbCL 1.0 and images CC BY-SA; attribution is required. Independent tool, not affiliated with Open Food Facts.
+
+### Dice.com Jobs Scraper: US Tech Jobs with Salary
+
+US Dice.com tech jobs as JSON: title, company, salary range, remote flag, ISO post date.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/dice-jobs-scraper
+```
+
+- [💻 Dice.com Jobs Scraper - Tech Jobs with Salary](https://apify.com/benthepythondev/dice-jobs-scraper)
+
+Reads Dice.com job search results and each job detail page's JSON-LD for a search query and location, saving one row per job with 14 fields: `job_id`, `job_title`, `company_name`, `job_description` (listing summary text), `location`, `remote_flag`, `employment_type`, `salary_min`, `salary_max`, `posted_date` (ISO 8601 from the job page's JSON-LD when present), `posted_date_text`, `job_url`, `source` (`Dice`) and `scraped_at`. Inputs: `searchQuery` (default `devops engineer`), `location` (default `United States`), `postedDate` enum `ONE`, `THREE`, `SEVEN` (default `SEVEN`), `maxPages` 1 to 20 (default 5), `maxResults` 1 to 1000 (default 100) and `remoteOnly` default false; no required fields. A live MCP call on 2026-12-25 returned 3 jobs with 14 fields in 40.6 seconds (run `e6yhyox1VgofmWv3W`). From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 per run on Free). Independent tool, not affiliated with Dice or DHI Group; Dice's Terms and Conditions of Service prohibit robots, spiders, data mining, resale and commercial use of Site content without prior written authorization.
+
+### Open Tree Taxonomy Scraper: Taxonomic Name Matching
+
+Match scientific names to Open Tree of Life OTT IDs, rank, tax sources and synonym flags.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/opentree-taxonomy-scraper
+```
+
+- [Open Tree Taxonomy Scraper - Name Matching](https://apify.com/benthepythondev/opentree-taxonomy-scraper)
+
+Reads the public Open Tree of Life TNRS `match_names` API with no login, cookie, API key or proxy. Each row carries 11 keys: `search_name`, `matched_name`, `unique_name`, `ott_id`, `rank`, `taxonomic_sources`, `is_synonym`, `is_approximate_match`, `nomenclature_code`, `source` and `scraped_at`; `nomenclature_code` was null in live rows because TNRS returns that code on the match object and the Actor reads it from the taxon object. Inputs: `names` (array of up to 100 scientific names, default `["wolf","oak","human"]`) and `maxResults` 1 to 1000 (default 3); no required fields. Scientific names return matched OTT IDs, for example a live MCP call on 2026-12-25 returned Canis lupus OTT 247341, Quercus robur OTT 239659 and Homo sapiens OTT 770315 in 3.756 s (run `1CwwClUZ7VB1MRG3i`), while the common-name defaults returned null match fields in 3 rows (run `ojdRJztulMBJXIUZf`). From $1.20 per 1,000 results on Gold ($1.50 on Free) plus a $0.00005 per GB Actor start. Independent tool, not affiliated with Open Tree of Life; Open Tree of Life data is published under a CC0 public domain dedication where not limited by pre-existing terms of use.
+
+### Colombia Datos Packages Scraper: datos.gov.co Catalog JSON
+
+datos.gov.co dataset catalog records as JSON: id, name, description, owner, table and type.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/colombia-datos-packages-scraper
+```
+
+- [Colombia Datos Packages Scraper](https://apify.com/benthepythondev/colombia-datos-packages-scraper)
+
+Reads the public datos.gov.co Socrata catalog endpoint `https://www.datos.gov.co/api/views.json` with no datos.gov.co login, cookie or API key and saves one flat row per catalog dataset with 16 fields: `id`, `owner_id`, `tableauthor_id`, `name`, `description`, `type`, `tableauthor_type`, `grants_type`, `category`, `oid`, `locked`, `tableid`, `source`, `scraped_at`, `flags` and `rights`. Inputs: `query` (optional case-insensitive filter on the fetched rows) and `maxResults` 1 to 1000 (default 3); the Actor requests `limit=maxResults` and filters those rows in memory, so a query only matches the first `maxResults` catalog entries. A live MCP call on 2026-12-25 returned 3 rows in 25.0 s (run `gWSTflYtlkWyaaeTG`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 Actor start (the 512 MB default charges one start event, $0.00005). datos.gov.co terms require the citation "Fuente: Portal de Datos Abiertos www.datos.gov.co" and the last update date when present; rows keep `source` and `scraped_at`. Independent tool, not affiliated with MinTIC or datos.gov.co.
+
+### Launch Library 2 Upcoming Launches Scraper: 16 Fields
+
+Upcoming space launches as JSON: 16 fields for rocket, pad, mission, orbit and status.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/launchlibrary-upcoming-scraper
+```
+
+- [Launch Library 2 Upcoming Launches Scraper](https://apify.com/benthepythondev/launchlibrary-upcoming-scraper)
+
+Reads the public Launch Library 2 upcoming launch endpoint `https://ll.thespacedevs.com/2.2.0/launch/upcoming/` with no login, cookie, API key or proxy and saves one flat row per upcoming space launch with 16 fields: `id`, `pad_id`, `rocket_id`, `status_id`, `mission_id`, `net_precision_id`, `launch_service_provider_id`, `program_id`, `location_id`, `orbit_id`, `configuration_id`, `name`, `pad_name`, `status_name`, `source` and `scraped_at`. The only input is `maxResults` 1 to 1000 (default 3); one request is sent, and Launch Library 2 caps one page at 100 records, so values above 100 save up to 100 rows. Launch Library 2 reported 469 upcoming launches on 2026-12-25; a live MCP call on 2026-12-25 returned 3 rows (Long March 4B | Unknown Payload, Falcon 9 Block 5 | Starlink Group 15-21 and Smart Dragon 3 | Geely Constellation Group 07?) in 2.537 s (run `S5hOThqu9N4S3DwZt`, dataset `bAZlur660xRYJitW1`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB Actor start (the 512 MB default charges one start event, $0.00005). Independent tool, not affiliated with The Space Devs; Launch Library 2 data is free to access at 15 calls per hour per IP without a key and no separate license or terms page was found.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
@@ -943,158 +1052,4 @@ Fifteen hosted servers run on our side behind [MCPize](https://mcpize.com), whic
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
-SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates; Instagram current numbers without daily history; spike flags are not fake-follower scores; 18 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
-
-```
-https://socialblade-creator-stats.mcpize.run/mcp
-```
-
-### [Ad Library Intelligence](https://mcpize.com/mcp/ad-library-intelligence)
-
-Meta, Google & LinkedIn competitor ads plus ads.txt. 8 tools, $0.01 x402 or Free 100/mo.
-
-```
-https://ad-library-intelligence.mcpize.run/mcp
-```
-
-### [Business Data: Open Data, Crypto & Startups](https://mcpize.com/mcp/business-open-data-crypto)
-
-Crypto, Bitcoin, FX, open data, startups & SourceForge software. 19 tools, $0.01 x402.
-
-```
-https://business-open-data-crypto.mcpize.run/mcp
-```
-
-### [Reddit: Posts, Search, Comments & History](https://mcpize.com/mcp/reddit-posts-search-comments)
-
-Reddit posts, nested Reddit comments, date-range search and archive history back to 2008.
-
-```
-https://reddit-posts-search-comments.mcpize.run/mcp
-```
-
-### [Jobs Data Intelligence](https://mcpize.com/mcp/jobs-data-intelligence)
-
-20 job tools: Greenhouse, Ashby, Workday, Wellfound, relocation. 50 free/mo.
-
-```
-https://jobs-data-intelligence.mcpize.run/mcp
-```
-
-### [Real Estate Listings](https://mcpize.com/mcp/real-estate-listings)
-
-20 real estate tools: Zillow, Realtor.com, Redfin, rentals, EU portals. 50 free/mo.
-
-```
-https://real-estate-listings.mcpize.run/mcp
-```
-
-20 tools: Zillow homes and property records, Realtor.com, Redfin, RentCafe, Zumper, PadMapper, HotPads, Apartments.com, Craigslist, Kijiji, Airbnb and 8 portals in Europe, the UAE and Argentina. Free 50 calls/month, pay-as-you-go $0.013/call, Pro $9/1,063 calls, Business $29/3,427 calls. No login.
-
-Config:
-
-```json
-{"mcpServers":{"real-estate-listings":{"type":"http","url":"https://real-estate-listings.mcpize.run/mcp","headers":{"Authorization":"Bearer YOUR_MCPIZE_KEY"}}}}
-```
-
-Example prompts: (1) Find 2-bedroom apartments for rent in Austin, TX from Zillow, HotPads and Apartments.com. (2) Get full Zillow property details and rent Zestimate for 7706 Cloudberry Cir, Austin, TX 78745. (3) Show homes for sale on Realtor.com and Zillow in 78704, Austin, TX with at least 3 bedrooms.
-
-Real sample result (2026-12-24, search_hotpads_rentals, first row, trimmed): `{"source":"hotpads.com","listing_id":"skdua3","name":"Parmer Place","address":"12101 Dessau Rd, Austin, TX 78754","price_min":1307,"price_max":6670,"beds_min":1,"beds_max":3,"baths_min":1,"baths_max":2,"property_type":"large","units_available":5,"lead_score":60}`
-
-### [Reddit Archive: Historical Posts & Comments](https://mcpize.com/mcp/reddit-archive-history)
-
-Historical Reddit posts, threads and comments by UTC date window back to 2008 from public archives.
-
-```
-https://reddit-archive-history.mcpize.run/mcp
-```
-
-### [Reviews & Travel Data](https://mcpize.com/mcp/reviews-and-travel-data)
-
-16 tools: App Store, Google Play, Tripadvisor reviews, flights, METAR. 50 free/mo.
-
-```
-https://reviews-and-travel-data.mcpize.run/mcp
-```
-
-### [Leads & Company Data](https://mcpize.com/mcp/leads-company-data)
-
-20 lead tools: Google Maps CSV, tech stack, LinkedIn companies, geocoding. 50 free/mo.
-
-```
-https://leads-company-data.mcpize.run/mcp
-```
-
-### [Cars Data Intelligence: Vehicle Listings & Auctions](https://mcpize.com/mcp/cars-data-intelligence)
-
-Cars.com, IAAI salvage and AutoScout24 car listings as JSON. 3 tools, 50 free/mo.
-
-```
-https://cars-data-intelligence.mcpize.run/mcp
-```
-
-### [Shopping Prices & Listings: Amazon, Walmart, TikTok Shop, Vinted & More](https://mcpize.com/mcp/shopping-prices-listings)
-
-12 shopping tools: Amazon, Walmart, TikTok Shop, Vinted listings as JSON. 50 free/mo.
-
-```
-https://shopping-prices-listings.mcpize.run/mcp
-```
-
-### [Reddit Buying-Intent & Competitor-Burn Lead Radar](https://mcpize.com/mcp/reddit-buying-intent-radar)
-
-Reddit buying-intent and competitor-burn leads as JSON. 2 tools, $0.01 x402, 25 free/mo.
-
-```
-https://reddit-buying-intent-radar.mcpize.run/mcp
-```
-
-### [Threads User Posts History](https://mcpize.com/mcp/threads-user-posts-history)
-
-Public Meta Threads posts, replies and reposts by UTC date. No login.
-
-```
-https://threads-user-posts-history.mcpize.run/mcp
-```
-
-### [Instagram Video & Reels Downloader MCP](https://mcpize.com/mcp/instagram-video-downloader-mcp)
-
-Instagram post and reel details by URL, MP4 links and 19 more public data tools. Free 50/mo.
-
-```
-https://instagram-video-downloader-mcp.mcpize.run/mcp
-```
-
-### [More Tools 6: Meta Ad Shot Lists, Lead Radars, Traffic & Local Data](https://mcpize.com/mcp/more-tools-6)
-
-12 growth tools: Meta ad shot lists, lead radars, traffic, permits and local data. Free 50/mo.
-
-```
-https://more-tools-6.mcpize.run/mcp
-```
-
-## Other hosted servers
-
-### [RailWatch Change Monitors](https://alerts.listingrail.com/mcp/)
-
-Hosted Streamable HTTP change-monitor MCP server at `https://alerts.listingrail.com/mcp`: real estate rent drops, Best Buy Open-Box price drops, job postings and 1688 price/MOQ changes as field-level diffs, delivered by email, Slack, Discord, Telegram or a signed webhook. Public discovery, sample diffs, pricing and free email watches need no API key; OAuth 2.1 is optional for account management. Free 3 watches, Starter $9/mo, Pro $29/mo, Agency $99/mo.
-
-```
-https://alerts.listingrail.com/mcp
-```
-
-Registry: `io.github.benthepythondev00/railwatch-change-monitors` · Glama: https://glama.ai/mcp/connectors/io.github.benthepythondev00/railwatch-change-monitors
-
-### [Zyla API Hub Catalogue](https://listingrail.com/zyla/)
-
-Hosted Streamable HTTP MCP wrapper for 38 Zyla API Hub data APIs (43 endpoints): Zillow and Redfin listings, HotPads and Zumper rentals, job boards, TikTok, Facebook, Instagram and Threads data, Best Buy prices, NHTSA recalls and more. One tool per endpoint plus the free `list_zyla_apis` tool; tools/call forwards your own Zyla API Hub key (Authorization: Bearer <key>) to the Zyla gateway and bills your Zyla plan.
-
-```
-https://listingrail.com/zyla/mcp
-```
-
-Registry: `io.github.benthepythondev00/zyla-api-hub` · Catalogue: https://listingrail.com/zyla/
-
-## Questions
-
-Open an issue here, or on the page of the scraper in the Apify Store.
+SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free

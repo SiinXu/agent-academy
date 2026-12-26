@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-25
-updated_at: 2026-12-25T17:14:34Z
+version: 2026-12-26
+updated_at: 2026-12-26T02:23:13Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -302,6 +302,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/MrCoder/figmamcp-releases
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   needs_credentials: false, writes_external: false
+- [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
+  source: https://github.com/andaja/gentleface-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
+  license: MIT
+  install: remote (streamable-http): https://gentleface.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.jmshinhwa/tailwind-v4-upgrade-blocker-lint. 19 rules that find the Tailwind v3 syntax Tailwind v4 removed or silently redefined, in the file you
   source: https://github.com/jmshinhwa/readystack-themes
   license: proprietary
@@ -317,12 +323,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
   license: MIT
   install: remote (streamable-http): https://icons.oma-kase.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Gentleface icons. Find MIT pixel-aligned icons by meaning; get SVG, React, SwiftUI or Compose code.
-  source: https://github.com/andaja/gentleface-icons
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-gentleface-icons.md
-  license: MIT
-  install: remote (streamable-http): https://gentleface.com/mcp
   needs_credentials: true, writes_external: false
 - [mcp] Ibaldo Icons. Hand-drawn line icons with several drawings per idea. Search, compare, get SVG or code. Free.
   source: https://github.com/h-ibaldo/ibaldo-icons
