@@ -2,7 +2,7 @@
  "id": "customer-service/support-agent",
  "industry": "customer-service",
  "role": "support-agent",
- "updated_at": "2026-12-26T02:23:13Z",
+ "updated_at": "2026-12-26T16:25:45Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -1363,7 +1363,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44118,
+      "repo_stars": 44132,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1773,8 +1773,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 149373,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 149483,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -1818,7 +1818,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 31569,
+      "repo_stars": 31582,
       "repo_pushed_at": "2026-12-26"
      },
      "course_step": "4-do-it",
@@ -2364,13 +2364,13 @@
          "id": "@fruggr/zendesk-mcp-server",
          "transport": "stdio",
          "type": "npm",
-         "version": "3.16.0"
+         "version": "3.16.1"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/fruggr/zendesk-mcp-server",
        "title": null,
-       "version": "3.16.0",
+       "version": "3.16.1",
        "website": "https://github.com/fruggr/zendesk-mcp-server#readme"
       }
      },
@@ -2387,12 +2387,12 @@
      "metrics": {
       "repo_stars": 17,
       "repo_pushed_at": "2026-12-26",
-      "registry_updated_at": "2026-12-20"
+      "registry_updated_at": "2026-12-26"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-10-22T00:43:10Z",
-     "updated_at": "2026-12-22T03:22:15Z",
+     "updated_at": "2026-12-26T16:25:45Z",
      "checked_at": "2026-12-22T03:22:15Z",
      "http_status": {
       "source": 200
@@ -2481,7 +2481,7 @@
      },
      "metrics": {
       "repo_stars": 15,
-      "repo_pushed_at": "2026-12-25",
+      "repo_pushed_at": "2026-12-26",
       "registry_updated_at": "2026-12-09"
      },
      "course_step": "4-do-it",

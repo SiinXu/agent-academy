@@ -305,10 +305,10 @@ No. The core only activates on UI, web pages, user-facing copy, and code comment
 
 ## Roadmap
 
-**v4.1.7** fixes Antigravity plugin validation and expands automated CI test coverage:
+**v4.1.9** adds two mobile overflow patterns to `antislop-layoutmobile`:
 
-- **Antigravity plugin hygiene.** `rules/antislop.md` now declares `trigger: always_on` so Antigravity loads the session rule automatically, and `.antigravity-plugin/plugin.json` carries full display metadata (`version`, `logo`, `description`, `suggestedPrompts`) verified by `scripts/check-repo.mjs`.
-- **Full Python regression coverage in CI.** GitHub Actions now runs all nine offline test suites under `scripts/` (adding `record`, `render`, `gate`, `shots`, `spec`, and `measure` to the Linux pixel job).
+- **Long strings in flex rows.** Catches real unbroken strings (emails, URLs, filenames) that burst out of flex rows or crush adjacent icons and buttons when `min-width: 0`, `overflow-wrap`, and `flex-shrink: 0` are missing (R-03).
+- **Wide data tables on narrow screens.** Catches multi-column tables that trigger page-level horizontal scroll, crush columns into unreadable slivers, or clip silently without a scroll cue or stacked mobile reflow (R-03, R-35).
 
 Every earlier release, and what comes next, is in [ROADMAP.md](ROADMAP.md).
 

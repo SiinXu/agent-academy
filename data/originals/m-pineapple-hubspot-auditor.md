@@ -20,6 +20,10 @@ Read-only audit of a HubSpot portal. You get a scored report of what works, what
 
 The server speaks MCP over stdio. A CLI runs the same audit. It never sends PUT, PATCH, or DELETE to HubSpot. Its only POST is the start-up read of the token's own scopes.
 
+What's new in v1.7.1: `crm.unused-custom-properties` names contacts, companies and deals in its missing-evidence copy, `email.stale-workflows` prints full workflow names with IDs, the CLI `examples/` write guard resolves real paths before writing to block symlink bypasses, and `resolveWithDoh` checks DNS `Status` 0 and validates returned IPv4/IPv6 answers. See [CHANGELOG.md](CHANGELOG.md).
+
+What's new in v1.7.0: unused custom property checks now sample custom fields across contacts, companies, and deals, a new check flags turned-off or stale workflows (`email.stale-workflows`), HTTPS and DNS-over-HTTPS helpers enforce timeouts and status checks, IPv6 SSRF and CLI `examples/` guards fail closed, and transitive dependencies are updated with 0 npm audit vulnerabilities. See [CHANGELOG.md](CHANGELOG.md).
+
 What's new in v1.6.0: baseline snapshot diffing (`--baseline` on the CLI and `baselinePath` on `run_audit`), CI quality-gate exit codes (`--fail-on critical|high|medium|low`, exit `2` on threshold breaches), strict CLI argument validation, and subtle repository links in generated Markdown and PDF footers. See [CHANGELOG.md](CHANGELOG.md).
 
 What's new in v1.5.3: security updates to the MCP SDK, zod 4 and their dependencies, and pinned release tooling. v1.5.2 added a start-up check that warns when the token has a write scope and every HubSpot request is held to a read-only allowlist, a new check reports the original source on closed-won deals, checks no longer pass on partly loaded or unsampled data, and closed stages are left out of the stage-probability check. Thanks to @harrisonoconnorhover for four of those fixes. See [CHANGELOG.md](CHANGELOG.md).
@@ -87,11 +91,11 @@ Rules live in versioned YAML under `rules/`. Each file has `version: 1` and a li
 
 | Auditor | Checks |
 | --- | --- |
-| CRM | Duplicate contacts, duplicate companies, required properties, unused custom properties, lifecycle stage against lead status |
+| CRM | Duplicate contacts, duplicate companies, required properties, unused custom properties across contacts, companies, and deals, lifecycle stage against lead status |
 | Pipelines | Deal stage probabilities, stale deals, required fields per stage, stage-change automation, ticket pipeline |
 | Forms | Live forms, embedded versus unused, field mapping, GDPR consent, follow-up email, spam protection |
 | Tracking | Tracking code on a public URL, cookie banner, UTM capture, original source |
-| Email | Workflow health, nurture sequence, unengaged contacts, SPF, DKIM, and DMARC, subscription type on each published email |
+| Email | Workflow health, inactive or stale workflows, nurture sequence, unengaged contacts, SPF, DKIM, and DMARC, subscription type on each published email |
 | Integrations | Connected apps, webhook subscriptions, sync errors, token scopes |
 | Reporting | Dashboards, attribution reports, lifecycle funnel, closed-won deal attribution |
 | Brand | Published landing pages, title and meta description, tracking script, call to action, logo, favicon, heading, colour palette, optional extra phrases |
@@ -110,7 +114,7 @@ These checks stay at `needs_operator_confirmation` on a pass until you set `para
 
 Closed-won deal attribution counts a deal when `hs_is_closed_won` is the string true. When that property is absent, a closed stage at probability 100 counts, and so does probability 100 when the stage has no closed flag. Fewer than five sampled closed-won deals is missing. An original-source share below 0.80 is broken. Where the campaign property is present, the count of deals with a value is evidence only and does not change the status. Ad spend is always `needs_operator_confirmation`. Evidence states the sample size and leaves out deal names, amounts, contacts, and ids.
 
-Live mode reads the private app token's scopes at start-up, then reads HubSpot with allowlisted GET requests. If a call is forbidden or the payload has no field for that check, the finding is `missing`. A failed ticket-pipeline read does not hide the deal pipeline. Fill rates count only contact properties that were requested. Demo mode loads `demo/portal.json`, a fictional company called Harbour Glass Co.
+Live mode reads the private app token's scopes at start-up, then reads HubSpot with allowlisted GET requests. If a call is forbidden or the payload has no field for that check, the finding is `missing`. A failed ticket-pipeline read does not hide the deal pipeline. Fill rates count only properties that were requested on the object sample. Demo mode loads `demo/portal.json`, a fictional company called Harbour Glass Co.
 
 Logo, favicon, heading, and colour checks run on the fetched landing page. Add `params.markers` in `rules/brand.yaml` only when a phrase must appear verbatim. The buyer-stage patterns live in `rules/journey.yaml`. Pass `--site` to judge a specific public page. If you omit it, tracking uses the portal's primary site domain. Landing page checks use the CMS page URL.
 
@@ -127,7 +131,7 @@ You: "Run the Harbour Glass demo and tell me the score."
 
 The server calls `run_audit` with `demo: true`.
 
-You get a score of 33, with 16 working, 21 broken, 11 missing, and 0 that need operator confirmation. The first 30-day items are required properties, workflow health, and form field mapping. Spam protection is also in that plan, after the higher-impact faults.
+You get a score of 33, with 16 working, 22 broken, 11 missing, and 0 that need operator confirmation. The first 30-day items are required properties, workflow health, and form field mapping. Spam protection is also in that plan, after the higher-impact faults.
 
 ## Setup
 
@@ -181,9 +185,11 @@ No write scope is required. A missing read scope becomes a `missing` finding for
 | Read | Minimum scope | What it covers |
 | --- | --- | --- |
 | Contacts | `crm.objects.contacts.read` | Duplicates, lifecycle, original source |
-| Contact properties | `crm.schemas.contacts.read` | Required fields, unused properties, lead score |
-| Companies | `crm.objects.companies.read` | Duplicate domains |
-| Deals and deal pipelines | `crm.objects.deals.read` | Stale deals, stage probabilities, closed-won attribution |
+| Contact properties | `crm.schemas.contacts.read` | Required fields, unused contact properties, lead score |
+| Companies | `crm.objects.companies.read` | Duplicate domains, company custom property usage |
+| Company properties (optional) | `crm.schemas.companies.read` | Unused company custom properties. Contact custom properties still run when this scope is missing |
+| Deals and deal pipelines | `crm.objects.deals.read` | Stale deals, stage probabilities, closed-won attribution, deal custom property usage |
+| Deal properties (optional) | `crm.schemas.deals.read` | Unused deal custom properties. Contact custom properties and deal attribution still run when this scope is missing |
 | Campaigns (optional) | `marketing.campaigns.read` | Campaign names and ad-campaign asset counts. Source share still runs when this scope is missing |
 | Ticket pipelines | `crm.objects.tickets.read` | Ticket pipeline |
 | Owners | `crm.objects.owners.read` | Record owners |
@@ -191,11 +197,11 @@ No write scope is required. A missing read scope becomes a `missing` finding for
 | Forms | `forms` | Live forms, mapping, consent, spam, follow-up |
 | Pages, domains, marketing emails | `content` | Landing pages, brand, campaigns, default site |
 | Subscription types | `communication_preferences.read` | Subscription types on emails |
-| Workflows | `automation` | Workflow health. HubSpot documents this for Marketing Hub Professional or Enterprise. A ticked box on a lower hub still returns HTTP 403 |
+| Workflows | `automation` | Workflow health and inactive or stale workflows. HubSpot documents this for Marketing Hub Professional or Enterprise. A ticked box on a lower hub still returns HTTP 403 |
 
 ### Sampling
 
-Each of contacts, companies, and deals is read up to 500 records (5 pages of 100). Form detail is read for up to 30 forms. Published pages are read for up to 20 pages for tracking. Campaigns are one page of up to 100. Ad-campaign assets are read for at most 20 of those campaigns. The results describe that sample, not the whole portal.
+Each of contacts, companies, and deals is read up to 500 records (5 pages of 100), including up to 50 active custom properties per object within the URL length cap. Workflows are read up to 500 flows. Form detail is read for up to 30 forms. Published pages are read for up to 20 pages for tracking. Campaigns are one page of up to 100. Ad-campaign assets are read for at most 20 of those campaigns. The results describe that sample, not the whole portal.
 
 The audit does not call webhook subscription edits or a connected-app list. Those HubSpot URLs do not return that data for a private app.
 
@@ -246,7 +252,7 @@ Use the official server when you want an agent to work in the CRM. Use this serv
 
 The full fictional report is [examples/example-report.md](examples/example-report.md). The JSON form is [examples/example-report.json](examples/example-report.json). The PDF is [examples/example-report.pdf](examples/example-report.pdf).
 
-The checked-in sample scores **33** (16 working, 21 broken, 11 missing, and none need operator confirmation). The token-scope check passes, and closed-won attribution passes on the sample. The public demo form has no captcha and 12 submissions in 30 days, so spam protection is critical. On this sample the passes that would need confirmation are already broken or missing.
+The checked-in sample scores **33** (16 working, 22 broken, 11 missing, and none need operator confirmation). The token-scope check passes, and closed-won attribution passes on the sample. The public demo form has no captcha and 12 submissions in 30 days, so spam protection is critical. On this sample the passes that would need confirmation are already broken or missing.
 
 ```markdown
 # HubSpot audit: Harbour Glass Co
@@ -258,7 +264,7 @@ Score: **33** (share of checks that are working). A check that needs operator co
 | Status | Count |
 | --- | ---: |
 | Working | 16 |
-| Broken | 21 |
+| Broken | 22 |
 | Missing | 11 |
 | Needs operator confirmation | 0 |
 ```

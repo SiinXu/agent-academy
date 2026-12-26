@@ -7842,7 +7842,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Products and stock from any Shopify or WooCommerce store, compared between stores, with history.",
+"description": "Products and stock from any Shopify or WooCommerce store, compared, tracked or ready to import.",
 "name": "app.netlify.rowlark/shopify-products",
 "packages": [],
 "remotes": [
@@ -7856,7 +7856,7 @@
 ],
 "repository": null,
 "title": "Shopify & WooCommerce Products",
-"version": "1.1.0",
+"version": "1.2.0",
 "website": "https://rowlark.netlify.app/shopify-products-scraper.html"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.netlify.rowlark/shopify-products&version=latest"
@@ -9912,7 +9912,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "SEO audits for AI assistants: page audit, AI bot access, robots.txt, schema, redirects, speed.",
+"description": "SEO checks for AI assistants: page audit, AI bots, robots.txt, schema, links, redirects, speed.",
 "name": "com.getrocseo/roc-seo",
 "packages": [],
 "remotes": [
@@ -9924,7 +9924,7 @@
 ],
 "repository": null,
 "title": "ROC SEO",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://getrocseo.com/features/mcp-server/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrocseo/roc-seo&version=latest"
@@ -10775,13 +10775,13 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.0.1"
+"version": "4.1.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "4.0.1",
+"version": "4.1.0",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
@@ -11772,7 +11772,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Unofficial Trustpilot data: find companies, read scores, star split and reviews. No key needed.",
+"description": "Unofficial Trustpilot data: scores and their history, reviews, company filters. No key needed.",
 "name": "com.reviewcensus/trustpilot",
 "packages": [],
 "remotes": [
@@ -11786,7 +11786,7 @@
 ],
 "repository": null,
 "title": "ReviewCensus: Trustpilot data",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://reviewcensus.com/trustpilot-mcp-server"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.reviewcensus/trustpilot&version=latest"
@@ -14919,6 +14919,30 @@
 "truncated": false,
 "url": "https://github.com/CraftCamp1/apify-mcp-servers/blob/HEAD/README.md"
 },
+"mcp-io-github-crisp-studio-free-crisp-motion-icons": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "60 animated line icons with pure CSS keyframes — the 15 free SVG, React and Vue icons over MCP.",
+"name": "io.github.crisp-studio-free/crisp-motion-icons",
+"packages": [
+{
+"env": [],
+"id": "https://github.com/crisp-studio-free/crisp-motion-icons/releases/download/v1.0.0/crisp-motion-icons-mcp-free-1.0.0.mcpb",
+"transport": "stdio",
+"type": "mcpb",
+"version": "1.0.0"
+}
+],
+"remotes": [],
+"repository": "https://github.com/crisp-studio-free/crisp-motion-icons",
+"title": "Crisp Motion Icons (Free)",
+"version": "1.0.0",
+"website": "https://crisp-studio-hub.pages.dev/crisp-motion-icons/demo/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-motion-icons&version=latest"
+},
 "mcp-io-github-cristiangguasch-heyfonts-mcp": {
 "file": "data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md",
 "kind": "full",
@@ -15657,13 +15681,13 @@
 "id": "@fruggr/zendesk-mcp-server",
 "transport": "stdio",
 "type": "npm",
-"version": "3.16.0"
+"version": "3.16.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/fruggr/zendesk-mcp-server",
 "title": null,
-"version": "3.16.0",
+"version": "3.16.1",
 "website": "https://github.com/fruggr/zendesk-mcp-server#readme"
 },
 "truncated": false,
@@ -21708,6 +21732,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-scrollfx-ui-vercel-app": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-shadcn-google-maps-vercel-app": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -21828,6 +21859,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-sureui-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-svg-scroll-draw-vercel-app-blocks": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -28074,6 +28112,13 @@
 "truncated": false,
 "url": "https://github.com/plattegruber/kitbash-ui/blob/main/README.md"
 },
+"uihub-hn-51051252": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-inspora-design": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -32915,6 +32960,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-ebs7osa-wireframe-studio-about-page": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-ecytld1-x-christmas-like-button": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -38179,6 +38231,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-ybeor7s-ios-circular-complications": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-ycasm0a-radial-brushstroke-motion-study": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -38215,6 +38274,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-yk9ilwf-run-poster": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-ym5nt9b-voice-ai-input-concepts": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
