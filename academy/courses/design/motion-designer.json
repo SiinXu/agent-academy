@@ -2,7 +2,7 @@
  "id": "design/motion-designer",
  "industry": "design",
  "role": "motion-designer",
- "updated_at": "2026-12-26T16:25:45Z",
+ "updated_at": "2026-12-27T01:38:44Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -1429,7 +1429,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 212438,
+      "repo_stars": 212552,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -1441,96 +1441,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/anthropics-skills-skills-slack-gif-creator/",
-     "source": "github"
-    },
-    {
-     "id": "emilkowalski-skills-skills-animate",
-     "title": "animate",
-     "type": "skill",
-     "industry": "design",
-     "roles": [
-      "motion-designer"
-     ],
-     "summary": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations;…",
-     "summary_lang": "en",
-     "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-animate.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animate/SKILL.md",
-     "repo": "emilkowalski/skills",
-     "author": "emilkowalski",
-     "license": "MIT",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md"
-     },
-     "install": "npx skills add emilkowalski/skills --skill animate",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
-     },
-     "course_step": "3-learn-rules",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/emilkowalski-skills-skills-animate/",
-     "source": "github"
-    },
-    {
-     "id": "emilkowalski-skills-skills-animation-performance",
-     "title": "animation-performance",
-     "type": "skill",
-     "industry": "design",
-     "roles": [
-      "motion-designer"
-     ],
-     "summary": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For…",
-     "summary_lang": "en",
-     "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-animation-performance.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animation-performance/SKILL.md",
-     "repo": "emilkowalski/skills",
-     "author": "emilkowalski",
-     "license": "MIT",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md"
-     },
-     "install": "npx skills add emilkowalski/skills --skill animation-performance",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
-     },
-     "course_step": "3-learn-rules",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/emilkowalski-skills-skills-animation-performance/",
      "source": "github"
     },
     {
@@ -1564,13 +1474,13 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 68444,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
+     "updated_at": "2026-12-27T01:38:44Z",
      "checked_at": "2026-12-21T19:49:32Z",
      "http_status": {
       "source": 200
@@ -1609,63 +1519,18 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 68444,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
+     "updated_at": "2026-12-27T01:38:44Z",
      "checked_at": "2026-12-21T19:49:32Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/emilkowalski-skills-skills-apple-design/",
-     "source": "github"
-    },
-    {
-     "id": "emilkowalski-skills-skills-find-animation-opportunities",
-     "title": "find-animation-opportunities",
-     "type": "skill",
-     "industry": "design",
-     "roles": [
-      "motion-designer"
-     ],
-     "summary": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-find-animation-opportunities.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/find-animation-opportunities/SKILL.md",
-     "repo": "emilkowalski/skills",
-     "author": "emilkowalski",
-     "license": "MIT",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md"
-     },
-     "install": "npx skills add emilkowalski/skills --skill find-animation-opportunities",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
-     },
-     "course_step": "3-learn-rules",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/emilkowalski-skills-skills-find-animation-opportunities/",
      "source": "github"
     },
     {
@@ -1676,7 +1541,7 @@
      "roles": [
       "motion-designer"
      ],
-     "summary": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather…",
+     "summary": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if interrupted, when there's too much animation, or to find what should animate and doesn't. For building one new animation use…",
      "summary_lang": "en",
      "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md",
      "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-improve-animations.md",
@@ -1699,63 +1564,18 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 68444,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
+     "updated_at": "2026-12-27T01:38:44Z",
      "checked_at": "2026-12-21T19:49:32Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/emilkowalski-skills-skills-improve-animations/",
-     "source": "github"
-    },
-    {
-     "id": "emilkowalski-skills-skills-review-animations",
-     "title": "review-animations",
-     "type": "skill",
-     "industry": "design",
-     "roles": [
-      "motion-designer"
-     ],
-     "summary": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-review-animations.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/review-animations/SKILL.md",
-     "repo": "emilkowalski/skills",
-     "author": "emilkowalski",
-     "license": "MIT",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md"
-     },
-     "install": "npx skills add emilkowalski/skills --skill review-animations",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
-     },
-     "course_step": "3-learn-rules",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/emilkowalski-skills-skills-review-animations/",
      "source": "github"
     },
     {
@@ -1789,7 +1609,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1834,7 +1654,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1879,7 +1699,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -2737,12 +2557,12 @@
      "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-styling",
      "security": {
       "audited": false,
-      "executes_code": true,
+      "executes_code": false,
       "needs_credentials": false,
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 172610,
+      "repo_stars": 173032,
       "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
@@ -2787,7 +2607,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 172610,
+      "repo_stars": 173032,
       "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
@@ -2832,13 +2652,13 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68358,
-      "repo_pushed_at": "2026-12-25"
+      "repo_stars": 68444,
+      "repo_pushed_at": "2026-12-26"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-14T01:55:33Z",
+     "updated_at": "2026-12-27T01:38:44Z",
      "checked_at": "2026-12-21T19:49:32Z",
      "http_status": {
       "source": 200
@@ -2877,7 +2697,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -2922,7 +2742,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -2967,7 +2787,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3012,7 +2832,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44132,
+      "repo_stars": 44141,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3057,7 +2877,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38653,
+      "repo_stars": 38663,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3102,7 +2922,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38653,
+      "repo_stars": 38663,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3147,7 +2967,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38653,
+      "repo_stars": 38663,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3192,7 +3012,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27531,
+      "repo_stars": 27534,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",

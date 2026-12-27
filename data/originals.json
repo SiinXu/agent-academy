@@ -13247,6 +13247,32 @@
 "truncated": false,
 "url": "https://github.com/afterlaunch/mcp/blob/HEAD/README.md"
 },
+"mcp-io-faqhub-mcp": {
+"file": "data/originals/mcp-io-faqhub-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search, draft and publish help centre articles in FAQ Hub, and log questions your docs miss.",
+"name": "io.faqhub/mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://api.faqhub.io/mcp"
+}
+],
+"repository": "https://github.com/FAQ-Hub/faqhub-mcp",
+"title": "FAQ Hub",
+"version": "1.0.0",
+"website": "https://www.faqhub.io/ai-agents/"
+},
+"truncated": false,
+"url": "https://github.com/FAQ-Hub/faqhub-mcp/blob/HEAD/README.md"
+},
 "mcp-io-github-a1-x-tech-mcp-shopify-admin": {
 "file": "data/originals/mcp-io-github-a1-x-tech-mcp-shopify-admin.md",
 "kind": "full",
@@ -15681,13 +15707,13 @@
 "id": "@fruggr/zendesk-mcp-server",
 "transport": "stdio",
 "type": "npm",
-"version": "3.16.1"
+"version": "3.16.2"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/fruggr/zendesk-mcp-server",
 "title": null,
-"version": "3.16.1",
+"version": "3.16.2",
 "website": "https://github.com/fruggr/zendesk-mcp-server#readme"
 },
 "truncated": false,
@@ -16964,6 +16990,39 @@
 },
 "truncated": false,
 "url": "https://github.com/mcp-dir/mcp-for-tiktok/blob/HEAD/README.md"
+},
+"mcp-io-github-mdrakibshekh-uix-icons": {
+"file": "data/originals/mcp-io-github-mdrakibshekh-uix-icons.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search 23,000+ original icons by meaning and get the exact one as SVG, JSX or a URL.",
+"name": "io.github.mdrakibshekh/uix-icons",
+"packages": [
+{
+"env": [
+{
+"description": "UIX Pro licence key. Only the Pro styles need it.",
+"name": "UIX_LICENSE_KEY",
+"required": null,
+"secret": true
+}
+],
+"id": "@uixicons/mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.2.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/mdrakibshekh/uix-icons-mcp",
+"title": "UIX Icons",
+"version": "0.2.1",
+"website": "https://uixicons.com"
+},
+"truncated": false,
+"url": "https://github.com/mdrakibshekh/uix-icons-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-mehmoodqureshi-figma-codekit-mcp": {
 "file": "data/originals/mcp-io-github-mehmoodqureshi-figma-codekit-mcp.md",

@@ -1,8 +1,8 @@
 ---
 name: design-motion-designer
 description: Agent Academy course for Motion and interaction (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-26
-updated_at: 2026-12-26T16:25:45Z
+version: 2026-12-27
+updated_at: 2026-12-27T01:38:44Z
 source: https://academy.incidental.site/courses/design/motion-designer/
 ---
 
@@ -179,18 +179,6 @@ Read the required skills, prompts and standards in order.
   license: Apache-2.0
   install: npx skills add anthropics/skills --skill slack-gif-creator
   needs_credentials: false, writes_external: false
-- [skill] animate. Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupt
-  source: https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-animate.md
-  license: MIT
-  install: npx skills add emilkowalski/skills --skill animate
-  needs_credentials: false, writes_external: false
-- [skill] animation-performance. Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, c
-  source: https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-animation-performance.md
-  license: MIT
-  install: npx skills add emilkowalski/skills --skill animation-performance
-  needs_credentials: false, writes_external: false
 - [skill] animation-vocabulary. Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop in; "the iOS rubber-band scroll" → Rubber-banding). Use when t
   source: https://github.com/emilkowalski/skills/blob/main/skills/animation-vocabulary/SKILL.md
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-animation-vocabulary.md
@@ -203,23 +191,11 @@ Read the required skills, prompts and standards in order.
   license: MIT
   install: npx skills add emilkowalski/skills --skill apple-design
   needs_credentials: false, writes_external: false
-- [skill] find-animation-opportunities. Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks "what could be ani
-  source: https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-find-animation-opportunities.md
-  license: MIT
-  install: npx skills add emilkowalski/skills --skill find-animation-opportunities
-  needs_credentials: false, writes_external: false
-- [skill] improve-animations. Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code
+- [skill] improve-animations. Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `
   source: https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-improve-animations.md
   license: MIT
   install: npx skills add emilkowalski/skills --skill improve-animations
-  needs_credentials: false, writes_external: false
-- [skill] review-animations. Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.
-  source: https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/emilkowalski-skills-skills-review-animations.md
-  license: MIT
-  install: npx skills add emilkowalski/skills --skill review-animations
   needs_credentials: false, writes_external: false
 - [skill] interaction-design. Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, implementing loading states, or creating delightful user experiences.
   source: https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/interaction-design/SKILL.md
