@@ -32,6 +32,57 @@ cards share the same filters, sorting, and selection. An optional AI assistant
 can query and edit rows through the actions and permissions the application
 exposes.
 
+Ask the table a question and watch it work: in 48 seconds the assistant filters
+rows, groups them, calculates aggregates, and pins a column.
+
+https://github.com/user-attachments/assets/a6433115-2185-478c-8ee6-ddd64bc1e0f9
+
+The 70-second feature tour shows eight kits across React, Angular, and Vue.
+
+https://github.com/user-attachments/assets/2896fd69-9463-4000-8871-f78d08055a84
+
+## Get started
+
+From your application directory, run the CLI to detect the framework and UI
+kit, scaffold a starter table, and print the dependency install command.
+
+```sh
+npx @adapttable/cli init
+```
+
+For manual setup, follow the guide for your framework. Nuxt applications use
+the Vue guide for module and provider setup.
+[React setup](https://adapttable.orwamahmoud.com/react/getting-started/) ·
+[Angular setup](https://adapttable.orwamahmoud.com/angular/getting-started/) ·
+[Vue setup](https://adapttable.orwamahmoud.com/vue/getting-started/)
+
+The core and framework bindings require Node.js 22.12 or later. Supported
+framework versions are React 18 or 19, Angular 20–22, and Vue 3.5 or later
+within Vue 3. Individual adapters can require newer versions. For example, the
+NG-ZORRO adapter requires Angular 22 and specifies its supported Node versions
+in its [package manifest](./packages/angular/adapter-ng-zorro/package.json).
+
+With the Mantine provider configured, this React table supports sorting by
+name and filtering by email.
+
+```tsx
+import { DataTable } from "@adapttable/mantine";
+import { filters } from "@adapttable/mantine/filters";
+
+<DataTable
+  data={rows}
+  rowKey={(row) => row.id}
+  columns={[
+    { key: "name", sortable: true },
+    { key: "email", filter: "text" },
+  ]}
+  features={[filters([])]}
+/>;
+```
+
+[Try a live starter](https://stackblitz.com/github/orwa-mahmoud/adapttable/tree/main/starters/mantine) ·
+[Browse examples](./examples) · [All npm packages](https://www.npmjs.com/org/adapttable)
+
 ## Features
 
 - **AI assistant and agent integrations.** The assistant discovers actions from
@@ -118,48 +169,6 @@ applicable, server components.
 [Angular](https://adapttable.orwamahmoud.com/angular/features/) ·
 [Vue](https://adapttable.orwamahmoud.com/vue/features/)
 
-## Get started
-
-From your application directory, run the CLI to detect the framework and UI
-kit, scaffold a starter table, and print the dependency install command.
-
-```sh
-npx @adapttable/cli init
-```
-
-For manual setup, follow the guide for your framework. Nuxt applications use
-the Vue guide for module and provider setup.
-[React setup](https://adapttable.orwamahmoud.com/react/getting-started/) ·
-[Angular setup](https://adapttable.orwamahmoud.com/angular/getting-started/) ·
-[Vue setup](https://adapttable.orwamahmoud.com/vue/getting-started/)
-
-The core and framework bindings require Node.js 22.12 or later. Supported
-framework versions are React 18 or 19, Angular 20–22, and Vue 3.5 or later
-within Vue 3. Individual adapters can require newer versions. For example, the
-NG-ZORRO adapter requires Angular 22 and specifies its supported Node versions
-in its [package manifest](./packages/angular/adapter-ng-zorro/package.json).
-
-With the Mantine provider configured, this React table supports sorting by
-name and filtering by email.
-
-```tsx
-import { DataTable } from "@adapttable/mantine";
-import { filters } from "@adapttable/mantine/filters";
-
-<DataTable
-  data={rows}
-  rowKey={(row) => row.id}
-  columns={[
-    { key: "name", sortable: true },
-    { key: "email", filter: "text" },
-  ]}
-  features={[filters([])]}
-/>;
-```
-
-[Try a live starter](https://stackblitz.com/github/orwa-mahmoud/adapttable/tree/main/starters/mantine) ·
-[Browse examples](./examples) · [All npm packages](https://www.npmjs.com/org/adapttable)
-
 ## One core, three frameworks, 30 adapters
 
 | Framework       | Native adapters                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
@@ -173,10 +182,6 @@ headless model directly. For a custom design system, implement an adapter.
 [Headless rendering](https://adapttable.orwamahmoud.com/react/headless/) ·
 [Building an adapter](https://adapttable.orwamahmoud.com/react/building-an-adapter/)
 
-The 70-second feature tour shows eight kits across React, Angular, and Vue.
-
-https://github.com/user-attachments/assets/2896fd69-9463-4000-8871-f78d08055a84
-
 ## Agent integration
 
 Connect the included assistant to your model or agent backend, or use the
@@ -188,15 +193,10 @@ AI SDK, and OpenAI tools. With voice input enabled, users can dictate a
 request and review it before sending.
 [Integration guide](https://adapttable.orwamahmoud.com/ai-integrations/)
 
-The 48-second demo shows the assistant filtering rows, grouping them,
-calculating aggregates, and pinning a column.
-
-https://github.com/user-attachments/assets/a6433115-2185-478c-8ee6-ddd64bc1e0f9
-
 ## Documentation
 
 - [Core concepts](https://adapttable.orwamahmoud.com/concepts/) · [Customization](https://adapttable.orwamahmoud.com/react/customization/) · [Comparison](https://adapttable.orwamahmoud.com/react/comparison/) · [Limitations](https://adapttable.orwamahmoud.com/limitations/)
-- [Versioning](https://adapttable.orwamahmoud.com/versioning/) · [Migrate from v3](https://adapttable.orwamahmoud.com/react/migrate-from-v3/) · [Migrate from v2](https://adapttable.orwamahmoud.com/react/migrate-from-v2/) · [FAQ](https://adapttable.orwamahmoud.com/faq/)
+- [Versioning](https://adapttable.orwamahmoud.com/versioning/) · [Migrate from v4](https://adapttable.orwamahmoud.com/react/migrate-from-v4/) · [Migrate from v3](https://adapttable.orwamahmoud.com/react/migrate-from-v3/) · [Migrate from v2](https://adapttable.orwamahmoud.com/react/migrate-from-v2/) · [FAQ](https://adapttable.orwamahmoud.com/faq/)
 - Documentation for language models is available as an [index](https://adapttable.orwamahmoud.com/llms.txt) or [full text](https://adapttable.orwamahmoud.com/llms-full.txt).
 
 ## Contributing

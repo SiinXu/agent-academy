@@ -2,7 +2,7 @@
 name: customer-service-support-agent
 description: Agent Academy course for Support agent (Customer service). Five ordered steps of real, source-linked resources.
 version: 2026-12-27
-updated_at: 2026-12-27T01:38:44Z
+updated_at: 2026-12-27T16:58:08Z
 source: https://academy.incidental.site/courses/customer-service/support-agent/
 ---
 
@@ -199,7 +199,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0 (LICENSE file; GitHub API reports NOASSERTION)
   install: MCP Registry: io.github.WYRE-AI/freshdesk-mcp; needs Freshdesk API key
   needs_credentials: true, writes_external: false
-- [case] Customer Support Voice Agent. An OpenAI SDK powered customer support agent application that delivers voice-powered responses to questions about your knowledge base using OpenAI's GPT-4o and TTS capabilities. The system crawls through documentation we
+- [case] Customer Support Voice Agent. An OpenAI SDK powered customer support agent application that delivers voice-powered responses to questions about your knowledge base using OpenAI's `gpt-6-luna` and Realtime API (`gpt-realtime-2.1-mini`) speech capabili
   source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-voice-ai-agents-customer-support-voice-agent.md
   license: Apache-2.0

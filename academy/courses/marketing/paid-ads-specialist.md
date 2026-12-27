@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-27
-updated_at: 2026-12-27T01:38:44Z
+updated_at: 2026-12-27T16:58:08Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -263,6 +263,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.apify.com?tools=deapi/tiktok-transcript-scraper
   needs_credentials: true, writes_external: false
+- [mcp] notafluke: viral TikTok formats for apps. Viral TikTok formats for apps, validated on 3+ independent accounts from 2+ apps
+  source: https://github.com/ugcscale/notafluke
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-ugcscale-notafluke-viral-tiktok-formats.md
+  license: MIT
+  install: npx -y notafluke
+  needs_credentials: true, writes_external: false
 - [mcp] Shopee MCP & TikTok Shop MCP Server by SanasiniAI. Shopee MCP and TikTok Shop MCP server for Claude and ChatGPT: orders, ads, stock and profit.
   source: https://github.com/sanasiniai/shopee-tiktok-shop-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -280,17 +286,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://mcp.1social.dev/mcp/tiktok
   needs_credentials: true, writes_external: true
-- [mcp] AdsMCP TikTok Ads. TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.
+- [mcp] AdsMCP TikTok Ads. 245 TikTok Ads tools. All plans include 121 read-only tools. Pro and Agency add 124 opt-in writes.
   source: https://adsmcp.com
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://adsmcp.com/mcp
   needs_credentials: true, writes_external: true
-- [mcp] Campaign Pack. Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.
-  source: https://github.com/campaignpack/campaignpack-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md
-  license: MIT
-  install: remote (streamable-http): https://tools.campaignpack.ai/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

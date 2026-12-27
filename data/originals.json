@@ -8603,7 +8603,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.",
+"description": "245 TikTok Ads tools. All plans include 121 read-only tools. Pro and Agency add 124 opt-in writes.",
 "name": "com.adsmcp/tiktok-ads",
 "packages": [],
 "remotes": [
@@ -8615,7 +8615,7 @@
 ],
 "repository": null,
 "title": "AdsMCP TikTok Ads",
-"version": "1.0.1",
+"version": "1.0.2",
 "website": "https://adsmcp.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.adsmcp/tiktok-ads&version=latest"
@@ -14945,6 +14945,38 @@
 "truncated": false,
 "url": "https://github.com/CraftCamp1/apify-mcp-servers/blob/HEAD/README.md"
 },
+"mcp-io-github-crisp-studio-free-crisp-designgrab": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "One-click design system extractor: Chrome extension + local MCP server for design tokens. Pro $29.",
+"name": "io.github.crisp-studio-free/crisp-designgrab",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/crisp-studio-free/crisp-designgrab",
+"title": "Crisp DesignGrab",
+"version": "1.0.0",
+"website": "https://crisp-studio-hub.pages.dev/crisp-designgrab/demo/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-designgrab&version=latest"
+},
+"mcp-io-github-crisp-studio-free-crisp-evalgate": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Local AI eval & regression gate for prompts and agents: 16 graders, CI exit 1, MCP server. Pro $39.",
+"name": "io.github.crisp-studio-free/crisp-evalgate",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/crisp-studio-free/crisp-evalgate",
+"title": "Crisp EvalGate",
+"version": "1.0.0",
+"website": "https://crisp-studio-hub.pages.dev/crisp-evalgate/demo/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-evalgate&version=latest"
+},
 "mcp-io-github-crisp-studio-free-crisp-motion-icons": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -14968,6 +15000,22 @@
 "website": "https://crisp-studio-hub.pages.dev/crisp-motion-icons/demo/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-motion-icons&version=latest"
+},
+"mcp-io-github-crisp-studio-free-crisp-polar-kit": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Workers + Polar starter, Lemon Squeezy → Polar migration CLI, and a local MCP server. Pro $49.",
+"name": "io.github.crisp-studio-free/crisp-polar-kit",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/crisp-studio-free/crisp-polar-kit",
+"title": "Crisp Polar Kit",
+"version": "1.0.0",
+"website": "https://crisp-studio-hub.pages.dev/crisp-polar-kit/demo/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-polar-kit&version=latest"
 },
 "mcp-io-github-cristiangguasch-heyfonts-mcp": {
 "file": "data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md",
@@ -15510,6 +15558,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dunctk/marketing-manager-jobs&version=latest"
 },
+"mcp-io-github-duzi18810007664-gmail-shopify-address-and-pixel-guard": {
+"file": "data/originals/mcp-io-github-duzi18810007664-gmail-shopify-address-and-pixel-guard.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Audit expiring 2027 Shopify ScriptTags, tracking pixels, and non-Plus P.O. Box shipping risks.",
+"name": "io.github.duzi18810007664-gmail/shopify-address-and-pixel-guard",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://pixelguard-web-production.up.railway.app/mcp"
+}
+],
+"repository": "https://github.com/1dulei/shopify-address-and-pixel-guard",
+"title": "Shopify Address & Pixel Guard",
+"version": "1.2.0",
+"website": null
+},
+"truncated": false,
+"url": "https://github.com/1dulei/shopify-address-and-pixel-guard/blob/HEAD/README.md"
+},
 "mcp-io-github-felixanhalt-figma-context-mcp": {
 "file": "data/originals/mcp-io-github-felixanhalt-figma-context-mcp.md",
 "kind": "full",
@@ -15707,13 +15779,13 @@
 "id": "@fruggr/zendesk-mcp-server",
 "transport": "stdio",
 "type": "npm",
-"version": "3.16.2"
+"version": "3.16.3"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/fruggr/zendesk-mcp-server",
 "title": null,
-"version": "3.16.2",
+"version": "3.16.3",
 "website": "https://github.com/fruggr/zendesk-mcp-server#readme"
 },
 "truncated": false,
@@ -18821,28 +18893,6 @@
 "truncated": false,
 "url": "https://github.com/itsryanarmani/agentic-campaign/blob/HEAD/README.md"
 },
-"mcp-io-github-projectworks007-shopify-store-audits": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Audit Shopify stores: AI readiness, EU customs SKU/GTIN coverage, ScriptTags ending 1 Mar 2027.",
-"name": "io.github.projectworks007/shopify-store-audits",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=highbrow_fame/shopify-script-tag-checker,highbrow_fame/shopify-ai-readiness-audit"
-}
-],
-"repository": "https://github.com/projectworks007/apify-data-mcp",
-"title": "Shopify Store Audits",
-"version": "1.0.0",
-"website": "https://github.com/projectworks007/apify-data-mcp#shopify-store-audits"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.projectworks007/shopify-store-audits&version=latest"
-},
 "mcp-io-github-prometheusagency-shopify-app-store-scraper": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -20106,6 +20156,28 @@
 "truncated": false,
 "url": "https://github.com/WallMarketing/wall-marketing-mcp/blob/HEAD/README.md"
 },
+"mcp-net-kungfumarketing-seo-checks": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Free, read-only checks: can Google index a page, and can AI crawlers like ChatGPT's reach it?",
+"name": "net.kungfumarketing/seo-checks",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://kungfumarketing.net/api/mcp"
+}
+],
+"repository": null,
+"title": "Kungfu Marketing SEO checks",
+"version": "1.0.0",
+"website": "https://kungfumarketing.net/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.kungfumarketing/seo-checks&version=latest"
+},
 "mcp-net-recmoment-grader-marketing-grader": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -20329,28 +20401,6 @@
 "website": "https://ppcmarketingcompany.co.uk"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.ppcmarketingcompany/site&version=latest"
-},
-"mcp-uk-co-seocontentmarketing-site": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "SEO content marketing: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
-"name": "uk.co.seocontentmarketing/site",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://seocontentmarketing.co.uk/mcp"
-}
-],
-"repository": null,
-"title": null,
-"version": "1.0.1",
-"website": "https://seocontentmarketing.co.uk"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.seocontentmarketing/site&version=latest"
 },
 "mcp-xyz-awesome-mcp-hubspot": {
 "kind": "excerpt",
@@ -27979,6 +28029,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-gh-rinnguyens-vnlogos": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-gh-rsuite-rsuite": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -32592,6 +32649,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-cqt5k5j-dotted-countdown": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-cqz4w1f-peelable-button-interaction": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -38018,6 +38082,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-xb5b2cn-homemade-birthday-invite": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-xba7tfx-ios-live-activities-design": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

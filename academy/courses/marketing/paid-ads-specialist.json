@@ -2,7 +2,7 @@
  "id": "marketing/paid-ads-specialist",
  "industry": "marketing",
  "role": "paid-ads-specialist",
- "updated_at": "2026-12-27T01:38:44Z",
+ "updated_at": "2026-12-27T16:58:08Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -985,7 +985,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68662,
+      "repo_stars": 68799,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1030,7 +1030,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68662,
+      "repo_stars": 68799,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1075,7 +1075,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68662,
+      "repo_stars": 68799,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1120,7 +1120,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44141,
+      "repo_stars": 44165,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -1165,7 +1165,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27534,
+      "repo_stars": 27550,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -1772,8 +1772,8 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 37,
-      "repo_pushed_at": "2026-12-26",
+      "repo_stars": 38,
+      "repo_pushed_at": "2026-12-27",
       "registry_updated_at": "2026-12-17"
      },
      "course_step": "4-do-it",
@@ -1853,7 +1853,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 16,
+      "repo_stars": 17,
       "repo_pushed_at": "2026-12-14",
       "registry_updated_at": "2026-10-19"
      },
@@ -1921,7 +1921,7 @@
      },
      "metrics": {
       "repo_stars": 15,
-      "repo_pushed_at": "2026-12-26",
+      "repo_pushed_at": "2026-12-27",
       "registry_updated_at": "2026-12-24"
      },
      "course_step": "4-do-it",
@@ -2519,6 +2519,80 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-app-ugcscale-notafluke-viral-tiktok-formats",
+     "title": "notafluke: viral TikTok formats for apps",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "paid-ads-specialist"
+     ],
+     "summary": "Viral TikTok formats for apps, validated on 3+ independent accounts from 2+ apps",
+     "summary_lang": "en",
+     "source_url": "https://github.com/ugcscale/notafluke",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-app-ugcscale-notafluke-viral-tiktok-formats.md",
+     "upstream_raw_url": null,
+     "repo": "ugcscale/notafluke",
+     "author": "app.ugcscale",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/ugcscale/notafluke/blob/HEAD/README.md",
+      "record": {
+       "description": "Viral TikTok formats for apps, validated on 3+ independent accounts from 2+ apps",
+       "name": "app.ugcscale/notafluke-viral-tiktok-formats",
+       "packages": [
+        {
+         "env": [
+          {
+           "description": "Public index URL (default: the latest weekly dump on GitHub)",
+           "name": "NOTAFLUKE_INDEX_URL",
+           "required": null,
+           "secret": null
+          }
+         ],
+         "id": "notafluke",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "0.1.1"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/ugcscale/notafluke",
+       "title": "notafluke: viral TikTok formats for apps",
+       "version": "0.1.1",
+       "website": "https://notafluke.ugcscale.app"
+      }
+     },
+     "install": "npx -y notafluke",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": [
+       "NOTAFLUKE_INDEX_URL"
+      ]
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-12-27",
+      "registry_updated_at": "2026-12-17"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-17T16:35:44Z",
+     "updated_at": "2026-12-17T16:35:44Z",
+     "checked_at": "2026-12-21T19:49:32Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-app-ugcscale-notafluke-viral-tiktok-formats/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-sanasiniai-shopee-tiktok-shop-mcp",
      "title": "Shopee MCP & TikTok Shop MCP Server by SanasiniAI",
      "type": "mcp",
@@ -2789,7 +2863,7 @@
      "roles": [
       "paid-ads-specialist"
      ],
-     "summary": "TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.",
+     "summary": "245 TikTok Ads tools. All plans include 121 read-only tools. Pro and Agency add 124 opt-in writes.",
      "summary_lang": "en",
      "source_url": "https://adsmcp.com",
      "raw_url": null,
@@ -2804,7 +2878,7 @@
       "license": "MCP Registry record",
       "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.adsmcp/tiktok-ads&version=latest",
       "record": {
-       "description": "TikTok Ads in Claude: 300+ tools, writes behind your opt-in, Shopify orders for true ROAS.",
+       "description": "245 TikTok Ads tools. All plans include 121 read-only tools. Pro and Agency add 124 opt-in writes.",
        "name": "com.adsmcp/tiktok-ads",
        "packages": [],
        "remotes": [
@@ -2816,7 +2890,7 @@
        ],
        "repository": null,
        "title": "AdsMCP TikTok Ads",
-       "version": "1.0.1",
+       "version": "1.0.2",
        "website": "https://adsmcp.com"
       }
      },
@@ -2831,80 +2905,17 @@
      "metrics": {
       "repo_stars": null,
       "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-06"
+      "registry_updated_at": "2026-12-27"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-12-06T18:43:45Z",
-     "updated_at": "2026-12-06T18:43:45Z",
+     "updated_at": "2026-12-27T16:58:08Z",
      "checked_at": "2026-12-21T19:49:32Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-com-adsmcp-tiktok-ads/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-ai-campaignpack-campaignpack",
-     "title": "Campaign Pack",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "paid-ads-specialist"
-     ],
-     "summary": "Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/campaignpack/campaignpack-mcp",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md",
-     "upstream_raw_url": null,
-     "repo": "campaignpack/campaignpack-mcp",
-     "author": "ai.campaignpack",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/campaignpack/campaignpack-mcp/blob/HEAD/README.md",
-      "record": {
-       "description": "Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.",
-       "name": "ai.campaignpack/campaignpack",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://tools.campaignpack.ai/mcp"
-        }
-       ],
-       "repository": "https://github.com/campaignpack/campaignpack-mcp",
-       "title": "Campaign Pack",
-       "version": "0.1.1",
-       "website": "https://campaignpack.ai"
-      }
-     },
-     "install": "remote (streamable-http): https://tools.campaignpack.ai/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 0,
-      "repo_pushed_at": "2026-11-07",
-      "registry_updated_at": "2026-11-07"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-08T01:28:34Z",
-     "updated_at": "2026-11-08T01:28:34Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-ai-campaignpack-campaignpack/",
      "source": "mcp-registry"
     }
    ]
@@ -3033,7 +3044,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68662,
+      "repo_stars": 68799,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3078,7 +3089,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68662,
+      "repo_stars": 68799,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3123,7 +3134,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 68662,
+      "repo_stars": 68799,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3168,7 +3179,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44141,
+      "repo_stars": 44165,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3213,7 +3224,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44141,
+      "repo_stars": 44165,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
@@ -3258,7 +3269,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44141,
+      "repo_stars": 44165,
       "repo_pushed_at": "2026-12-25"
      },
      "course_step": "3-learn-rules",
