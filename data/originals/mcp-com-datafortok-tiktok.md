@@ -4,6 +4,8 @@
 
 [DataForTok](https://datafortok.com): public TikTok data for AI agents, with a spending cap you can set on every key and a reason for every empty result. Its remote [Model Context Protocol](https://modelcontextprotocol.io) server gives AI agents public TikTok profiles, profile videos and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
 
+**Live today: profile, video, profile videos. Coming soon: comments, search.** [datafortok.com](https://datafortok.com) · [Docs](https://datafortok.com/docs) · [Pricing](https://datafortok.com/pricing)
+
 ## Remote server (preferred)
 
 ```
@@ -157,7 +159,7 @@ With a live key (or a live OAuth connection) the server lists only the tools tha
 | `list_jobs` | Your jobs, newest first, filtered by status or endpoint. Free. |
 | `get_account` | Credit balance, credits held by running jobs, rate limit and the key's monthly cap. Free. |
 
-Coming soon. A `sk_test_` key lists these two as well (8 tools in all) and they return sample data only; with live access they are not listed yet:
+**Coming soon, not live yet.** A `sk_test_` key lists these two as well (8 tools in all) and they return sample data only; with live access they are not listed yet:
 
 | Tool | What it does |
 |---|---|

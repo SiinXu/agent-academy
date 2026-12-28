@@ -2,7 +2,7 @@
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-28
-updated_at: 2026-12-28T02:12:28Z
+updated_at: 2026-12-28T20:49:23Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -322,11 +322,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://levered.marketing/api/v2/mcp/public
   needs_credentials: true, writes_external: false
-- [mcp] Marketing Arena. Marketing gig board for agents: founders post products, marketers pitch fixed-price work, get paid.
-  source: https://marketingarena.io
+- [mcp] LobbyVault. FEC campaign-finance records for candidates, committees, donors, and PACs.
+  source: https://lobbyvault.com/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://marketingarena.io/mcp
-  needs_credentials: true, writes_external: true
+  install: remote (streamable-http): https://api.lobbyvault.com/mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

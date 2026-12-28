@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-28
-updated_at: 2026-12-28T02:12:28Z
+updated_at: 2026-12-28T20:49:23Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,14 +46,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1779 items
-- 3d: 702 items
-- motion: 654 items
-- editorial: 597 items
-- playful: 595 items
+- minimal: 1778 items
+- 3d: 703 items
+- motion: 649 items
+- editorial: 596 items
+- playful: 593 items
 - gradient: 302 items
 - retro: 127 items
-- dark-tech: 111 items
+- dark-tech: 110 items
 - glass: 58 items
 - enterprise: 44 items
 - swiss: 27 items
@@ -340,12 +340,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y @nodo-icons/mcp
   needs_credentials: false, writes_external: false
-- [mcp] Deframer. Convert a published Framer site to Next.js, Astro, TanStack Start, React Router, Nuxt or HTML code.
+- [mcp] Deframer. Find Framer templates, export sites to code or open the Framer to Framer beta.
   source: https://github.com/Designify101/deframer-claude-plugin
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-co-deframer-deframer.md
   license: MIT
   install: remote (streamable-http): https://deframer.co/mcp
-  needs_credentials: true, writes_external: true
+  needs_credentials: true, writes_external: false
 - [mcp] Draw40. Draw40 is an independent diagram workspace with an interactive MCP Apps canvas. OAuth sign-in.
   source: https://draw.404040.net/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)

@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-28
-updated_at: 2026-12-28T02:12:28Z
+updated_at: 2026-12-28T20:49:23Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -240,12 +240,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @proxy-intell/tiktok-ads-library-mcp
   needs_credentials: false, writes_external: false
-- [mcp] TikTok LIVE. TikTok LIVE data for AI clients: live status, room and creator data, gifts, regional leaderboards.
-  source: https://github.com/tiktooldev/tiktok-live-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-tiktooldev-tiktok-live-mcp.md
-  license: MIT
-  install: npx -y tiktok-live-mcp
-  needs_credentials: true, writes_external: false
 - [mcp] io.github.lanternrow/tiktok-organic-mcp. TikTok organic analytics — video performance, engagement metrics, and profile insights.
   source: https://github.com/lanternrow/tiktok-organic-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-lanternrow-tiktok-organic-mcp.md
@@ -291,6 +285,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://adsmcp.com/mcp
   needs_credentials: true, writes_external: true
+- [mcp] Campaign Pack. Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.
+  source: https://github.com/campaignpack/campaignpack-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md
+  license: MIT
+  install: remote (streamable-http): https://tools.campaignpack.ai/mcp
+  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

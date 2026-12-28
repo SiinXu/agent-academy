@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-28
-updated_at: 2026-12-28T02:12:28Z
+updated_at: 2026-12-28T20:49:23Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -47,10 +47,6 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://spec.fm/specifics/8-pt-grid
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
-- [tutorial] AI × Design Weekly（Jason Cyr）. Weekly AI × design news: Figma MCP, Codex ↔ Figma, design-system skills
-  source: https://jasoncyr.substack.com/p/ai-design-weekly-issue-005
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
 - [tutorial] Airbnb DLS (Karri Saarinen retrospective). Airbnb’s DLS isn’t public; its lead explains how the cross-platform component system was built
   source: https://karrisaarinen.com/dls/
   license: see source (listed via UI Hub)
@@ -87,6 +83,10 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   source: https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
+- [tutorial] Figma: adding custom rules to MCP. Ready-made rule template: get_design_context → screenshot → implement with tokens → check against the design
+  source: https://developers.figma.com/docs/figma-mcp-server/add-custom-rules/
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
 
 ## Step 2: Pick a direction
 
@@ -94,14 +94,14 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1779 items
-- 3d: 702 items
-- motion: 654 items
-- editorial: 597 items
-- playful: 595 items
+- minimal: 1778 items
+- 3d: 703 items
+- motion: 649 items
+- editorial: 596 items
+- playful: 593 items
 - gradient: 302 items
 - retro: 127 items
-- dark-tech: 111 items
+- dark-tech: 110 items
 - glass: 58 items
 - enterprise: 44 items
 - swiss: 27 items
@@ -411,6 +411,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @mishafyi/openfigma-mcp
   needs_credentials: false, writes_external: false
+- [mcp] Fos Icons. Search Fos Icons, get SVGs and framework imports, and verify icon names. No API key required.
+  source: https://github.com/fos-icons/fos-icons
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-fos-icons-fos-icons.md
+  license: MIT
+  install: remote (streamable-http): https://www.fosicons.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] IconSaga. Icons that match, in your colors. Your AI finds them for your website or slides, in 10 languages.
   source: https://github.com/iconsaga/iconsaga
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-iconsaga-icons.md
@@ -434,12 +440,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-vault
   needs_credentials: false, writes_external: false
-- [mcp] Fos Icons. Search Fos Icons, get SVGs and framework imports, and verify icon names. No API key required.
-  source: https://github.com/fos-icons/fos-icons
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-fos-icons-fos-icons.md
-  license: MIT
-  install: remote (streamable-http): https://www.fosicons.com/mcp
-  needs_credentials: true, writes_external: false
 - [mcp] Hey Fonts. Search 25,000+ free fonts and check what each license allows, from your AI assistant.
   source: https://github.com/cristiangguasch/heyfonts-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md
