@@ -994,62 +994,27 @@ https://mcp.apify.com/?tools=benthepythondev/launchlibrary-upcoming-scraper
 
 Reads the public Launch Library 2 upcoming launch endpoint `https://ll.thespacedevs.com/2.2.0/launch/upcoming/` with no login, cookie, API key or proxy and saves one flat row per upcoming space launch with 16 fields: `id`, `pad_id`, `rocket_id`, `status_id`, `mission_id`, `net_precision_id`, `launch_service_provider_id`, `program_id`, `location_id`, `orbit_id`, `configuration_id`, `name`, `pad_name`, `status_name`, `source` and `scraped_at`. The only input is `maxResults` 1 to 1000 (default 3); one request is sent, and Launch Library 2 caps one page at 100 records, so values above 100 save up to 100 rows. Launch Library 2 reported 469 upcoming launches on 2026-12-25; a live MCP call on 2026-12-25 returned 3 rows (Long March 4B | Unknown Payload, Falcon 9 Block 5 | Starlink Group 15-21 and Smart Dragon 3 | Geely Constellation Group 07?) in 2.537 s (run `S5hOThqu9N4S3DwZt`, dataset `bAZlur660xRYJitW1`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB Actor start (the 512 MB default charges one start event, $0.00005). Independent tool, not affiliated with The Space Devs; Launch Library 2 data is free to access at 15 calls per hour per IP without a key and no separate license or terms page was found.
 
-Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
+### RemoteOK Remote Jobs Intelligence: Salaries & Apply Links
 
-### USDA FoodData Scraper: Nutrition & Branded Foods
-
-Search USDA FoodData Central: food IDs, descriptions, brands, ingredients, categories, nutrients.
+Newest RemoteOK remote jobs as JSON: salary range, tags, company, date, apply link. No login.
 
 ```
-https://mcp.apify.com/?tools=benthepythondev/usda-fooddata-scraper
+https://mcp.apify.com/?tools=benthepythondev/remote-jobs-intelligence
 ```
 
-- [USDA FoodData Scraper - Nutrition and Branded Foods](https://apify.com/benthepythondev/usda-fooddata-scraper)
+- [💼 RemoteOK Jobs Scraper - Remote Roles with Salaries](https://apify.com/benthepythondev/remote-jobs-intelligence)
 
-### Inmuebles24 Scraper: Mexico Real Estate Listings
+Reads the public RemoteOK JSON API (`https://remoteok.com/api`) once per run and saves up to RemoteOK's newest 100 jobs as JSON: `id`, `slug`, `position`, `company`, `company_logo`, `location`, `tags`, `description` (first 1000 characters), `salary_min`, `salary_max`, `date`, `url` and `apply_url`. No login, cookie or API key. Filters: `tags` matches RemoteOK's own tags such as `devops`, `programming`, `marketing` or `product`, `company` and `location` are partial matches, and `maxResults` is 1 to 500 (default 100); the feed holds about 100 jobs, so a run returns at most that many. A default run on 2026-12-27 returned 100 rows and a live MCP call with `maxResults: 3` returned 3 rows with 13 fields in 2.968 s (run `utujrdaFnmBuNvZep`). From $4.00 per 1,000 results on Gold ($5.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 or less per run). Rows link back to the RemoteOK job page and name Remote OK as the source per its API terms; RemoteOK is a trademark of its owner and is not affiliated with this Actor.
 
-Inmuebles24 Mexico property listings: price, area, rooms, coordinates, agency phone.
 
-```
-https://mcp.apify.com/?tools=benthepythondev/inmuebles24-scraper
-```
+### WeChat Official Account Scraper: Articles & Full Text
 
-- [Inmuebles24 Scraper - Mexico Real Estate](https://apify.com/benthepythondev/inmuebles24-scraper)
-
-### Arbeitnow EU Jobs Scraper: Tech & Remote Jobs
-
-Arbeitnow EU jobs as JSON: title, company, location, remote flag, tags, description and apply URL.
+WeChat Official Account articles as JSON: full text, Markdown, albums, account ids, no login.
 
 ```
-https://mcp.apify.com/?tools=benthepythondev/eu-jobs-intelligence
+https://mcp.apify.com/?tools=benthepythondev/wechat-official-account-scraper
 ```
 
-- [🇪🇺 Arbeitnow EU Jobs Scraper - Tech & Remote Jobs](https://apify.com/benthepythondev/eu-jobs-intelligence)
+- [WeChat Official Account Scraper 公众号 - Full Text, No Login](https://apify.com/benthepythondev/wechat-official-account-scraper)
 
-### CISA Cyber Advisories Scraper: Cybersecurity & ICS Advisories
-
-CISA cybersecurity advisories as JSON: title, url, description, published_at, guid and source.
-
-```
-https://mcp.apify.com/?tools=benthepythondev/cisa-cyber-advisories-scraper
-```
-
-- [CISA Cyber Advisories Scraper](https://apify.com/benthepythondev/cisa-cyber-advisories-scraper)
-
-### Lamudi Property Scraper - Philippines Real Estate
-
-Scrape Lamudi Philippines property listings: price, beds, area, coordinates, agency phone.
-
-```
-https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
-```
-
-- [Lamudi Property Scraper - Philippines Real Estate](https://apify.com/benthepythondev/lamudi-property-scraper)
-
-## Hosted servers
-
-Fifteen hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
-
-### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
-
-SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free
+Reads the public Sogou WeChat index (`weixin.sogou.com` and `www.sogou.com/searchweb/api/search/next-page`) and public WeChat article pages (`mp.weixin.qq.com`) with no WeChat login, cookies or browser. Inputs: `keywords` (default `["人工智能"]`), `articleUrls` (short links, long links with or without `chksm`, or signed search links), `albums` (合集 links or ids), `maxResults` 1 to 5000 (default 10 per keyword and album), `includeContent` (default true, opens every article for full text, Markdown, HTML, author, the account's `gh_` id, WeChat ID, description, region, images with sizes, albums and hashtags), `publishedAfter` (a date or age such as `1 day`) and `debug`. Each row has the sam

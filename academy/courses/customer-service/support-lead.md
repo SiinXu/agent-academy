@@ -1,8 +1,8 @@
 ---
 name: customer-service-support-lead
 description: Agent Academy course for Escalations and lead (Customer service). Five ordered steps of real, source-linked resources.
-version: 2026-12-27
-updated_at: 2026-12-27T16:58:08Z
+version: 2026-12-28
+updated_at: 2026-12-28T02:12:28Z
 source: https://academy.incidental.site/courses/customer-service/support-lead/
 ---
 
@@ -33,14 +33,14 @@ Read course.md: the job, the permissions it needs, and what good output looks li
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-ai-agent-framework-crash-course-google-adk-crash-course-3-st.md
   license: Apache-2.0
   needs_credentials: false, writes_external: false
-- [tutorial] Using tool_choice=required for customer service (OpenAI cookbook). Using Tool Required for Customer Service The ChatCompletion endpoint now includes the ability to specify whether a tool must be called every time, by adding tool_choice='required' as a parameter. This adds an element of 
-  source: https://github.com/openai/openai-cookbook/blob/main/examples/Using_tool_required_for_customer_service.ipynb
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/openai-openai-cookbook-examples-using-tool-required-for-customer-service-ipynb.md
-  license: MIT
-  needs_credentials: false, writes_external: false
 - [tutorial] Customer service agent with tool use (Claude cookbook). Creating a Customer Service Agent with Client-Side Tools In this recipe, we'll demonstrate how to create a customer service chatbot using Claude 3 plus client-side tools. The chatbot will be able to look up customer info
   source: https://github.com/anthropics/claude-cookbooks/blob/main/tool_use/customer_service_agent.ipynb
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/anthropics-claude-cookbooks-tool-use-customer-service-agent-ipynb.md
+  license: MIT
+  needs_credentials: false, writes_external: false
+- [awesome-list] 500 AI Agents Projects (includes customer service use cases). Curated collection of AI agent use cases across industries (incl. Customer Service, E-commerce) with links to open-source implementations, e.g. a LangGraph customer-support agent tutorial.
+  source: https://github.com/ashishpatel26/500-AI-Agents-Projects
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/ashishpatel26-500-ai-agents-projects.md
   license: MIT
   needs_credentials: false, writes_external: false
 
@@ -101,11 +101,6 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
-- [case] ai_customer_support_agent. This Streamlit app implements an AI-powered customer support agent for synthetic data generated using GPT-4o. The agent uses OpenAI's GPT-4o model and maintains a memory of past interactions using the Mem0 library with Q
-  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_customer_support_agent
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-customer-support-age.md
-  license: Apache-2.0
-  needs_credentials: false, writes_external: false
 - [case] OpenAI customer service agents demo (Agents SDK). This repository contains a demo of a Customer Service interface built on top of the [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/).
   source: https://github.com/openai/openai-cs-agents-demo
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/openai-openai-cs-agents-demo.md
@@ -123,6 +118,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0 (LICENSE file; GitHub API reports NOASSERTION)
   install: MCP Registry: io.github.WYRE-AI/freshdesk-mcp; needs Freshdesk API key
   needs_credentials: true, writes_external: false
+- [case] Customer Support Voice Agent. An OpenAI SDK powered customer support agent application that delivers voice-powered responses to questions about your knowledge base using OpenAI's `gpt-6-luna` and Realtime API (`gpt-realtime-2.1-mini`) speech capabili
+  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-voice-ai-agents-customer-support-voice-agent.md
+  license: Apache-2.0
+  needs_credentials: false, writes_external: false
 
 ## Step 5: Self-check
 

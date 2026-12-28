@@ -2,7 +2,7 @@
  "id": "customer-service/knowledge-base-editor",
  "industry": "customer-service",
  "role": "knowledge-base-editor",
- "updated_at": "2026-12-27T16:58:08Z",
+ "updated_at": "2026-12-28T02:12:28Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -57,7 +57,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -102,56 +102,11 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/shubhamsaboo-awesome-llm-apps-ai-agent-framework-crash-course-google-adk-crash-course-3-st/",
-     "source": "seed"
-    },
-    {
-     "id": "openai-openai-cookbook-examples-using-tool-required-for-customer-service-ipynb",
-     "title": "Using tool_choice=required for customer service (OpenAI cookbook)",
-     "type": "tutorial",
-     "industry": "customer-service",
-     "roles": [
-      "support-agent"
-     ],
-     "summary": "Using Tool Required for Customer Service The ChatCompletion endpoint now includes the ability to specify whether a tool must be called every time, by adding tool_choice='required' as a parameter. This adds an element of determinism to how you build your wrapping application, as you can count on a to",
-     "summary_lang": "en",
-     "source_url": "https://github.com/openai/openai-cookbook/blob/main/examples/Using_tool_required_for_customer_service.ipynb",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/openai-openai-cookbook-examples-using-tool-required-for-customer-service-ipynb.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/Using_tool_required_for_customer_service.ipynb",
-     "repo": "openai/openai-cookbook",
-     "author": "openai",
-     "license": "MIT",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/README.md"
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 76610,
-      "repo_pushed_at": "2026-10-14"
-     },
-     "course_step": "1-enrol",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/openai-openai-cookbook-examples-using-tool-required-for-customer-service-ipynb/",
      "source": "seed"
     },
     {
@@ -192,11 +147,56 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/anthropics-claude-cookbooks-tool-use-customer-service-agent-ipynb/",
+     "source": "seed"
+    },
+    {
+     "id": "ashishpatel26-500-ai-agents-projects",
+     "title": "500 AI Agents Projects (includes customer service use cases)",
+     "type": "awesome-list",
+     "industry": "customer-service",
+     "roles": [
+      "support-agent"
+     ],
+     "summary": "Curated collection of AI agent use cases across industries (incl. Customer Service, E-commerce) with links to open-source implementations, e.g. a LangGraph customer-support agent tutorial.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/ashishpatel26-500-ai-agents-projects.md",
+     "upstream_raw_url": "https://raw.githubusercontent.com/ashishpatel26/500-AI-Agents-Projects/main/README.md",
+     "repo": "ashishpatel26/500-AI-Agents-Projects",
+     "author": "ashishpatel26",
+     "license": "MIT",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects"
+     },
+     "install": null,
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "repo_stars": 38691,
+      "repo_pushed_at": "2026-07-27"
+     },
+     "course_step": "2-pick-direction",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-10-15T10:15:30Z",
+     "checked_at": "2026-12-28T02:12:28Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/ashishpatel26-500-ai-agents-projects/",
      "source": "seed"
     }
    ]
@@ -243,7 +243,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -313,7 +313,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:41:56Z",
      "updated_at": "2026-10-15T10:41:56Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -381,7 +381,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:41:56Z",
      "updated_at": "2026-10-26T16:48:06Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -450,7 +450,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-16T10:29:38Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -519,7 +519,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-11-24T06:07:50Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -569,7 +569,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -614,7 +614,7 @@
      "status": "active",
      "first_seen": "2026-10-27T01:30:53Z",
      "updated_at": "2026-10-27T01:30:53Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -659,7 +659,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -704,7 +704,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -716,51 +716,6 @@
   {
    "step": "4-do-it",
    "read": [
-    {
-     "id": "shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-customer-support-age",
-     "title": "ai_customer_support_agent",
-     "type": "case",
-     "industry": "customer-service",
-     "roles": [
-      "support-agent"
-     ],
-     "summary": "This Streamlit app implements an AI-powered customer support agent for synthetic data generated using GPT-4o. The agent uses OpenAI's GPT-4o model and maintains a memory of past interactions using the Mem0 library with Qdrant as the vector store.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_customer_support_agent",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-customer-support-age.md",
-     "upstream_raw_url": "https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/advanced_ai_agents/single_agent_apps/ai_customer_support_agent/README.md",
-     "repo": "Shubhamsaboo/awesome-llm-apps",
-     "author": "Shubhamsaboo",
-     "license": "Apache-2.0",
-     "redistributable": true,
-     "content_policy": "mirror-with-attribution",
-     "original": {
-      "kind": "full",
-      "license": "Apache-2.0",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/single_agent_apps/ai_customer_support_agent"
-     },
-     "install": null,
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false
-     },
-     "metrics": {
-      "repo_stars": 141810,
-      "repo_pushed_at": "2026-10-13"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-single-agent-apps-ai-customer-support-age/",
-     "source": "seed"
-    },
     {
      "id": "openai-openai-cs-agents-demo",
      "title": "OpenAI customer service agents demo (Agents SDK)",
@@ -799,7 +754,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -844,7 +799,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -889,12 +844,57 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
      "page": "https://academy.incidental.site/r/wyre-ai-freshdesk-mcp/",
      "source": "seed"
+    },
+    {
+     "id": "shubhamsaboo-awesome-llm-apps-voice-ai-agents-customer-support-voice-agent",
+     "title": "Customer Support Voice Agent",
+     "type": "case",
+     "industry": "customer-service",
+     "roles": [
+      "support-agent"
+     ],
+     "summary": "An OpenAI SDK powered customer support agent application that delivers voice-powered responses to questions about your knowledge base using OpenAI's `gpt-6-luna` and Realtime API (`gpt-realtime-2.1-mini`) speech capabilities. The system crawls through documentation websites with Firecrawl, processes the content into a searchable knowledge base with Qdrant, and provides both text and voice response",
+     "summary_lang": "en",
+     "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-voice-ai-agents-customer-support-voice-agent.md",
+     "upstream_raw_url": "https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/voice_ai_agents/customer_support_voice_agent/README.md",
+     "repo": "Shubhamsaboo/awesome-llm-apps",
+     "author": "Shubhamsaboo",
+     "license": "Apache-2.0",
+     "redistributable": true,
+     "content_policy": "mirror-with-attribution",
+     "original": {
+      "kind": "full",
+      "license": "Apache-2.0",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent"
+     },
+     "install": null,
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false
+     },
+     "metrics": {
+      "repo_stars": 149670,
+      "repo_pushed_at": "2026-12-27"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-10-15T10:15:30Z",
+     "updated_at": "2026-12-28T02:12:28Z",
+     "checked_at": "2026-12-28T02:12:28Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/shubhamsaboo-awesome-llm-apps-voice-ai-agents-customer-support-voice-agent/",
+     "source": "github"
     }
    ]
   },
@@ -939,7 +939,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -984,7 +984,7 @@
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
      "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -1029,7 +1029,7 @@
      "status": "active",
      "first_seen": "2026-10-28T16:38:31Z",
      "updated_at": "2026-10-28T16:38:31Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },
@@ -1074,7 +1074,7 @@
      "status": "active",
      "first_seen": "2026-12-04T11:05:11Z",
      "updated_at": "2026-12-04T11:05:11Z",
-     "checked_at": "2026-12-21T19:49:32Z",
+     "checked_at": "2026-12-28T02:12:28Z",
      "http_status": {
       "source": 200
      },

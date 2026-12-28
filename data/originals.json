@@ -11500,7 +11500,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Companies changing the real world, and how to get involved: open jobs and partner programs.",
+"description": "Tiago's bookmarks: useful products and services, who they're for, open jobs and partner programs.",
 "name": "com.notacompany/newsletter",
 "packages": [],
 "remotes": [
@@ -11511,8 +11511,8 @@
 }
 ],
 "repository": null,
-"title": "Real World Raises MCP",
-"version": "19.0.0",
+"title": "notacompany MCP",
+"version": "20.1.0",
 "website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -11562,6 +11562,28 @@
 },
 "truncated": false,
 "url": "https://github.com/neueworld/omakase-icons/blob/HEAD/README.md"
+},
+"mcp-com-opus-growth-tiktok-ads": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "TikTok Ads reports, ad review status, pixels, video uploads and campaign management.",
+"name": "com.opus-growth/tiktok-ads",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.opus-growth.com/mcp/tiktok-ads"
+}
+],
+"repository": null,
+"title": "Opus Growth for TikTok Ads",
+"version": "1.0.0",
+"website": "https://opus-growth.com/tiktok-ads-mcp/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.opus-growth/tiktok-ads&version=latest"
 },
 "mcp-com-penguindriver-seo": {
 "kind": "excerpt",
@@ -11774,7 +11796,36 @@
 "record": {
 "description": "Unofficial Trustpilot data: scores and their history, reviews, company filters. No key needed.",
 "name": "com.reviewcensus/trustpilot",
-"packages": [],
+"packages": [
+{
+"env": [
+{
+"description": "Optional. Without a key the answers are short. Free trial key: https://reviewcensus.com/pricing",
+"name": "REVIEWCENSUS_KEY",
+"required": null,
+"secret": true
+}
+],
+"id": "reviewcensus",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.1"
+},
+{
+"env": [
+{
+"description": "Optional. Without a key the answers are short. Free trial key: https://reviewcensus.com/pricing",
+"name": "REVIEWCENSUS_KEY",
+"required": null,
+"secret": true
+}
+],
+"id": "reviewcensus",
+"transport": "stdio",
+"type": "pypi",
+"version": "1.0.0"
+}
+],
 "remotes": [
 {
 "headers": [
@@ -11786,7 +11837,7 @@
 ],
 "repository": null,
 "title": "ReviewCensus: Trustpilot data",
-"version": "1.1.0",
+"version": "1.2.0",
 "website": "https://reviewcensus.com/trustpilot-mcp-server"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.reviewcensus/trustpilot&version=latest"
@@ -14048,6 +14099,78 @@
 },
 "truncated": false,
 "url": "https://github.com/beknownllc/the-marketing-vault-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-benthepythondev00-feedrail-shopify-inventory-po-mcp": {
+"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-shopify-inventory-po-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Local stdio MCP: calculate_reorder_points, generate_supplier_po_csv, detect_stockout_risk.",
+"name": "io.github.benthepythondev00/feedrail-shopify-inventory-po-mcp",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/benthepythondev00/feedrail-shopify-inventory-po-mcp",
+"title": "Shopify Inventory & Supplier PO MCP Starter Pack",
+"version": "1.0.0",
+"website": "https://getfeedrail.com/store/packs/shopify-inventory-po-mcp-pack"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/feedrail-shopify-inventory-po-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-benthepythondev00-feedrail-tiktok-creative-center-mcp": {
+"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-tiktok-creative-center-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Creative Center MCP: fetch_tiktok_creative, normalize_records, export_csv_diff.",
+"name": "io.github.benthepythondev00/feedrail-tiktok-creative-center-mcp",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/benthepythondev00/feedrail-tiktok-creative-center-mcp",
+"title": "TikTok Creative Center MCP & Automation Starter Pack",
+"version": "1.0.0",
+"website": "https://getfeedrail.com/store/packs/tiktok-creative-center-mcp-pack"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/feedrail-tiktok-creative-center-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-benthepythondev00-feedrail-tiktok-profile-mcp": {
+"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-tiktok-profile-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Profile MCP: fetch_tiktok_profile, normalize_records, export_csv_diff.",
+"name": "io.github.benthepythondev00/feedrail-tiktok-profile-mcp",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/benthepythondev00/feedrail-tiktok-profile-mcp",
+"title": "TikTok Profile MCP & Automation Starter Pack",
+"version": "1.0.0",
+"website": "https://getfeedrail.com/store/packs/tiktok-profile-mcp-pack"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/feedrail-tiktok-profile-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-benthepythondev00-feedrail-tiktok-trending-videos-mcp": {
+"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-tiktok-trending-videos-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Trending Videos MCP: fetch_tiktok_trending, normalize_records, export_csv_diff.",
+"name": "io.github.benthepythondev00/feedrail-tiktok-trending-videos-mcp",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/benthepythondev00/feedrail-tiktok-trending-videos-mcp",
+"title": "TikTok Trending Videos MCP & Automation Starter Pack",
+"version": "1.0.0",
+"website": "https://getfeedrail.com/store/packs/tiktok-trending-videos-mcp-pack"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/feedrail-tiktok-trending-videos-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper": {
 "file": "data/originals/mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper.md",
@@ -18812,28 +18935,6 @@
 "truncated": false,
 "url": "https://github.com/pipeworx-io/mcp-zendesk/blob/HEAD/README.md"
 },
-"mcp-io-github-plainbyte-tools-shopify-variant-metafields-planner": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Paid Apify Actor to validate Shopify variant metafields CSV and plan GraphQL; no store writes.",
-"name": "io.github.plainbyte-tools/shopify-variant-metafields-planner",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=ministrant_ram/shopify-variant-metafields-planner"
-}
-],
-"repository": null,
-"title": "PlainByte Shopify Variant Metafields CSV Validator",
-"version": "0.0.8",
-"website": "https://apify.com/ministrant_ram/shopify-variant-metafields-planner"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.plainbyte-tools/shopify-variant-metafields-planner&version=latest"
-},
 "mcp-io-github-planetabhi-figma-mcp-server": {
 "file": "data/originals/mcp-io-github-planetabhi-figma-mcp-server.md",
 "kind": "full",
@@ -19515,30 +19616,6 @@
 "truncated": false,
 "url": "https://github.com/tiktooldev/tiktok-live-mcp/blob/HEAD/README.md"
 },
-"mcp-io-github-toffu-ai-tiktok-ads": {
-"file": "data/originals/mcp-io-github-toffu-ai-tiktok-ads.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "TikTok Ads MCP: campaign, ad group and ad performance, plus staged edits.",
-"name": "io.github.toffu-ai/tiktok-ads",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.toffu.ai/mcp/tiktok-ads"
-}
-],
-"repository": "https://github.com/toffu-ai/toffu-mcp",
-"title": "TikTok Ads MCP by Toffu",
-"version": "1.0.0",
-"website": "https://toffu.ai/agents"
-},
-"truncated": false,
-"url": "https://github.com/toffu-ai/toffu-mcp/blob/HEAD/README.md"
-},
 "mcp-io-github-tranhoaihung-figma-ui-mcp": {
 "file": "data/originals/mcp-io-github-tranhoaihung-figma-ui-mcp.md",
 "kind": "full",
@@ -19638,32 +19715,6 @@
 },
 "truncated": false,
 "url": "https://github.com/vola-trebla/tailwind-context-resolver-mcp/blob/HEAD/README.md"
-},
-"mcp-io-github-willowswt-tiktok-intelligence-mcp": {
-"file": "data/originals/mcp-io-github-willowswt-tiktok-intelligence-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "TikTok video search, spoken viral hooks & transcripts, creator emails, buyer comments & sponsors.",
-"name": "io.github.willowswt/tiktok-intelligence-mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://church-of-loujess--tiktok-intelligence-mcp.apify.actor/mcp"
-}
-],
-"repository": "https://github.com/willowswt/tiktok-intelligence-mcp",
-"title": "TikTok Viral Hooks, Creator Emails & Sponsors MCP",
-"version": "1.0.0",
-"website": "https://apify.com/church_of_loujess/tiktok-intelligence-mcp"
-},
-"truncated": false,
-"url": "https://github.com/willowswt/tiktok-intelligence-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-wjkba-figma-lupa": {
 "kind": "excerpt",
@@ -20318,7 +20369,15 @@
 "record": {
 "description": "Google Ads budget, CAC, LTV, break-even ROAS, CPM/CPC/CTR, Shopify profit and A/B test calculators.",
 "name": "pro.staspirogov/marketing-calculators",
-"packages": [],
+"packages": [
+{
+"env": [],
+"id": "@staspirogov/marketing-calculators-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "1.0.0"
+}
+],
 "remotes": [
 {
 "headers": [],
@@ -20328,7 +20387,7 @@
 ],
 "repository": "https://github.com/stanislav-2026/marketing-calculators",
 "title": "Marketing Calculators",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://staspirogov.pro/tools/"
 },
 "truncated": false,
