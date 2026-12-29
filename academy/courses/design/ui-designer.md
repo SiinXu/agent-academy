@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-29
-updated_at: 2026-12-29T04:14:34Z
+updated_at: 2026-12-29T18:01:30Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,11 +94,11 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1779 items
-- 3d: 704 items
-- motion: 649 items
+- minimal: 1790 items
+- 3d: 705 items
+- motion: 650 items
 - editorial: 597 items
-- playful: 593 items
+- playful: 594 items
 - gradient: 302 items
 - retro: 127 items
 - dark-tech: 111 items
@@ -179,6 +179,10 @@ First case to read: how this site was designed by an agent: https://academy.inci
   source: https://otsuka-air.jp/
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
+- [style-library] 0nlytype. Listed in awesome-shadcn-ui: MIT-licensed shadcn registry of React components made only of type, with no icons, cards or shadows: two typefaces, one accent and a lot of space.
+  source: https://thedirectors.agency/ui/
+  license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
 - [style-library] 1042 Studio Seven Year Posters. A series of editorial anniversary posters from 1042 Studio featuring bold red numerals, collage photography, glitch effects, and typographic compositions on textured aged paper.
   source: https://x.com/mrblackstudio/status/2091775071350128796
   license: see source (listed via UI Hub)
@@ -209,10 +213,6 @@ First case to read: how this site was designed by an agent: https://academy.inci
   needs_credentials: false, writes_external: false
 - [style-library] 22.09.2000 - HE WAS BORN. Hardik Bhansali is a designer, a digital experience designer who can lucid dream design concepts and bring them to life on a digital canvas.
   source: https://www.hardikbhansali.com/
-  license: see source (listed via UI Hub)
-  needs_credentials: false, writes_external: false
-- [style-library] 2xA. Handwritten tagline on black, like writing on paper with a hand-drawn line (via Awwwards)
-  source: https://2xa.studio/
   license: see source (listed via UI Hub)
   needs_credentials: false, writes_external: false
 

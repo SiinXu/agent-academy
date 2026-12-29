@@ -2,7 +2,7 @@
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-29
-updated_at: 2026-12-29T04:14:34Z
+updated_at: 2026-12-29T18:01:30Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -297,16 +297,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: uvx hootsuite-mcp-server
   needs_credentials: true, writes_external: false
-- [mcp] io.github.aihlp/allahub-agent-marketing. agent-marketing on allahub.com: Code & Co, Digital Gravity, Digital Qube Marketing, Donut Media…
+- [mcp] io.github.aihlp/allahub-agent-marketing. Agent Marketing Dubai: Business owners in the UAE come here to find agencies that build and manage…
   source: https://allahub.com/agent-marketing
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://api.allahub.com/agent-marketing/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] io.github.aihlp/ha2ah-marketing. marketing on ha2ah.com: Asia Marketing Agencies, Design First Agency, Edicoo, media.Xchange…
-  source: https://ha2ah.com/marketing
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.ha2ah.com/marketing/mcp
-  needs_credentials: true, writes_external: false
+  needs_credentials: true, writes_external: true
 - [mcp] io.github.Autostackup/marketing. Kotler 9-element audit, IMC campaign planning, Meta & Google, audience segmentation for Claude.
   source: https://github.com/Autostackup/autostackup
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -327,6 +322,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://api.lobbyvault.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Marketing Arena. Marketing gig board for agents: founders post products, marketers pitch fixed-price work, get paid.
+  source: https://marketingarena.io
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://marketingarena.io/mcp
+  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

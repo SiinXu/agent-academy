@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-29T04:14:34Z",
+ "updated_at": "2026-12-29T18:01:30Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 213232,
+      "repo_stars": 213441,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 134684,
+      "repo_stars": 134955,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -605,7 +605,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 134684,
+      "repo_stars": 134955,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69018,
+      "repo_stars": 69153,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69018,
+      "repo_stars": 69153,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38752,
+      "repo_stars": 38770,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -965,7 +965,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27584,
+      "repo_stars": 27592,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",
@@ -1927,7 +1927,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "4-do-it",
@@ -2332,7 +2332,7 @@
      },
      "metrics": {
       "repo_stars": 7,
-      "repo_pushed_at": "2026-12-22",
+      "repo_pushed_at": "2026-12-29",
       "registry_updated_at": "2026-03-10"
      },
      "course_step": "4-do-it",
@@ -2374,16 +2374,16 @@
        "packages": [
         {
          "env": [],
-         "id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.44/figmamcp-0.1.44-darwin.mcpb",
+         "id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.45/figmamcp-0.1.45-darwin.mcpb",
          "transport": "stdio",
          "type": "mcpb",
-         "version": "0.1.44"
+         "version": "0.1.45"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/MrCoder/figmamcp-releases",
        "title": "FigmaMCP",
-       "version": "0.1.44",
+       "version": "0.1.45",
        "website": "https://figmamcp.dev"
       }
      },
@@ -2396,14 +2396,14 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 4,
-      "repo_pushed_at": "2026-12-28",
-      "registry_updated_at": "2026-12-28"
+      "repo_stars": 5,
+      "repo_pushed_at": "2026-12-29",
+      "registry_updated_at": "2026-12-29"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-11-13T17:45:53Z",
-     "updated_at": "2026-12-28T20:49:23Z",
+     "updated_at": "2026-12-29T18:01:30Z",
      "checked_at": "2026-12-29T04:14:34Z",
      "http_status": {
       "source": 200
@@ -3310,6 +3310,69 @@
      },
      "page": "https://academy.incidental.site/r/mcp-ai-tailwind-tailwind-mcp/",
      "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-club-tailwind-workouts",
+     "title": "tailwind.club",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Find free indoor cycling workouts by duration or intensity and view interval power targets.",
+     "summary_lang": "en",
+     "source_url": "https://tailwind.club/mcp",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "club.tailwind",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=club.tailwind/workouts&version=latest",
+      "record": {
+       "description": "Find free indoor cycling workouts by duration or intensity and view interval power targets.",
+       "name": "club.tailwind/workouts",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://tailwind.club/mcp"
+        }
+       ],
+       "repository": null,
+       "title": "tailwind.club",
+       "version": "1.0.0",
+       "website": "https://tailwind.club/mcp"
+      }
+     },
+     "install": "remote (streamable-http): https://tailwind.club/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": null,
+      "repo_pushed_at": null,
+      "registry_updated_at": "2026-12-29"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-29T18:01:30Z",
+     "updated_at": "2026-12-29T18:01:30Z",
+     "checked_at": "2026-12-29T18:01:30Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-club-tailwind-workouts/",
+     "source": "mcp-registry"
     }
    ]
   },
@@ -3475,7 +3538,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 174981,
+      "repo_stars": 175624,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3520,7 +3583,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 174981,
+      "repo_stars": 175624,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3565,7 +3628,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69018,
+      "repo_stars": 69153,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3610,7 +3673,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3655,7 +3718,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3700,7 +3763,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3745,7 +3808,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44227,
+      "repo_stars": 44250,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3790,7 +3853,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38752,
+      "repo_stars": 38770,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3835,7 +3898,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38752,
+      "repo_stars": 38770,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3880,7 +3943,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38752,
+      "repo_stars": 38770,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3925,7 +3988,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27584,
+      "repo_stars": 27592,
       "repo_pushed_at": "2026-12-21"
      },
      "course_step": "3-learn-rules",

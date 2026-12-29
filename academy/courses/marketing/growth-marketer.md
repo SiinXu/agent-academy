@@ -2,7 +2,7 @@
 name: marketing-growth-marketer
 description: Agent Academy course for Growth (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-29
-updated_at: 2026-12-29T04:14:34Z
+updated_at: 2026-12-29T18:01:30Z
 source: https://academy.incidental.site/courses/marketing/growth-marketer/
 ---
 
@@ -206,16 +206,16 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: CC-BY-4.0
   install: remote (streamable-http): https://probativegrowth.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] io.github.aihlp/ha2ah-marketing. Asia Marketing Agencies: Business owners and marketing managers across Asia find agencies for…
+  source: https://ha2ah.com/marketing
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.ha2ah.com/marketing/mcp
+  needs_credentials: true, writes_external: true
 - [mcp] io.github.pooriaarab/agentic-campaign. Plan a social campaign calendar across brands and platforms.
   source: https://github.com/itsryanarmani/agentic-campaign
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-pooriaarab-agentic-campaign.md
   license: MIT
   install: npx -y agentic-campaign
-  needs_credentials: false, writes_external: false
-- [case] ai_seo_audit_team. The **AI SEO Audit Team** is an autonomous, multi-agent workflow built with Google ADK. It takes a webpage URL, crawls the live page, researches real-time SERP competition, and produces a polished, prioritized SEO optimi
-  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/agent_teams/ai_seo_audit_team
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-agent-teams-ai-seo-audit.md
-  license: Apache-2.0
   needs_credentials: false, writes_external: false
 
 ## Step 5: Self-check

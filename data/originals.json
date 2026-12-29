@@ -8430,6 +8430,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=click.mymarketing/newsletter&version=latest"
 },
+"mcp-club-tailwind-workouts": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Find free indoor cycling workouts by duration or intensity and view interval power targets.",
+"name": "club.tailwind/workouts",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://tailwind.club/mcp"
+}
+],
+"repository": null,
+"title": "tailwind.club",
+"version": "1.0.0",
+"website": "https://tailwind.club/mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=club.tailwind/workouts&version=latest"
+},
 "mcp-co-civai-nova-mcp-brevo": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -9793,6 +9815,28 @@
 "website": null
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.figma.mcp/mcp&version=latest"
+},
+"mcp-com-fijom-helpdesk": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Read your Fijom support inbox, draft replies and submit them for a person's approval.",
+"name": "com.fijom/helpdesk",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.fijom.com/mcp"
+}
+],
+"repository": null,
+"title": "Fijom",
+"version": "1.0.0",
+"website": "https://fijom.com"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fijom/helpdesk&version=latest"
 },
 "mcp-com-foodfeedstudio-website-seo-check": {
 "kind": "excerpt",
@@ -11588,7 +11632,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Tiago's bookmarks: useful products and services, who they're for, open jobs and partner programs.",
+"description": "Tiago's bookmarks: useful new tech products and services, who they're for, jobs and partners.",
 "name": "com.notacompany/newsletter",
 "packages": [],
 "remotes": [
@@ -11600,7 +11644,7 @@
 ],
 "repository": null,
 "title": "notacompany MCP",
-"version": "20.1.0",
+"version": "20.3.0",
 "website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -12296,6 +12340,28 @@
 "website": "https://stillprice.com/methodology"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.stillprice/shopify-app-pricing&version=latest"
+},
+"mcp-com-stylokit-icons-stylokit-icons": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search Stylokit icons by shape and style, browse categories, and fetch SVGs for your project.",
+"name": "com.stylokit.icons/stylokit-icons",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://icons.stylokit.com/mcp"
+}
+],
+"repository": null,
+"title": "Stylokit Icons",
+"version": "1.0.0",
+"website": "https://icons.stylokit.com/mcp-server"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.stylokit.icons/stylokit-icons&version=latest"
 },
 "mcp-com-sundaybysunday-newsletter": {
 "file": "data/originals/mcp-com-sundaybysunday-newsletter.md",
@@ -13618,7 +13684,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "agent-marketing on allahub.com: Code & Co, Digital Gravity, Digital Qube Marketing, Donut Media…",
+"description": "Agent Marketing Dubai: Business owners in the UAE come here to find agencies that build and manage…",
 "name": "io.github.aihlp/allahub-agent-marketing",
 "packages": [],
 "remotes": [
@@ -13630,7 +13696,7 @@
 ],
 "repository": null,
 "title": null,
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://allahub.com/agent-marketing"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.aihlp/allahub-agent-marketing&version=latest"
@@ -13640,7 +13706,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "marketing on allahub.com: AMC Advertising & Marketing Consultants, Digital Experts, Flow Media…",
+"description": "Dubai ad posts, podcasts, media, design: Advertisers: a marked post from Dubai Edited ($150), a…",
 "name": "io.github.aihlp/allahub-marketing",
 "packages": [],
 "remotes": [
@@ -13652,7 +13718,7 @@
 ],
 "repository": null,
 "title": null,
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://allahub.com/marketing"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.aihlp/allahub-marketing&version=latest"
@@ -13662,7 +13728,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "marketing on ha2ah.com: Asia Marketing Agencies, Design First Agency, Edicoo, media.Xchange…",
+"description": "Asia Marketing Agencies: Business owners and marketing managers across Asia find agencies for…",
 "name": "io.github.aihlp/ha2ah-marketing",
 "packages": [],
 "remotes": [
@@ -13674,7 +13740,7 @@
 ],
 "repository": null,
 "title": null,
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://ha2ah.com/marketing"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.aihlp/ha2ah-marketing&version=latest"
@@ -15228,6 +15294,22 @@
 "truncated": false,
 "url": "https://github.com/CraftCamp1/apify-mcp-servers/blob/HEAD/README.md"
 },
+"mcp-io-github-crisp-studio-free-crisp-designdrift": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Local design drift scanner for AI-generated UI: 5 core rules, score, DESIGN.md skeleton, MCP server.",
+"name": "io.github.crisp-studio-free/crisp-designdrift",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/crisp-studio-free/crisp-designdrift",
+"title": "Crisp DesignDrift",
+"version": "1.0.0",
+"website": "https://crisp-studio-hub.pages.dev/crisp-designdrift/demo/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-designdrift&version=latest"
+},
 "mcp-io-github-crisp-studio-free-crisp-designgrab": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -15331,6 +15413,22 @@
 "website": "https://crisp-studio-hub.pages.dev/crisp-polar-kit/demo/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-polar-kit&version=latest"
+},
+"mcp-io-github-crisp-studio-free-crisp-wp-mcp-bridge": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Read-only local MCP server for WordPress: list and read posts and pages with a scoped bearer token.",
+"name": "io.github.crisp-studio-free/crisp-wp-mcp-bridge",
+"packages": [],
+"remotes": [],
+"repository": "https://github.com/crisp-studio-free/crisp-wp-mcp-bridge",
+"title": "Crisp WP MCP Bridge",
+"version": "1.0.0",
+"website": "https://crisp-studio-hub.pages.dev/crisp-wp-mcp-bridge/demo/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crisp-studio-free/crisp-wp-mcp-bridge&version=latest"
 },
 "mcp-io-github-cristiangguasch-heyfonts-mcp": {
 "file": "data/originals/mcp-io-github-cristiangguasch-heyfonts-mcp.md",
@@ -17670,13 +17768,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.8.0"
+"version": "0.8.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.8.0",
+"version": "0.8.1",
 "website": null
 },
 "truncated": false,
@@ -17838,16 +17936,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.44/figmamcp-0.1.44-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.45/figmamcp-0.1.45-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.44"
+"version": "0.1.45"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.44",
+"version": "0.1.45",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -20658,6 +20756,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-8b-com-templates": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-8bit-cnlibs-com": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -21092,6 +21197,14 @@
 "truncated": false,
 "url": "https://github.com/BradGroux/veritas-kanban/blob/main/README.md"
 },
+"uihub-aw-github-com-cadornajansen-shipbits": {
+"file": "data/originals/uihub-aw-github-com-cadornajansen-shipbits.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/cadornajansen/shipbits/blob/main/README.md"
+},
 "uihub-aw-github-com-codedthemes-uiable": {
 "file": "data/originals/uihub-aw-github-com-codedthemes-uiable.md",
 "kind": "full",
@@ -21157,6 +21270,14 @@
 "repo_license": "AGPL-3.0"
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-github-com-ganonym741-ergon-shadcn-ui": {
+"file": "data/originals/uihub-aw-github-com-ganonym741-ergon-shadcn-ui.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/ganonym741/ergon-shadcn-ui/blob/main/README.md"
 },
 "uihub-aw-github-com-gluer-space-calendar": {
 "kind": "excerpt",
@@ -21360,6 +21481,22 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/pittaya-ui/ui-kit/blob/main/README.md"
+},
+"uihub-aw-github-com-pqoqubbw-zriz": {
+"file": "data/originals/uihub-aw-github-com-pqoqubbw-zriz.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/pqoqubbw/zriz/blob/main/README.md"
+},
+"uihub-aw-github-com-ravijoon-agentdeck-ui": {
+"file": "data/originals/uihub-aw-github-com-ravijoon-agentdeck-ui.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/ravijoon/agentdeck-ui/blob/main/README.md"
 },
 "uihub-aw-github-com-rmahammad-motiq": {
 "file": "data/originals/uihub-aw-github-com-rmahammad-motiq.md",
@@ -21718,7 +21855,21 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-kindui-dev-docs-agent-ui": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-kliv-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-kui-tszones-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -22047,6 +22198,20 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-snapicon-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-snugui-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-stockexpertai-com": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22090,6 +22255,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-termcn-vercel-app": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-thedirectors-agency-ui": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -26191,6 +26363,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-awd-reown": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-awd-report-vwlab": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -27995,6 +28174,13 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/nateherkai/scroll-craft/blob/main/README.md"
+},
+"uihub-gh-nazmijavier-uistacks": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-neoruaa-glasmio": {
 "file": "data/originals/uihub-gh-neoruaa-glasmio.md",
@@ -35880,6 +36066,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-oklfoxt-palette-app-icon-concept": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-ol0ocm2-legora-chair-spin": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
