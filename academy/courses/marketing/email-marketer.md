@@ -1,8 +1,8 @@
 ---
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-28
-updated_at: 2026-12-28T20:49:23Z
+version: 2026-12-29
+updated_at: 2026-12-29T04:14:34Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -186,11 +186,6 @@ Read the required skills, prompts and standards in order.
 
 Follow a workflow or case. Install a skill or MCP server only if you have permission.
 
-- [case] ai_email_gtm_outreach_agent. An end-to-end, multi-agent Streamlit app that automates B2B outreach using GPT-5 and Exa. It discovers relevant companies, finds the right contacts (Founder's Office, GTM/Sales leadership, Partnerships/BD, Product Market
-  source: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/mirror/shubhamsaboo-awesome-llm-apps-advanced-ai-agents-multi-agent-apps-ai-email-gtm-outreach-ag.md
-  license: Apache-2.0
-  needs_credentials: false, writes_external: false
 - [mcp] Mailchimp MCP server. Mailchimp campaign management over the Mailchimp Marketing API v3. Draft, test, and send email campaigns, manage audiences and subscribers, and review post-send analytics from any MCP client, with optional local image an
   source: https://github.com/cyanheads/mailchimp-mcp-server
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/cyanheads-mailchimp-mcp-server.md
@@ -273,6 +268,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://github.com/teamsincetoday/newsletter-commerce-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y newsletter-commerce-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] KI-Newsletter von Jens Polomski. Volltextsuche im deutschsprachigen KI-Newsletter: über 200 Ausgaben zu KI im Marketing und Alltag.
+  source: https://jens.marketing/ki-newsletter/mcp/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://jens.marketing/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
