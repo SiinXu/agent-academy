@@ -1,8 +1,8 @@
 ---
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-29
-updated_at: 2026-12-29T18:01:30Z
+version: 2026-12-30
+updated_at: 2026-12-30T02:45:36Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -357,6 +357,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-agent-bridge-mcp
   needs_credentials: false, writes_external: false
+- [mcp] Fonts.Free. Search about 2,000 open licensed font families, with licences and embed code
+  source: https://fonts.free/connectors/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://fonts.free/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] HubToolify Icons. Search 4,811 original SVG icons and get ready-to-paste React, Svelte, Angular, CDN or SVG code.
   source: https://hubtoolify.com/icons/ai-agents
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)

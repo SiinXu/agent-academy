@@ -505,7 +505,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Fitssey](servers/fitssey/) | membership | 19 | API token | [servers/fitssey/](servers/fitssey/) |
 | [Prodigi](servers/prodigi/) | ecommerce | 10 | API token | [servers/prodigi/](servers/prodigi/) |
 | [Bokio](servers/bokio/) | billing | 27 | OAuth | [servers/bokio/](servers/bokio/) |
-| [SOS Inventory](servers/sos-inventory/) | ecommerce | 24 | OAuth | [servers/sos-inventory/](servers/sos-inventory/) |
+| [SOS Inventory](servers/sos-inventory/) | ecommerce | 31 | OAuth | [servers/sos-inventory/](servers/sos-inventory/) |
 | [Arthur Online](servers/arthur-online/) | real-estate | 24 | OAuth | [servers/arthur-online/](servers/arthur-online/) |
 | [pretix](servers/pretix/) | ecommerce | 23 | OAuth | [servers/pretix/](servers/pretix/) |
 | [EasyStore](servers/easystore/) | ecommerce | 34 | OAuth | [servers/easystore/](servers/easystore/) |

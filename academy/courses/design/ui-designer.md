@@ -1,8 +1,8 @@
 ---
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-29
-updated_at: 2026-12-29T18:01:30Z
+version: 2026-12-30
+updated_at: 2026-12-30T02:45:36Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -393,6 +393,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @tmegit/figma-developer-mcp
   needs_credentials: true, writes_external: false
+- [mcp] OpenFigma MCP. Let any AI agent read and edit your Figma designs, through a Figma plugin
+  source: https://github.com/mishafyi/OpenFigma-MCP
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md
+  license: MIT
+  install: npx -y @mishafyi/openfigma-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] io.github.cmd8/excalidraw-mcp. Model Context Protocol server for Excalidraw diagrams.
   source: https://github.com/cmd8/excalidraw-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-cmd8-excalidraw-mcp.md
@@ -404,12 +410,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-debu-sinha-excalidraw.md
   license: MIT
   install: npx -y excalidraw-mcp-server
-  needs_credentials: false, writes_external: false
-- [mcp] OpenFigma MCP. Let any AI agent read and edit your Figma designs, through a Figma plugin
-  source: https://github.com/mishafyi/OpenFigma-MCP
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md
-  license: MIT
-  install: npx -y @mishafyi/openfigma-mcp
   needs_credentials: false, writes_external: false
 - [mcp] Fos Icons. Search Fos Icons, get SVGs and framework imports, and verify icon names. No API key required.
   source: https://github.com/fos-icons/fos-icons

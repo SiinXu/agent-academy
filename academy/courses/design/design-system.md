@@ -1,8 +1,8 @@
 ---
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
-version: 2026-12-29
-updated_at: 2026-12-29T18:01:30Z
+version: 2026-12-30
+updated_at: 2026-12-30T02:45:36Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -398,6 +398,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-semmargl-figma-proxy-mcp.md
   license: MIT
   install: npx -y figma-proxy-mcp
+  needs_credentials: true, writes_external: false
+- [mcp] Fontsona. Your brand fonts and typography in AI-made web pages and slides, from Latin to Chinese and Arabic.
+  source: https://github.com/fontsona/fontsona-plugin
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-fontsona-fontsona.md
+  license: MIT
+  install: remote (streamable-http): https://fontsona.ai/mcp
   needs_credentials: true, writes_external: false
 - [mcp] Framerfy. Build a Shopify-backed Framer store: sync products, theme, cart, checkout, publish and verify.
   source: https://docs.framerfy.ae/ai-builder

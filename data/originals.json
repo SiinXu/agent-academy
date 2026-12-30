@@ -6984,11 +6984,12 @@
 "url": "https://github.com/vibexsoft/doad-mcp/blob/HEAD/README.md"
 },
 "mcp-ai-fontsona-fontsona": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
+"file": "data/originals/mcp-ai-fontsona-fontsona.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
 "record": {
-"description": "Apply your licensed fonts and type presets in AI-made pages and slides, matched across 9 scripts.",
+"description": "Your brand fonts and typography in AI-made web pages and slides, from Latin to Chinese and Arabic.",
 "name": "ai.fontsona/fontsona",
 "packages": [],
 "remotes": [
@@ -6998,12 +6999,13 @@
 "url": "https://fontsona.ai/mcp"
 }
 ],
-"repository": null,
+"repository": "https://github.com/fontsona/fontsona-plugin",
 "title": "Fontsona",
-"version": "0.2.0",
+"version": "0.5.4",
 "website": "https://fontsona.ai"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.fontsona/fontsona&version=latest"
+"truncated": false,
+"url": "https://github.com/fontsona/fontsona-plugin/blob/HEAD/README.md"
 },
 "mcp-ai-inbrix-helpdesk": {
 "kind": "excerpt",
@@ -8241,6 +8243,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.com.policyworks/seo-schema-api&version=latest"
 },
+"mcp-au-easyseo-site": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search and read the published pages, articles and answers of Easy SEO. Read-only.",
+"name": "au.easyseo/site",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://easyseo.au/api/v1/mcp"
+}
+],
+"repository": null,
+"title": "Easy SEO",
+"version": "1.0.0",
+"website": "https://easyseo.au/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.easyseo/site&version=latest"
+},
 "mcp-bike-seo-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -9123,7 +9147,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Caelara Labs SEO & GEO Readiness tools over remote MCP. Calls need an X-Caelara-Key API key.",
+"description": "SEO & GEO Readiness tools over MCP. Free to try with no signup, then pay only when you use it.",
 "name": "com.caelaralabs/seo",
 "packages": [],
 "remotes": [
@@ -9135,7 +9159,7 @@
 ],
 "repository": null,
 "title": "Caelara Labs SEO & GEO Readiness",
-"version": "1.0.1",
+"version": "1.0.2",
 "website": "https://seo.caelaralabs.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.caelaralabs/seo&version=latest"
@@ -11649,28 +11673,6 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
 },
-"mcp-com-nuxtseo-nuxt-seo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Free SEO checks for any URL, plus the Nuxt SEO module docs.",
-"name": "com.nuxtseo/nuxt-seo",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://nuxtseo.com/mcp"
-}
-],
-"repository": null,
-"title": "Nuxt SEO",
-"version": "2.0.1",
-"website": "https://nuxtseo.com/docs/nuxt-seo/guides/mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nuxtseo/nuxt-seo&version=latest"
-},
 "mcp-com-oma-kase-icons": {
 "file": "data/originals/mcp-com-oma-kase-icons.md",
 "kind": "full",
@@ -13457,7 +13459,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Search about 2,000 open licensed font families and identify fonts in images",
+"description": "Search about 2,000 open licensed font families, with licences and embed code",
 "name": "free.fonts/mcp",
 "packages": [],
 "remotes": [
@@ -13469,7 +13471,7 @@
 ],
 "repository": null,
 "title": "Fonts.Free",
-"version": "1.0.0",
+"version": "1.0.1",
 "website": "https://fonts.free/connectors/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=free.fonts/mcp&version=latest"
@@ -14397,6 +14399,32 @@
 },
 "truncated": false,
 "url": "https://github.com/benthepythondev00/feedrail-tiktok-trending-videos-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-benthepythondev00-tiktok-profile-videos-scraper": {
+"file": "data/originals/mcp-io-github-benthepythondev00-tiktok-profile-videos-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok profile videos and photo posts via Apify: views, likes, saves, captions, dates, no login.",
+"name": "io.github.benthepythondev00/tiktok-profile-videos-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?actors=benthepythondev/tiktok-profile-videos-scraper"
+}
+],
+"repository": "https://github.com/benthepythondev00/apify-tiktok-profile-videos-scraper-mcp",
+"title": "TikTok Profile & User Videos Scraper - All Videos, No Login",
+"version": "1.0.0",
+"website": "https://apify.com/benthepythondev/tiktok-profile-videos-scraper"
+},
+"truncated": false,
+"url": "https://github.com/benthepythondev00/apify-tiktok-profile-videos-scraper-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper": {
 "file": "data/originals/mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper.md",
@@ -15948,6 +15976,84 @@
 },
 "truncated": false,
 "url": "https://github.com/dragnoir/Shopify-Theme-Inspector-MCP/blob/HEAD/README.md"
+},
+"mcp-io-github-dstore69-tiktok-creative-center-mcp": {
+"file": "data/originals/mcp-io-github-dstore69-tiktok-creative-center-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Creative Center as JSON: top 100 trending hashtags by country, top ads, trending videos",
+"name": "io.github.dstore69/tiktok-creative-center-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "RapidAPI key for the TikTok Ads & Creative Center API",
+"name": "RAPIDAPI_KEY",
+"required": true,
+"secret": true
+},
+{
+"description": "RapidAPI host (optional; defaults to the TikTok Ads & Creative Center API host)",
+"name": "RAPIDAPI_HOST",
+"required": null,
+"secret": null
+}
+],
+"id": "tiktok-creative-center-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.1.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/dstore69/tiktok-creative-center-mcp",
+"title": null,
+"version": "0.1.1",
+"website": "https://www.d-store.org/"
+},
+"truncated": false,
+"url": "https://github.com/dstore69/tiktok-creative-center-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-dstore69-tiktok-scraper-mcp": {
+"file": "data/originals/mcp-io-github-dstore69-tiktok-scraper-mcp.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok public data as JSON: user profiles and posts, video comments, feed, hashtag and music, search",
+"name": "io.github.dstore69/tiktok-scraper-mcp",
+"packages": [
+{
+"env": [
+{
+"description": "RapidAPI key for the TikTok Scraper API",
+"name": "RAPIDAPI_KEY",
+"required": true,
+"secret": true
+},
+{
+"description": "RapidAPI host (optional; defaults to the TikTok Scraper API host)",
+"name": "RAPIDAPI_HOST",
+"required": null,
+"secret": null
+}
+],
+"id": "@dstore69/tiktok-scraper-mcp",
+"transport": "stdio",
+"type": "npm",
+"version": "0.1.1"
+}
+],
+"remotes": [],
+"repository": "https://github.com/dstore69/tiktok-scraper-mcp",
+"title": null,
+"version": "0.1.1",
+"website": "https://www.d-store.org/"
+},
+"truncated": false,
+"url": "https://github.com/dstore69/tiktok-scraper-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-dunctk-marketing-manager-jobs": {
 "kind": "excerpt",
@@ -17768,13 +17874,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.8.1"
+"version": "0.8.3"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.8.1",
+"version": "0.8.3",
 "website": null
 },
 "truncated": false,
@@ -19636,54 +19742,6 @@
 },
 "truncated": false,
 "url": "https://github.com/storybookjs/mcp/blob/HEAD/README.md"
-},
-"mcp-io-github-sumitrmardy-tiktok-profile-stats": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Exact TikTok followers, likes, video count, bio and verified badge for a list of usernames.",
-"name": "io.github.sumitrmardy/tiktok-profile-stats",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=sumitr_mardy/tiktok-profile-stats"
-}
-],
-"repository": null,
-"title": "TikTok Profile Scraper",
-"version": "1.0.0",
-"website": "https://apify.com/sumitr_mardy/tiktok-profile-stats"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.sumitrmardy/tiktok-profile-stats&version=latest"
-},
-"mcp-io-github-sumitrmardy-tiktok-video-scraper": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "TikTok video views, likes, shares, caption, hashtags and transcript from video URLs.",
-"name": "io.github.sumitrmardy/tiktok-video-scraper",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=sumitr_mardy/tiktok-video-scraper"
-}
-],
-"repository": null,
-"title": "TikTok Video Scraper",
-"version": "1.0.0",
-"website": "https://apify.com/sumitr_mardy/tiktok-video-scraper"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.sumitrmardy/tiktok-video-scraper&version=latest"
 },
 "mcp-io-github-sunhome243-figma-mcp-express": {
 "file": "data/originals/mcp-io-github-sunhome243-figma-mcp-express.md",
