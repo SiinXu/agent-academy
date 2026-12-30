@@ -1,5 +1,7 @@
 # HeyFonts.com MCP server for fonts (searching, licensing & downloading)
 
+<a href="https://mcprush.com/to/hey-fonts-mcp?ref=badge"><img height="20" src="https://mcprush.com/badge/hey-fonts-mcp/score.svg" alt="Hey Fonts MCP on mcprush" /></a>
+
 Search 25,000+ free fonts and check what each license allows, right from your AI assistant.
 
 [Hey Fonts](https://www.heyfonts.com) runs a remote [Model Context Protocol](https://modelcontextprotocol.io) server. Add it to Claude, ChatGPT, Cursor, VS Code or any MCP client, and the assistant can find fonts and answer "can I use this in a logo?" while you chat. Licenses, languages and OpenType features are read from the files in each download.

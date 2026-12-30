@@ -2,7 +2,7 @@
  "id": "marketing/email-marketer",
  "industry": "marketing",
  "role": "email-marketer",
- "updated_at": "2026-12-30T02:45:36Z",
+ "updated_at": "2026-12-30T17:40:42Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -1129,7 +1129,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69458,
+      "repo_stars": 69770,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1174,7 +1174,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69458,
+      "repo_stars": 69770,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1219,7 +1219,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69458,
+      "repo_stars": 69770,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1264,7 +1264,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44265,
+      "repo_stars": 44281,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -1309,7 +1309,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38788,
+      "repo_stars": 38806,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -1354,7 +1354,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38788,
+      "repo_stars": 38806,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -2612,6 +2612,69 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-stason1985-newsletter-draft",
+     "title": "io.github.Stason1985/newsletter-draft",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "email-marketer"
+     ],
+     "summary": "Собирает черновик email-рассылки или дайджеста из структурированного JSON: тема, (вместо newslett",
+     "summary_lang": "en",
+     "source_url": "https://github.com/Stason1985/st-skills",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-stason1985-newsletter-draft.md",
+     "upstream_raw_url": null,
+     "repo": "Stason1985/st-skills",
+     "author": "io.github.Stason1985",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/Stason1985/st-skills/blob/HEAD/README.md",
+      "record": {
+       "description": "Собирает черновик email-рассылки или дайджеста из структурированного JSON: тема, (вместо newslett",
+       "name": "io.github.Stason1985/newsletter-draft",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://st-skills-mcp.spru.run/mcp/newsletter-draft-writer/mcp"
+        }
+       ],
+       "repository": "https://github.com/Stason1985/st-skills",
+       "title": null,
+       "version": "0.1.1",
+       "website": "https://st-skills-mcp.spru.run/mcp/newsletter-draft-writer/mcp"
+      }
+     },
+     "install": "remote (streamable-http): https://st-skills-mcp.spru.run/mcp/newsletter-draft-writer/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 0,
+      "repo_pushed_at": "2026-12-30",
+      "registry_updated_at": "2026-12-30"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-30T17:40:42Z",
+     "updated_at": "2026-12-30T17:40:42Z",
+     "checked_at": "2026-12-30T17:40:42Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-stason1985-newsletter-draft/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-teamsincetoday-newsletter-commerce-mcp",
      "title": "io.github.teamsincetoday/newsletter-commerce-mcp",
      "type": "mcp",
@@ -2697,69 +2760,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-teamsincetoday-newsletter-commerce-mcp/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-marketing-jens-ki-newsletter",
-     "title": "KI-Newsletter von Jens Polomski",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "email-marketer"
-     ],
-     "summary": "Volltextsuche im deutschsprachigen KI-Newsletter: über 200 Ausgaben zu KI im Marketing und Alltag.",
-     "summary_lang": "en",
-     "source_url": "https://jens.marketing/ki-newsletter/mcp/",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "marketing.jens",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=marketing.jens/ki-newsletter&version=latest",
-      "record": {
-       "description": "Volltextsuche im deutschsprachigen KI-Newsletter: über 200 Ausgaben zu KI im Marketing und Alltag.",
-       "name": "marketing.jens/ki-newsletter",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://jens.marketing/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "KI-Newsletter von Jens Polomski",
-       "version": "1.0.0",
-       "website": "https://jens.marketing/ki-newsletter/mcp/"
-      }
-     },
-     "install": "remote (streamable-http): https://jens.marketing/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-20"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-21T01:19:43Z",
-     "updated_at": "2026-12-21T01:19:43Z",
-     "checked_at": "2026-12-28T20:49:23Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-marketing-jens-ki-newsletter/",
      "source": "mcp-registry"
     }
    ]
@@ -2888,7 +2888,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69458,
+      "repo_stars": 69770,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -2933,7 +2933,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69458,
+      "repo_stars": 69770,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -2978,7 +2978,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69458,
+      "repo_stars": 69770,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3023,7 +3023,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44265,
+      "repo_stars": 44281,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3068,7 +3068,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44265,
+      "repo_stars": 44281,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3113,7 +3113,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44265,
+      "repo_stars": 44281,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",

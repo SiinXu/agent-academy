@@ -7815,6 +7815,30 @@
 "truncated": false,
 "url": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts/blob/HEAD/README.md"
 },
+"mcp-app-linkstat-telegram-analytics-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Telegram channel, bot & web link analytics, 11-GEO search rank, bot-farm filter, ROMI & autopilot.",
+"name": "app.linkstat/telegram-analytics-marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"X-API-Key"
+],
+"type": "streamable-http",
+"url": "https://api.linkstat.app/v1/mcp"
+}
+],
+"repository": null,
+"title": "LinkStat — Telegram Analytics, Search Rank, Anti-Fraud & Join Requests",
+"version": "1.11.0",
+"website": "https://linkstat.app"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.linkstat/telegram-analytics-marketing&version=latest"
+},
 "mcp-app-lookoutseo-lookout": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -10909,13 +10933,13 @@
 "id": "@keyline-icons/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "4.1.0"
+"version": "4.2.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/keyline-icons/keyline-icons",
 "title": "Keyline Icons",
-"version": "4.1.0",
+"version": "4.2.0",
 "website": "https://keylineicons.com"
 },
 "truncated": false,
@@ -13546,7 +13570,7 @@
 ],
 "repository": "https://github.com/1dulei/shopify-address-and-pixel-guard",
 "title": "Shopify Address & Pixel Guard",
-"version": "1.2.1",
+"version": "1.2.2",
 "website": null
 },
 "truncated": false,
@@ -13621,13 +13645,13 @@
 "id": "mcp-shopify-admin",
 "transport": "stdio",
 "type": "npm",
-"version": "1.2.2"
+"version": "1.3.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/A1-x-Tech/mcp-shopify-admin",
 "title": "Shopify Admin MCP",
-"version": "1.2.2",
+"version": "1.3.0",
 "website": "https://github.com/A1-x-Tech/mcp-shopify-admin#readme"
 },
 "truncated": false,
@@ -17866,7 +17890,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Let any AI agent read and edit your Figma designs, through a Figma plugin",
+"description": "Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit",
 "name": "io.github.mishafyi/openfigma-mcp",
 "packages": [
 {
@@ -17874,13 +17898,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.8.3"
+"version": "0.9.3"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.8.3",
+"version": "0.9.3",
 "website": null
 },
 "truncated": false,
@@ -19717,6 +19741,30 @@
 "truncated": false,
 "url": "https://github.com/sourabhjagga/marketing-playbooks-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-stason1985-newsletter-draft": {
+"file": "data/originals/mcp-io-github-stason1985-newsletter-draft.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Собирает черновик email-рассылки или дайджеста из структурированного JSON: тема, (вместо newslett",
+"name": "io.github.Stason1985/newsletter-draft",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://st-skills-mcp.spru.run/mcp/newsletter-draft-writer/mcp"
+}
+],
+"repository": "https://github.com/Stason1985/st-skills",
+"title": null,
+"version": "0.1.1",
+"website": "https://st-skills-mcp.spru.run/mcp/newsletter-draft-writer/mcp"
+},
+"truncated": false,
+"url": "https://github.com/Stason1985/st-skills/blob/HEAD/README.md"
+},
 "mcp-io-github-storybookjs-addon-mcp": {
 "file": "data/originals/mcp-io-github-storybookjs-addon-mcp.md",
 "kind": "full",
@@ -20638,28 +20686,6 @@
 "truncated": false,
 "url": "https://github.com/rabt-systems/rabt-mcp/blob/HEAD/README.md"
 },
-"mcp-uk-co-digitalmarketingagencyswindon-site": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Digital marketing agency Swindon: the site's own MCP server — enquiry (enquiry = a human...",
-"name": "uk.co.digitalmarketingagencyswindon/site",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://digitalmarketingagencyswindon.co.uk/mcp"
-}
-],
-"repository": null,
-"title": null,
-"version": "1.0.1",
-"website": "https://digitalmarketingagencyswindon.co.uk"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.digitalmarketingagencyswindon/site&version=latest"
-},
 "mcp-xyz-awesome-mcp-hubspot": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -20996,6 +21022,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-cottoncandy-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-crafterui-com": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -21081,6 +21114,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-elements-babelize-co": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-everyonesdesign-pages-dev-registry": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21532,6 +21572,15 @@
 "truncated": false,
 "url": "https://github.com/orwa-mahmoud/adapttable/blob/main/README.md"
 },
+"uihub-aw-github-com-pdvsilva-casulo": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {
+"repo_license": "NOASSERTION"
+},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-github-com-pittaya-ui-ui-kit": {
 "file": "data/originals/uihub-aw-github-com-pittaya-ui-ui-kit.md",
 "kind": "full",
@@ -21555,6 +21604,14 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/ravijoon/agentdeck-ui/blob/main/README.md"
+},
+"uihub-aw-github-com-rizamohq-rizamo-ui": {
+"file": "data/originals/uihub-aw-github-com-rizamohq-rizamo-ui.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/rizamohq/rizamo-ui/blob/main/README.md"
 },
 "uihub-aw-github-com-rmahammad-motiq": {
 "file": "data/originals/uihub-aw-github-com-rmahammad-motiq.md",
@@ -21878,7 +21935,28 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-ingotui-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-jiguang132-com-systems-jguang-ui": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-kairoui-online": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-kashi-sepantapouya-com-en": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21963,6 +22041,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-logoforge-terravidhal-me": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-loopkitui-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -22102,6 +22187,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-pidstack-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-piemenu-jpmarqu-es": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22138,6 +22230,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-remocn-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-rowpine-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -28290,6 +28389,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-gh-poyrazavsever-copy-any-ui": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-gh-preetsuthar17-hextaui": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -33672,6 +33778,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-f8kfvsu-pull-to-unsend-gesture": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-fauussl-otp-slingshot-input": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -34765,6 +34878,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-jdc9dot-animated-avatar-states": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-jdlxror-crypto-logos-1984-edition": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -38392,6 +38512,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-x6y67l6-immersive-ar-typography-exploration": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-x8oher5-kirby-air-ride-disc-render": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

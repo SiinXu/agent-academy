@@ -1,5 +1,7 @@
 # Figma MCP Server (Apify Actor)
 
+[![Figma MCP server](https://mcprush.com/badge/oabolade-figma-mcp/card.svg)](https://mcprush.com/to/oabolade-figma-mcp?ref=badge)
+
 Model Context Protocol (MCP) server that exposes **Figma REST API** capabilities to AI assistants (Cursor, Claude, custom agents). Runs as a **long-running web server** on the [Apify](https://apify.com) platform (standby / container URL) or locally via `apify run`.
 
 ## Features

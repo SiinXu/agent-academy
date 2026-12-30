@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-30
-updated_at: 2026-12-30T02:45:36Z
+updated_at: 2026-12-30T17:40:42Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,13 +46,13 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1790 items
-- 3d: 705 items
+- minimal: 1802 items
+- 3d: 706 items
 - motion: 650 items
 - editorial: 597 items
-- playful: 594 items
+- playful: 595 items
 - gradient: 302 items
-- retro: 127 items
+- retro: 128 items
 - dark-tech: 111 items
 - glass: 58 items
 - enterprise: 44 items
@@ -292,6 +292,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-mcp-express
   needs_credentials: false, writes_external: false
+- [mcp] OpenFigma MCP. Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit
+  source: https://github.com/mishafyi/OpenFigma-MCP
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md
+  license: MIT
+  install: npx -y @mishafyi/openfigma-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] io.github.felixAnhalt/Figma-Context-MCP. LLM-optimized Figma MCP server.
   source: https://github.com/felixAnhalt/figma-to-code-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-felixanhalt-figma-context-mcp.md
@@ -383,11 +389,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.tailwind.ai
   needs_credentials: true, writes_external: true
-- [mcp] tailwind.club. Find free indoor cycling workouts by duration or intensity and view interval power targets.
-  source: https://tailwind.club/mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://tailwind.club/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

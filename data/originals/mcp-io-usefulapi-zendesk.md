@@ -167,7 +167,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Depot](servers/depot/) | devops | 28 | API token | [servers/depot/](servers/depot/) |
 | [Mindbody](servers/mindbody/) | calendar | 24 | API token | [servers/mindbody/](servers/mindbody/) |
 | [Buildium](servers/buildium/) | property-management | 39 | API token | [servers/buildium/](servers/buildium/) |
-| [Housecall Pro](servers/housecall-pro/) | field-service | 41 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
+| [Housecall Pro](servers/housecall-pro/) | field-service | 44 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
 | [Hostaway](servers/hostaway/) | vacation-rental | 32 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 25 | API token | [servers/atera/](servers/atera/) |

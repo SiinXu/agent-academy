@@ -2,7 +2,7 @@
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-30
-updated_at: 2026-12-30T02:45:36Z
+updated_at: 2026-12-30T17:40:42Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -260,6 +260,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y @hasdata/tiktok-mcp
   needs_credentials: true, writes_external: false
+- [mcp] Agency Autopilot. Run client marketing from your AI assistant, or let Autopilot: Google Ads, GA4, SEO, Meta, CRM
+  source: https://github.com/agency-autopilot/agency-mcp-plugin
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.jiyumarketing.com/mcp?src=registry
+  needs_credentials: true, writes_external: false
 - [mcp] Local SEO by WorkPods. Audit Google Business Profiles, reviews and Maps rankings, and check a site's NAP and schema.
   source: https://github.com/WorkPodsAgents/local-seo
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-workpods-local-seo.md
@@ -271,12 +277,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-siopenany-tiktok-content-research-mcp.md
   license: Apache-2.0
   install: npx -y @openanysi/tiktok-content-research-mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Agency Autopilot. Run client marketing from your AI assistant, or let Autopilot: Google Ads, GA4, SEO, Meta, CRM
-  source: https://github.com/agency-autopilot/agency-mcp-plugin
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-jiyumarketing-mcp-agency-mcp.md
-  license: MIT
-  install: remote (streamable-http): https://mcp.jiyumarketing.com/mcp?src=registry
   needs_credentials: true, writes_external: false
 - [mcp] API Keg — SEO Estimates and Wikimedia Links. Modelled estimates of domain authority, traffic and keywords, plus links from Wikimedia sites.
   source: https://github.com/doco-studios/apikeg-mcp

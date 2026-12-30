@@ -2,7 +2,7 @@
 name: marketing-email-marketer
 description: Agent Academy course for Email and lifecycle (Marketing). Five ordered steps of real, source-linked resources.
 version: 2026-12-30
-updated_at: 2026-12-30T02:45:36Z
+updated_at: 2026-12-30T17:40:42Z
 source: https://academy.incidental.site/courses/marketing/email-marketer/
 ---
 
@@ -264,15 +264,16 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y newsletter-growth-mcp
   needs_credentials: false, writes_external: false
+- [mcp] io.github.Stason1985/newsletter-draft. Собирает черновик email-рассылки или дайджеста из структурированного JSON: тема, (вместо newslett
+  source: https://github.com/Stason1985/st-skills
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-stason1985-newsletter-draft.md
+  license: MIT
+  install: remote (streamable-http): https://st-skills-mcp.spru.run/mcp/newsletter-draft-writer/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] io.github.teamsincetoday/newsletter-commerce-mcp. Extract shoppable products from newsletter content with affiliate signals.
   source: https://github.com/teamsincetoday/newsletter-commerce-mcp
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y newsletter-commerce-mcp
-  needs_credentials: true, writes_external: false
-- [mcp] KI-Newsletter von Jens Polomski. Volltextsuche im deutschsprachigen KI-Newsletter: über 200 Ausgaben zu KI im Marketing und Alltag.
-  source: https://jens.marketing/ki-newsletter/mcp/
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://jens.marketing/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

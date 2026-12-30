@@ -1,8 +1,8 @@
 # APICK MCP Servers — one server per feature
 
-**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **987 focused MCP servers** (64 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
+**APICK** (https://apick.app) is a Korean data and AI API platform. This repository publishes **1120 focused MCP servers** (70 by feature + 61 for top-selling single products), so an agent connects only to what it needs. Each feature also ships as an Agent Skill (`SKILL.md`) and a Claude Code plugin.
 
-에이픽(APICK)의 915개 도구를 **기능별 64개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
+에이픽(APICK)의 1054개 도구를 **기능별 70개 + 인기 상품별 61개 MCP 서버**로 나눠 공개합니다. 사업자조회·신분증 진위확인·OCR·택배조회·등기·부동산·차량·세무·TTS·영상 생성까지, 필요한 기능 하나만 연결하세요.
 
 - 원격 서버: `https://apick.app/mcp/<feature>` (Streamable HTTP, `Authorization: Bearer <APICK key>`)
 - 공식 MCP Registry 이름: `app.apick/<feature>`
@@ -41,7 +41,7 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | 기능 | Registry 이름 | 도구 수 | 설명 |
 | --- | --- | --- | --- |
 | [Bundle Lookup](features/bundle-lookup/README.md) | `app.apick/bundle-lookup` | 8 | 사업자·입찰·차량·주소·실거래가·증빙 진위·공시를 묶음 한 번 호출로 확인합니다. 구성원마다 성공·실패가 나뉘어 돌아옵니다. |
-| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 15 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
+| [Business Lookup](features/business-lookup/README.md) | `app.apick/business-lookup` | 16 | 사업자등록번호로 사업자 상태·상세를 조회하고, 벤처·통신판매 신고, 세금 증빙 진위, 입찰 제재 업체를 확인합니다. |
 | [Business Search](features/business-search/README.md) | `app.apick/business-search` | 32 | 업종·지역·반경·규모·재무·연락처 조건으로 사업자를 찾고, 영업 리드·기업 분석·상권 분석 패키지와 통계를 받습니다. |
 | [Corporate Disclosure](features/corporate-disclosure/README.md) | `app.apick/corporate-disclosure` | 8 | 상장·외감 법인의 공시 목록, 공시 대상 기업 개요, 재무제표와 재무 추이, 주주·임원·자사주 현황, 기업 종합 리포트, 법인 개황을 조회합니다. |
 | [Public Bidding](features/public-bidding/README.md) | `app.apick/public-bidding` | 3 | 공공 입찰 공고와 낙찰 결과를 검색합니다. |
@@ -59,7 +59,7 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [Korea Utilities](features/korea-utilities/README.md) | `app.apick/korea-utilities` | 3 | 공휴일·대체공휴일, iOS 앱 정보와 리뷰, 내 에이픽 계정 잔액 확인. |
 | [Cash Receipt Deduction](features/cash-receipt-deduction/README.md) | `app.apick/cash-receipt-deduction` | 20 | 현금영수증 소득공제 내역을 휴대폰 승인으로 접수하고 결과를 받습니다. |
 | [Income Tax Records](features/income-tax-records/README.md) | `app.apick/income-tax-records` | 26 | 종합소득세 신고 이력, 근로·사업 소득, 고용 정보, 소득 증빙 묶음을 조회합니다. |
-| [Tax Certificates](features/tax-certificates/README.md) | `app.apick/tax-certificates` | 32 | 개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. |
+| [Tax Certificates](features/tax-certificates/README.md) | `app.apick/tax-certificates` | 34 | 개인·사업자 세무 증빙서류(사업자 증빙 묶음, 세무 서류 묶음)를 발급·조회합니다. |
 | [Pension Records](features/pension-records/README.md) | `app.apick/pension-records` | 30 | 국민연금 가입·경력·납부·수령·공제 증명서와 가입 내역을 접수·조회합니다. |
 | [Driving Records](features/driving-records/README.md) | `app.apick/driving-records` | 44 | 운전면허 정보와 교통 범칙금·과태료 통합 내역을 접수·조회합니다. |
 | [Health Checkup](features/health-checkup/README.md) | `app.apick/health-checkup` | 2 | 건강검진 결과 내역을 휴대폰 승인으로 접수하고 조회합니다. |
@@ -88,7 +88,7 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [Family Certificates](features/family-certificates/README.md) | `app.apick/family-certificates` | 22 | 본인 간편인증 승인 후 기본증명서·가족관계증명서·혼인관계증명서·입양관계증명서(일반·상세)를 발급합니다. |
 | [E-Tax Invoice](features/etax-invoice/README.md) | `app.apick/etax-invoice` | 20 | 사업자 본인 인증 후 전자세금계산서 매출·매입 내역·합계표·통계·거래처·품목을 조회하고 발급·수정·전송 상태를 확인합니다. |
 | [Housing Finance](features/housing-finance/README.md) | `app.apick/housing-finance` | 12 | 본인 인증 후 주택담보대출·주택자금 보증료 미환급금·주택연금 보증잔액·대출 진행단계·모기지론 신청결과를 조회합니다. |
-| [Social Insurance](features/social-insurance/README.md) | `app.apick/social-insurance` | 28 | 본인 인증 후 건강보험료 납부확인서·4대 사회보험료·고용·산재보험 부과내역·기준보수이력과 경력·대출·폐업·개인회생 증빙 묶음을 조회합니다. |
+| [Social Insurance](features/social-insurance/README.md) | `app.apick/social-insurance` | 42 | 본인 인증 후 건강보험료 납부확인서·4대 사회보험료·고용·산재보험 부과내역·기준보수이력과 경력·대출·폐업·개인회생 증빙 묶음을 조회합니다. |
 | [Civil Documents](features/civil-documents/README.md) | `app.apick/civil-documents` | 24 | 본인 인증 후 주민등록표 등본·초본, 병적증명서, 출입국 사실증명, 여권 발급 상태, 주정차 과태료 대상, 자격·확인서 진위, 전기·상수도 요금 등 민원서류를 발급·조회합니다. |
 | [LLM Text](features/llm-text/README.md) | `app.apick/llm-text` | 10 | LLM 대화, 텍스트 요약, 문장 다듬기와 사용 가능한 모델 목록. |
 | [Image Generation](features/image-generation/README.md) | `app.apick/image-generation` | 6 | AI 이미지 생성·편집과 대량 이미지 작업. |
@@ -96,14 +96,20 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [KB Kookmin Bank Accounts](features/bank-kb/README.md) | `app.apick/bank-kb` | 24 | 국민은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
 | [IBK Accounts](features/bank-ibk/README.md) | `app.apick/bank-ibk` | 24 | 기업은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
 | [Hana Bank Accounts](features/bank-hana/README.md) | `app.apick/bank-hana` | 24 | 하나은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
-| [NH Nonghyup Bank Accounts](features/bank-nh/README.md) | `app.apick/bank-nh` | 18 | 농협은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
+| [NH Nonghyup Bank Accounts](features/bank-nh/README.md) | `app.apick/bank-nh` | 28 | 농협은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
 | [Shinhan Bank Accounts](features/bank-shinhan/README.md) | `app.apick/bank-shinhan` | 12 | 신한은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
-| [Woori Bank Accounts](features/bank-woori/README.md) | `app.apick/bank-woori` | 8 | 우리은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
+| [Woori Bank Accounts](features/bank-woori/README.md) | `app.apick/bank-woori` | 16 | 우리은행 계좌목록·거래내역 등 본인 계좌 자료를 간편인증 동의를 받아 조회합니다. |
 | [KB Kookmin Card Corporate Cards](features/card-kbcard/README.md) | `app.apick/card-kbcard` | 20 | KB국민카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
 | [IBK Corporate Cards](features/card-ibk/README.md) | `app.apick/card-ibk` | 20 | IBK기업은행 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
+| [BC Card Corporate Cards](features/card-bccard/README.md) | `app.apick/card-bccard` | 8 | BC카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
+| [Shinhan Card Corporate Cards](features/card-shinhancard/README.md) | `app.apick/card-shinhancard` | 18 | 신한카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
+| [Hana Card Corporate Cards](features/card-hanacard/README.md) | `app.apick/card-hanacard` | 18 | 하나카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
 | [Hana Bank Corporate Cards](features/card-hana/README.md) | `app.apick/card-hana` | 6 | 하나은행 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
 | [Shinhan Bank Corporate Cards](features/card-shinhan/README.md) | `app.apick/card-shinhan` | 6 | 신한은행 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
 | [Woori Bank Corporate Cards](features/card-woori/README.md) | `app.apick/card-woori` | 4 | 우리은행 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
+| [Lotte Card Corporate Cards](features/card-lottecard/README.md) | `app.apick/card-lottecard` | 18 | 롯데카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
+| [Woori Card Corporate Cards](features/card-wooricard/README.md) | `app.apick/card-wooricard` | 18 | 우리카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
+| [NH Nonghyup Card Corporate Cards](features/card-nhcard/README.md) | `app.apick/card-nhcard` | 18 | NH농협카드 법인카드의 카드목록·이용내역 등 자료를 동의를 받아 조회합니다. |
 | [부동산 등기 열람·발급](features/registry-realestate/README.md) | `app.apick/registry-realestate` | 1 | 검색 결과의 대상을 지정하면 결제와 PDF 확보를 같은 호출에서 끝내고 PDF 를 돌려줍니다. 주소(query)로 접수하면 입력 주소와 정확히 맞는 등기부 중 맨 위 대상을 발급하므로(같은 주소에 건물이 여러 개여도 맨 위), 특정 건물·호실은 pin(부동산고유번호) 접수를 권장합니다. 최대 180초까지 걸릴 수 있습니다. 열람(view) 1300P,... |
 | [오디오 텍스트 변환(STT)](features/stt/README.md) | `app.apick/stt` | 1 | 음성 파일을 텍스트로 변환합니다. MP3, WAV, WMV 파일을 지원하며, 변환된 텍스트를 JSON으로 반환합니다. |
 | [계좌 예금주 실명 조회](features/account-realname/README.md) | `app.apick/account-realname` | 1 | 대한민국 은행 계좌의 예금주명을 조회합니다. 송금 전 예금주 확인 등에 사용합니다. bank_code 또는 bank_name 중 하나는 입력해야 합니다. |
@@ -218,15 +224,15 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [토지 종합 분석](features/land-info/README.md) | `app.apick/land-info` | 1 | 필지의 지목·면적·용도지역·공시지가 이력·토지이동이력을 모아 공시지가 변동률·연평균 변동률·추세·규제 저촉을 분석합니다. pnu(19자리) 또는 address 중 하나가 필요하며, 분석 블록에 변동률·추세가 담깁니다. |
 | [건축물대장 조회](features/bldrgst/README.md) | `app.apick/bldrgst` | 1 | Look up a Korean building register by parcel number or lot address. PNU 또는 시군구·법정동·번지로 표제부·총괄표제부·기본개요·층별개요·전유부·전유공용면적·주택가격·오수정화시설·부속지번·지역지구구역을 조회합니다. PNU(19자리) 또는 sigunguCd·bjdongCd 중 하나가 필요합니다. |
 | [법원 경매 사건 조회](features/tool-court-auction/README.md) | `app.apick/tool-court-auction` | 1 | 법원 경매 사건번호와 법원(이름·코드)으로 사건 기본정보·매각기일·감정평가액·최저매각가격·진행상태를 조회합니다. 사건이 없으면 오류가 아니라 result 0·count 0 으로 응답하며, 과금되지 않습니다. |
+| [법원 사건 조회](features/scourt-case/README.md) | `app.apick/scourt-case` | 1 | 법원명·사건번호·당사자명으로 사건의 일반내용(재판부·접수일·종국결과·당사자), 기일, 제출서류 접수 내역, 송달 내역, 진행내역을 조회합니다. 민사 본안, 신청(가압류·가처분), 독촉·전자독촉, 집행, 기타 사건을 지원하며, 사건이 없으면 success 0 으로 응답하고 과금되지 않습니다. |
 | [법원 경매 신규·변경 피드](features/court-auction-changes/README.md) | `app.apick/court-auction-changes` | 1 | 지정한 시각(since) 이후 새로 올라오거나 매각기일·최저매각가격·매각결과가 바뀐 법원 경매 물건을 변경 기록 순서로 받습니다. 다음 호출은 응답의 next_cursor 를 보내면 중복·누락이 없습니다. 한 번에 최대 500건(limit)이며 변경이 없으면 빈 목록으로 응답하고 정상 조회로 과금됩니다. 매각·유찰 결과는 매각기일 다음날부터 최대 7일 동안만 제공됩니다. |
 | [법원 경매 AI 분석](features/court-auction-ai/README.md) | `app.apick/court-auction-ai` | 1 | 한 경매 물건의 요약·주목할 점·위험 요인·확인할 일을 구조화해 돌려줍니다. 참고 정보이며 투자 권유가 아닙니다. |
 | [등기·증명서 발급확인](features/registry-doc-verify/README.md) | `app.apick/registry-doc-verify` | 1 | 증명서에 인쇄된 발급확인번호(12자리)로 발급 사실과 증명서 종류·발급일·등기소를 확인합니다. kind: realestate 부동산(기본), corporate 법인, movable 동산·채권담보. 증명서 원문은 돌려주지 않습니다. |
 | [주소·필지 입지 분석](features/geocode/README.md) | `app.apick/geocode` | 1 | 주소를 필지로 확정하고 PNU를 행정구역·지번 구조로 분해해 법정동·지역코드·공시지가 단가·좌표·주소 정규화 여부를 함께 돌려줍니다. addrType: parcel 지번, road 도로명, auto 자동(기본). |
 | [국세 증명서 원본 확인](features/tax-cert-verify/README.md) | `app.apick/tax-cert-verify` | 1 | 증명서에 인쇄된 발급번호(14자리)와 등록번호(주민 앞 6자리·사업자 10자리)로 납세증명서·소득금액증명·사업자등록증명 등 발급 사실을 확인합니다. 확인 결과는 verified(true 발급 사실 확인, false 발급 이력 없음)로 응답하며 증명서 원문은 돌려주지 않습니다. |
-| [건축물 시가표준액 조회](features/building-std-value/README.md) | `app.apick/building-std-value` | 1 | 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. value_status가 confirmed이면 고시된 금액, calculated이면 빠진 줄을 같은 건물의 고시된 금액으로 계산한 것, provisional이면 고시 전 열람 금액, partial이면 둘이 섞인 것, unchecked이면 빠진 줄이 있는지 확인하지 못한 것, yearly_list이면 서울 지난 연도의 공개 금액입니다. 줄마다 original_std_value(원래 금액)와 calculated_std_value(계산된 금액, 없으면 null)를 나눠 돌려주고, 고시된 금액에는 가감산율이 이미 들어 있어 층별 감산을 다시 적용하면 안 됩니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 결과가 없는 경우도 정상 검색으로 과금합니다(입력 오류만 무과금). land_area(대지권 ㎡)를 보내면 개별공시지가 기준 토지분과 합계도 계산합니다. |
+| [건축물 시가표준액 조회](features/building-std-value/README.md) | `app.apick/building-std-value` | 1 | 주소 또는 PNU(19자리)로 기준연도별 건축물 시가표준액과 연면적을 조회합니다. value_status가 confirmed이면 고시된 금액, calculated이면 빠진 줄을 같은 건물의 고시된 금액으로 계산한 것, provisional이면 고시 전 열람 금액, partial이면 둘이 섞인 것, unchecked이면 빠진 줄이 있는지 확인하지 못한 것, yearly_list이면 서울 지난 연도의 공개 금액입니다. 줄마다 original_std_value(원래 금액)와 calculated_std_value(계산된 금액, 없으면 null)를 나눠 돌려주고, 고시된 금액에는 가감산율이 이미 들어 있어 층별 감산을 다시 적용하면 안 됩니다. 한 호실이 여러 줄이면 줄별 금액과 합계를 돌려주며, 자료가... |
 | [부동산 거래사례 조회](features/property-trade-cases/README.md) | `app.apick/property-trade-cases` | 1 | 주소 또는 PNU와 부동산 유형(아파트·연립다세대·단독다가구·오피스텔·분양권·상업업무·토지·공장·지식산업센터)으로 기준일자 주변의 매매 거래를 같은 필지와 같은 법정동으로 나눠 돌려줍니다. 거래가 없으면 found=false 이고 과금하지 않습니다. |
-| [주택 시가인정액 조회](features/house-market-value/README.md) | `app.apick/house-market-value` | 1 | 주소 또는 PNU(19자리)와 기준일자(취득일자)로 시가인정액을 조회합니다. 취득물건(소재지·전용면적·공동주택가격·고시일자)과 평가기간 내 당해·유사물건, 평가기간 외 내역을 구분해 돌려주며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다. |
-| [앱 리뷰 조회](features/app-reviews/README.md) | `app.apick/app-reviews` | 1 | Get iOS app metadata and customer reviews by numeric app id. iOS 앱 정보(평점·가격·장르)와 고객 리뷰를 함께 돌려줍니다. country 기본 kr, page 로 리뷰 페이지를 넘깁니다(최대 10). |
+| [주택 시가인정액 조회](features/house-market-value/README.md) | `app.apick/house-market-value` | 1 | 주소 또는 PNU(19자리)와 기준일자(취득일자)로 시가인정액을 조회합니다. 취득물건(소재지·전용면적·공동주택가격·고시일자)과 평가기간 내 당해·유사물건, 평가기간 외 내역을 구분해 돌려주며, 공동주택은 시가인정액 대신 유사 요건에 맞는 매매 거래를 참고 자료로 돌려줄 수 있고 이때 basis=trade_cases 이며, 자료가 없으면 오류 대신 found=false와 "자료 없음"을 돌려주고 과금하지 않습니다. |
 | [주소 표준화·코드 변환](features/geo-standardize/README.md) | `app.apick/geo-standardize` | 1 | 지번·도로명 주소를 표준 표기, 법정동·행정동·지역 코드, 좌표, 우편번호로 한 번에 분해합니다. 주소 대신 19자리 필지번호를 주면 좌표 조회 없이 코드만 만듭니다. |
 | [대량 주소 좌표 변환](features/geo-batch-geocode/README.md) | `app.apick/geo-batch-geocode` | 1 | 주소 목록을 중복 제거해 최대 50건까지 한 번에 좌표·필지번호·행정코드로 바꾸고 성공·실패를 요약합니다. 엑셀·DB에 쌓인 주소를 한 번에 정리할 때 씁니다. |
 | [좌표→주소·행정구역](features/geo-reverse/README.md) | `app.apick/geo-reverse` | 1 | 경위도 좌표를 지번·도로명 주소, 우편번호, 법정동·행정동 코드로 바꿉니다. 지도에서 고른 지점의 주소와 행정구역을 바로 확인할 때 씁니다. |
@@ -288,6 +294,4 @@ ERP·사내 인트라넷처럼 만들 것이 정해져 있다면, 필요한 도�
 | [국민연금 통합조회 결과](features/get-nps-bundle/README.md) | `app.apick/get-nps-bundle` | 1 | req_nps_bundle의 transactionId로 승인 상태와 국민연금 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는 증명마다 result.npsJoinHistory·result.npsDeductionCert·result.npsCareerHistory에 따로 있습니다. 일부만 발급되면 status가 PARTIAL_SUCCESS이며 결과 단가는 그대로 청구되고, resultExpiresAt 이후에는... |
 | [개인 국세 통합조회 인증 요청](features/req-tax-bundle/README.md) | `app.apick/req-tax-bundle` | 1 | 개인 국세 통합조회를 위한 본인 간편인증을 요청합니다. products 로 조회할 상품을 고르면 고른 상품만 승인 한 번으로 실행하고, 단가는 고른 상품 단가의 합입니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_hometax_bundle에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
 | [개인 국세 통합조회 결과](features/get-tax-bundle/README.md) | `app.apick/get-tax-bundle` | 1 | req_hometax_bundle의 transactionId로 승인 상태와 개인 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는... |
-| [사업자 국세 통합조회 인증 요청](features/req-tax-biz-bundle/README.md) | `app.apick/req-tax-biz-bundle` | 1 | 사업자 국세 통합조회를 위한 본인 간편인증을 요청합니다. products 로 조회할 상품을 고르면 고른 상품만 승인 한 번으로 실행하고, 단가는 고른 상품 단가의 합입니다. 휴대폰 알림 발송과 접수 과금이 발생하므로 사용자 확인 후 호출하세요. transactionId와 status를 반환하면 휴대폰 승인을 안내하고, 승인 후 get_hometax_biz_bundle에 transactionId를 전달하세요. 승인 대기 중 인증 요청을 반복하거나 자동 승인하지 마세요. |
-| [사업자 국세 통합조회 결과](features/get-tax-biz-bundle/README.md) | `app.apick/get-tax-biz-bundle` | 1 | req_hometax_biz_bundle의 transactionId로 승인 상태와 사업자 국세 통합조회 결과를 조회합니다. AUTH_WAITING이면 휴대폰 승인을 기다리고 COLLECTING이면 잠시 후 같은 ID로 조회하세요. 요금은 접수 때 결제되었고 결과는 1회 무료, 2회부터 회당 30P 이므로 받은 결과를 저장하고 반복 호출하지 마세요. resultAvailable과 status, errorCode를 확인하세요. 결과는... |
-| [교통민원 통합조회 인증 요청](features/req-license-fine-bundle/README.md) | `app.apick/req-license-fine-bundle` | 1 | 교통민원 통합조회를 위한 본인 간편인증을 요청합니다
+| [
