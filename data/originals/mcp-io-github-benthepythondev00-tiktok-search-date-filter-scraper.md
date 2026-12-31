@@ -849,6 +849,18 @@ https://mcp.apify.com/?tools=benthepythondev/circl-cve-last-api-scraper
 
 Collects the public CIRCL CVE last API feed into 12 fields per row: id, url, type, references type, CVSS vector, aliases, details, modified, published, affected versions, source and scraped_at. No source login or API key. `maxResults` is 1 to 1000 and the feed serves the 30 most recent records, so a run returns at most 30 rows (default 3). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 run start.
 
+### CoinGecko Crypto Intelligence: Live Prices & AI Scores
+
+Live CoinGecko crypto prices, market caps, volumes and 0-100 AI scores as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/coingecko-crypto-intelligence
+```
+
+- [🪙 CoinGecko Crypto Intelligence - Prices & AI Scores](https://apify.com/benthepythondev/coingecko-crypto-intelligence)
+
+Live market rows from the public CoinGecko `/coins/markets` API: up to 26 fields per coin including current price, market cap and rank, fully diluted valuation, 24h high, low, volume and price change, circulating, total and max supply, ATH/ATL prices and dates, updated timestamp and an optional 0-100 investment score. No CoinGecko login or API key. Filters: `vsCurrency` (usd, eur, gbp, jpy, btc, eth), `order`, `category`, `symbols`, min/max price, min market cap, min volume, rank window, 24h change and `maxResults` 1 to 2500 (default 100); `includeInvestmentScore` defaults true. Reads at most 2,500 coins per run. From $14.40 per 1,000 results on Gold ($18.00 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with CoinGecko; data attribution required by CoinGecko's API terms.
+
 ### Website Screenshot Scraper: Full-Page, Element & PDF
 
 Capture public URLs or raw HTML as PNG, JPEG, WebP or PDF with element, mobile and dark mode.
@@ -1004,17 +1016,4 @@ https://mcp.apify.com/?tools=benthepythondev/remote-jobs-intelligence
 
 - [💼 RemoteOK Jobs Scraper - Remote Roles with Salaries](https://apify.com/benthepythondev/remote-jobs-intelligence)
 
-Reads the public RemoteOK JSON API (`https://remoteok.com/api`) once per run and saves up to RemoteOK's newest 100 jobs as JSON: `id`, `slug`, `position`, `company`, `company_logo`, `location`, `tags`, `description` (first 1000 characters), `salary_min`, `salary_max`, `date`, `url` and `apply_url`. No login, cookie or API key. Filters: `tags` matches RemoteOK's own tags such as `devops`, `programming`, `marketing` or `product`, `company` and `location` are partial matches, and `maxResults` is 1 to 500 (default 100); the feed holds about 100 jobs, so a run returns at most that many. A default run on 2026-12-27 returned 100 rows and a live MCP call with `maxResults: 3` returned 3 rows with 13 fields in 2.968 s (run `utujrdaFnmBuNvZep`). From $4.00 per 1,000 results on Gold ($5.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 or less per run). Rows link back to the RemoteOK job page and name Remote OK as the source per its API terms; RemoteOK is a trademark of its owner and is not affiliated with this Actor.
-
-
-### WeChat Official Account Scraper: Articles & Full Text
-
-WeChat Official Account articles as JSON: full text, Markdown, albums, account ids, no login.
-
-```
-https://mcp.apify.com/?tools=benthepythondev/wechat-official-account-scraper
-```
-
-- [WeChat Official Account Scraper 公众号 - Full Text, No Login](https://apify.com/benthepythondev/wechat-official-account-scraper)
-
-Reads the public Sogou WeChat index (`weixin.sogou.com` and `www.sogou.com/searchweb/api/search/next-page`) and public WeChat article pages (`mp.weixin.qq.com`) with no WeChat login, cookies or browser. Inputs: `keywords` (default `["人工智能"]`), `articleUrls` (short links, long links with or without `chksm`, or signed search links), `albums` (合集 links or ids), `maxResults` 1 to 5000 (default 10 per keyword and album), `includeContent` (default true, opens every article for full text, Markdown, HTML, author, the account's `gh_` id, WeChat ID, description, region, images with sizes, albums and hashtags), `publishedAfter` (a date or age such as `1 day`) and `debug`. Each row has the sam
+Reads the public RemoteOK JSON API (`https://remoteok.com/api`) once per run and saves up to RemoteOK's newest 100 jobs as JSON: `id`, `slug`, `position`, `company`, `company_logo`, `location`, `tags`, `description` (first 1000 characters), `salary_min`, `salary_max`, `date`, `url` and `apply_url`. No login, cookie or API key. Filters: `tags` matches RemoteOK's own tags such as `devops`, `programming`, `marketing` or `product`, `company` and `location` are partial matches, and `maxResults` is 1 to 500 (default 100); the feed holds about 100 jobs, so a run returns at most that many. A default run on 2026-12-27 returned 100 rows and a live MCP call with `maxResults: 3` returned 3 rows with 13 fields in 2.968 s (run `utujrdaFnmBuNvZep`). From $4.00 per 1,000 results on Gold ($5.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 or less per run). Rows link back to the RemoteOK job page and name Remote OK as the sour

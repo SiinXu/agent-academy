@@ -1,8 +1,8 @@
 ---
 name: marketing-seo-specialist
 description: Agent Academy course for SEO and AEO (Marketing). Five ordered steps of real, source-linked resources.
-version: 2026-12-30
-updated_at: 2026-12-30T17:40:42Z
+version: 2026-12-31
+updated_at: 2026-12-31T02:49:20Z
 source: https://academy.incidental.site/courses/marketing/seo-specialist/
 ---
 
@@ -272,12 +272,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: Apache-2.0
   install: npx -y @workpods/local-seo
   needs_credentials: false, writes_external: false
-- [mcp] TikTok Content Research MCP. International TikTok video search and comment samples for content and trend research
-  source: https://github.com/siopenany/just-mcps
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-siopenany-tiktok-content-research-mcp.md
-  license: Apache-2.0
-  install: npx -y @openanysi/tiktok-content-research-mcp
-  needs_credentials: true, writes_external: false
 - [mcp] API Keg — SEO Estimates and Wikimedia Links. Modelled estimates of domain authority, traffic and keywords, plus links from Wikimedia sites.
   source: https://github.com/doco-studios/apikeg-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-apikeg-seo-graph.md
@@ -331,6 +325,11 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-harshmaur-tiktok-scraper.md
   license: MIT
   install: remote (streamable-http): https://mcp.apify.com/?tools=harshmaur/tiktok-scraper
+  needs_credentials: true, writes_external: false
+- [mcp] AdsLibraryAPI — Meta, Google & TikTok Ad Library JSON MCP. Search live Meta, Facebook, Instagram, Google, and TikTok Ad Library creatives and spend in JSON.
+  source: https://adslibraryapi.com
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://api.adslibraryapi.com/mcp
   needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check

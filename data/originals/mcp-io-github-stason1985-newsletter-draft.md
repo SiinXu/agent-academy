@@ -26,19 +26,19 @@
 Все навыки сразу:
 
 ```bash
-npx -y @szhmi/st-skills
+npx -y @szhmi/st-skills@0.11.0
 ```
 
 Один блок (например, документы):
 
 ```bash
-npx -y @szhmi/st-skills pack docs
+npx -y @szhmi/st-skills@0.11.0 pack docs
 ```
 
 Один навык:
 
 ```bash
-npx -y @szhmi/st-skills add docx-writer
+npx -y @szhmi/st-skills@0.11.0 add docx-writer
 ```
 
 Через репозиторий (для Claude Code / Codex / Cursor):
@@ -56,7 +56,8 @@ npx -y skills add Stason1985/st-skills
 | Codex CLI / Gemini CLI / OpenCode | `npx -y skills add Stason1985/st-skills` |
 | MCP-агенты | `https://st-skills-mcp.spru.run/mcp/<навык>/mcp` — 83 сервера, HTTP streamable |
 | skills.sh | `npx -y skills add Stason1985/st-skills` — индекс читает тот же формат |
-| npm | `npx -y @szhmi/st-skills` |
+| npm | `npx -y @szhmi/st-skills@0.11.0` |
+| ClawHub / OpenClaw | `clawhub install @Stason1985/st-<навык>` — все навыки опубликованы как `st-<slug>` |
 | Любой агент по протоколу Agent Skills | `https://st-skills.ru/.well-known/agent-skills/index.json` |
 
 [![skills.sh](https://skills.sh/b/Stason1985/st-skills)](https://skills.sh/Stason1985/st-skills)
@@ -65,15 +66,15 @@ npx -y skills add Stason1985/st-skills
 
 | Команда | Что делает |
 |---|---|
-| `npx -y @szhmi/st-skills` | установить все 83 навыков |
-| `npx -y @szhmi/st-skills list` | каталог навыков с блоками и ценами |
-| `npx -y @szhmi/st-skills packs` | девять блоков с составом и ценами |
-| `npx -y @szhmi/st-skills pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
-| `npx -y @szhmi/st-skills add <name>` | установить один навык |
-| `npx -y @szhmi/st-skills verify` | проверить, что навыки установлены |
+| `npx -y @szhmi/st-skills@0.11.0` | установить все 83 навыков |
+| `npx -y @szhmi/st-skills@0.11.0 list` | каталог навыков с блоками и ценами |
+| `npx -y @szhmi/st-skills@0.11.0 packs` | девять блоков с составом и ценами |
+| `npx -y @szhmi/st-skills@0.11.0 pack <id>` | установить блок (`docs`, `video`, `lead`, `web`, `data`, `dev`, `design`, `content`, `ops`, `market`) |
+| `npx -y @szhmi/st-skills@0.11.0 add <name>` | установить один навык |
+| `npx -y @szhmi/st-skills@0.11.0 verify` | проверить, что навыки установлены |
 
 Куда ставится: `~/.agents/skills/` и `~/.claude/skills/` (если каталог `~/.claude` есть).
-Другой путь: `npx -y @szhmi/st-skills --dir ./skills`.
+Другой путь: `npx -y @szhmi/st-skills@0.11.0 --dir ./skills`.
 
 ## Структура репозитория
 
@@ -93,7 +94,7 @@ bin/st-skills.mjs           — установщик (тот же, что в npm
 npx -y skills add Stason1985/st-skills
 ```
 
-Или весь набор одной командой через npm: `npx -y @szhmi/st-skills`.
+Или весь набор одной командой через npm: `npx -y @szhmi/st-skills@0.11.0`.
 
 ## Цены
 
@@ -108,89 +109,89 @@ npx -y skills add Stason1985/st-skills
 
 | Навык | Блок | npm-пакет | Цена |
 |---|---|---|---|
-| `api-client-generator` | Инфраструктура агента | `api-client-generator-spru` | Pro |
-| `code-redundancy-auditor` | Инфраструктура агента | `code-redundancy-auditor-spru` | Pro |
-| `ffmpeg-recipe` | Инфраструктура агента | `ffmpeg-recipe-spru` | Pro |
-| `json-schema-generator` | Инфраструктура агента | `json-schema-generator-spru` | Pro |
-| `llm-model-router` | Инфраструктура агента | `llm-model-router-spru` | Pro |
-| `mcp-skill-builder` | Инфраструктура агента | `mcp-skill-builder-spru` | Pro |
-| `semver-check` | Инфраструктура агента | `semver-check-spru` | Pro |
-| `subtitle-srt` | Инфраструктура агента | `subtitle-srt-spru` | Pro |
-| `test-case-generator` | Инфраструктура агента | `test-case-generator-spru` | Pro |
-| `video-studio` | Инфраструктура агента | `video-studio-spru` | Pro |
-| `competitor-deep-dive` | Контент и документы | `competitor-deep-dive-spru` | Pro |
-| `demand-trends` | Контент и документы | `demand-trends-spru` | Pro |
-| `document-extractor` | Контент и документы | `document-extractor-spru` | Pro |
-| `docx-writer` | Контент и документы | `docx-writer-spru` | Pro |
-| `growth-plan-90d` | Контент и документы | `growth-plan-90d-spru` | Pro |
-| `markdown-toc` | Контент и документы | `markdown-toc-spru` | Pro |
-| `meeting-notes-summarizer` | Контент и документы | `meeting-notes-summarizer-spru` | Pro |
-| `office-doc-generator` | Контент и документы | `office-doc-generator-spru` | Pro |
-| `pdf-report-builder` | Контент и документы | `pdf-report-builder-spru` | Free |
-| `plain-translate` | Контент и документы | `plain-translate-spru` | Pro |
-| `storyboard-card-writer` | Контент и документы | `storyboard-card-writer-spru` | Pro |
-| `tam-sam-som-calculator` | Контент и документы | `tam-sam-som-calculator-spru` | Pro |
-| `text-summarizer` | Контент и документы | `text-summarizer-spru` | Pro |
-| `tone-of-voice-editor` | Контент и документы | `tone-of-voice-editor-spru` | Pro |
-| `anomaly-scan` | Данные и аналитика | `anomaly-scan-spru` | Pro |
-| `cohort` | Данные и аналитика | `cohort-spru` | Pro |
-| `correlation-scan` | Данные и аналитика | `correlation-scan-spru` | Pro |
-| `data-dictionary` | Данные и аналитика | `data-dictionary-spru` | Pro |
-| `log-parser` | Данные и аналитика | `log-parser-spru` | Pro |
-| `metric-defs` | Данные и аналитика | `metric-defs-spru` | Pro |
-| `pivot` | Данные и аналитика | `pivot-spru` | Pro |
-| `spreadsheet-insight-analyzer` | Данные и аналитика | `spreadsheet-insight-analyzer-spru` | Pro |
-| `sql-explainer-optimizer` | Данные и аналитика | `sql-explainer-optimizer-spru` | Pro |
-| `sql-migration-planner` | Данные и аналитика | `sql-migration-planner-spru` | Pro |
-| `top-n-report` | Данные и аналитика | `top-n-report-spru` | Pro |
-| `xlsx-formulas` | Данные и аналитика | `xlsx-formulas-spru` | Pro |
-| `budget-check` | Финансы и расчёты | `budget-check-spru` | Pro |
-| `expense-categorizer` | Финансы и расчёты | `expense-categorizer-spru` | Pro |
-| `forecast-simple` | Финансы и расчёты | `forecast-simple-spru` | Pro |
-| `invoice-generator` | Финансы и расчёты | `invoice-generator-spru` | Pro |
-| `unit-economics-calculator` | Финансы и расчёты | `unit-economics-calculator-spru` | Pro |
-| `ad-copy-generator` | Маркетинг и контент-продвижение | `ad-copy-generator-spru` | Pro |
-| `blog-outline-builder` | Маркетинг и контент-продвижение | `blog-outline-builder-spru` | Pro |
-| `brand-system` | Маркетинг и контент-продвижение | `brand-system-spru` | Pro |
-| `motion-rules` | Маркетинг и контент-продвижение | `motion-rules-spru` | Pro |
-| `newsletter-draft-writer` | Маркетинг и контент-продвижение | `newsletter-draft-writer-spru` | Pro |
-| `palette-from-image` | Маркетинг и контент-продвижение | `palette-from-image-spru` | Pro |
-| `pr-description` | Маркетинг и контент-продвижение | `pr-description-spru` | Pro |
-| `redirect-map` | Маркетинг и контент-продвижение | `redirect-map-spru` | Pro |
-| `robots-txt-generator` | Маркетинг и контент-продвижение | `robots-txt-generator-spru` | Pro |
-| `sitemap-xml-generator` | Маркетинг и контент-продвижение | `sitemap-xml-generator-spru` | Pro |
-| `style-guide` | Маркетинг и контент-продвижение | `style-guide-spru` | Pro |
-| `svg-icon-gen` | Маркетинг и контент-продвижение | `svg-icon-gen-spru` | Pro |
-| `thumbnail-plan` | Маркетинг и контент-продвижение | `thumbnail-plan-spru` | Pro |
-| `calendar-plan` | Операции и планирование | `calendar-plan-spru` | Pro |
-| `decision-log` | Операции и планирование | `decision-log-spru` | Pro |
-| `market-research-report` | Операции и планирование | `market-research-report-spru` | Pro |
-| `okr-drafting-assistant` | Операции и планирование | `okr-drafting-assistant-spru` | Pro |
-| `plan-verification-check` | Операции и планирование | `plan-verification-check-spru` | Pro |
-| `project-map` | Операции и планирование | `project-map-spru` | Pro |
-| `citation-fact-checker` | Безопасность и риск | `citation-fact-checker-spru` | Pro |
-| `deliverability` | Безопасность и риск | `deliverability-spru` | Pro |
-| `i18n-audit` | Безопасность и риск | `i18n-audit-spru` | Pro |
-| `pii-redactor` | Безопасность и риск | `pii-redactor-spru` | Pro |
-| `secrets-scan` | Безопасность и риск | `secrets-scan-spru` | Pro |
-| `survey-parse` | Безопасность и риск | `survey-parse-spru` | Pro |
-| `trust-signal-auditor` | Безопасность и риск | `trust-signal-auditor-spru` | Pro |
-| `cold-call-script-writer` | Продажи и outreach | `cold-call-script-writer-spru` | Pro |
-| `cold-email-writer` | Продажи и outreach | `cold-email-writer-spru` | Pro |
-| `lead-scoring-rubric` | Продажи и outreach | `lead-scoring-rubric-spru` | Pro |
-| `price-monitoring-tracker` | Продажи и outreach | `price-monitoring-tracker-spru` | Pro |
-| `pricing-page-copywriter` | Продажи и outreach | `pricing-page-copywriter-spru` | Pro |
-| `quote-calc` | Продажи и outreach | `quote-calc-spru` | Pro |
-| `a11y-audit` | Качество веба | `a11y-audit-spru` | Pro |
-| `browser-qa-check` | Качество веба | `browser-qa-check-spru` | Pro |
-| `content-audit` | Качество веба | `content-audit-spru` | Free |
-| `design-audit` | Качество веба | `design-audit-spru` | Pro |
-| `frontend-ui-review` | Качество веба | `frontend-ui-review-spru` | Pro |
-| `keyword-research` | Качество веба | `keyword-research-spru` | Free |
-| `landing-composer` | Качество веба | `landing-composer-spru` | Pro |
-| `landing-page-anatomy` | Качество веба | `landing-page-anatomy-spru` | Free |
-| `seo-audit` | Качество веба | `seo-audit-spru` | Free |
-| `web-performance-auditor` | Качество веба | `web-performance-auditor-spru` | Pro |
+| `api-client-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `code-redundancy-auditor` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `ffmpeg-recipe` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `json-schema-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `llm-model-router` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `mcp-skill-builder` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `semver-check` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `subtitle-srt` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `test-case-generator` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `video-studio` | Инфраструктура агента | `@szhmi/st-skills` | Pro |
+| `competitor-deep-dive` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `demand-trends` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `document-extractor` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `docx-writer` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `growth-plan-90d` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `markdown-toc` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `meeting-notes-summarizer` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `office-doc-generator` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `pdf-report-builder` | Контент и документы | `@szhmi/st-skills` | Free |
+| `plain-translate` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `storyboard-card-writer` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `tam-sam-som-calculator` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `text-summarizer` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `tone-of-voice-editor` | Контент и документы | `@szhmi/st-skills` | Pro |
+| `anomaly-scan` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `cohort` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `correlation-scan` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `data-dictionary` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `log-parser` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `metric-defs` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `pivot` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `spreadsheet-insight-analyzer` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `sql-explainer-optimizer` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `sql-migration-planner` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `top-n-report` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `xlsx-formulas` | Данные и аналитика | `@szhmi/st-skills` | Pro |
+| `budget-check` | Финансы и расчёты | `@szhmi/st-skills` | Pro |
+| `expense-categorizer` | Финансы и расчёты | `@szhmi/st-skills` | Pro |
+| `forecast-simple` | Финансы и расчёты | `@szhmi/st-skills` | Pro |
+| `invoice-generator` | Финансы и расчёты | `@szhmi/st-skills` | Pro |
+| `unit-economics-calculator` | Финансы и расчёты | `@szhmi/st-skills` | Pro |
+| `ad-copy-generator` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `blog-outline-builder` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `brand-system` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `motion-rules` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `newsletter-draft-writer` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `palette-from-image` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `pr-description` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `redirect-map` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `robots-txt-generator` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `sitemap-xml-generator` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `style-guide` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `svg-icon-gen` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `thumbnail-plan` | Маркетинг и контент-продвижение | `@szhmi/st-skills` | Pro |
+| `calendar-plan` | Операции и планирование | `@szhmi/st-skills` | Pro |
+| `decision-log` | Операции и планирование | `@szhmi/st-skills` | Pro |
+| `market-research-report` | Операции и планирование | `@szhmi/st-skills` | Pro |
+| `okr-drafting-assistant` | Операции и планирование | `@szhmi/st-skills` | Pro |
+| `plan-verification-check` | Операции и планирование | `@szhmi/st-skills` | Pro |
+| `project-map` | Операции и планирование | `@szhmi/st-skills` | Pro |
+| `citation-fact-checker` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `deliverability` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `i18n-audit` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `pii-redactor` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `secrets-scan` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `survey-parse` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `trust-signal-auditor` | Безопасность и риск | `@szhmi/st-skills` | Pro |
+| `cold-call-script-writer` | Продажи и outreach | `@szhmi/st-skills` | Pro |
+| `cold-email-writer` | Продажи и outreach | `@szhmi/st-skills` | Pro |
+| `lead-scoring-rubric` | Продажи и outreach | `@szhmi/st-skills` | Pro |
+| `price-monitoring-tracker` | Продажи и outreach | `@szhmi/st-skills` | Pro |
+| `pricing-page-copywriter` | Продажи и outreach | `@szhmi/st-skills` | Pro |
+| `quote-calc` | Продажи и outreach | `@szhmi/st-skills` | Pro |
+| `a11y-audit` | Качество веба | `@szhmi/st-skills` | Pro |
+| `browser-qa-check` | Качество веба | `@szhmi/st-skills` | Pro |
+| `content-audit` | Качество веба | `@szhmi/st-skills` | Free |
+| `design-audit` | Качество веба | `@szhmi/st-skills` | Pro |
+| `frontend-ui-review` | Качество веба | `@szhmi/st-skills` | Pro |
+| `keyword-research` | Качество веба | `@szhmi/st-skills` | Free |
+| `landing-composer` | Качество веба | `@szhmi/st-skills` | Pro |
+| `landing-page-anatomy` | Качество веба | `@szhmi/st-skills` | Free |
+| `seo-audit` | Качество веба | `@szhmi/st-skills` | Free |
+| `web-performance-auditor` | Качество веба | `@szhmi/st-skills` | Pro |
 
 ## Телеметрия
 
@@ -202,8 +203,8 @@ npx -y skills add Stason1985/st-skills
 Отключить:
 
 ```bash
-npx -y @szhmi/st-skills --no-telemetry
-ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills
+npx -y @szhmi/st-skills@0.11.0 --no-telemetry
+ST_SKILLS_TELEMETRY=0 npx -y @szhmi/st-skills@0.11.0
 ```
 
 Также принимаются значения `off` и `false`. Флаг `--telemetry` оставлен для

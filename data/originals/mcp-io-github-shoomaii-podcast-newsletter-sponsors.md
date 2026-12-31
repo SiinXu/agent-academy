@@ -1,6 +1,6 @@
 # Shoomaii Real-Time Data MCP Servers
 
-Eleven **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers on Apify. Four run as always-on Apify Standby servers; the other seven run through [Apify's MCP server](https://docs.apify.com/mcp) as batch runs. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
+Eleven **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers on Apify. Three run as always-on Apify Standby servers; the other eight run through [Apify's MCP server](https://docs.apify.com/mcp) as batch runs. Connect Claude, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent to live structured data with **zero third-party API keys, zero cookies, and zero proxies** — only your Apify API token.
 
 > This repository hosts the official documentation, client setup snippets, and [Official MCP Registry](https://registry.modelcontextprotocol.io) manifests (`server.json`) for Shoomaii's live remote MCP servers on Apify.
 
@@ -8,11 +8,11 @@ Eleven **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextpr
 
 ## Live Remote MCP Servers
 
-Seven servers have their direct Standby endpoint paused. They connect through Apify's MCP server instead, where each one is a single tool named `shoomaii--<actor-name>` that runs the Actor as a batch run with its normal input. You can also run any of them as a regular Actor run from its Apify Store page or the Apify API.
+Eight servers have their direct Standby endpoint paused. They connect through Apify's MCP server instead, where each one is a single tool named `shoomaii--<actor-name>` that runs the Actor as a batch run with its normal input. You can also run any of them as a regular Actor run from its Apify Store page or the Apify API.
 
 | Server | MCP Endpoint (Streamable HTTP) | MCP Tool(s) | Apify Store | Registry Manifest |
 |---|---|---|---|---|
-| **Company Jobs & Salaries (6 ATS Platforms)** | `https://shoomaii--ats-jobs-actor.apify.actor/mcp` | `search_company_jobs` | [Apify Store](https://apify.com/shoomaii/ats-jobs-actor) | [`servers/ats-jobs`](./servers/ats-jobs/) |
+| **Company Jobs & Salaries (6 ATS Platforms)** | `https://mcp.apify.com/?tools=shoomaii/ats-jobs-actor` | `shoomaii--ats-jobs-actor` (batch run) | [Apify Store](https://apify.com/shoomaii/ats-jobs-actor) | [`servers/ats-jobs`](./servers/ats-jobs/) |
 | **Prediction Markets: Polymarket & Kalshi Odds** | `https://mcp.apify.com/?tools=shoomaii/prediction-markets-odds` | `shoomaii--prediction-markets-odds` (batch run) | [Apify Store](https://apify.com/shoomaii/prediction-markets-odds) | [`servers/prediction-markets-odds`](./servers/prediction-markets-odds/) |
 | **Prediction Markets Arbitrage & L2 Slippage** | `https://mcp.apify.com/?tools=shoomaii/prediction-markets-arb` | `shoomaii--prediction-markets-arb` (batch run) | [Apify Store](https://apify.com/shoomaii/prediction-markets-arb) | [`servers/prediction-markets-arb`](./servers/prediction-markets-arb/) |
 | **Company Hiring Intelligence & Tech Stack** | `https://mcp.apify.com/?tools=shoomaii/company-hiring-intelligence` | `shoomaii--company-hiring-intelligence` (batch run) | [Apify Store](https://apify.com/shoomaii/company-hiring-intelligence) | [`servers/company-hiring-intelligence`](./servers/company-hiring-intelligence/) |
@@ -51,7 +51,7 @@ Copy the full config from [`mcp-servers.json`](./mcp-servers.json), or add any s
   "mcpServers": {
     "company-jobs-salaries": {
       "type": "streamable-http",
-      "url": "https://shoomaii--ats-jobs-actor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/ats-jobs-actor",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -63,7 +63,7 @@ Copy the full config from [`mcp-servers.json`](./mcp-servers.json), or add any s
 #### Claude Code CLI
 ```bash
 claude mcp add --transport http company-jobs-salaries \
-  https://shoomaii--ats-jobs-actor.apify.actor/mcp \
+  "https://mcp.apify.com/?tools=shoomaii/ats-jobs-actor" \
   --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 ```
 
@@ -108,7 +108,7 @@ Each run is charged at the Actor's normal pay-per-event price, taken from the to
 
 ### 1. Company Jobs & Salaries (`io.github.Shoomaii/ats-jobs`)
 Query live open roles across **Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, and Personio** in one normalized schema: job title, seniority, ISO-2 country, location, remote flag, extracted salary range, posted date, apply link, and job description.
-- **Tool:** `search_company_jobs`
+- **Tool:** `shoomaii--ats-jobs-actor` via Apify's MCP server (batch run; direct server mode paused)
 - **Store:** https://apify.com/shoomaii/ats-jobs-actor
 
 ### 2. Prediction Markets Odds (`io.github.Shoomaii/prediction-markets-odds`)
@@ -184,7 +184,7 @@ Every build includes:
 
 ## Authentication & Billing
 
-All servers run remotely on Apify, four on Standby and seven through Apify's MCP server. Calls authenticate with the caller's own Apify account (Bearer token or Apify MCP OAuth) and use transparent **Pay-Per-Event** pricing directly on the [Apify Store](https://apify.com/shoomaii). AI agents without an Apify account can pay with a prepaid token instead; see [For AI Agents](#for-ai-agents-pay-per-use-without-an-apify-account-experimental).
+All servers run remotely on Apify, three on Standby and eight through Apify's MCP server. Calls authenticate with the caller's own Apify account (Bearer token or Apify MCP OAuth) and use transparent **Pay-Per-Event** pricing directly on the [Apify Store](https://apify.com/shoomaii). AI agents without an Apify account can pay with a prepaid token instead; see [For AI Agents](#for-ai-agents-pay-per-use-without-an-apify-account-experimental).
 
 ## License
 

@@ -7055,6 +7055,28 @@
 "truncated": false,
 "url": "https://github.com/brajendrak00068/agentic-ai-video-production/blob/HEAD/README.md"
 },
+"mcp-ai-nolyn-www-tiktok-instagram-youtube-creator-analytics": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Get TikTok, Instagram and YouTube views in bulk, compare creators and export campaign CSVs.",
+"name": "ai.nolyn.www/tiktok-instagram-youtube-creator-analytics",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://www.nolyn.ai/api/mcp"
+}
+],
+"repository": null,
+"title": "Nolyn | Creator analytics and campaign reports",
+"version": "1.1.0",
+"website": "https://www.nolyn.ai/chatgpt-plugin"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.nolyn.www/tiktok-instagram-youtube-creator-analytics&version=latest"
+},
 "mcp-ai-onlyfonts-onlyfonts": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -7862,30 +7884,6 @@
 "website": "https://lookoutseo.app/docs/connect-an-ai-tool"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.lookoutseo/lookout&version=latest"
-},
-"mcp-app-netlify-rowlark-shopify-products": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Products and stock from any Shopify or WooCommerce store, compared, tracked or ready to import.",
-"name": "app.netlify.rowlark/shopify-products",
-"packages": [],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=rowlark/shopify-woocommerce-products-scraper"
-}
-],
-"repository": null,
-"title": "Shopify & WooCommerce Products",
-"version": "1.2.0",
-"website": "https://rowlark.netlify.app/shopify-products-scraper.html"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.netlify.rowlark/shopify-products&version=latest"
 },
 "mcp-app-openkrill-seo-audit": {
 "file": "data/originals/mcp-app-openkrill-seo-audit.md",
@@ -8937,6 +8935,28 @@
 },
 "truncated": false,
 "url": "https://github.com/bgrieco22/ariadne-mcp/blob/HEAD/README.md"
+},
+"mcp-com-arqseo-arqseo": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "SEO audits, Google and Bing data, backlinks and reports for your websites with ARQSEO.",
+"name": "com.arqseo/arqseo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://arqseo.com/mcp"
+}
+],
+"repository": null,
+"title": "ARQSEO",
+"version": "1.0.0",
+"website": "https://arqseo.com/en/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.arqseo/arqseo&version=latest"
 },
 "mcp-com-autoseooptimizer-mcp": {
 "kind": "excerpt",
@@ -11605,28 +11625,6 @@
 "truncated": false,
 "url": "https://github.com/monetizemarketing/mcp/blob/HEAD/README.md"
 },
-"mcp-com-narraseo-narraseo": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "See how your site does on Google and in AI answers, fix SEO issues, and plan and write articles.",
-"name": "com.narraseo/narraseo",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://app.narraseo.com/api/mcp"
-}
-],
-"repository": null,
-"title": "NarraSEO",
-"version": "1.0.0",
-"website": "https://docs.narraseo.com/hc/en/articles/9898126-ai-assistants-mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.narraseo/narraseo&version=latest"
-},
 "mcp-com-neaticons-icons": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -13104,6 +13102,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.octri/zendesk&version=latest"
 },
+"mcp-dev-pages-listapal-shopify-products": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Products and stock from any Shopify or WooCommerce store, compared, tracked or ready to import.",
+"name": "dev.pages.listapal/shopify-products",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=listapal/shopify-woocommerce-products-scraper"
+}
+],
+"repository": null,
+"title": "Shopify & WooCommerce Products",
+"version": "2.0.0",
+"website": "https://listapal.pages.dev/shopify-products-scraper"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.listapal/shopify-products&version=latest"
+},
 "mcp-dev-pages-plus-eligibility-shopify-plan-eligibility": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -13971,7 +13993,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Figma MCP server in Rust: plugin bridge, no API token, no rate limits, 73 tools.",
+"description": "Figma MCP server in Rust: plugin bridge, no API token, no rate limits, 75 tools.",
 "name": "io.github.alvinindra/figma-mcp-rust",
 "packages": [
 {
@@ -13979,13 +14001,13 @@
 "id": "@alvinindra/figma-mcp-rust",
 "transport": "stdio",
 "type": "npm",
-"version": "0.2.2"
+"version": "0.3.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/alvinindra/figma-mcp-rust",
 "title": null,
-"version": "0.2.2",
+"version": "0.3.0",
 "website": null
 },
 "truncated": false,
@@ -18066,16 +18088,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.45/figmamcp-0.1.45-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.46/figmamcp-0.1.46-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.45"
+"version": "0.1.46"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.45",
+"version": "0.1.46",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -19684,38 +19706,27 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Si40Code/super-excalidraw&version=latest"
 },
-"mcp-io-github-siopenany-tiktok-content-research-mcp": {
-"file": "data/originals/mcp-io-github-siopenany-tiktok-content-research-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "Apache-2.0",
+"mcp-io-github-sir-hobbyjog-utah-newsletter-ads": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
-"description": "International TikTok video search and comment samples for content and trend research",
-"name": "io.github.siopenany/tiktok-content-research-mcp",
-"packages": [
+"description": "Compare Utah newsletter sponsorships, check live dates, and prepare booking links.",
+"name": "io.github.sir-hobbyjog/utah-newsletter-ads",
+"packages": [],
+"remotes": [
 {
-"env": [
-{
-"description": "OpenAny API key for data tools (keyless utility tools work without it). Get one at https://openany.si/dashboard?page=api-keys",
-"name": "OPENANY_API_KEY",
-"required": null,
-"secret": true
+"headers": [],
+"type": "streamable-http",
+"url": "https://sponsors.unicornmediacompany.com/mcp"
 }
 ],
-"id": "@openanysi/tiktok-content-research-mcp",
-"transport": "stdio",
-"type": "npm",
-"version": "0.1.3"
-}
-],
-"remotes": [],
-"repository": "https://github.com/siopenany/just-mcps",
-"title": "TikTok Content Research MCP",
-"version": "0.1.3",
-"website": "https://github.com/siopenany/just-mcps/tree/main/packages/tiktok-content-research-mcp"
+"repository": null,
+"title": "Unicorn Media Co. Utah Newsletter Ads",
+"version": "1.0.0",
+"website": "https://sponsors.unicornmediacompany.com/agents"
 },
-"truncated": false,
-"url": "https://github.com/siopenany/just-mcps/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.sir-hobbyjog/utah-newsletter-ads&version=latest"
 },
 "mcp-io-github-sourabhjagga-marketing-playbooks": {
 "file": "data/originals/mcp-io-github-sourabhjagga-marketing-playbooks.md",
@@ -28383,13 +28394,6 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-gh-panel-ui-panelui": {
-"kind": "excerpt",
-"label": "ui-hub",
-"license": "UI Hub entry",
-"record": {},
-"url": "https://siinxu.github.io/ui-resource-hub/"
-},
-"uihub-gh-poyrazavsever-copy-any-ui": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -39286,7 +39290,7 @@
 "label": "ui-hub",
 "license": "UI Hub entry",
 "record": {
-"repo_license": "none"
+"repo_license": "NOASSERTION"
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },

@@ -2,7 +2,7 @@
 
 > This is the public copy of the Standard Icon source. The icons, the `standardicon` CLI, `@standardicon/react` and `@standardicon/mcp` all build from it. The website's typeface, Polymath, is licensed and isn't included, so the site itself (`npm run build`) needs those fonts in `app/fonts`.
 
-About 1,500 free SVG line icons, drawn on a 16px grid and released under the MIT license. Weights are measured at 18px, the default size, and lines grow with the size, like text.
+About 1,500 free SVG line icons, drawn on a 16px grid and released under the MIT license. Each icon is one drawing that works at any size, and its line grows with it, like text.
 
 Browse the set at [standardicon.com](https://standardicon.com).
 
@@ -20,7 +20,7 @@ npm install @standardicon/react
 import { ClockIcon, TrashIcon } from '@standardicon/react';
 
 <ClockIcon size={20} />
-<TrashIcon weight="semibold" title="Delete" />
+<TrashIcon strokeWidth={1.5} title="Delete" />
 ```
 
 Anywhere else, use the CLI to copy SVG files into your project. It is a build-time tool, so install it as a dev dependency or run it with `npx`.
@@ -33,7 +33,7 @@ npx standardicon search "bell with a plus"   # find an icon by meaning
 npx standardicon from lucide x Trash2        # our name for another set's icon
 ```
 
-Or fetch a file directly: `curl -fsS https://standardicon.com/svg/16/arrow-up.svg`.
+Or fetch a file directly: `curl -fsS https://standardicon.com/svg/arrow-up.svg`.
 
 For AI apps that can't run commands, such as Claude Desktop, there is an optional MCP server, `@standardicon/mcp`. A coding agent that can run commands should use the CLI.
 
@@ -45,7 +45,7 @@ Icons draw in `currentColor`, so they take the color of the text around them. Pa
 
 ## Picking a size
 
-Sizes are 16, 18, 20, 22, 24, 28, 32, 40 and 48. Pick the size from the text the icon sits beside:
+Any size works. The default is 18. Pick the size from the text the icon sits beside, at about 1.25 times the text size:
 
 | Text | Icon |
 | --- | --- |
@@ -54,24 +54,20 @@ Sizes are 16, 18, 20, 22, 24, 28, 32, 40 and 48. Pick the size from the text the
 | 16 to 17px | 20 |
 | 18 to 19px | 22 |
 | 20 to 21px | 24 |
-| 22 to 26px | 28 |
-| 27 to 30px | 32 |
-| 31 to 36px | 40 |
-| Larger | 48 |
 
 A sidebar title or heading in larger type needs a larger icon than the items under it. Every size is the same drawing scaled up, so one SVG file works at any size: set its `width` and `height`.
 
-## Weights
+## The line
 
-| Weight | Line at 18px | Comes in |
-| --- | --- | --- |
-| thin | 1px | every size |
-| regular (default) | 1.33px | every size |
-| semibold | 1.5px | 18 and up |
-| bold | 2px | 32 and up |
-| black | 2.5px | 40 and up |
+The line is a stroke width on the 16px grid, 1.333 by default. It grows with the icon:
 
-Lines grow with the size: regular is 1.33px at 18 and 1.78px at 24. Icons with filled shapes come in one weight, regular. Raw files for other weights are at `/svg/{weight}/{size}/{name}.svg`.
+| Size | Line |
+| --- | --- |
+| 16 | 1.33px |
+| 18 | 1.5px |
+| 24 | 2px |
+
+Set the stroke width to make every icon lighter or heavier: `strokeWidth` in React, `--stroke-width` in the CLI, or the `stroke-width` attribute on the `<svg>`. An absolute stroke width (`absoluteStrokeWidth`, `--absolute-stroke-width`) holds the line at that many pixels at any size. Small filled parts, such as dots, stay as drawn.
 
 ## Links
 
@@ -107,6 +103,6 @@ node packages/react/build.mjs
 node packages/mcp/build.mjs
 ```
 
-`icons/icons.json` is the source of truth: each icon's 16px master. `lib/icon.mjs` derives every size and weight from it, and the site, the raw SVGs and the packages all use the same data. Run `npm run generate` after changing icons, because the committed skill is tested against it.
+`icons/icons.json` is the source of truth: each icon's 16px master. `lib/icon.mjs` builds every SVG from it, at any size and stroke width, and the site, the raw SVGs and the packages all use the same data. Run `npm run generate` after changing icons, because the committed skill is tested against it.
 
 The website itself (`npm run build`) needs the Polymath font files in `app/fonts`. They are licensed and not included in this repo.
