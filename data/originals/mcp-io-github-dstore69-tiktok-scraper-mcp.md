@@ -8,7 +8,7 @@ Zero-dependency **Model Context Protocol (MCP)** server that lets AI agents (Cla
 - **Video detail & comments** — stats, no-watermark URLs, top-level comments and replies
 - **For You feed** — trending videos for a chosen country (25 countries)
 - **Hashtags & music** — hashtag info and videos, sound info and videos
-- **Search suggestions** — keyword suggestions by country
+- **Search** — videos, users and hashtags by keyword, plus keyword suggestions by country
 
 For TikTok **Creative Center** data (trending hashtags, top ads, trending videos), use the companion [tiktok-creative-center-mcp](https://github.com/dstore69/tiktok-creative-center-mcp), or the no-code Apify Actors: [Trending Hashtags](https://apify.com/dstore/tiktok-trending-hashtags-api), [Top Ads](https://apify.com/dstore/tiktok-top-ads-api) and [Trending Videos](https://apify.com/dstore/tiktok-trending-videos-api).
 
@@ -57,6 +57,9 @@ git clone https://github.com/dstore69/tiktok-scraper-mcp.git
 | `get_playlist_videos` | Videos inside a playlist (mix) |
 | `get_trending_feed` | For You feed videos for a country (25 countries) |
 | `get_search_suggestions` | Keyword suggestions for a country |
+| `search_videos` | Videos matching a keyword, with stats and video URLs |
+| `search_users` | Accounts matching a keyword, with follower and video counts |
+| `search_hashtags` | Hashtags matching a keyword, with video and view counts |
 | `get_hashtag_info` | Hashtag id, description, video count and views |
 | `get_hashtag_videos` | Videos under a hashtag (7 countries) |
 | `get_music_info` | Sound title, author, duration and usage count |

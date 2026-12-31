@@ -2,7 +2,7 @@
 name: design-design-engineer
 description: Agent Academy course for Design engineer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-31
-updated_at: 2026-12-31T02:49:20Z
+updated_at: 2026-12-31T17:54:56Z
 source: https://academy.incidental.site/courses/design/design-engineer/
 ---
 
@@ -46,15 +46,15 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1801 items
-- 3d: 706 items
+- minimal: 1811 items
+- 3d: 707 items
 - motion: 650 items
 - editorial: 597 items
 - playful: 595 items
 - gradient: 302 items
 - retro: 128 items
 - dark-tech: 111 items
-- glass: 58 items
+- glass: 59 items
 - enterprise: 44 items
 - swiss: 27 items
 - soft: 16 items
@@ -286,17 +286,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y tailwindshades-mcp
   needs_credentials: true, writes_external: true
-- [mcp] io.github.sunhome243/figma-mcp-express. Compact Figma MCP with validated batch ops through a local plugin bridge.
-  source: https://github.com/sunhome243/figma-mcp-express
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-sunhome243-figma-mcp-express.md
-  license: MIT
-  install: npx -y figma-mcp-express
-  needs_credentials: false, writes_external: false
 - [mcp] OpenFigma MCP. Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit
   source: https://github.com/mishafyi/OpenFigma-MCP
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md
   license: MIT
   install: npx -y @mishafyi/openfigma-mcp
+  needs_credentials: false, writes_external: false
+- [mcp] io.github.sunhome243/figma-mcp-express. Compact Figma MCP with validated batch ops through a local plugin bridge.
+  source: https://github.com/sunhome243/figma-mcp-express
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-sunhome243-figma-mcp-express.md
+  license: MIT
+  install: npx -y figma-mcp-express
   needs_credentials: false, writes_external: false
 - [mcp] io.github.felixAnhalt/Figma-Context-MCP. LLM-optimized Figma MCP server.
   source: https://github.com/felixAnhalt/figma-to-code-mcp
@@ -319,11 +319,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: proprietary
   install: npx -y @readystack/tailwind-v4-upgrade-blocker-lint
   needs_credentials: false, writes_external: false
-- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
-  source: https://github.com/mrfentmen/awesome-servers
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: npx -y @mrfentmen/adobe-font-metrics-mcp
-  needs_credentials: false, writes_external: false
 - [mcp] Omakase Icons. 297 free MIT SVG icons as React, Vue, Svelte or SVG code, plus 3D coin pictures.
   source: https://github.com/neueworld/omakase-icons
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-oma-kase-icons.md
@@ -336,6 +331,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://icons.ibald.ooo/mcp
   needs_credentials: true, writes_external: false
+- [mcp] Iconixto Icons. Search the Iconixto icon library and get SVG or React code: UI, African culture and glass icons.
+  source: https://github.com/Iconixto/iconixto-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-iconixto-icons.md
+  license: MIT
+  install: remote (streamable-http): https://api.iconixto.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] 12fonts - Arabic & Global Fonts. Search free Arabic and global fonts, get font details, weights and CSS embedding code.
   source: https://12fonts.com/en/mcp/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -346,12 +347,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: npx -y @nodo-icons/mcp
   needs_credentials: false, writes_external: false
-- [mcp] Deframer. Find Framer templates, export sites to code or open the Framer to Framer beta.
+- [mcp] Deframer. Rebuild a published Framer site as an editable Framer project, or export it to code you own.
   source: https://github.com/Designify101/deframer-claude-plugin
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-co-deframer-deframer.md
   license: MIT
   install: remote (streamable-http): https://deframer.co/mcp
-  needs_credentials: true, writes_external: false
+  needs_credentials: true, writes_external: true
 - [mcp] Draw40. Draw40 is an independent diagram workspace with an interactive MCP Apps canvas. OAuth sign-in.
   source: https://draw.404040.net/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -378,17 +379,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://iconoro.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
+  source: https://github.com/mrfentmen/awesome-servers
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: npx -y @mrfentmen/adobe-font-metrics-mcp
+  needs_credentials: false, writes_external: false
 - [mcp] io.github.nguyendinhphongdx/figma-bridge-mcp. Bidirectional Figma MCP — AI draws UI on Figma canvas, reads designs back
   source: https://github.com/nguyendinhphongdx/figma-bridge-mcp
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-nguyendinhphongdx-figma-bridge-mcp.md
   license: MIT
   install: npx -y @hanoilab/figma-bridge-mcp
   needs_credentials: false, writes_external: false
-- [mcp] Tailwind App. Tailwind MCP server — list Pinterest accounts and create, schedule, and manage Pinterest posts.
-  source: https://api-docs.tailwind.ai/mcp
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://mcp.tailwind.ai
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

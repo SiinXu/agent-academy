@@ -2,7 +2,7 @@
  "id": "design/design-engineer",
  "industry": "design",
  "role": "design-engineer",
- "updated_at": "2026-12-31T02:49:20Z",
+ "updated_at": "2026-12-31T17:54:56Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -515,7 +515,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 213813,
+      "repo_stars": 214000,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -560,7 +560,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 135539,
+      "repo_stars": 135839,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -605,7 +605,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 135539,
+      "repo_stars": 135839,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -650,7 +650,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69473,
+      "repo_stars": 69651,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -695,7 +695,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69473,
+      "repo_stars": 69651,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -740,7 +740,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -785,7 +785,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -830,7 +830,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -875,7 +875,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -920,7 +920,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38808,
+      "repo_stars": 38823,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -965,8 +965,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27616,
-      "repo_pushed_at": "2026-12-21"
+      "repo_stars": 27627,
+      "repo_pushed_at": "2026-12-31"
      },
      "course_step": "3-learn-rules",
      "status": "active",
@@ -1927,7 +1927,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "4-do-it",
@@ -1990,7 +1990,7 @@
       "credential_names": []
      },
      "metrics": {
-      "repo_stars": 2683,
+      "repo_stars": 2687,
       "repo_pushed_at": "2026-12-17",
       "registry_updated_at": "2025-10-16"
      },
@@ -2207,6 +2207,71 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-mishafyi-openfigma-mcp",
+     "title": "OpenFigma MCP",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit",
+     "summary_lang": "en",
+     "source_url": "https://github.com/mishafyi/OpenFigma-MCP",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md",
+     "upstream_raw_url": null,
+     "repo": "mishafyi/OpenFigma-MCP",
+     "author": "io.github.mishafyi",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/mishafyi/OpenFigma-MCP/blob/HEAD/README.md",
+      "record": {
+       "description": "Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit",
+       "name": "io.github.mishafyi/openfigma-mcp",
+       "packages": [
+        {
+         "env": [],
+         "id": "@mishafyi/openfigma-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "0.9.3"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/mishafyi/OpenFigma-MCP",
+       "title": "OpenFigma MCP",
+       "version": "0.9.3",
+       "website": null
+      }
+     },
+     "install": "npx -y @mishafyi/openfigma-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 14,
+      "repo_pushed_at": "2026-12-30",
+      "registry_updated_at": "2026-12-30"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-11-30T23:24:35Z",
+     "updated_at": "2026-12-30T17:40:42Z",
+     "checked_at": "2026-12-29T04:14:34Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-mishafyi-openfigma-mcp/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-sunhome243-figma-mcp-express",
      "title": "io.github.sunhome243/figma-mcp-express",
      "type": "mcp",
@@ -2272,71 +2337,6 @@
      "source": "mcp-registry"
     },
     {
-     "id": "mcp-io-github-mishafyi-openfigma-mcp",
-     "title": "OpenFigma MCP",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit",
-     "summary_lang": "en",
-     "source_url": "https://github.com/mishafyi/OpenFigma-MCP",
-     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-mishafyi-openfigma-mcp.md",
-     "upstream_raw_url": null,
-     "repo": "mishafyi/OpenFigma-MCP",
-     "author": "io.github.mishafyi",
-     "license": "MIT",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "full",
-      "license": "MIT",
-      "url": "https://github.com/mishafyi/OpenFigma-MCP/blob/HEAD/README.md",
-      "record": {
-       "description": "Claude Code, Cursor or any AI agent reads and edits your Figma files, with no monthly limit",
-       "name": "io.github.mishafyi/openfigma-mcp",
-       "packages": [
-        {
-         "env": [],
-         "id": "@mishafyi/openfigma-mcp",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "0.9.3"
-        }
-       ],
-       "remotes": [],
-       "repository": "https://github.com/mishafyi/OpenFigma-MCP",
-       "title": "OpenFigma MCP",
-       "version": "0.9.3",
-       "website": null
-      }
-     },
-     "install": "npx -y @mishafyi/openfigma-mcp",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 10,
-      "repo_pushed_at": "2026-12-30",
-      "registry_updated_at": "2026-12-30"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-30T23:24:35Z",
-     "updated_at": "2026-12-30T17:40:42Z",
-     "checked_at": "2026-12-29T04:14:34Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-mishafyi-openfigma-mcp/",
-     "source": "mcp-registry"
-    },
-    {
      "id": "mcp-io-github-felixanhalt-figma-context-mcp",
      "title": "io.github.felixAnhalt/Figma-Context-MCP",
      "type": "mcp",
@@ -2396,7 +2396,7 @@
       ]
      },
      "metrics": {
-      "repo_stars": 7,
+      "repo_stars": 8,
       "repo_pushed_at": "2026-12-29",
       "registry_updated_at": "2026-03-10"
      },
@@ -2590,7 +2590,7 @@
      },
      "metrics": {
       "repo_stars": 2,
-      "repo_pushed_at": "2026-12-30",
+      "repo_pushed_at": "2026-12-31",
       "registry_updated_at": "2026-09-19"
      },
      "course_step": "4-do-it",
@@ -2602,72 +2602,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-jmshinhwa-tailwind-v4-upgrade-blocker-lint/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-github-mrfentmen-adobe-font-metrics-mcp",
-     "title": "io.github.mrfentmen/adobe-font-metrics-mcp",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer",
-      "ui-designer"
-     ],
-     "summary": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
-     "summary_lang": "en",
-     "source_url": "https://github.com/mrfentmen/awesome-servers",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": "mrfentmen/awesome-servers",
-     "author": "io.github.mrfentmen",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.mrfentmen/adobe-font-metrics-mcp&version=latest",
-      "record": {
-       "description": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
-       "name": "io.github.mrfentmen/adobe-font-metrics-mcp",
-       "packages": [
-        {
-         "env": [],
-         "id": "@mrfentmen/adobe-font-metrics-mcp",
-         "transport": "stdio",
-         "type": "npm",
-         "version": "1.0.0"
-        }
-       ],
-       "remotes": [],
-       "repository": "https://github.com/mrfentmen/awesome-servers",
-       "title": null,
-       "version": "1.0.0",
-       "website": null
-      }
-     },
-     "install": "npx -y @mrfentmen/adobe-font-metrics-mcp",
-     "security": {
-      "audited": false,
-      "executes_code": true,
-      "needs_credentials": false,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": 2,
-      "repo_pushed_at": "2026-12-25",
-      "registry_updated_at": "2026-11-10"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-10T17:50:52Z",
-     "updated_at": "2026-12-22T03:22:15Z",
-     "checked_at": "2026-12-29T04:14:34Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-github-mrfentmen-adobe-font-metrics-mcp/",
      "source": "mcp-registry"
     },
     {
@@ -2794,6 +2728,69 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-h-ibaldo-ibaldo-icons/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-com-iconixto-icons",
+     "title": "Iconixto Icons",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer"
+     ],
+     "summary": "Search the Iconixto icon library and get SVG or React code: UI, African culture and glass icons.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/Iconixto/iconixto-mcp",
+     "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-com-iconixto-icons.md",
+     "upstream_raw_url": null,
+     "repo": "Iconixto/iconixto-mcp",
+     "author": "com.iconixto",
+     "license": "MIT",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "full",
+      "license": "MIT",
+      "url": "https://github.com/Iconixto/iconixto-mcp/blob/HEAD/README.md",
+      "record": {
+       "description": "Search the Iconixto icon library and get SVG or React code: UI, African culture and glass icons.",
+       "name": "com.iconixto/icons",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://api.iconixto.com/mcp"
+        }
+       ],
+       "repository": "https://github.com/Iconixto/iconixto-mcp",
+       "title": "Iconixto Icons",
+       "version": "1.0.0",
+       "website": "https://www.iconixto.com/docs#ai"
+      }
+     },
+     "install": "remote (streamable-http): https://api.iconixto.com/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 1,
+      "repo_pushed_at": "2026-12-31",
+      "registry_updated_at": "2026-12-31"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-12-31T17:54:56Z",
+     "updated_at": "2026-12-31T17:54:56Z",
+     "checked_at": "2026-12-31T17:54:56Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-iconixto-icons/",
      "source": "mcp-registry"
     },
     {
@@ -2932,7 +2929,7 @@
      "roles": [
       "design-engineer"
      ],
-     "summary": "Find Framer templates, export sites to code or open the Framer to Framer beta.",
+     "summary": "Rebuild a published Framer site as an editable Framer project, or export it to code you own.",
      "summary_lang": "en",
      "source_url": "https://github.com/Designify101/deframer-claude-plugin",
      "raw_url": "https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-co-deframer-deframer.md",
@@ -2947,7 +2944,7 @@
       "license": "MIT",
       "url": "https://github.com/Designify101/deframer-claude-plugin/blob/HEAD/README.md",
       "record": {
-       "description": "Find Framer templates, export sites to code or open the Framer to Framer beta.",
+       "description": "Rebuild a published Framer site as an editable Framer project, or export it to code you own.",
        "name": "co.deframer/deframer",
        "packages": [],
        "remotes": [
@@ -2959,7 +2956,7 @@
        ],
        "repository": "https://github.com/Designify101/deframer-claude-plugin",
        "title": "Deframer",
-       "version": "1.1.0",
+       "version": "1.2.0",
        "website": "https://deframer.co/docs"
       }
      },
@@ -2968,18 +2965,18 @@
       "audited": false,
       "executes_code": false,
       "needs_credentials": true,
-      "writes_external": false,
+      "writes_external": true,
       "credential_names": []
      },
      "metrics": {
       "repo_stars": 0,
-      "repo_pushed_at": "2026-12-28",
-      "registry_updated_at": "2026-12-28"
+      "repo_pushed_at": "2026-12-31",
+      "registry_updated_at": "2026-12-31"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-11-28T18:15:13Z",
-     "updated_at": "2026-12-28T20:49:23Z",
+     "updated_at": "2026-12-31T17:54:56Z",
      "checked_at": "2026-12-28T20:49:23Z",
      "http_status": {
       "source": 200
@@ -3312,6 +3309,72 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-mrfentmen-adobe-font-metrics-mcp",
+     "title": "io.github.mrfentmen/adobe-font-metrics-mcp",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "design-engineer",
+      "ui-designer"
+     ],
+     "summary": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/mrfentmen/awesome-servers",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": "mrfentmen/awesome-servers",
+     "author": "io.github.mrfentmen",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.mrfentmen/adobe-font-metrics-mcp&version=latest",
+      "record": {
+       "description": "Adobe Font Metrics MCP: read, check, lint, scaffold and run code.",
+       "name": "io.github.mrfentmen/adobe-font-metrics-mcp",
+       "packages": [
+        {
+         "env": [],
+         "id": "@mrfentmen/adobe-font-metrics-mcp",
+         "transport": "stdio",
+         "type": "npm",
+         "version": "1.0.0"
+        }
+       ],
+       "remotes": [],
+       "repository": "https://github.com/mrfentmen/awesome-servers",
+       "title": null,
+       "version": "1.0.0",
+       "website": null
+      }
+     },
+     "install": "npx -y @mrfentmen/adobe-font-metrics-mcp",
+     "security": {
+      "audited": false,
+      "executes_code": true,
+      "needs_credentials": false,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 0,
+      "repo_pushed_at": "2026-12-25",
+      "registry_updated_at": "2026-11-10"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2026-11-10T17:50:52Z",
+     "updated_at": "2026-12-22T03:22:15Z",
+     "checked_at": "2026-12-29T04:14:34Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-mrfentmen-adobe-font-metrics-mcp/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "mcp-io-github-nguyendinhphongdx-figma-bridge-mcp",
      "title": "io.github.nguyendinhphongdx/figma-bridge-mcp",
      "type": "mcp",
@@ -3374,69 +3437,6 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-io-github-nguyendinhphongdx-figma-bridge-mcp/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-ai-tailwind-tailwind-mcp",
-     "title": "Tailwind App",
-     "type": "mcp",
-     "industry": "design",
-     "roles": [
-      "design-engineer"
-     ],
-     "summary": "Tailwind MCP server — list Pinterest accounts and create, schedule, and manage Pinterest posts.",
-     "summary_lang": "en",
-     "source_url": "https://api-docs.tailwind.ai/mcp",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "ai.tailwind",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.tailwind/tailwind-mcp&version=latest",
-      "record": {
-       "description": "Tailwind MCP server — list Pinterest accounts and create, schedule, and manage Pinterest posts.",
-       "name": "ai.tailwind/tailwind-mcp",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://mcp.tailwind.ai"
-        }
-       ],
-       "repository": null,
-       "title": "Tailwind App",
-       "version": "1.0.0",
-       "website": "https://api-docs.tailwind.ai/mcp"
-      }
-     },
-     "install": "remote (streamable-http): https://mcp.tailwind.ai",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": true,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-10-13"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-10-15T10:15:30Z",
-     "checked_at": "2026-12-28T20:49:23Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-ai-tailwind-tailwind-mcp/",
      "source": "mcp-registry"
     }
    ]
@@ -3603,7 +3603,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 176725,
+      "repo_stars": 177237,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3648,7 +3648,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 176725,
+      "repo_stars": 177237,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3693,7 +3693,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69473,
+      "repo_stars": 69651,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3738,7 +3738,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3783,7 +3783,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3828,7 +3828,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3873,7 +3873,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44288,
+      "repo_stars": 44311,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3918,7 +3918,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38808,
+      "repo_stars": 38823,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3963,7 +3963,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38808,
+      "repo_stars": 38823,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -4008,7 +4008,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38808,
+      "repo_stars": 38823,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -4053,8 +4053,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27616,
-      "repo_pushed_at": "2026-12-21"
+      "repo_stars": 27627,
+      "repo_pushed_at": "2026-12-31"
      },
      "course_step": "3-learn-rules",
      "status": "active",

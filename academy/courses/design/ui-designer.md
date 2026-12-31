@@ -2,7 +2,7 @@
 name: design-ui-designer
 description: Agent Academy course for UI designer (Design). Five ordered steps of real, source-linked resources.
 version: 2026-12-31
-updated_at: 2026-12-31T02:49:20Z
+updated_at: 2026-12-31T17:54:56Z
 source: https://academy.incidental.site/courses/design/ui-designer/
 ---
 
@@ -94,15 +94,15 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1801 items
-- 3d: 706 items
+- minimal: 1811 items
+- 3d: 707 items
 - motion: 650 items
 - editorial: 597 items
 - playful: 595 items
 - gradient: 302 items
 - retro: 128 items
 - dark-tech: 111 items
-- glass: 58 items
+- glass: 59 items
 - enterprise: 44 items
 - swiss: 27 items
 - soft: 16 items
@@ -417,11 +417,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://iconsaga.com/mcp
   needs_credentials: true, writes_external: false
-- [mcp] io.github.mrfentmen/adobe-font-metrics-mcp. Adobe Font Metrics MCP: read, check, lint, scaffold and run code.
-  source: https://github.com/mrfentmen/awesome-servers
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: npx -y @mrfentmen/adobe-font-metrics-mcp
-  needs_credentials: false, writes_external: false
 - [mcp] Figma MCP Server. MCP server enabling AI assistants to interact with Figma designs via natural language commands
   source: https://github.com/oabolade/figma_mcp_server_actor
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-oabolade-figma-mcp-server-actor.md
@@ -460,6 +455,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
 - [tool] 3Dicons. Free 3D icons
   source: https://3dicons.co
   license: see source (listed via UI Hub)
+  needs_credentials: false, writes_external: false
+- [mcp] Adobe Commerce MCP. Offline Adobe Commerce PHP docs, config files, bin/magento CLI, Web API and module scaffolding
+  source: https://github.com/commentemeapp/adobe-commerce-mcp
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-commentemeapp-adobe-commerce-mcp.md
+  license: MIT
+  install: npx -y @commenteme/adobe-commerce-mcp
   needs_credentials: false, writes_external: false
 
 ## Step 5: Self-check

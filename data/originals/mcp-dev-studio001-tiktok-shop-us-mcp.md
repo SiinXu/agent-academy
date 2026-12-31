@@ -131,20 +131,21 @@ https://mcp.apify.com/?tools=fetch-actor-details,studio001/tiktok-shop-products-
 
 ---
 
-## Honest Pricing Comparison (Audited Live)
+## Honest Pricing Comparison
 
-Read from the public Apify API on 2026-12-17 14:57 UTC (the full table is at [studio001.dev/#compare](https://studio001.dev/#compare)):
+Read from the public Apify API on 2026-12-31. The start fee is for one run at the Actor's default memory. Other Actors are compared at [studio001.dev/#compare](https://studio001.dev/#compare).
 
 | Option | Typical Cost | Notes & Honest Trade-offs |
 |---|---|---|
 | **Studio 001 TikTok Shop US (3 Actors)** | **$1.80–$2.40/1K Gold** ($2.50–$3.00 Free) | `$0.00005` start fee, `$0` on blocks and errors, platform usage included, `primary_image_url`, GMV velocity, store audit, dataset chaining and change tracking. US TikTok Shop only. |
-| `pro100chok/tiktok-shop-scraper-usage` | $1.22/1K Gold ($2.00 Free) | Cheaper per row; platform usage is paid by the user on top. `404` 30-day users. |
-| `trakk/tiktok-shop-search-scraper` | $1.22/1K Gold ($2.00 Free); full product $1.80 Gold | Cheaper per list row and tracks changes between runs. From 2026-12-20 12:14 UTC platform usage is paid by the user. `119` 30-day users. |
-| `harshmaur/tiktok-shop-scraper` | $1.80/1K Gold ($2.00 Free); full details +$1.50/1K | Products, sales, prices and stores. `214` 30-day users. |
-| `lergassy/tiktok-shop-top-products-scraper` | $2.10/1K Gold ($3.00 Free) + $0.025/run | Top products with revenue and growth; product analytics rows cost $66–$72/1K. `785` 30-day users. |
-| `unseenuser/TikTok-Shop-Scraper` | $4.50/1K flat | `218` 30-day users. |
-| `pratikdani/tiktok-shop-search-scraper` | $9.00/1K Gold ($15.00 Free) + $0.002 start | Search results. `388` 30-day users. |
-| TikTok Shop SaaS Dashboards (Kalodata, FastMoss, EchoTik) | **$50–$100+/mo** subscription | Great visual UIs, but locked into monthly subscriptions without raw MCP/n8n API payloads. |
+| `pro100chok/tiktok-shop-scraper-usage` | $1.22/1K Gold ($2.00 Free) | Cheaper per row; platform usage is paid by the user on top. `446` users in 30 days, `5.0/5` from 1 review. |
+| `trakk/tiktok-shop-search-scraper` | $1.22/1K Gold ($2.00 Free) | Cheaper per row, and a full product row costs the same as a list row. Tracks changes between runs. Platform usage is paid by the user on top. `227` users in 30 days. |
+| `harshmaur/tiktok-shop-scraper` | $1.80/1K Gold ($2.00 Free); full details +$1.50/1K | Products, sales, prices and stores. Full details are on by default; turn off `scrapeProductDetails` for the list price. `293` users in 30 days, `5.0/5` from 10 reviews. |
+| `lergassy/tiktok-shop-top-products-scraper` | $3.00/1K on every plan + $0.025/run | Top products with revenue and growth in 15 countries. An input that returns data is billed as at least 25 rows; product analytics rows cost $66/1K Gold ($72 Free). `964` users in 30 days, `5.0/5` from 2 reviews. |
+| `unseenuser/TikTok-Shop-Scraper` | $4.50/1K on every plan | Products, reviews, shop catalogs and creator showcases. `205` users in 30 days, `5.0/5` from 5 reviews. |
+| `pratikdani/tiktok-shop-search-scraper` | $9.00/1K Gold ($15.00 Free) + $0.008/run | Search results, up to 10 products per run. Free plans get 5 products per run and 25 in total. `327` users in 30 days, `3.4/5` from 4 reviews. |
+
+On Free, pro100chok, trakk and harshmaur charge less per list row than any of our three Actors. On Gold, pro100chok and trakk do before platform usage, and harshmaur matches Best Sellers and Seller Store and is below Products & Sellers ($2.40).
 
 > **Spend safety:** Pass `maxTotalChargeUsd` on any Actor call to hard-cap every agent prompt or scheduled cron run to the cent.
 

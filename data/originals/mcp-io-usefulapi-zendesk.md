@@ -85,7 +85,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [KnowledgeOwl](servers/knowledgeowl/) | knowledge-base | 28 | API token | [servers/knowledgeowl/](servers/knowledgeowl/) |
 | [Lambda Labs](servers/lambda-labs/) | ai-infra | 19 | API token | [servers/lambda-labs/](servers/lambda-labs/) |
 | [Laravel Forge](servers/laravel-forge/) | devops | 29 | API token | [servers/laravel-forge/](servers/laravel-forge/) |
-| [Lemon Squeezy](servers/lemonsqueezy/) | payments | 26 | API token | [servers/lemonsqueezy/](servers/lemonsqueezy/) |
+| [Lemon Squeezy](servers/lemonsqueezy/) | payments | 39 | API token | [servers/lemonsqueezy/](servers/lemonsqueezy/) |
 | [Linear](servers/linear/) | project-management | 12 | OAuth | [servers/linear/](servers/linear/) |
 | [Lob](servers/lob/) | direct-mail | 24 | API token | [servers/lob/](servers/lob/) |
 | [Loops](servers/loops/) | email | 14 | API token | [servers/loops/](servers/loops/) |
@@ -152,7 +152,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Vital](servers/vital/) | health-data | 25 | API token | [servers/vital/](servers/vital/) |
 | [WHOOP](servers/whoop/) | health-data | 14 | API token | [servers/whoop/](servers/whoop/) |
 | [YouCanBook.me](servers/youcanbookme/) | calendar | 26 | API token | [servers/youcanbookme/](servers/youcanbookme/) |
-| [Zendesk](servers/zendesk/) | support | 23 | API token | [servers/zendesk/](servers/zendesk/) |
+| [Zendesk](servers/zendesk/) | support | 36 | API token | [servers/zendesk/](servers/zendesk/) |
 | [Fillout](servers/fillout/) | forms-surveys | 13 | API token | [servers/fillout/](servers/fillout/) |
 | [Checkfront](servers/checkfront/) | calendar | 24 | API token | [servers/checkfront/](servers/checkfront/) |
 | [Breeze ChMS](servers/breeze-chms/) | membership | 28 | API token | [servers/breeze-chms/](servers/breeze-chms/) |
@@ -167,7 +167,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Depot](servers/depot/) | devops | 28 | API token | [servers/depot/](servers/depot/) |
 | [Mindbody](servers/mindbody/) | calendar | 24 | API token | [servers/mindbody/](servers/mindbody/) |
 | [Buildium](servers/buildium/) | property-management | 39 | API token | [servers/buildium/](servers/buildium/) |
-| [Housecall Pro](servers/housecall-pro/) | field-service | 44 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
+| [Housecall Pro](servers/housecall-pro/) | field-service | 60 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
 | [Hostaway](servers/hostaway/) | vacation-rental | 32 | API token | [servers/hostaway/](servers/hostaway/) |
 | [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 25 | API token | [servers/atera/](servers/atera/) |
@@ -341,7 +341,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Abstract API](servers/abstract-api/) | analytics | 18 | API token | [servers/abstract-api/](servers/abstract-api/) |
 | [Oblio](servers/oblio/) | billing | 22 | API token | [servers/oblio/](servers/oblio/) |
 | [SmartAccounts](servers/smartaccounts/) | billing | 22 | API token | [servers/smartaccounts/](servers/smartaccounts/) |
-| [Propstack](servers/propstack/) | crm | 23 | API token | [servers/propstack/](servers/propstack/) |
+| [Propstack](servers/propstack/) | crm | 27 | API token | [servers/propstack/](servers/propstack/) |
 | [Trumpia](servers/trumpia/) | communications | 26 | API token | [servers/trumpia/](servers/trumpia/) |
 | [Order Desk](servers/order-desk/) | ecommerce | 19 | API token | [servers/order-desk/](servers/order-desk/) |
 | [SimplyRETS](servers/simplyrets/) | real-estate | 14 | API token | [servers/simplyrets/](servers/simplyrets/) |

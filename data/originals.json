@@ -6734,7 +6734,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Walmart, Shopee, TikTok Shop, Shopify & WooCommerce live product & pricing MCP (x402 USDC or key).",
+"description": "Live Amazon ASIN/reviews, Walmart & Shopify catalog in <15KB MCP (-95% tokens). $0/mo, $9 PAYG.",
 "name": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
 "packages": [],
 "remotes": [
@@ -6745,8 +6745,8 @@
 }
 ],
 "repository": null,
-"title": "AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP",
-"version": "1.0.0",
+"title": "AgentAPIGate — Amazon, Walmart & Shopify Product/Reviews MCP (<15KB, $9 PAYG)",
+"version": "1.0.1",
 "website": "https://agentapigate.ai"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp&version=latest"
@@ -6757,7 +6757,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.",
+"description": "Audit backlinks, referring domains & 250M+ subdomains in <15KB MCP. $0/mo ($9 PAYG or x402 USDC).",
 "name": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
 "packages": [],
 "remotes": [
@@ -6768,8 +6768,8 @@
 }
 ],
 "repository": "https://github.com/agentapigate-dev/agentapigate-mcp",
-"title": "AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP",
-"version": "1.3.0",
+"title": "AgentAPIGate — Global Backlinks, Referring Domains & Subdomains SEO MCP ($9 PAYG)",
+"version": "1.3.1",
 "website": "https://agentapigate.ai"
 },
 "truncated": false,
@@ -7054,6 +7054,28 @@
 },
 "truncated": false,
 "url": "https://github.com/brajendrak00068/agentic-ai-video-production/blob/HEAD/README.md"
+},
+"mcp-ai-neogenio-seo-seo-geo-ai-engine": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "SEO and AI-search audits, keyword ideas and SEO articles for your own websites.",
+"name": "ai.neogenio.seo/seo-geo-ai-engine",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://seo.neogenio.ai/mcp"
+}
+],
+"repository": null,
+"title": "Neogenio SEO & GEO AI Engine",
+"version": "1.0.0",
+"website": "https://seo.neogenio.ai"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.neogenio.seo/seo-geo-ai-engine&version=latest"
 },
 "mcp-ai-nolyn-www-tiktok-instagram-youtube-creator-analytics": {
 "kind": "excerpt",
@@ -8481,7 +8503,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Find free indoor cycling workouts by duration or intensity and view interval power targets.",
+"description": "Find free indoor cycling workouts. Sign in to view your calendar, plan rides and review performance.",
 "name": "club.tailwind/workouts",
 "packages": [],
 "remotes": [
@@ -8493,7 +8515,7 @@
 ],
 "repository": null,
 "title": "tailwind.club",
-"version": "1.0.0",
+"version": "1.1.0",
 "website": "https://tailwind.club/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=club.tailwind/workouts&version=latest"
@@ -8526,7 +8548,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Find Framer templates, export sites to code or open the Framer to Framer beta.",
+"description": "Rebuild a published Framer site as an editable Framer project, or export it to code you own.",
 "name": "co.deframer/deframer",
 "packages": [],
 "remotes": [
@@ -8538,7 +8560,7 @@
 ],
 "repository": "https://github.com/Designify101/deframer-claude-plugin",
 "title": "Deframer",
-"version": "1.1.0",
+"version": "1.2.0",
 "website": "https://deframer.co/docs"
 },
 "truncated": false,
@@ -10529,6 +10551,30 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.hubtoolify/icons&version=latest"
 },
+"mcp-com-iconixto-icons": {
+"file": "data/originals/mcp-com-iconixto-icons.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Search the Iconixto icon library and get SVG or React code: UI, African culture and glass icons.",
+"name": "com.iconixto/icons",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.iconixto.com/mcp"
+}
+],
+"repository": "https://github.com/Iconixto/iconixto-mcp",
+"title": "Iconixto Icons",
+"version": "1.0.0",
+"website": "https://www.iconixto.com/docs#ai"
+},
+"truncated": false,
+"url": "https://github.com/Iconixto/iconixto-mcp/blob/HEAD/README.md"
+},
 "mcp-com-iconoro-icons": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -11690,7 +11736,7 @@
 ],
 "repository": null,
 "title": "notacompany MCP",
-"version": "20.3.0",
+"version": "20.7.0",
 "website": "https://www.notacompany.com/mcp"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
@@ -12301,7 +12347,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Search line icons by meaning or by what they look like, and get them as SVG at any size and weight.",
+"description": "Search line icons by meaning or by how they look, and get SVGs at any size and stroke width.",
 "name": "com.standardicon/icons",
 "packages": [
 {
@@ -12309,13 +12355,13 @@
 "id": "@standardicon/mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.3.0-alpha.4"
+"version": "0.4.0-alpha.1"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/Standard-Icon/standardicon",
 "title": "The Standard Icon Set",
-"version": "0.3.0-alpha.4",
+"version": "0.4.0-alpha.1",
 "website": "https://standardicon.com"
 },
 "truncated": false,
@@ -12557,7 +12603,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Read-only audit of any local service business, Open Service Profile conformance first.",
+"description": "Checks how any local service business shows up online: website, Google, and AI.",
 "name": "com.theservicemarketingguys/audit",
 "packages": [],
 "remotes": [
@@ -12569,11 +12615,33 @@
 ],
 "repository": "https://github.com/buildmodus/open-service-profile",
 "title": "The Service Marketing Guys Audit",
-"version": "0.1.0",
+"version": "0.2.0",
 "website": "https://www.theservicemarketingguys.com/standards/open-service-profile/v0.1"
 },
 "truncated": false,
 "url": "https://github.com/buildmodus/open-service-profile/blob/HEAD/README.md"
+},
+"mcp-com-theshopmarketingguys-audit": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Auto and boat repair shops: checks website, Google Maps rank for makes and repairs, and AI answers.",
+"name": "com.theshopmarketingguys/audit",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://www.theshopmarketingguys.com/api/audit-mcp"
+}
+],
+"repository": null,
+"title": "The Shop Marketing Guys Audit",
+"version": "0.1.0",
+"website": "https://www.theshopmarketingguys.com/ask-your-ai"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.theshopmarketingguys/audit&version=latest"
 },
 "mcp-com-tidybutton-campaign-calendar": {
 "kind": "excerpt",
@@ -20343,7 +20411,7 @@
 ],
 "repository": "https://github.com/m190/usefulapi-mcp",
 "title": "Zendesk MCP by usefulapi",
-"version": "1.42.0",
+"version": "1.43.0",
 "website": "https://usefulapi.io/zendesk/"
 },
 "truncated": true,
@@ -20886,6 +20954,20 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-airflib-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-alphenex-com-lab-magnetic-button": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-anishshobithps-com": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -20900,7 +20982,21 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-anvolworks-com-kits": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-approvals-ui-vercel-app": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-arbokui-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21297,6 +21393,15 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/bitjaru/styleseed/blob/main/README.md"
+},
+"uihub-aw-github-com-borybro-relay-blocks-free": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {
+"repo_license": "NOASSERTION"
+},
+"url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-github-com-bradgroux-veritas-kanban": {
 "file": "data/originals/uihub-aw-github-com-bradgroux-veritas-kanban.md",
@@ -21953,6 +22058,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-jiggicons-com-docs-shadcn": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-jiguang132-com-systems-jguang-ui": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22184,6 +22296,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-patine-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-payload-components-xyz": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22374,6 +22493,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-snugui-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-sphpnp-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -28114,6 +28240,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-gh-anaarsonist-ruido": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-gh-andreabuttarelli-feega": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -28187,6 +28320,13 @@
 "url": "https://github.com/Caho1/open-claude-ui/blob/main/README.md"
 },
 "uihub-gh-ckryptickunal-opendesigner": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-gh-codercouple-fulloop-ai-agent": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -38278,6 +38418,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-w2vz8gw-sheep-grazing-scene-editor": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-w30qrzs-apple-liquid-glass-app-icons": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

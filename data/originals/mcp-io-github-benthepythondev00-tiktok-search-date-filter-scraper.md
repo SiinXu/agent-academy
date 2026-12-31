@@ -61,7 +61,7 @@ https://mcp.apify.com/?tools=benthepythondev/public-holidays-scraper
 
 ### Social Media Data
 
-Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts. Live Apify Store prices per saved result (Free plan, Gold+ in brackets); every call charges a $0.00005 run start.
+Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts. Live Apify Store prices per saved result (Free plan, Gold+ in brackets); every call charges a $0.00005 run start on Free (from $0.00004 on Gold+).
 
 ```
 https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepythondev/instagram-posts-scraper,benthepythondev/instagram-comments-scraper,benthepythondev/tiktok-profile-videos-scraper,benthepythondev/tiktok-comments-scraper,benthepythondev/youtube-transcript-scraper,benthepythondev/youtube-comments-scraper,benthepythondev/threads-user-posts-scraper
@@ -74,9 +74,10 @@ https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepyt
 - [TikTok Comments Scraper - Replies, Likes, No Login](https://apify.com/benthepythondev/tiktok-comments-scraper) — $0.00025 per result ($0.0002 Gold+)
 - [YouTube Transcript Scraper - Text, SRT & VTT](https://apify.com/benthepythondev/youtube-transcript-scraper) — $0.003 per result ($0.0024 Gold+)
 - [YouTube Comments Scraper — Replies, Shorts & Live](https://apify.com/benthepythondev/youtube-comments-scraper) — $0.001 per comment ($0.00085 Gold+)
-- [Threads User Posts Scraper - Full Post History](https://apify.com/benthepythondev/threads-user-posts-scraper) — $0.003 per post ($0.00255 Gold+)
+- [Threads Scraper: User Posts, Replies & Profile, No Login](https://apify.com/benthepythondev/threads-user-posts-scraper) — $0.003 per post ($0.00255 Gold+)
 
-### Local Business Leads
+Hosted tools: `benthepythondev--instagram-profile-scraper`, `benthepythondev--instagram-posts-scraper`, `benthepythondev--instagram-comments-scraper`, `benthepythondev--tiktok-profile-videos-scraper`, `benthepythondev--tiktok-comments-scraper`, `benthepythondev--youtube-transcript-scraper`, `benthepythondev--youtube-comments-scraper` and `benthepythondev--threads-user-posts-scraper`, plus four Apify run helpers (`get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`).
+
 
 Google Maps places with emails, phones and the tech stack of their websites.
 
@@ -1016,4 +1017,4 @@ https://mcp.apify.com/?tools=benthepythondev/remote-jobs-intelligence
 
 - [💼 RemoteOK Jobs Scraper - Remote Roles with Salaries](https://apify.com/benthepythondev/remote-jobs-intelligence)
 
-Reads the public RemoteOK JSON API (`https://remoteok.com/api`) once per run and saves up to RemoteOK's newest 100 jobs as JSON: `id`, `slug`, `position`, `company`, `company_logo`, `location`, `tags`, `description` (first 1000 characters), `salary_min`, `salary_max`, `date`, `url` and `apply_url`. No login, cookie or API key. Filters: `tags` matches RemoteOK's own tags such as `devops`, `programming`, `marketing` or `product`, `company` and `location` are partial matches, and `maxResults` is 1 to 500 (default 100); the feed holds about 100 jobs, so a run returns at most that many. A default run on 2026-12-27 returned 100 rows and a live MCP call with `maxResults: 3` returned 3 rows with 13 fields in 2.968 s (run `utujrdaFnmBuNvZep`). From $4.00 per 1,000 results on Gold ($5.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 or less per run). Rows link back to the RemoteOK job page and name Remote OK as the sour
+Reads the public RemoteOK JSON API (`https://remoteok.com/api`) once per run and saves up to RemoteOK's newest 100 jobs as JSON: `id`, `slug`, `position`, `company`, `company_logo`, `location`, `tags`, `description` (first 1000 characters), `salary_min`, `salary_max`, `date`, `url` and `apply_url`. No login, cookie or API key. Filters: `tags` matches RemoteOK's own tags such as `devops`, `programming`, `marketing` or `product`, `company` and `loc
