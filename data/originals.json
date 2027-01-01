@@ -8375,6 +8375,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ca.onlure/influencer-marketing&version=latest"
 },
+"mcp-ca-payhr-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Email marketing for small Canadian businesses. AI prepares, a person sends.",
+"name": "ca.payhr/marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.payhr.ca/marketing"
+}
+],
+"repository": null,
+"title": "PayHr Marketing",
+"version": "1.0.0",
+"website": "https://payhr.ca/marketing/docs/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=ca.payhr/marketing&version=latest"
+},
 "mcp-cc-ssave-tiktok-instagram-downloader": {
 "file": "data/originals/mcp-cc-ssave-tiktok-instagram-downloader.md",
 "kind": "full",
@@ -8587,6 +8609,30 @@
 "website": "https://www.genseo.co"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.genseo/genseo&version=latest"
+},
+"mcp-co-lumman-seo": {
+"file": "data/originals/mcp-co-lumman-seo.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "SEO and AI visibility for all your sites: Google, Bing, ChatGPT, Claude, Perplexity, Brave, Parallel",
+"name": "co.lumman/seo",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://seo.lumman.co/mcp"
+}
+],
+"repository": "https://github.com/lumman-lab/multi-seo",
+"title": "Multi SEO",
+"version": "1.0.0",
+"website": "https://lumman.co/mcp/multi-seo"
+},
+"truncated": false,
+"url": "https://github.com/lumman-lab/multi-seo/blob/HEAD/README.md"
 },
 "mcp-com-12fonts-fonts": {
 "kind": "excerpt",
@@ -9539,7 +9585,7 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Remote MCP server for SEO, web scraping, Etsy research and web data tools. Free plan, no card.",
+"description": "MCP server for SEO, web scraping, Etsy research and web data. Start free: add a card, no charge.",
 "name": "com.datafluxor/seo",
 "packages": [],
 "remotes": [
@@ -9553,7 +9599,7 @@
 ],
 "repository": null,
 "title": "DataFluxor",
-"version": "1.0.1",
+"version": "1.0.2",
 "website": "https://datafluxor.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.datafluxor/seo&version=latest"
@@ -11583,45 +11629,6 @@
 "website": "https://mcpsearchconsole.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mcpsearchconsole/gsc-seo-analytics&version=latest"
-},
-"mcp-com-metricspot-seo-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Six tools for SEO and AI-readability audits. 91 checks, 11 score modules.",
-"name": "com.metricspot/seo-mcp",
-"packages": [
-{
-"env": [
-{
-"description": "Your MetricSpot API key (ms_live_...) from app.metricspot.com/settings/api-keys. Required for 5 of the 6 tools; omit to use only run_audit_anonymous (1 audit per IP per 24 hours, no auth).",
-"name": "MCP_API_KEY",
-"required": null,
-"secret": true
-}
-],
-"id": "@metricspot/mcp-server",
-"transport": "stdio",
-"type": "npm",
-"version": "0.1.1"
-}
-],
-"remotes": [
-{
-"headers": [
-"Authorization"
-],
-"type": "streamable-http",
-"url": "https://mcp.metricspot.com/mcp"
-}
-],
-"repository": "https://github.com/MetricSpot/mcp-server",
-"title": null,
-"version": "0.1.1",
-"website": "https://metricspot.com/features/seo-mcp/"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.metricspot/seo-mcp&version=latest"
 },
 "mcp-com-moltlinestudio-shopify": {
 "file": "data/originals/mcp-com-moltlinestudio-shopify.md",
@@ -17963,13 +17970,13 @@
 "id": "@mindstone/mcp-server-zendesk",
 "transport": "stdio",
 "type": "npm",
-"version": "0.4.2"
+"version": "0.4.3"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mindstone/mcp-servers",
 "title": "Zendesk",
-"version": "0.4.2",
+"version": "0.4.3",
 "website": null
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.mindstone/mcp-server-zendesk&version=latest"
@@ -20411,7 +20418,7 @@
 ],
 "repository": "https://github.com/m190/usefulapi-mcp",
 "title": "Zendesk MCP by usefulapi",
-"version": "1.43.0",
+"version": "1.43.1",
 "website": "https://usefulapi.io/zendesk/"
 },
 "truncated": true,

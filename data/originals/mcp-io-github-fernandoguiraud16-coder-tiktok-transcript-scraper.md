@@ -41,13 +41,33 @@ Also in the family (same engine as Audio & Video Transcription, so the `audio-tr
 | [Video to Text Transcriber](https://apify.com/fguiraud/video-to-text-transcriber) | TikTok, Instagram, X, Facebook and MP4 links to transcripts and readable subtitles, per minute |
 | [SRT Subtitle Generator](https://apify.com/fguiraud/srt-subtitle-generator) | Broadcast-formatted SRT/VTT subtitles (42 characters, 2 lines) |
 
+## More Actors
+
+| Actor | What it does |
+|---|---|
+| [Google Autocomplete & Keyword Research](https://apify.com/fguiraud/google-keyword-research) | Keyword ideas from Autocomplete, People also ask and related searches, for any country and language ($0.0006 per idea) |
+| [PDF Text Extractor](https://apify.com/fguiraud/pdf-text-extractor) | Text per page and metadata from PDFs, with OCR for scans ($0.003 per document) |
+| [YouTube Comments Scraper](https://apify.com/fguiraud/youtube-comments-scraper) | Comments and replies of videos, Shorts, channels, playlists or searches, with likes, dates and creator hearts. Only-new-comments mode for monitoring. ($0.0004 per comment) |
+| [Cohere Transcribe 2 Nano](https://apify.com/fguiraud/cohere-transcribe) | Audio and video links to text with the open Cohere Transcribe 2 Nano model in 14 languages, with SRT, VTT and word timestamps. ($0.005 per minute) |
+| [Google AI Overview Tracker](https://apify.com/fguiraud/ai-overview-brand-tracker) | For each keyword: whether Google shows an AI Overview, its text, the sources it cites and the brands it mentions. Reports changes between runs. ($0.015 per keyword) |
+| [Website to Markdown Crawler](https://apify.com/fguiraud/website-to-markdown-crawler) | A site or docs section as clean Markdown, page by page, without menus, footers or cookie banners, with token counts and RAG chunks. ($0.002 per page) |
+| [US Business Entity Search & New LLC Leads](https://apify.com/fguiraud/us-business-entity-search) | Companies by name, or newly formed LLCs and corporations, from official open data of New York, Texas, Colorado, Connecticut, Oregon and Pennsylvania. ($0.001 per entity) |
+| [Career Site Jobs Scraper](https://apify.com/fguiraud/career-site-jobs-scraper) | Every open job of a company from its own careers page: Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Personio and Breezy HR. ($0.001 per job) |
+| [Himalayas Remote Jobs Scraper](https://apify.com/fguiraud/himalayas-jobs-scraper) | Remote jobs with salary ranges as numbers, seniority, accepted countries and time zones, and the full description. ($0.0008 per job) |
+| [Built In Jobs Scraper](https://apify.com/fguiraud/builtin-jobs-scraper) | Tech and startup jobs with salary range, level, work mode, skills and industries, plus the full description. ($0.001 per job) |
+| [Cutshort Jobs Scraper](https://apify.com/fguiraud/cutshort-jobs-scraper) | Tech jobs in India with skills, salary range, experience, remote policy and company details. ($0.001 per job) |
+| [Instahyre Jobs Scraper](https://apify.com/fguiraud/instahyre-jobs-scraper) | Unavailable since January 2027: Instahyre closed its public job search. It read tech jobs in India. ($0.0008 per job) |
+| [App Store Reviews Scraper](https://apify.com/fguiraud/app-store-reviews-scraper) | Reviews and star ratings of any iPhone or iPad app in any country, with app details. Filter by stars, date, keyword or version. ($0.0001 per review) |
+| [Google Play Reviews Scraper](https://apify.com/fguiraud/google-play-reviews-scraper) | Reviews and star ratings of any Android app in any language, with developer replies and app details. ($0.0001 per review) |
+| [TikTok Shop Sales Tracker](https://apify.com/fguiraud/tiktok-shop-sales-tracker) | Units sold, price, discount and rating of the products shown on US category pages. Tracking a product by its link is unavailable since December 2026. ($0.002 per product) |
+
 ## Windows app
 
 [Offline Transcriber](https://fernandoguiraud16-coder.github.io/data-tools/offline-transcriber/) ([Microsoft Store](https://apps.microsoft.com/detail/9p2v15vtj7ws)): audio and video to text on your own PC with Whisper, nothing uploaded. Free, with a one-time Pro upgrade.
 
 ## For AI agents
 
-- **MCP:** every tool is listed in the [official MCP registry](https://registry.modelcontextprotocol.io) as `io.github.fernandoguiraud16-coder/<tool>` and served at `https://mcp.apify.com/?tools=fguiraud/<tool>`. See [`examples/mcp-agents`](examples/mcp-agents/).
+- **MCP:** every tool is served at `https://mcp.apify.com/?tools=fguiraud/<tool>`, and the ones in [`mcp/`](mcp/) are in the [official MCP registry](https://registry.modelcontextprotocol.io) as `io.github.fernandoguiraud16-coder/<tool>`. See [`examples/mcp-agents`](examples/mcp-agents/).
 - **Claude Code plugin:** `/plugin install data-tools --marketplace fernandoguiraud16-coder/data-tools` adds the 6 skills and the Apify MCP server with 14 tools; Claude Code asks for your Apify API token once (runs are billed to your Apify account at each tool's pay-per-use price).
 - **Agent skills:** `npx skills add fernandoguiraud16-coder/data-tools` installs [6 skills](skills/) for Claude Code, Codex, Cursor and other coding agents.
 - **[llms.txt](llms.txt):** a short index of all tools for LLMs.

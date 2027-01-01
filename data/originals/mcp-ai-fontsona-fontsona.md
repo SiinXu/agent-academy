@@ -54,6 +54,40 @@ If you have no fonts of your own yet, start from one of the [123 ready-made sets
 
 The last two write to your Fontsona account. The others only read.
 
+## Questions people ask
+
+### Is there an MCP server that gives Claude and ChatGPT my own licensed fonts?
+
+This one does. Upload the fonts you hold a licence for, or register a font by name where its licence forbids uploading. Your AI tool then gets the CSS and, where a font may be embedded, links to its files that work for 24 hours. Two others bring brand fonts to Claude: Monotype's Enterprise connector, for companies with a Monotype Fonts library, and Canva's, for designs made inside Canva. We [compared ten font MCP servers](https://fontsona.ai/guides/font-mcp-servers-compared/).
+
+### Which MCP server suggests font pairings?
+
+Say what the page is for. If you have no preset yet, `resolve` picks one of 123 ready-made sets: fonts and weights for headings, body text, captions and code that go together. To find a partner for one Latin font, the [Font Pairing Stylist](https://fontsona.ai/tools/font-pairing/) on our site offers eight, with its reasons. In Figma, [our plugin](https://fontsona.ai/docs/#figma) writes a set into the file as text styles and variables.
+
+### Which MCP servers do I need for front-end design?
+
+Fontsona covers the type and nothing else. It goes beside a server for the design file, such as Figma's, one for components, such as shadcn/ui's, and one for the browser, such as Playwright's. If you only use Google Fonts and want quick picks, a small Google Fonts server is enough.
+
+### Can I use my own font in a Claude artifact?
+
+Yes, if the font is inside the artifact. A link to a font on your own website or on Adobe Fonts is blocked there and shows no error: we tested both on 25 December 2026. With this server, the CSS Claude gets can carry a small cut of your font, with only the letters the page shows. See [custom fonts in Claude](https://fontsona.ai/guides/custom-fonts-in-claude/) and [in ChatGPT](https://fontsona.ai/guides/custom-fonts-in-chatgpt/).
+
+### How do I keep our brand fonts the same in Claude Code, Codex and other coding agents?
+
+Connect each of them to the same account. "Use preset 2" then means the same fonts in all of them. Without a server, put the WOFF2 files in the project, load them in one stylesheet, and name that stylesheet in `CLAUDE.md` or `AGENTS.md`. We tried five ways to place a font file, and one of them lost the font although the build succeeded: [brand fonts in coding agents](https://fontsona.ai/guides/brand-fonts-coding-agents/).
+
+### Why do pages made with AI look the same?
+
+With no font named, the tool picks one out of habit. Inter was on 37 of the 103 pages [we counted in November 2026](https://fontsona.ai/guides/ai-default-fonts/). The pages' fonts, the prompts and the scripts are in [a repository of their own](https://github.com/ChiZhangcn/ai-default-fonts). The design skills that say "avoid Inter" mostly name the same eight other fonts. Here are [19 that are close to Inter and in neither group](https://fontsona.ai/guides/font-instead-of-inter/).
+
+### Why do Russian headings or Japanese text come out in another font?
+
+Of the 37 Latin fonts that AI-made pages and design skills name most, 24 have no Russian letters, so the browser takes those from the next font in the list. Japanese text takes Chinese shapes when a Chinese font is named first. `resolve` names a font for each language of the page. More on [Russian headings](https://fontsona.ai/guides/russian-headings-fallback/) and on [one character drawn five ways](https://fontsona.ai/guides/han-unification/).
+
+### How do I find missing characters, faux bold or a font that may not be embedded?
+
+`check` says whether a font has every character and weight a text needs, and `resolve` warns about the same and about fonts that may not be embedded. For a page that is already made, [three tests](https://fontsona.ai/guides/ai-font-looks-wrong/) tell a font that never loaded, a faked bold and a missing character apart. Chrome's list of rendered fonts doesn't: in the last two cases it names the font you asked for.
+
 ## What is sent, and what it costs
 
 - **Sent**: what each call needs, such as the kind of page, the words to check or a font's name. The text you have checked and the words of a search are not kept. Each call is listed on your Activity page with a one-line summary. The [Privacy Policy](https://fontsona.ai/privacy/) has the details.
@@ -73,7 +107,8 @@ To end its access as well, disconnect it on the Connect page of your account.
 ## More
 
 - [Docs](https://fontsona.ai/docs/)
-- [Custom fonts in Claude](https://fontsona.ai/guides/custom-fonts-in-claude/)
-- [Font MCP servers compared](https://fontsona.ai/guides/font-mcp-servers-compared/)
+- [Type Guides](https://fontsona.ai/guides/): choosing, pairing and licensing fonts, most of them with our own measurements
+- [AI default fonts](https://github.com/ChiZhangcn/ai-default-fonts): which fonts ChatGPT, Gemini and Claude put on a web page when none is named, as data
+- [Font Tools](https://fontsona.ai/tools/): [name the font in a picture](https://fontsona.ai/tools/identify-font/) or [on a website](https://fontsona.ai/tools/website-font-finder/), [find a free font close to a paid one](https://fontsona.ai/tools/similar-fonts/), [examine one font before you use it](https://fontsona.ai/tools/font-checkup/)
 
 Questions and faults: open an issue here or write to hello@fontsona.ai. The files in this repository are under the MIT licence; the Fontsona service itself is not open source.

@@ -1,5 +1,7 @@
 # ST Skills — 84 навыков одной командой
 
+[![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
+
 > 84 готовых рабочих сценария для агента: отчёт, аудит, расчёт — одной командой, без ключей и без сети.
 
 

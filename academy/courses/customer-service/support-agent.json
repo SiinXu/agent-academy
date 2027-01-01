@@ -2,7 +2,7 @@
  "id": "customer-service/support-agent",
  "industry": "customer-service",
  "role": "support-agent",
- "updated_at": "2026-12-31T17:54:56Z",
+ "updated_at": "2027-01-01T02:48:39Z",
  "goal": "Learn to triage, answer and escalate customer requests with written policies, a help-desk MCP if allowed, and a self-check before sending.",
  "permissions": "Read-only by default. Help-desk MCP servers (Zendesk, Freshdesk, Intercom, ...) need API keys and can send replies; ask the owner first.",
  "checklist": [
@@ -1318,7 +1318,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44311,
+      "repo_stars": 44319,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -1683,7 +1683,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 150159,
+      "repo_stars": 150178,
       "repo_pushed_at": "2026-12-31"
      },
      "course_step": "4-do-it",
@@ -1728,8 +1728,8 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 31713,
-      "repo_pushed_at": "2026-12-31"
+      "repo_stars": 31720,
+      "repo_pushed_at": "2027-01-01"
      },
      "course_step": "4-do-it",
      "status": "active",
@@ -2296,7 +2296,7 @@
      },
      "metrics": {
       "repo_stars": 16,
-      "repo_pushed_at": "2026-12-30",
+      "repo_pushed_at": "2027-01-01",
       "registry_updated_at": "2026-12-27"
      },
      "course_step": "4-do-it",
@@ -2366,13 +2366,13 @@
          "id": "@mindstone/mcp-server-zendesk",
          "transport": "stdio",
          "type": "npm",
-         "version": "0.4.2"
+         "version": "0.4.3"
         }
        ],
        "remotes": [],
        "repository": "https://github.com/mindstone/mcp-servers",
        "title": "Zendesk",
-       "version": "0.4.2",
+       "version": "0.4.3",
        "website": null
       }
      },
@@ -2391,13 +2391,13 @@
      },
      "metrics": {
       "repo_stars": 15,
-      "repo_pushed_at": "2026-12-31",
-      "registry_updated_at": "2026-12-09"
+      "repo_pushed_at": "2027-01-01",
+      "registry_updated_at": "2026-12-31"
      },
      "course_step": "4-do-it",
      "status": "active",
      "first_seen": "2026-10-22T00:43:10Z",
-     "updated_at": "2026-12-22T03:22:15Z",
+     "updated_at": "2027-01-01T02:48:39Z",
      "checked_at": "2026-12-29T04:14:34Z",
      "http_status": {
       "source": 200

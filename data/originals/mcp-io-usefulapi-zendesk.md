@@ -118,7 +118,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Particle Health](servers/particlehealth/) | health-data | 15 | API token | [servers/particlehealth/](servers/particlehealth/) |
 | [People Data Labs](servers/peopledatalabs/) | data-enrichment | 13 | API token | [servers/peopledatalabs/](servers/peopledatalabs/) |
 | [Persona](servers/persona/) | fraud-detection | 18 | API token | [servers/persona/](servers/persona/) |
-| [Pipedrive](servers/pipedrive/) | crm | 23 | API token | [servers/pipedrive/](servers/pipedrive/) |
+| [Pipedrive](servers/pipedrive/) | crm | 47 | API token | [servers/pipedrive/](servers/pipedrive/) |
 | [Plausible](servers/plausible-analytics/) | analytics | 12 | API token | [servers/plausible-analytics/](servers/plausible-analytics/) |
 | [Polar](servers/polar-sh/) | billing | 30 | API token | [servers/polar-sh/](servers/polar-sh/) |
 | [Portkey](servers/portkey/) | ai-infra | 20 | API token | [servers/portkey/](servers/portkey/) |
@@ -169,7 +169,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [Buildium](servers/buildium/) | property-management | 39 | API token | [servers/buildium/](servers/buildium/) |
 | [Housecall Pro](servers/housecall-pro/) | field-service | 60 | API token | [servers/housecall-pro/](servers/housecall-pro/) |
 | [Hostaway](servers/hostaway/) | vacation-rental | 32 | API token | [servers/hostaway/](servers/hostaway/) |
-| [Invoice Ninja](servers/invoice-ninja/) | billing | 28 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
+| [Invoice Ninja](servers/invoice-ninja/) | billing | 42 | API token | [servers/invoice-ninja/](servers/invoice-ninja/) |
 | [Atera](servers/atera/) | support | 25 | API token | [servers/atera/](servers/atera/) |
 | [Beds24](servers/beds24/) | vacation-rental | 26 | API token | [servers/beds24/](servers/beds24/) |
 | [Booqable](servers/booqable/) | ecommerce | 31 | API token | [servers/booqable/](servers/booqable/) |
@@ -539,7 +539,7 @@ from Claude, Cursor, or any MCP client. No local install, no key-juggling: autho
 | [ReciPal](servers/recipal/) | food-beverage | 34 | OAuth | [servers/recipal/](servers/recipal/) |
 | [Aryeo](servers/aryeo/) | real-estate | 28 | OAuth | [servers/aryeo/](servers/aryeo/) |
 | [Jisr](servers/jisr/) | hr | 20 | OAuth | [servers/jisr/](servers/jisr/) |
-| [Feegow](servers/feegow/) | healthcare | 30 | OAuth | [servers/feegow/](servers/feegow/) |
+| [Feegow](servers/feegow/) | healthcare | 44 | OAuth | [servers/feegow/](servers/feegow/) |
 | [Stamped](servers/stamped/) | ecommerce | 15 | OAuth | [servers/stamped/](servers/stamped/) |
 | [Channable](servers/channable/) | ecommerce | 17 | OAuth | [servers/channable/](servers/channable/) |
 | [DecoNetwork](servers/deconetwork/) | ecommerce | 9 | OAuth | [servers/deconetwork/](servers/deconetwork/) |
