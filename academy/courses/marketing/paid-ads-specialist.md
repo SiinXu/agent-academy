@@ -2,7 +2,7 @@
 name: marketing-paid-ads-specialist
 description: Agent Academy course for Paid ads (Marketing). Five ordered steps of real, source-linked resources.
 version: 2027-01-01
-updated_at: 2027-01-01T02:48:39Z
+updated_at: 2027-01-01T18:13:10Z
 source: https://academy.incidental.site/courses/marketing/paid-ads-specialist/
 ---
 
@@ -280,17 +280,17 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: remote (streamable-http): https://mcp.1social.dev/mcp/tiktok
   needs_credentials: true, writes_external: true
+- [mcp] TikTok Profile Scraper (Apify) for creator metrics and top videos. TikTok videos, plays, likes, saves and followers. $0.20/1k videos or $0.50/1k profile rows.
+  source: https://github.com/datadmon/apify-data-actors-examples
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-io-github-datadmon-tiktok-profile-scraper.md
+  license: MIT
+  install: remote (streamable-http): https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper
+  needs_credentials: true, writes_external: false
 - [mcp] AdsMCP TikTok Ads. 245 TikTok Ads tools. All plans include 121 read-only tools. Pro and Agency add 124 opt-in writes.
   source: https://adsmcp.com
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://adsmcp.com/mcp
   needs_credentials: true, writes_external: true
-- [mcp] Campaign Pack. Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.
-  source: https://github.com/campaignpack/campaignpack-mcp
-  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-campaignpack-campaignpack.md
-  license: MIT
-  install: remote (streamable-http): https://tools.campaignpack.ai/mcp
-  needs_credentials: true, writes_external: false
 
 ## Step 5: Self-check
 

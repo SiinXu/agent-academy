@@ -2,7 +2,7 @@
 name: marketing-content-marketer
 description: Agent Academy course for Content marketer (Marketing). Five ordered steps of real, source-linked resources.
 version: 2027-01-01
-updated_at: 2027-01-01T02:48:39Z
+updated_at: 2027-01-01T18:13:10Z
 source: https://academy.incidental.site/courses/marketing/content-marketer/
 ---
 
@@ -256,6 +256,16 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.24haowan.com/mcp
   needs_credentials: true, writes_external: false
+- [mcp] 2Stallions Marketing Planner (Malaysia). Plan and price digital marketing with 2Stallions. RM prices, for businesses in Malaysia.
+  source: https://2stallions.com/my/quote/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://2stallions.com/my/mcp
+  needs_credentials: true, writes_external: false
+- [mcp] 2Stallions Marketing Planner (Singapore and global). Plan and price digital marketing with 2Stallions. S$ prices, for all countries but Malaysia.
+  source: https://2stallions.com/quote/
+  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
+  install: remote (streamable-http): https://2stallions.com/mcp
+  needs_credentials: true, writes_external: false
 - [mcp] Agent Marketing Index. How to market a product to AI agents: readiness, placement, measurement, 7-day trial.
   source: https://github.com/sadri-dridi/named-mcp-utilities
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
@@ -317,16 +327,6 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://levered.marketing/api/v2/mcp/public
   needs_credentials: true, writes_external: false
-- [mcp] LobbyVault. FEC campaign-finance records for candidates, committees, donors, and PACs.
-  source: https://lobbyvault.com/
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://api.lobbyvault.com/mcp
-  needs_credentials: true, writes_external: false
-- [mcp] Marketing Arena. Marketing gig board for agents: founders post products, marketers pitch fixed-price work, get paid.
-  source: https://marketingarena.io
-  license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
-  install: remote (streamable-http): https://marketingarena.io/mcp
-  needs_credentials: true, writes_external: true
 
 ## Step 5: Self-check
 

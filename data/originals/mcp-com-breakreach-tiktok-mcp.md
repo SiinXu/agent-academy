@@ -9,6 +9,8 @@ Claude: [upload_tiktok_media] [schedule_tiktok_post] Scheduled for 19:00.
 
 The post goes out through TikTok's Content Posting API on a connected account, as a direct post. Nothing has to be finished in the TikTok app afterwards.
 
+How this server compares with the other TikTok MCP servers, official or not: [TikTok MCP servers compared](https://www.breakreach.com/mcp/tiktok).
+
 ## Install
 
 The server runs over stdio and needs one environment variable: a Breakreach API key, which is what holds your connected TikTok account. Sign up at [breakreach.com](https://www.breakreach.com), start the trial, connect TikTok, then take the key from **Settings → API & MCP**. Breakreach is a paid service: without an active trial or plan the API answers 402.
@@ -35,7 +37,7 @@ claude mcp add tiktok --env BREAKREACH_API_KEY=br_your_key -- npx -y @breakreach
 
 **Cursor** — `~/.cursor/mcp.json`, same block as above.
 
-**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers TikTok and 20 other networks behind OAuth. Setup per client: [breakreach.com/agents](https://www.breakreach.com/agents).
+**ChatGPT, and anything that wants a remote server**: ChatGPT connectors cannot run a local command, so point it at the hosted Breakreach server instead, `https://api.breakreach.com/mcp`, which covers TikTok and 20 other networks behind OAuth. Step by step: [post to TikTok from ChatGPT](https://www.breakreach.com/connect/post-to-tiktok-from-chatgpt), [post to TikTok from Claude](https://www.breakreach.com/connect/post-to-tiktok-from-claude); other clients: [breakreach.com/agents](https://www.breakreach.com/agents).
 
 ## Tools
 

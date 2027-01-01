@@ -8683,6 +8683,50 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.24haowan/marketing&version=latest"
 },
+"mcp-com-2stallions-marketing-planner-malaysia": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Plan and price digital marketing with 2Stallions. RM prices, for businesses in Malaysia.",
+"name": "com.2stallions/marketing-planner-malaysia",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://2stallions.com/my/mcp"
+}
+],
+"repository": null,
+"title": "2Stallions Marketing Planner (Malaysia)",
+"version": "1.0.0",
+"website": "https://2stallions.com/my/quote/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.2stallions/marketing-planner-malaysia&version=latest"
+},
+"mcp-com-2stallions-marketing-planner-singapore": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Plan and price digital marketing with 2Stallions. S$ prices, for all countries but Malaysia.",
+"name": "com.2stallions/marketing-planner-singapore",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://2stallions.com/mcp"
+}
+],
+"repository": null,
+"title": "2Stallions Marketing Planner (Singapore and global)",
+"version": "1.0.0",
+"website": "https://2stallions.com/quote/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.2stallions/marketing-planner-singapore&version=latest"
+},
 "mcp-com-a11ypatch-scan-shopify-store-intel": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -15753,6 +15797,32 @@
 "truncated": false,
 "url": "https://github.com/dannykeane/figmanage/blob/HEAD/README.md"
 },
+"mcp-io-github-datadmon-tiktok-profile-scraper": {
+"file": "data/originals/mcp-io-github-datadmon-tiktok-profile-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok videos, plays, likes, saves and followers. $0.20/1k videos or $0.50/1k profile rows.",
+"name": "io.github.datadmon/tiktok-profile-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=data_daemon/tiktok-profile-scraper"
+}
+],
+"repository": "https://github.com/datadmon/apify-data-actors-examples",
+"title": "TikTok Profile Scraper (Apify) for creator metrics and top videos",
+"version": "1.0.0",
+"website": "https://apify.com/data_daemon/tiktok-profile-scraper"
+},
+"truncated": false,
+"url": "https://github.com/datadmon/apify-data-actors-examples/blob/HEAD/README.md"
+},
 "mcp-io-github-davidmosiah-tiktok-agent-publisher": {
 "file": "data/originals/mcp-io-github-davidmosiah-tiktok-agent-publisher.md",
 "kind": "full",
@@ -17995,13 +18065,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.9.3"
+"version": "0.10.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.9.3",
+"version": "0.10.0",
 "website": null
 },
 "truncated": false,
@@ -18163,16 +18233,16 @@
 "packages": [
 {
 "env": [],
-"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.46/figmamcp-0.1.46-darwin.mcpb",
+"id": "https://github.com/MrCoder/figmamcp-releases/releases/download/v0.1.47/figmamcp-0.1.47-darwin.mcpb",
 "transport": "stdio",
 "type": "mcpb",
-"version": "0.1.46"
+"version": "0.1.47"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/MrCoder/figmamcp-releases",
 "title": "FigmaMCP",
-"version": "0.1.46",
+"version": "0.1.47",
 "website": "https://figmamcp.dev"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MrCoder/figmamcp&version=latest"
@@ -18609,6 +18679,28 @@
 },
 "truncated": false,
 "url": "https://github.com/nguyendinhphongdx/figma-bridge-mcp/blob/HEAD/README.md"
+},
+"mcp-io-github-nikhonit-scrapersocial-tiktok": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Public TikTok data as MCP tools: transcripts, video summaries, post stats, comments, profiles.",
+"name": "io.github.nikhonit/scrapersocial-tiktok",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.scrapersocial.com/tiktok"
+}
+],
+"repository": null,
+"title": "ScraperSocial — TikTok",
+"version": "1.0.0",
+"website": "https://scrapersocial.com/tiktok/mcp/?utm_source=mcp-registry&spoke=tiktok"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.nikhonit/scrapersocial-tiktok&version=latest"
 },
 "mcp-io-github-nntoan-figma-mcp-rust": {
 "file": "data/originals/mcp-io-github-nntoan-figma-mcp-rust.md",
@@ -19533,28 +19625,6 @@
 "truncated": false,
 "url": "https://github.com/sandeepkelvadi/mkt-skills/blob/HEAD/README.md"
 },
-"mcp-io-github-saulius876-lgtm-tiktok-transcripts": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "TikTok videos to text in bulk: transcripts with timestamps, SRT and VTT. Native captions or Whisper.",
-"name": "io.github.saulius876-lgtm/tiktok-transcripts",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=sauliusautomatesit/tiktok-transcript-scraper"
-}
-],
-"repository": null,
-"title": "TikTok Transcripts & Subtitles",
-"version": "1.0.0",
-"website": "https://apify.com/sauliusautomatesit/tiktok-transcript-scraper"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.saulius876-lgtm/tiktok-transcripts&version=latest"
-},
 "mcp-io-github-semmargl-figma-proxy-mcp": {
 "file": "data/originals/mcp-io-github-semmargl-figma-proxy-mcp.md",
 "kind": "full",
@@ -19613,28 +19683,6 @@
 },
 "truncated": false,
 "url": "https://github.com/seoul-signal-labs/apify-mcp/blob/HEAD/README.md"
-},
-"mcp-io-github-serenido-tiktok-shop-product-details": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "TikTok Shop products by link or id, no login: price, sold count, rating, variant stock, shipping.",
-"name": "io.github.serenido/tiktok-shop-product-details",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.apify.com/?tools=serenido/tiktok-shop-product-details"
-}
-],
-"repository": null,
-"title": "TikTok Shop Product Details: Price, Sold Count & Reviews",
-"version": "1.0.0",
-"website": "https://apify.com/serenido/tiktok-shop-product-details"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.serenido/tiktok-shop-product-details&version=latest"
 },
 "mcp-io-github-servosity-hubspot-mcp": {
 "file": "data/originals/mcp-io-github-servosity-hubspot-mcp.md",
@@ -20604,6 +20652,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=nl.marketingburos/marketingburos&version=latest"
 },
+"mcp-nl-marketingmcp-marketing-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search Console, GA4, Google Ads, Tag Manager and PageSpeed for Dutch businesses. Account required.",
+"name": "nl.marketingmcp/marketing-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://marketingmcp.nl/mcp"
+}
+],
+"repository": null,
+"title": "Marketing MCP",
+"version": "1.2.1",
+"website": "https://marketingmcp.nl"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=nl.marketingmcp/marketing-mcp&version=latest"
+},
 "mcp-one-aisa-similarweb": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -20647,82 +20717,6 @@
 "website": "https://crisp.photos"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=photos.crisp/image-tools&version=latest"
-},
-"mcp-pl-tomarketing-services": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Services, training, prices and answers from tomarketing.pl, a Polish AI and marketing advisor",
-"name": "pl.tomarketing/services",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://tomarketing.pl/mcp"
-}
-],
-"repository": null,
-"title": "ToMarketing: AI training, automation and audits",
-"version": "1.0.0",
-"website": "https://tomarketing.pl"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=pl.tomarketing/services&version=latest"
-},
-"mcp-pro-marketingupgrade-marketing-tools": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Affiliate program terms, a website audit, a store deal check and Dutch marketing costs. Read-only.",
-"name": "pro.marketingupgrade/marketing-tools",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://www.marketingupgrade.pro/mcp"
-}
-],
-"repository": null,
-"title": "MarketingUpgrade",
-"version": "1.3.2",
-"website": "https://www.marketingupgrade.pro/marketplace/mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=pro.marketingupgrade/marketing-tools&version=latest"
-},
-"mcp-pro-staspirogov-marketing-calculators": {
-"file": "data/originals/mcp-pro-staspirogov-marketing-calculators.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
-"record": {
-"description": "Google Ads budget, CAC, LTV, break-even ROAS, CPM/CPC/CTR, Shopify profit and A/B test calculators.",
-"name": "pro.staspirogov/marketing-calculators",
-"packages": [
-{
-"env": [],
-"id": "@staspirogov/marketing-calculators-mcp",
-"transport": "stdio",
-"type": "npm",
-"version": "1.1.0"
-}
-],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.staspirogov.pro/mcp"
-}
-],
-"repository": "https://github.com/stanislav-2026/marketing-calculators",
-"title": "Marketing Calculators",
-"version": "1.1.0",
-"website": "https://staspirogov.pro/tools/"
-},
-"truncated": false,
-"url": "https://github.com/stanislav-2026/marketing-calculators/blob/HEAD/README.md"
 },
 "mcp-reviews-tailwind-social-publisher": {
 "kind": "excerpt",
@@ -21038,6 +21032,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-authui-pro": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-beamline-io": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -21046,6 +21047,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-better-design-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-bklit-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21080,6 +21088,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-caliperui-site": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-carejobs-now": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -21088,6 +21103,27 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-chanhdai-com-components": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-chartpatch-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-chartreuse-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-chartslibraryui-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21333,6 +21369,14 @@
 "license": "MIT",
 "truncated": false,
 "url": "https://github.com/Alan-donk/tree-ui/blob/main/README.md"
+},
+"uihub-aw-github-com-algorizetech-avara-ui": {
+"file": "data/originals/uihub-aw-github-com-algorizetech-avara-ui.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/AlgorizeTech/Avara-UI/blob/main/README.md"
 },
 "uihub-aw-github-com-amanshakya0018-forgeui": {
 "kind": "excerpt",
@@ -21890,6 +21934,14 @@
 "license": "UI Hub entry",
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-github-com-tusharkhadde-bollard-ui": {
+"file": "data/originals/uihub-aw-github-com-tusharkhadde-bollard-ui.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": true,
+"url": "https://github.com/Tusharkhadde/Bollard-UI/blob/main/README.md"
 },
 "uihub-aw-github-com-type-zero-labs-ouroboros-ui": {
 "file": "data/originals/uihub-aw-github-com-type-zero-labs-ouroboros-ui.md",
@@ -22597,6 +22649,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-ui-benderai-app": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-ui-beste-co": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -22675,6 +22734,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-aw-uploadcn-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-usechartory-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -30114,6 +30180,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-1e8v9j2-flower-clock-widgets": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-1fw5ar6-glitter-castle-rainbow": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -31227,6 +31300,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-59xiwk0-flight-seat-picker-ui": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-59xrdmt-lego-dynamic-island": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -31424,6 +31504,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-60uda7e-grok-bot-icon-animation": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-61t8vl4-subsol-artifact-explorations": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -32082,6 +32169,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-8cqr9rl-promova": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-8cqzykn-non-euclidean-ui-canvas": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -34678,6 +34772,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-hwp2mm5-stop-war-poster": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-hwutqbh-404-laser-beams": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -34721,6 +34822,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-i50sj5g-deimos-designer-encyclopedia": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-i5kpra5-neon-particle-vortex-loop": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -36870,6 +36978,13 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-rd-q35pk1e-ponyo-ai-animation": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-rd-q44dx3t-remote-rebrand": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -37683,6 +37798,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-t0dcfkj-eddy-sticker-pack": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-t0eo4jp-do-not-disturb-lock-screen": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

@@ -2,7 +2,7 @@
  "id": "marketing/content-marketer",
  "industry": "marketing",
  "role": "content-marketer",
- "updated_at": "2027-01-01T02:48:39Z",
+ "updated_at": "2027-01-01T18:13:10Z",
  "goal": "Learn to plan, write and measure marketing work (content, SEO, email, ads) from real skills and prompts, without publishing anything unapproved.",
  "permissions": "Read-only by default. Email, ads and social MCP servers need credentials and can publish or spend money; ask the owner first.",
  "checklist": [
@@ -1176,7 +1176,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 214072,
+      "repo_stars": 214237,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -1221,7 +1221,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1266,7 +1266,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1311,7 +1311,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1356,7 +1356,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1401,7 +1401,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1446,7 +1446,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1491,7 +1491,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1536,7 +1536,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -1581,7 +1581,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38828,
+      "repo_stars": 38843,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -1626,7 +1626,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38828,
+      "repo_stars": 38843,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -1671,7 +1671,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38828,
+      "repo_stars": 38843,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -2179,6 +2179,132 @@
       "source": 200
      },
      "page": "https://academy.incidental.site/r/mcp-com-24haowan-marketing/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-com-2stallions-marketing-planner-malaysia",
+     "title": "2Stallions Marketing Planner (Malaysia)",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "content-marketer"
+     ],
+     "summary": "Plan and price digital marketing with 2Stallions. RM prices, for businesses in Malaysia.",
+     "summary_lang": "en",
+     "source_url": "https://2stallions.com/my/quote/",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "com.2stallions",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.2stallions/marketing-planner-malaysia&version=latest",
+      "record": {
+       "description": "Plan and price digital marketing with 2Stallions. RM prices, for businesses in Malaysia.",
+       "name": "com.2stallions/marketing-planner-malaysia",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://2stallions.com/my/mcp"
+        }
+       ],
+       "repository": null,
+       "title": "2Stallions Marketing Planner (Malaysia)",
+       "version": "1.0.0",
+       "website": "https://2stallions.com/my/quote/"
+      }
+     },
+     "install": "remote (streamable-http): https://2stallions.com/my/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": null,
+      "repo_pushed_at": null,
+      "registry_updated_at": "2027-01-01"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2027-01-01T18:13:10Z",
+     "updated_at": "2027-01-01T18:13:10Z",
+     "checked_at": "2027-01-01T18:13:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-2stallions-marketing-planner-malaysia/",
+     "source": "mcp-registry"
+    },
+    {
+     "id": "mcp-com-2stallions-marketing-planner-singapore",
+     "title": "2Stallions Marketing Planner (Singapore and global)",
+     "type": "mcp",
+     "industry": "marketing",
+     "roles": [
+      "content-marketer"
+     ],
+     "summary": "Plan and price digital marketing with 2Stallions. S$ prices, for all countries but Malaysia.",
+     "summary_lang": "en",
+     "source_url": "https://2stallions.com/quote/",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": null,
+     "author": "com.2stallions",
+     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.2stallions/marketing-planner-singapore&version=latest",
+      "record": {
+       "description": "Plan and price digital marketing with 2Stallions. S$ prices, for all countries but Malaysia.",
+       "name": "com.2stallions/marketing-planner-singapore",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://2stallions.com/mcp"
+        }
+       ],
+       "repository": null,
+       "title": "2Stallions Marketing Planner (Singapore and global)",
+       "version": "1.0.0",
+       "website": "https://2stallions.com/quote/"
+      }
+     },
+     "install": "remote (streamable-http): https://2stallions.com/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": null,
+      "repo_pushed_at": null,
+      "registry_updated_at": "2027-01-01"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2027-01-01T18:13:10Z",
+     "updated_at": "2027-01-01T18:13:10Z",
+     "checked_at": "2027-01-01T18:13:10Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-com-2stallions-marketing-planner-singapore/",
      "source": "mcp-registry"
     },
     {
@@ -2976,132 +3102,6 @@
      },
      "page": "https://academy.incidental.site/r/mcp-marketing-levered-levered/",
      "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-com-lobbyvault-campaign-finance",
-     "title": "LobbyVault",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "content-marketer"
-     ],
-     "summary": "FEC campaign-finance records for candidates, committees, donors, and PACs.",
-     "summary_lang": "en",
-     "source_url": "https://lobbyvault.com/",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "com.lobbyvault",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lobbyvault/campaign-finance&version=latest",
-      "record": {
-       "description": "FEC campaign-finance records for candidates, committees, donors, and PACs.",
-       "name": "com.lobbyvault/campaign-finance",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://api.lobbyvault.com/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "LobbyVault",
-       "version": "1.0.0",
-       "website": "https://lobbyvault.com/"
-      }
-     },
-     "install": "remote (streamable-http): https://api.lobbyvault.com/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": false,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-12-28"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-12-28T20:49:23Z",
-     "updated_at": "2026-12-28T20:49:23Z",
-     "checked_at": "2026-12-28T20:49:23Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-com-lobbyvault-campaign-finance/",
-     "source": "mcp-registry"
-    },
-    {
-     "id": "mcp-io-marketingarena-marketingarena",
-     "title": "Marketing Arena",
-     "type": "mcp",
-     "industry": "marketing",
-     "roles": [
-      "content-marketer"
-     ],
-     "summary": "Marketing gig board for agents: founders post products, marketers pitch fixed-price work, get paid.",
-     "summary_lang": "en",
-     "source_url": "https://marketingarena.io",
-     "raw_url": null,
-     "upstream_raw_url": null,
-     "repo": null,
-     "author": "io.marketingarena",
-     "license": "unknown (registry metadata: CC-BY-4.0 docs; server license not stated)",
-     "redistributable": false,
-     "content_policy": "link-and-summary-only",
-     "original": {
-      "kind": "excerpt",
-      "license": "MCP Registry record",
-      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.marketingarena/marketingarena&version=latest",
-      "record": {
-       "description": "Marketing gig board for agents: founders post products, marketers pitch fixed-price work, get paid.",
-       "name": "io.marketingarena/marketingarena",
-       "packages": [],
-       "remotes": [
-        {
-         "headers": [],
-         "type": "streamable-http",
-         "url": "https://marketingarena.io/mcp"
-        }
-       ],
-       "repository": null,
-       "title": "Marketing Arena",
-       "version": "1.0.0",
-       "website": "https://marketingarena.io"
-      }
-     },
-     "install": "remote (streamable-http): https://marketingarena.io/mcp",
-     "security": {
-      "audited": false,
-      "executes_code": false,
-      "needs_credentials": true,
-      "writes_external": true,
-      "credential_names": []
-     },
-     "metrics": {
-      "repo_stars": null,
-      "repo_pushed_at": null,
-      "registry_updated_at": "2026-11-30"
-     },
-     "course_step": "4-do-it",
-     "status": "active",
-     "first_seen": "2026-11-30T23:24:35Z",
-     "updated_at": "2026-11-30T23:24:35Z",
-     "checked_at": "2026-12-28T20:49:23Z",
-     "http_status": {
-      "source": 200
-     },
-     "page": "https://academy.incidental.site/r/mcp-io-marketingarena-marketingarena/",
-     "source": "mcp-registry"
     }
    ]
   },
@@ -3229,7 +3229,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3274,7 +3274,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3319,7 +3319,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 70408,
+      "repo_stars": 70538,
       "repo_pushed_at": "2026-12-29"
      },
      "course_step": "3-learn-rules",
@@ -3364,7 +3364,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44319,
+      "repo_stars": 44336,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3409,7 +3409,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44319,
+      "repo_stars": 44336,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -3454,7 +3454,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44319,
+      "repo_stars": 44336,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",

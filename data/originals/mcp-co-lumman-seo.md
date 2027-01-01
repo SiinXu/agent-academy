@@ -114,7 +114,7 @@ Lumman keeps no copy of your search and visit figures: they are read from Google
 
 What the connector passes on, and to whom - the screening service among them - is in the privacy policy: https://lumman.co/privacy.
 
-The questions you set go to AI models from OpenAI, Anthropic and Perplexity, and `index_check` searches them in Brave, Parallel and Perplexity. Where you set none, OpenAI's model drafts a first set from the site's address, its names, what its home page says it offers and its top searches. None is given your name or your account.
+For a site that Multi SEO Premium covers, the questions you set go to AI models from OpenAI, Anthropic and Perplexity, and `index_check` searches them in Brave, Parallel and Perplexity. Where you set none, OpenAI's model drafts a first set from the site's address, its names, what its home page says it offers and its top searches. None is given your name or your account.
 
 The check skill asks the client to wait for your yes. What the connector itself enforces is each account's sending permission: while it is off, `pages_submit` is refused, whatever a client asks. No tool changes a page of your site.
 

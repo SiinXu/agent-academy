@@ -1,6 +1,6 @@
 # bencium-marketplace
 
-A Claude Code plugin marketplace with 17 skills and tools for design, marketing, architecture, and productivity by [bencium.io](https://bencium.io).
+18 skills and 1 tool for design, marketing, development, productivity and compliance by [bencium.io](https://bencium.io). The Agent Skills format works across 40+ AI tools including Codex, Gemini CLI, Kilo Code, Pi and OpenCode. Individual scripts and integrations have their own requirements.
 
 ## Installation
 
@@ -62,14 +62,14 @@ The SKILL.md format is compatible with 40+ AI coding tools that support markdown
 |-------|-------------|
 | **insurgent-campaign** | Grassroots-first campaign designer for startups, NGOs, and solo brands being outspent by incumbents. Audits spend asymmetry, assembles an insurgent channel stack, refuses to fabricate competitor names, and outputs a lift-test plan instead of vanity metrics. See [the landing page](insurgent-campaign/index.html). |
 
-### Productivity (6 skills + tools)
+### Productivity (5 skills and 1 tool)
 
 | Skill | Description |
 |-------|-------------|
 | **bencium-loop** | Lightweight AI-assisted build loop -- scaffold, living roadmap, plan/spec gate, verify gate with independent evaluator, deploy/rollback. A memory that survives `/clear`. 9 commands, no infra. Installs from its own repo, [bencium/bencium-loop](https://github.com/bencium/bencium-loop). |
 | **adaptive-communication** | Detects user communication style (high-context relational vs low-context transactional) and adapts responses. |
 | **negentropy-lens** | Decision-support framework evaluating systems through entropy (decay) vs negentropy (growth), surfacing tacit knowledge gaps. |
-| **bencium-aeo** | Answer Engine Optimization for AI search visibility. Optimize content for ChatGPT, Claude, Gemini, AI Overviews citations. |
+| **bencium-aeo** | Review web content for AI search. Check that answers, sources, dates and limitations stay together without promising citations. |
 | **hungarian-humanizer** | Detect and remove AI-generated markers from Hungarian text so it reads like a native speaker wrote it. 26 patterns (12 Hungarian-specific + 14 universal) plus 4 style markers. |
 | **emotion-statusline** *(hook + statusline, not a SKILL.md skill)* | Shows Claude's classified emotional state in your statusline, with a bold-red warning when the "desperate" state is detected -- the state Anthropic's research links to reward hacking (a stressed model quietly cutting corners while sounding composed). |
 
@@ -81,6 +81,12 @@ The SKILL.md format is compatible with 40+ AI coding tools that support markdown
 | **renaissance-architecture** | Software architecture principles for building genuinely new solutions through first-principles thinking, not derivative work. |
 | **human-architect-mindset** | Systematic architectural thinking -- domain modeling, systems thinking, constraint navigation, and AI-aware problem decomposition. |
 | **vanity-engineering-review** | Reviews codebases, architectures, PRs, and technical plans for vanity engineering -- code built for ego rather than user value. |
+
+### Compliance (1 skill)
+
+| Skill | Description |
+|-------|-------------|
+| **eu-ai-act-reviewer** | Reviews an AI system against the EU AI Act and flags questions for human review. |
 
 ---
 
