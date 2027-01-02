@@ -2,7 +2,7 @@
 name: design-design-system
 description: Agent Academy course for Design systems (Design). Five ordered steps of real, source-linked resources.
 version: 2027-01-02
-updated_at: 2027-01-02T02:43:22Z
+updated_at: 2027-01-02T16:54:52Z
 source: https://academy.incidental.site/courses/design/design-system/
 ---
 
@@ -46,7 +46,7 @@ Choose one style, platform or channel from the reference library. Only one.
 
 Pick ONE visual direction from UI Hub (https://siinxu.github.io/ui-resource-hub/api/resources.json, field `vs`). Write down 2-4 reference previews and the clusters you rejected. Clusters and item counts in this course:
 
-- minimal: 1823 items
+- minimal: 1834 items
 - 3d: 711 items
 - motion: 650 items
 - editorial: 598 items
@@ -399,7 +399,7 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   license: MIT
   install: npx -y figma-proxy-mcp
   needs_credentials: true, writes_external: false
-- [mcp] Fontsona. Your brand fonts and typography in AI-made web pages and slides, from Latin to Chinese and Arabic.
+- [mcp] Fontsona: brand fonts, font pairing, web fonts and typography. Your licensed or open-source fonts as CSS for AI-made web pages and slides, from Latin to Chinese.
   source: https://github.com/fontsona/fontsona-plugin
   raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-ai-fontsona-fontsona.md
   license: MIT

@@ -6989,7 +6989,7 @@
 "label": "readme",
 "license": "MIT",
 "record": {
-"description": "Your brand fonts and typography in AI-made web pages and slides, from Latin to Chinese and Arabic.",
+"description": "Your licensed or open-source fonts as CSS for AI-made web pages and slides, from Latin to Chinese.",
 "name": "ai.fontsona/fontsona",
 "packages": [],
 "remotes": [
@@ -7000,9 +7000,9 @@
 }
 ],
 "repository": "https://github.com/fontsona/fontsona-plugin",
-"title": "Fontsona",
-"version": "0.5.4",
-"website": "https://fontsona.ai"
+"title": "Fontsona: brand fonts, font pairing, web fonts and typography",
+"version": "0.5.5",
+"website": "https://fontsona.ai/font-mcp-server/"
 },
 "truncated": false,
 "url": "https://github.com/fontsona/fontsona-plugin/blob/HEAD/README.md"
@@ -8270,20 +8270,20 @@
 "label": "mcp-registry",
 "license": "MCP Registry record",
 "record": {
-"description": "Audit Schema.org JSON-LD, OpenGraph and hreflang, and generate JSON-LD.",
+"description": "Audit Schema.org JSON-LD, OpenGraph and hreflang tags, and generate JSON-LD for web pages.",
 "name": "au.com.policyworks/seo-schema-api",
 "packages": [],
 "remotes": [
 {
 "headers": [],
 "type": "streamable-http",
-"url": "https://seo-schema-api.steve-cc1.workers.dev/mcp"
+"url": "https://seo-schema.policyworks.com.au/mcp"
 }
 ],
 "repository": null,
-"title": "Global Schema.org JSON-LD, OpenGraph, Hreflang & Rich-Result QA API + MCP",
-"version": "1.0.0",
-"website": "https://seo-schema-api.steve-cc1.workers.dev/"
+"title": "Schema.org JSON-LD and Hreflang Auditor",
+"version": "1.0.2",
+"website": "https://seo-schema.policyworks.com.au/"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.com.policyworks/seo-schema-api&version=latest"
 },
@@ -8609,6 +8609,30 @@
 },
 "truncated": false,
 "url": "https://github.com/Designify101/deframer-claude-plugin/blob/HEAD/README.md"
+},
+"mcp-co-genmagic-campaign-packs": {
+"file": "data/originals/mcp-co-genmagic-campaign-packs.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "Coordinated product packshots, 9:16 video reels, voiceovers, and music in one priced call.",
+"name": "co.genmagic/campaign-packs",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://genmagic.co/api/mcp"
+}
+],
+"repository": "https://github.com/founden-bot/genmagic-campaign-packs-starter",
+"title": "GenMagic Campaign Packs",
+"version": "1.0.0",
+"website": "https://genmagic.co/campaign-pack?utm_source=mcp-registry&utm_medium=listing&utm_campaign=campaign-packs"
+},
+"truncated": false,
+"url": "https://github.com/founden-bot/genmagic-campaign-packs-starter/blob/HEAD/README.md"
 },
 "mcp-co-genseo-genseo": {
 "kind": "excerpt",
@@ -11814,6 +11838,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.notacompany/newsletter&version=latest"
 },
+"mcp-com-offlinedock-sellcsv-sellcsv-zendesk-sell-joiner": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Zendesk Sell end date, export gaps, import errors, CRM field mapping, limits and API scripts.",
+"name": "com.offlinedock.sellcsv/sellcsv-zendesk-sell-joiner",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://sellcsv.offlinedock.com/api/mcp"
+}
+],
+"repository": null,
+"title": "Zendesk Sell CSV Joiner reference",
+"version": "2.0.0",
+"website": "https://sellcsv.offlinedock.com/developers/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.offlinedock.sellcsv/sellcsv-zendesk-sell-joiner&version=latest"
+},
 "mcp-com-oma-kase-icons": {
 "file": "data/originals/mcp-com-oma-kase-icons.md",
 "kind": "full",
@@ -12117,8 +12163,8 @@
 ],
 "repository": null,
 "title": "ReviewsDataAPI — Trustpilot, Yelp, Google & Glassdoor Reviews MCP. Zero-signu",
-"version": "1.1.0",
-"website": "https://reviewsdataapi.com/mcp"
+"version": "1.1.1",
+"website": "https://reviewsdataapi.com"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.reviewsdataapi/trustpilot-yelp-google-reviews-glassdoor-mcp&version=latest"
 },
@@ -12193,33 +12239,6 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shopdataapi/amazon-product-walmart-shopify-mcp&version=latest"
 },
-"mcp-com-shopdataapi-amazon-walmart-shopee-tiktok-shop-ecommerce-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Amazon, Walmart, Shopee & TikTok Shop MCP. Zero-signup x402 USDC ($0.0015) on Base or free API key",
-"name": "com.shopdataapi/amazon-walmart-shopee-tiktok-shop-ecommerce-mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://api.shopdataapi.com/mcp"
-},
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.shopdataapi.com/v1/mcp"
-}
-],
-"repository": null,
-"title": "ShopDataAPI — Amazon, Walmart, Shopee & TikTok Shop MCP. Zero-signup x402 ",
-"version": "1.1.0",
-"website": "https://shopdataapi.com/mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shopdataapi/amazon-walmart-shopee-tiktok-shop-ecommerce-mcp&version=latest"
-},
 "mcp-com-shortvidapi-tiktok-instagram-reels-shorts-mcp": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -12242,37 +12261,10 @@
 ],
 "repository": null,
 "title": "ShortVidAPI — TikTok, Reels & Shorts MCP. Zero-signup x402 USDC pay-per-ca",
-"version": "1.1.0",
-"website": "https://shortvidapi.com/mcp"
-},
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shortvidapi/tiktok-instagram-reels-shorts-mcp&version=latest"
-},
-"mcp-com-shortvidapi-tiktok-instagram-videos-mcp": {
-"kind": "excerpt",
-"label": "mcp-registry",
-"license": "MCP Registry record",
-"record": {
-"description": "Short-form video metadata, creator profiles, comments & trend discovery API for AI agents.",
-"name": "com.shortvidapi/tiktok-instagram-videos-mcp",
-"packages": [],
-"remotes": [
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://api.shortvidapi.com/mcp"
-},
-{
-"headers": [],
-"type": "streamable-http",
-"url": "https://mcp.shortvidapi.com/v1/mcp"
-}
-],
-"repository": null,
-"title": null,
-"version": "1.2.0",
+"version": "1.1.1",
 "website": "https://shortvidapi.com"
 },
-"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shortvidapi/tiktok-instagram-videos-mcp&version=latest"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shortvidapi/tiktok-instagram-reels-shorts-mcp&version=latest"
 },
 "mcp-com-skaidigital-shopify-speed-check": {
 "kind": "excerpt",
@@ -14513,6 +14505,32 @@
 "truncated": false,
 "url": "https://github.com/AxelVerneBooks/marketing-scope-mcp/blob/HEAD/README.md"
 },
+"mcp-io-github-battery-scrapers-tiktok-shop-scraper": {
+"file": "data/originals/mcp-io-github-battery-scrapers-tiktok-shop-scraper.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"record": {
+"description": "TikTok Shop products in the US and 5 Asian markets: price, units sold, rating. US stock and reviews.",
+"name": "io.github.battery-scrapers/tiktok-shop-scraper",
+"packages": [],
+"remotes": [
+{
+"headers": [
+"Authorization"
+],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=battery/tiktok-shop-scraper"
+}
+],
+"repository": "https://github.com/battery-scrapers/tiktok-shop-scraper-examples",
+"title": "TikTok Shop Scraper",
+"version": "1.0.0",
+"website": "https://apify.com/battery/tiktok-shop-scraper"
+},
+"truncated": false,
+"url": "https://github.com/battery-scrapers/tiktok-shop-scraper-examples/blob/HEAD/README.md"
+},
 "mcp-io-github-beknownllc-the-marketing-vault": {
 "file": "data/originals/mcp-io-github-beknownllc-the-marketing-vault.md",
 "kind": "full",
@@ -14538,10 +14556,9 @@
 "url": "https://github.com/beknownllc/the-marketing-vault-mcp/blob/HEAD/README.md"
 },
 "mcp-io-github-benthepythondev00-feedrail-shopify-inventory-po-mcp": {
-"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-shopify-inventory-po-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Local stdio MCP: calculate_reorder_points, generate_supplier_po_csv, detect_stockout_risk.",
 "name": "io.github.benthepythondev00/feedrail-shopify-inventory-po-mcp",
@@ -14552,14 +14569,12 @@
 "version": "1.0.0",
 "website": "https://getfeedrail.com/store/packs/shopify-inventory-po-mcp-pack"
 },
-"truncated": false,
-"url": "https://github.com/benthepythondev00/feedrail-shopify-inventory-po-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/feedrail-shopify-inventory-po-mcp&version=latest"
 },
 "mcp-io-github-benthepythondev00-feedrail-tiktok-creative-center-mcp": {
-"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-tiktok-creative-center-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "TikTok Creative Center MCP: fetch_tiktok_creative, normalize_records, export_csv_diff.",
 "name": "io.github.benthepythondev00/feedrail-tiktok-creative-center-mcp",
@@ -14570,14 +14585,12 @@
 "version": "1.0.0",
 "website": "https://getfeedrail.com/store/packs/tiktok-creative-center-mcp-pack"
 },
-"truncated": false,
-"url": "https://github.com/benthepythondev00/feedrail-tiktok-creative-center-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/feedrail-tiktok-creative-center-mcp&version=latest"
 },
 "mcp-io-github-benthepythondev00-feedrail-tiktok-profile-mcp": {
-"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-tiktok-profile-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "TikTok Profile MCP: fetch_tiktok_profile, normalize_records, export_csv_diff.",
 "name": "io.github.benthepythondev00/feedrail-tiktok-profile-mcp",
@@ -14588,14 +14601,12 @@
 "version": "1.0.0",
 "website": "https://getfeedrail.com/store/packs/tiktok-profile-mcp-pack"
 },
-"truncated": false,
-"url": "https://github.com/benthepythondev00/feedrail-tiktok-profile-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/feedrail-tiktok-profile-mcp&version=latest"
 },
 "mcp-io-github-benthepythondev00-feedrail-tiktok-trending-videos-mcp": {
-"file": "data/originals/mcp-io-github-benthepythondev00-feedrail-tiktok-trending-videos-mcp.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "TikTok Trending Videos MCP: fetch_tiktok_trending, normalize_records, export_csv_diff.",
 "name": "io.github.benthepythondev00/feedrail-tiktok-trending-videos-mcp",
@@ -14606,14 +14617,12 @@
 "version": "1.0.0",
 "website": "https://getfeedrail.com/store/packs/tiktok-trending-videos-mcp-pack"
 },
-"truncated": false,
-"url": "https://github.com/benthepythondev00/feedrail-tiktok-trending-videos-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/feedrail-tiktok-trending-videos-mcp&version=latest"
 },
 "mcp-io-github-benthepythondev00-tiktok-profile-videos-scraper": {
-"file": "data/originals/mcp-io-github-benthepythondev00-tiktok-profile-videos-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "TikTok profile videos and photo posts via Apify: views, likes, saves, captions, dates, no login.",
 "name": "io.github.benthepythondev00/tiktok-profile-videos-scraper",
@@ -14632,14 +14641,12 @@
 "version": "1.0.0",
 "website": "https://apify.com/benthepythondev/tiktok-profile-videos-scraper"
 },
-"truncated": false,
-"url": "https://github.com/benthepythondev00/apify-tiktok-profile-videos-scraper-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/tiktok-profile-videos-scraper&version=latest"
 },
 "mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper": {
-"file": "data/originals/mcp-io-github-benthepythondev00-tiktok-search-date-filter-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Search TikTok posts by keyword in an exact UTC date window: views, likes, author, hashtags.",
 "name": "io.github.benthepythondev00/tiktok-search-date-filter-scraper",
@@ -14658,14 +14665,12 @@
 "version": "1.0.0",
 "website": "https://apify.com/benthepythondev"
 },
-"truncated": true,
-"url": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/tiktok-search-date-filter-scraper&version=latest"
 },
 "mcp-io-github-benthepythondev00-tiktok-trending-videos-scraper": {
-"file": "data/originals/mcp-io-github-benthepythondev00-tiktok-trending-videos-scraper.md",
-"kind": "full",
-"label": "readme",
-"license": "MIT",
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
 "record": {
 "description": "Trending TikTok Explore videos by country & category, no login: views, likes, sounds, hashtags.",
 "name": "io.github.benthepythondev00/tiktok-trending-videos-scraper",
@@ -14684,8 +14689,7 @@
 "version": "1.0.0",
 "website": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper"
 },
-"truncated": false,
-"url": "https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp/blob/HEAD/README.md"
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.benthepythondev00/tiktok-trending-videos-scraper&version=latest"
 },
 "mcp-io-github-bepolabs-shopify-products": {
 "kind": "excerpt",
@@ -18109,13 +18113,13 @@
 "id": "@mishafyi/openfigma-mcp",
 "transport": "stdio",
 "type": "npm",
-"version": "0.10.0"
+"version": "0.11.0"
 }
 ],
 "remotes": [],
 "repository": "https://github.com/mishafyi/OpenFigma-MCP",
 "title": "OpenFigma MCP",
-"version": "0.10.0",
+"version": "0.11.0",
 "website": null
 },
 "truncated": false,
@@ -19873,6 +19877,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Si40Code/super-excalidraw&version=latest"
 },
+"mcp-io-github-sigihomes-klaviyo-partners-marketplace-mcp": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Search 680+ Klaviyo agency partners & 420+ marketplace apps with install counts via Apify MCP.",
+"name": "io.github.Sigihomes/klaviyo-partners-marketplace-mcp",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://mcp.apify.com/?tools=pandaibesi/klaviyo-partners-marketplace-mcp"
+}
+],
+"repository": null,
+"title": "Klaviyo Agency Partners & App Marketplace Intel MCP",
+"version": "1.0.0",
+"website": "https://apify.com/pandaibesi/klaviyo-partners-marketplace-mcp"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Sigihomes/klaviyo-partners-marketplace-mcp&version=latest"
+},
 "mcp-io-github-sir-hobbyjog-utah-newsletter-ads": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -21181,7 +21207,35 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-cilo-sh": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-citeme-app": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-clackables-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-cloudcn-pages-dev": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-cloudlet-dev": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21237,7 +21291,28 @@
 "record": {},
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
+"uihub-aw-csvjetty-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-cupertino-ui-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
 "uihub-aw-dashral-com": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-delulu-ui-com": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",
@@ -21514,6 +21589,14 @@
 "truncated": false,
 "url": "https://github.com/cadornajansen/shipbits/blob/main/README.md"
 },
+"uihub-aw-github-com-cnippet-dev-ui-cnippet": {
+"file": "data/originals/uihub-aw-github-com-cnippet-dev-ui-cnippet.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/cnippet-dev/ui-cnippet/blob/main/README.md"
+},
 "uihub-aw-github-com-codedthemes-uiable": {
 "file": "data/originals/uihub-aw-github-com-codedthemes-uiable.md",
 "kind": "full",
@@ -21530,6 +21613,14 @@
 "repo_license": "NOASSERTION"
 },
 "url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-aw-github-com-cuelark-ui": {
+"file": "data/originals/uihub-aw-github-com-cuelark-ui.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/cuelark/ui/blob/main/README.md"
 },
 "uihub-aw-github-com-dgesteves-onsystem": {
 "file": "data/originals/uihub-aw-github-com-dgesteves-onsystem.md",
@@ -28765,6 +28856,14 @@
 "truncated": false,
 "url": "https://github.com/skydashnet/material-design-3-ui-skill/blob/main/README.md"
 },
+"uihub-gh-temporarylooker22-stud-ui-clean-roblox": {
+"file": "data/originals/uihub-gh-temporarylooker22-stud-ui-clean-roblox.md",
+"kind": "full",
+"label": "readme",
+"license": "MIT",
+"truncated": false,
+"url": "https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox/blob/main/README.md"
+},
 "uihub-gh-theorcdev-shadscan": {
 "kind": "excerpt",
 "label": "ui-hub",
@@ -35034,6 +35133,13 @@
 "url": "https://siinxu.github.io/ui-resource-hub/"
 },
 "uihub-rd-iskese3-endless-02-cover": {
+"kind": "excerpt",
+"label": "ui-hub",
+"license": "UI Hub entry",
+"record": {},
+"url": "https://siinxu.github.io/ui-resource-hub/"
+},
+"uihub-rd-itx9a0q-animated-live-app-icons": {
 "kind": "excerpt",
 "label": "ui-hub",
 "license": "UI Hub entry",

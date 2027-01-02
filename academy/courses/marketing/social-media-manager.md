@@ -2,7 +2,7 @@
 name: marketing-social-media-manager
 description: Agent Academy course for Social and community (Marketing). Five ordered steps of real, source-linked resources.
 version: 2027-01-02
-updated_at: 2027-01-02T02:43:22Z
+updated_at: 2027-01-02T16:54:52Z
 source: https://academy.incidental.site/courses/marketing/social-media-manager/
 ---
 
@@ -249,6 +249,12 @@ Follow a workflow or case. Install a skill or MCP server only if you have permis
   source: https://epicstars.com/mcp/
   license: unknown (registry metadata: CC-BY-4.0 docs; server license not stated)
   install: remote (streamable-http): https://mcp.epicstars.com/
+  needs_credentials: true, writes_external: false
+- [mcp] GenMagic Campaign Packs. Coordinated product packshots, 9:16 video reels, voiceovers, and music in one priced call.
+  source: https://github.com/founden-bot/genmagic-campaign-packs-starter
+  raw: https://raw.githubusercontent.com/SiinXu/agent-academy/main/data/originals/mcp-co-genmagic-campaign-packs.md
+  license: MIT
+  install: remote (streamable-http): https://genmagic.co/api/mcp
   needs_credentials: true, writes_external: false
 - [mcp] GroundedKit Marketing Stats Checker. Check marketing and influencer stats against primary sources: verdict, source, safe wording.
   source: https://groundedkit.com/agents/

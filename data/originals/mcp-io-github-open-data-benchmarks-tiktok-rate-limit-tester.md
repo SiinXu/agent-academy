@@ -81,7 +81,7 @@ npx -y tiktok-rate-limit-tester diagnose --status 429 --body '{"statusCode":1000
 
 ## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
 
-Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), `24h` TTL, `1` token/day per network UTC, sync single-target endpoints `<= $0.006/call`):
 ```bash
 # 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
 SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
@@ -121,7 +121,7 @@ Verified against EveryInfra's live catalog (**184 platforms / 1,903 data capabil
 
 <!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->
 
-<!-- g1-44-transcript-guides -->
+<!-- odb-cli -->
 ## Related TikTok Transcript & Video Guides
 
 - [TikTok Transcript API Deep Dive](https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-ttprobe-blog-b1) — extract TikTok captions & audio transcripts without managing residential proxies
