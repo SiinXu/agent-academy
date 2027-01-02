@@ -2,7 +2,7 @@
  "id": "design/motion-designer",
  "industry": "design",
  "role": "motion-designer",
- "updated_at": "2027-01-01T18:13:10Z",
+ "updated_at": "2027-01-02T02:43:22Z",
  "goal": "Learn to design an interface that does not look templated: pick one style from UI Hub, follow design skills, build, and verify with four screenshots.",
  "permissions": "Mostly read-only. Figma/Canva MCP servers need tokens; skills are text you can read. Installing a skill writes files into the project; ask first.",
  "checklist": [
@@ -1429,7 +1429,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 214237,
+      "repo_stars": 214314,
       "repo_pushed_at": "2026-12-22"
      },
      "course_step": "3-learn-rules",
@@ -1474,7 +1474,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69893,
+      "repo_stars": 69961,
       "repo_pushed_at": "2027-01-01"
      },
      "course_step": "3-learn-rules",
@@ -1519,7 +1519,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69893,
+      "repo_stars": 69961,
       "repo_pushed_at": "2027-01-01"
      },
      "course_step": "3-learn-rules",
@@ -1564,13 +1564,13 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69893,
+      "repo_stars": 69961,
       "repo_pushed_at": "2027-01-01"
      },
      "course_step": "3-learn-rules",
      "status": "active",
      "first_seen": "2026-10-15T10:15:30Z",
-     "updated_at": "2026-12-27T01:38:44Z",
+     "updated_at": "2027-01-02T02:43:22Z",
      "checked_at": "2026-12-28T20:49:23Z",
      "http_status": {
       "source": 200
@@ -1609,7 +1609,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -1654,7 +1654,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -1699,7 +1699,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -2353,6 +2353,69 @@
      "source": "mcp-registry"
     },
     {
+     "id": "mcp-io-github-applecore2002-sketch-locafact-kinetic-icons",
+     "title": "LocaFact Kinetic Icons & Web Audio MCP",
+     "type": "mcp",
+     "industry": "design",
+     "roles": [
+      "motion-designer"
+     ],
+     "summary": "Zero-auth MCP for 60 spring-animated SVG icons, 24 zero-file Web Audio UI sounds & shadcn JSON.",
+     "summary_lang": "en",
+     "source_url": "https://github.com/applecore2002-sketch/locafact-kinetic-icons",
+     "raw_url": null,
+     "upstream_raw_url": null,
+     "repo": "applecore2002-sketch/locafact-kinetic-icons",
+     "author": "io.github.applecore2002-sketch",
+     "license": "NOASSERTION",
+     "redistributable": false,
+     "content_policy": "link-and-summary-only",
+     "original": {
+      "kind": "excerpt",
+      "license": "MCP Registry record",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.applecore2002-sketch/locafact-kinetic-icons&version=latest",
+      "record": {
+       "description": "Zero-auth MCP for 60 spring-animated SVG icons, 24 zero-file Web Audio UI sounds & shadcn JSON.",
+       "name": "io.github.applecore2002-sketch/locafact-kinetic-icons",
+       "packages": [],
+       "remotes": [
+        {
+         "headers": [],
+         "type": "streamable-http",
+         "url": "https://icons.locafact.com/mcp"
+        }
+       ],
+       "repository": "https://github.com/applecore2002-sketch/locafact-kinetic-icons",
+       "title": "LocaFact Kinetic Icons & Web Audio MCP",
+       "version": "1.0.0",
+       "website": "https://icons.locafact.com/"
+      }
+     },
+     "install": "remote (streamable-http): https://icons.locafact.com/mcp",
+     "security": {
+      "audited": false,
+      "executes_code": false,
+      "needs_credentials": true,
+      "writes_external": false,
+      "credential_names": []
+     },
+     "metrics": {
+      "repo_stars": 0,
+      "repo_pushed_at": "2027-01-02",
+      "registry_updated_at": "2027-01-02"
+     },
+     "course_step": "4-do-it",
+     "status": "active",
+     "first_seen": "2027-01-02T02:43:22Z",
+     "updated_at": "2027-01-02T02:43:22Z",
+     "checked_at": "2027-01-02T02:43:22Z",
+     "http_status": {
+      "source": 200
+     },
+     "page": "https://academy.incidental.site/r/mcp-io-github-applecore2002-sketch-locafact-kinetic-icons/",
+     "source": "mcp-registry"
+    },
+    {
      "id": "uihub-www-unicorn-studio",
      "title": "Unicorn Studio",
      "type": "tool",
@@ -2562,7 +2625,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 177830,
+      "repo_stars": 178020,
       "repo_pushed_at": "2027-01-01"
      },
      "course_step": "3-learn-rules",
@@ -2607,7 +2670,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 177830,
+      "repo_stars": 178020,
       "repo_pushed_at": "2027-01-01"
      },
      "course_step": "3-learn-rules",
@@ -2652,7 +2715,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 69893,
+      "repo_stars": 69961,
       "repo_pushed_at": "2027-01-01"
      },
      "course_step": "3-learn-rules",
@@ -2697,7 +2760,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -2742,7 +2805,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -2787,7 +2850,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -2832,7 +2895,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 44336,
+      "repo_stars": 44341,
       "repo_pushed_at": "2026-12-28"
      },
      "course_step": "3-learn-rules",
@@ -2877,7 +2940,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38843,
+      "repo_stars": 38853,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -2922,7 +2985,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38843,
+      "repo_stars": 38853,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -2967,7 +3030,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 38843,
+      "repo_stars": 38853,
       "repo_pushed_at": "2026-12-18"
      },
      "course_step": "3-learn-rules",
@@ -3012,7 +3075,7 @@
       "writes_external": false
      },
      "metrics": {
-      "repo_stars": 27651,
+      "repo_stars": 27658,
       "repo_pushed_at": "2026-12-31"
      },
      "course_step": "3-learn-rules",

@@ -8353,6 +8353,28 @@
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=blog.draftly/seo&version=latest"
 },
+"mcp-br-com-vyntralabs-email-marketing": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Cria, testa e envia campanhas de e-mail. Conta VyntraLabs com acesso liberado.",
+"name": "br.com.vyntralabs/email-marketing",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://api.vyntralabs.com.br/conectores/email/mcp"
+}
+],
+"repository": null,
+"title": "VyntraLabs E-mail Marketing",
+"version": "1.0.0",
+"website": "https://vyntralabs.com.br/conectores/email-marketing"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.com.vyntralabs/email-marketing&version=latest"
+},
 "mcp-ca-onlure-influencer-marketing": {
 "kind": "excerpt",
 "label": "mcp-registry",
@@ -14227,6 +14249,28 @@
 "website": "https://apify.com/apifmcpfactory/twilio-jobs-api"
 },
 "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.apifymcpfactory-droid/twilio-jobs-api&version=latest"
+},
+"mcp-io-github-applecore2002-sketch-locafact-kinetic-icons": {
+"kind": "excerpt",
+"label": "mcp-registry",
+"license": "MCP Registry record",
+"record": {
+"description": "Zero-auth MCP for 60 spring-animated SVG icons, 24 zero-file Web Audio UI sounds & shadcn JSON.",
+"name": "io.github.applecore2002-sketch/locafact-kinetic-icons",
+"packages": [],
+"remotes": [
+{
+"headers": [],
+"type": "streamable-http",
+"url": "https://icons.locafact.com/mcp"
+}
+],
+"repository": "https://github.com/applecore2002-sketch/locafact-kinetic-icons",
+"title": "LocaFact Kinetic Icons & Web Audio MCP",
+"version": "1.0.0",
+"website": "https://icons.locafact.com/"
+},
+"url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.applecore2002-sketch/locafact-kinetic-icons&version=latest"
 },
 "mcp-io-github-asklokesh-hootsuite-mcp-server": {
 "kind": "excerpt",
@@ -20466,7 +20510,7 @@
 ],
 "repository": "https://github.com/m190/usefulapi-mcp",
 "title": "Zendesk MCP by usefulapi",
-"version": "1.43.1",
+"version": "1.43.2",
 "website": "https://usefulapi.io/zendesk/"
 },
 "truncated": true,
